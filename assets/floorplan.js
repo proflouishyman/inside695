@@ -3,7 +3,7 @@
  *   const fp = FloorPlan.render(container, data, { view: 'gm' | 'player', sheet: 's3', select: 'K', onZoneClick(zoneId, zone) {} });
  *
  * data: a floor-plan export, schema inside695.gm.floorplan/1 (view 'gm') or inside695.site.floorplan.player/1 (view 'player').
- * Returns { selectSheet(id), selectZone(id), current(), destroy() }. Throws (loudly) on a schema/view mismatch or a missing field.
+ * Returns { selectSheet(id), selectZone(id | null to clear), current(), destroy() }. Throws (loudly) on a schema/view mismatch or a missing field.
  * All geometry is in 5-ft grid squares (x east, y south); one SVG user unit = one square. */
 (function (global) {
   'use strict';
@@ -261,6 +261,11 @@
       if (options.onSheet) options.onSheet(id, !!user);
     };
     state.selectZone = function (zid, user) {
+      if (zid === null) {                         // clear the selection
+        Object.keys(state.zoneEls).forEach(function (k) { state.zoneEls[k].classList.remove('selected'); });
+        state.zone = null;
+        return;
+      }
       var z = data.zones.filter(function (x) { return x.zone_id === zid; })[0];
       need(z, 'unknown zone ' + zid);
       if (z.sheet !== state.sheet) state.selectSheet(z.sheet, false);

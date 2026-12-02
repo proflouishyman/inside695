@@ -32,3 +32,10 @@ footer { padding: 12px 16px; color: var(--dim); font-size: .8rem; }
 .token { fill: var(--accent); stroke: #06090b; stroke-width: 3; filter: drop-shadow(0 0 6px var(--accent)); }
 @media (max-width: 600px) { h1 { font-size: 1.1rem; } main { padding: 8px; } }
 footer a, .meta a { color: var(--accent); }
+/* view toggle (shown only when the site has a floor plan) */
+.viewbar { display: flex; margin: 0 0 8px; }
+.viewbar[hidden] { display: none; }
+.viewbar button { background: #0a1114; color: var(--text); border: 1px solid var(--line); font: .85rem "SF Mono", Menlo, monospace; padding: 5px 14px; cursor: pointer; min-height: 34px; }
+.viewbar button + button { border-left: 0; }
+.viewbar button.on { background: var(--accent); color: #04120a; border-color: var(--accent); font-weight: 700; }
+#plan[hidden] { display: none; }

@@ -169,7 +169,7 @@
     s.textContent = "";
     s.appendChild(h("h2", "", c.name));
     s.appendChild(h("p", "lead", "Level " + c.level + " " + c.background + " / " + c.occupation_text + ", age " + c.age +
-      (c.player ? " (played by " + c.player + ")" : " (unclaimed)") + " - XP " + c.xp));
+      (c.player ? " (played by " + c.player + ")" : " (available to choose)") + " - XP " + c.xp));
     s.appendChild(h("p", "lead", "Day " + day + " - " + locationText(c.location, ward)));
 
     section(s, "Attributes");
@@ -292,7 +292,7 @@
       b.type = "button";
       b.appendChild(h("span", "nm", c.name));
       b.appendChild(h("span", "sub", c.occupation_text));
-      b.appendChild(h("span", "tag " + c.status, c.status === "pc" ? c.player : "unclaimed"));
+      b.appendChild(h("span", "tag " + c.status, c.status === "pc" ? c.player : "available"));
       b.appendChild(bar(c.hp.current, c.hp.max));
       b.addEventListener("click", function () {
         cards.forEach(function (x) { x.classList.remove("selected"); });
