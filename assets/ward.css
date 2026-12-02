@@ -1,0 +1,32 @@
+:root {
+  --bg: #06090b; --panel: #0d1417; --line: #1d2c30; --text: #cfe0dc; --dim: #6f8681;
+  --accent: #3dff9a; --accent-dim: #1f8f58; --room: #0f1d1f; --err: #ff6b6b;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #06090b; color: var(--text); }
+body { font: 16px/1.5 Georgia, "Iowan Old Style", "Times New Roman", serif; min-height: 100vh; overflow-x: hidden; }
+header { padding: 16px; border-bottom: 1px solid var(--line); }
+h1 { margin: 0; font-size: 1.4rem; letter-spacing: .08em; text-transform: uppercase; font-weight: normal; }
+.meta { margin: 4px 0 0; color: var(--accent); font-family: "SF Mono", Menlo, Consolas, monospace; font-size: .85rem; }
+.meta::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%;
+  background: var(--accent); box-shadow: 0 0 8px var(--accent); }
+main { display: flex; flex-wrap: wrap; gap: 16px; padding: 16px; }
+.map-wrap { flex: 1 1 560px; min-width: 0; }
+#map { width: 100%; height: auto; display: block; background: radial-gradient(circle at 30% 30%, #0a1316, #040708); border: 1px solid var(--line); }
+#panel { flex: 1 1 260px; background: var(--panel); border: 1px solid var(--line); padding: 16px; align-self: flex-start; }
+#panel h2 { margin: 0 0 8px; font-size: 1.1rem; color: var(--accent); font-weight: normal; }
+#panel .hint { color: var(--dim); margin: 0; }
+#panel ul { padding-left: 18px; margin: 8px 0 0; }
+#panel li { margin-bottom: 6px; }
+#error { margin: 16px; padding: 12px 16px; border: 1px solid var(--err); color: var(--err); background: #1a0b0b; font-family: monospace; }
+footer { padding: 12px 16px; color: var(--dim); font-size: .8rem; }
+.edge { stroke: var(--accent-dim); stroke-width: 3; stroke-dasharray: 2 8; stroke-linecap: round; opacity: .7; }
+.room.visited { fill: var(--room); stroke: var(--accent); stroke-width: 2; cursor: pointer; }
+.room.seen { fill: url(#fog); stroke: #2a3b3f; stroke-width: 1.5; stroke-dasharray: 6 5; }
+.room.selected { stroke-width: 4; filter: drop-shadow(0 0 8px var(--accent)); }
+.zid { fill: var(--accent); font: 700 18px monospace; }
+.zname { fill: var(--text); font: 20px Georgia, serif; }
+.zfeat { fill: var(--dim); font: 14px Georgia, serif; }
+.zunk { fill: #4a5d60; font: italic 18px Georgia, serif; }
+.token { fill: var(--accent); stroke: #06090b; stroke-width: 3; filter: drop-shadow(0 0 6px var(--accent)); }
+@media (max-width: 600px) { h1 { font-size: 1.1rem; } main { padding: 8px; } }
