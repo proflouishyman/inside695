@@ -1,0 +1,2775 @@
+{
+  "schema": "inside695.gm.rooms/1",
+  "generated_at": "2026-12-02T19:58:17+00:00",
+  "site_id": "poi_001",
+  "title": "Johns Hopkins Hospital",
+  "zones": [
+    {
+      "id": "A",
+      "name": "Recovery room",
+      "walk_order": 1,
+      "scene_feature": "Thirteen awake volunteers in a high-ceilinged room on an upper floor of the old Phipps building; quiet hum; status display.",
+      "read_aloud": "You remember signing the paperwork, putting your clothes and phone away, and counting backward. Now the room is cold. There is a hum beneath the silence, a green light above your bed, and the taste of stale water in your mouth. A screen reads RECOVERY COMPLETE. You can hear other people waking. Nobody is here to greet you. Behind a glass partition, another row of beds is occupied. Those people are still asleep. The floor is pale tile under your bare feet, and a folded blanket waits at the foot of every bed. The ceiling is high and the window tall, set deep in old brick, its blind pulled down to a pale line. Past the open doorway the lights are the same dim green.",
+      "look_closer": [
+        {
+          "text": "The screen above each bed keeps a short log: recovery complete, and how many days have passed.",
+          "discoverable": {
+            "id": "recovery_log",
+            "player_text": "A1: scheduled recovery complete; 14 days elapsed.",
+            "gm_note": "Not ordinary sleep; successful suspension."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Each bed has its gown and bedding set; nothing here is a tool or a weapon. Lift the blind and there is only brick-framed daylight and a view east over Wolfe Street.",
+          "discoverable": null,
+          "item": {
+            "id": 1,
+            "name": "hospital gowns",
+            "qty": 13,
+            "unit": "gown"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "B",
+          "zone": "Suspended subjects",
+          "text": "The steady hum of equipment through the glass partition."
+        },
+        {
+          "zone_id": "C",
+          "zone": "Staff commons",
+          "text": "Nothing: the staff commons is silent."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "B",
+          "zone": "Suspended subjects",
+          "text": "Glass partition to the sleepers"
+        },
+        {
+          "zone_id": "C",
+          "zone": "Staff commons",
+          "text": "Open doorway to the staff room"
+        },
+        {
+          "zone_id": "D",
+          "zone": "Belongings room",
+          "text": "Narrow door to the belongings room"
+        }
+      ],
+      "gm_only": {
+        "groups": [],
+        "noise": [
+          "No dormant group here or in earshot of A. Noise has no wake check."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "Everyone present has just woken with memory intact; hunger, thirst and stiffness are descriptive only. Phones and belongings are in D, not on their bodies.",
+          "No mandatory combat in this scene.",
+          "Placement: the ward is on a quiet upper floor of the Henry Phipps Psychiatric Clinic (Adolf Meyer Building, opened 1913, 600 N Wolfe St; verified). That an upper floor sits unused, and every interior detail, is invented; the exterior and age are real."
+        ],
+        "complication": "Two of the unselected volunteers ask conflicting questions at once: where are the staff, and what about the people still asleep. Nobody takes command unless the players agree.",
+        "sources": [
+          "https://www.hopkinsmedicine.org/psychiatry/about",
+          "https://en.wikipedia.org/wiki/The_Henry_Phipps_Psychiatric_Clinic",
+          "https://hub.jhu.edu/gazette/2013/march/features-phipps-clinic-100-years-psychiatry/",
+          "OpenStreetMap / campus map grid for position (east side of the historic campus, 600 N Wolfe St)",
+          "Interior layout invented for the game; no real-place claim"
+        ],
+        "earshot_out": [],
+        "earshot_in": [],
+        "mask": null,
+        "inventory": [
+          {
+            "id": 1,
+            "name": "hospital gowns",
+            "qty": 13,
+            "unit": "gown"
+          },
+          {
+            "id": 2,
+            "name": "bedding sets",
+            "qty": 13,
+            "unit": "set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "B",
+      "name": "Suspended subjects",
+      "walk_order": 2,
+      "scene_feature": "Later cohorts; unopened privacy curtains; support dashboard; blinds shut on tall windows.",
+      "read_aloud": "Beyond the glass partition the air is colder still. Beds stand in rows behind pale blue privacy curtains, every one of them drawn. Old cast-iron radiators sit cold beneath tall windows whose blinds are shut, leaving a thin gray seam at each edge. You can make out the shapes of people lying under blankets, and small green lights blink above each curtain rail, slow and patient. A tall screen glows with columns of figures that mean nothing to you. Nobody stirs when you speak, and you lower your voices without being asked. On a rolling table sits a paper cup with a name written on it in marker and a straw still in it.",
+      "look_closer": [
+        {
+          "text": "The tall screen shows routine status for every bed; nothing on it is alarming, and it tells you a service visit is coming due.",
+          "discoverable": {
+            "id": "support_dashboard",
+            "player_text": "A support dashboard shows routine status for the sleeping cohorts.",
+            "gm_note": "Support system reads stable, maintenance due in seven days; a narrative clock, not facility information."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Opening a curtain shows a sleeper on a monitored bed. Whether and how they can be woken is a GM call; the support system is autonomous.",
+          "discoverable": null,
+          "item": {
+            "id": 3,
+            "name": "later suspended subjects (autonomous support, not a recoverable stockpile)",
+            "qty": 28,
+            "unit": "subject"
+          },
+          "gate": {
+            "kind": "check",
+            "detail": "GM call"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "A",
+          "zone": "Recovery room",
+          "text": "Quiet voices from the recovery room, muffled by the glass."
+        },
+        {
+          "zone_id": "C",
+          "zone": "Staff commons",
+          "text": "Nothing from the staff commons."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "A",
+          "zone": "Recovery room",
+          "text": "Glass partition back to recovery"
+        },
+        {
+          "zone_id": "C",
+          "zone": "Staff commons",
+          "text": "Connecting door to the staff commons"
+        }
+      ],
+      "gm_only": {
+        "groups": [],
+        "noise": [
+          "No dormant group here or in earshot of B. Noise has no wake check."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "The sleepers are the later suspended subjects (item 3); support is autonomous and not a recoverable stockpile. Their counts per schedule are a proposal in the zone notes.",
+          "The dashboard maintenance-due date is a narrative clock; do not derive facility information from it.",
+          "Placement: the ward is on a quiet upper floor of the Henry Phipps Psychiatric Clinic (Adolf Meyer Building, opened 1913, 600 N Wolfe St; verified). That an upper floor sits unused, and every interior detail, is invented; the exterior and age are real."
+        ],
+        "complication": "A monitor above one curtain changes tone when a PC touches the curtain; the sleeper's eyelids move. Nothing more happens unless the GM decides it does.",
+        "sources": [
+          "https://www.hopkinsmedicine.org/psychiatry/about",
+          "https://en.wikipedia.org/wiki/The_Henry_Phipps_Psychiatric_Clinic",
+          "https://hub.jhu.edu/gazette/2013/march/features-phipps-clinic-100-years-psychiatry/",
+          "OpenStreetMap / campus map grid for position (east side of the historic campus, 600 N Wolfe St)",
+          "Interior layout invented for the game; no real-place claim"
+        ],
+        "earshot_out": [],
+        "earshot_in": [],
+        "mask": null,
+        "inventory": [
+          {
+            "id": 3,
+            "name": "later suspended subjects (autonomous support, not a recoverable stockpile)",
+            "qty": 28,
+            "unit": "subject"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "name": "Staff commons",
+      "walk_order": 3,
+      "scene_feature": "Abandoned staff mugs, ration remnants and an incomplete duty roster; a tall window east over Wolfe Street.",
+      "read_aloud": "The staff commons smells of burnt coffee and old microwave popcorn. Mugs are scattered across the table, each with a name or a joke printed on it: WORLD'S OKAYEST NURSE, a chipped one that says only DEV. A whiteboard duty roster is half filled in, the handwriting going loose and fast toward the bottom, and the last squares are blank. A tall window looks east across Wolfe Street to a long brick building with rows of identical windows. A birthday card with a dozen signatures leans against the sugar jar, unopened. The refrigerator is dark and propped open with a chair.",
+      "look_closer": [
+        {
+          "text": "The roster stops mid-shift; whose shift is not written on it.",
+          "discoverable": {
+            "id": "duty_roster",
+            "player_text": "An incomplete duty roster.",
+            "gm_note": "Placement and interpretation not given in the Awakening source; staff left mid-schedule."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Shelf-stable snacks, left behind in the cupboards: the communal ward stock, not a prize for any one person.",
+          "discoverable": null,
+          "item": {
+            "id": 4,
+            "name": "shelf-stable snacks",
+            "qty": 12,
+            "unit": "ration-day"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Sealed drinks on the shelf under the sink.",
+          "discoverable": null,
+          "item": {
+            "id": 5,
+            "name": "sealed drinks",
+            "qty": 8,
+            "unit": "potable person-day"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "A",
+          "zone": "Recovery room",
+          "text": "Nothing; the recovery room is behind a closed door."
+        },
+        {
+          "zone_id": "E",
+          "zone": "Research records",
+          "text": "A tube light buzzing, now and then, from the records room."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "A",
+          "zone": "Recovery room",
+          "text": "Open doorway to recovery room"
+        },
+        {
+          "zone_id": "B",
+          "zone": "Suspended subjects",
+          "text": "Connecting door to the sleepers"
+        },
+        {
+          "zone_id": "E",
+          "zone": "Research records",
+          "text": "Narrow door to records office"
+        }
+      ],
+      "gm_only": {
+        "groups": [],
+        "noise": [
+          "No dormant group here or in earshot of C. Noise has no wake check."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "Stock is communal; items are taken with ward.py take only from a visited zone (see docs/tools/ward.md).",
+          "Placement: the ward is on a quiet upper floor of the Henry Phipps Psychiatric Clinic (Adolf Meyer Building, opened 1913, 600 N Wolfe St; verified). That an upper floor sits unused, and every interior detail, is invented; the exterior and age are real."
+        ],
+        "complication": "The party finds the stock is enough for a few days only. Someone suggests rationing before anyone has asked what everybody else already ate.",
+        "sources": [
+          "https://www.hopkinsmedicine.org/psychiatry/about",
+          "https://en.wikipedia.org/wiki/The_Henry_Phipps_Psychiatric_Clinic",
+          "https://hub.jhu.edu/gazette/2013/march/features-phipps-clinic-100-years-psychiatry/",
+          "OpenStreetMap / campus map grid for position (east side of the historic campus, 600 N Wolfe St)",
+          "Interior layout invented for the game; no real-place claim",
+          "Across Wolfe St: Bloomberg School of Public Health (original 1928 building), https://www.globest.com/2004/04/20/hopkins-closes-door-on-decade-long-development-project"
+        ],
+        "earshot_out": [],
+        "earshot_in": [],
+        "mask": null,
+        "inventory": [
+          {
+            "id": 4,
+            "name": "shelf-stable snacks",
+            "qty": 12,
+            "unit": "ration-day"
+          },
+          {
+            "id": 5,
+            "name": "sealed drinks",
+            "qty": 8,
+            "unit": "potable person-day"
+          }
+        ]
+      }
+    },
+    {
+      "id": "D",
+      "name": "Belongings room",
+      "walk_order": 4,
+      "scene_feature": "Labeled personal bags; everyday clothing and phones.",
+      "read_aloud": "Rows of metal shelves hold clear plastic bags, each tagged with a name in block capitals and a bar code. Shoes stand in pairs, jeans are folded flat, a winter coat has a bus pass poking from the pocket. Phones lie on top of their owners' clothes with the screens dark, and when someone touches one it lights with a stack of notifications and a time that does not match your memory. The room smells of laundry soap and cold air. Your own name is somewhere on these shelves. A sunflower sticker is stuck to the back of one phone case.",
+      "look_closer": [
+        {
+          "text": "Every phone has missed messages and an uneven signal; families outside are asking where everyone is.",
+          "discoverable": {
+            "id": "personal_phones",
+            "player_text": "Personal phones: missed messages, date and time, uneven connection.",
+            "gm_note": "The city suffered a disaster; families may be outside or inside."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The bags hold clothing, ID, keys and a wallet. Ordinary things only; no professional gear unless the GM approves it.",
+          "discoverable": null,
+          "item": {
+            "id": 6,
+            "name": "personal bags (clothing, ID, keys, wallet, phone if appropriate)",
+            "qty": 13,
+            "unit": "bag"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "A",
+          "zone": "Recovery room",
+          "text": "Faint voices from the recovery room."
+        },
+        {
+          "zone_id": "E",
+          "zone": "Research records",
+          "text": "Silence from the records office."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "A",
+          "zone": "Recovery room",
+          "text": "Door back to recovery room"
+        },
+        {
+          "zone_id": "E",
+          "zone": "Research records",
+          "text": "Corridor to the records office"
+        }
+      ],
+      "gm_only": {
+        "groups": [],
+        "noise": [
+          "No dormant group here or in earshot of D. Noise has no wake check."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "Individualised belongings only. Phones can be revived with the power banks from J.",
+          "Placement: the ward is on a quiet upper floor of the Henry Phipps Psychiatric Clinic (Adolf Meyer Building, opened 1913, 600 N Wolfe St; verified). That an upper floor sits unused, and every interior detail, is invented; the exterior and age are real."
+        ],
+        "complication": "A phone lights up with a voice message from a PC's family member, thirty-one seconds long. The sender's tone is the problem.",
+        "sources": [
+          "https://www.hopkinsmedicine.org/psychiatry/about",
+          "https://en.wikipedia.org/wiki/The_Henry_Phipps_Psychiatric_Clinic",
+          "Interior layout invented for the game; no real-place claim"
+        ],
+        "earshot_out": [],
+        "earshot_in": [],
+        "mask": null,
+        "inventory": [
+          {
+            "id": 6,
+            "name": "personal bags (clothing, ID, keys, wallet, phone if appropriate)",
+            "qty": 13,
+            "unit": "bag"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E",
+      "name": "Research records",
+      "walk_order": 5,
+      "scene_feature": "A/B schedule and interrupted staff correspondence in a narrow office under a high ceiling.",
+      "read_aloud": "A narrow office under a high ceiling, with a long desk and one dead workstation, its cursor frozen on a half-typed line. Printed schedules are pinned in neat rows, then crowded by sticky notes in different hands, then abandoned. A mug of tea has grown a pale skin. A printed email lies face-up on the keyboard, cut off mid-sentence. The blind is down over a deep window set in old brick, and a single tube light overhead flickers every few seconds. A lanyard with a photo of a smiling woman hangs on the back of the chair. Past the door the corridor smells of floor wax and cold radiators.",
+      "look_closer": [
+        {
+          "text": "A table of dates for the sleepers' later wake-ups, with one schedule left blank.",
+          "discoverable": {
+            "id": "cohort_schedule",
+            "player_text": "Cohort schedule: A2 30 days; A3 90; A4 365; A5 schedule withheld.",
+            "gm_note": "Other subjects are still suspended; date for A5 genuinely unknown."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The printed email, interrupted mid-sentence; it names no cause but is clearly urgent.",
+          "discoverable": {
+            "id": "interrupted_message",
+            "player_text": "Interrupted message: Group B emergency; A subjects not to be disturbed.",
+            "gm_note": "B was related to the outbreak; not evidence of the whole conspiracy."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The workstation will not run on the battery alone; a service check could change that.",
+          "discoverable": null,
+          "item": {
+            "id": 8,
+            "name": "shared workstation (nonfunctional on battery until a service check)",
+            "qty": 1,
+            "unit": "workstation"
+          },
+          "gate": {
+            "kind": "check",
+            "detail": "GM call"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "C",
+          "zone": "Staff commons",
+          "text": "Silence from the staff commons."
+        },
+        {
+          "zone_id": "F",
+          "zone": "Phipps stair and Main Loop",
+          "text": "A faint, regular buzz from the lights in the transition hall."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "C",
+          "zone": "Staff commons",
+          "text": "Corridor back to staff commons"
+        },
+        {
+          "zone_id": "D",
+          "zone": "Belongings room",
+          "text": "Side door to belongings room"
+        },
+        {
+          "zone_id": "F",
+          "zone": "Phipps stair and Main Loop",
+          "text": "Corridor to the stair landing"
+        }
+      ],
+      "gm_only": {
+        "groups": [],
+        "noise": [
+          "No dormant group here or in earshot of E. Noise has no wake check."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "Three distinct clue records live in E (item 7); no single one is required. The email is physical evidence only, not the whole story.",
+          "Placement: the ward is on a quiet upper floor of the Henry Phipps Psychiatric Clinic (Adolf Meyer Building, opened 1913, 600 N Wolfe St; verified). That an upper floor sits unused, and every interior detail, is invented; the exterior and age are real."
+        ],
+        "complication": "The dead workstation wakes for a few seconds when a PC bumps the desk, shows a login prompt with a user name, and dies again.",
+        "sources": [
+          "https://www.hopkinsmedicine.org/psychiatry/about",
+          "https://en.wikipedia.org/wiki/The_Henry_Phipps_Psychiatric_Clinic",
+          "https://hub.jhu.edu/gazette/2013/march/features-phipps-clinic-100-years-psychiatry/",
+          "OpenStreetMap / campus map grid for position (east side of the historic campus, 600 N Wolfe St)",
+          "Interior layout invented for the game; no real-place claim"
+        ],
+        "earshot_out": [],
+        "earshot_in": [],
+        "mask": null,
+        "inventory": [
+          {
+            "id": 7,
+            "name": "distinct clue records",
+            "qty": 3,
+            "unit": "record"
+          },
+          {
+            "id": 8,
+            "name": "shared workstation (nonfunctional on battery until a service check)",
+            "qty": 1,
+            "unit": "workstation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "F",
+      "name": "Phipps stair and Main Loop",
+      "walk_order": 6,
+      "scene_feature": "A worn stone stair down to a landing and swing doors onto a long historic corridor; paper signs with crossed-out arrows; a person in faded scrubs sits on the bottom step, not moving.",
+      "read_aloud": "A tall stair of worn stone treads, the iron rail polished by more than a century of hands, brings you down from the upper floor to a landing under a high window. Old red brick shows below the plaster line. Beyond the swing doors a long corridor stretches away, its floor a dull terrazzo, with paper signs pointing every way and arrows crossed out and redrawn in marker. A folded coat hangs on a rail with a visitor sticker still on its lapel. On the bottom step a person in faded green scrubs sits with their chin on their chest and a lanyard in their lap. They do not look up.",
+      "look_closer": [
+        {
+          "text": "The signs and the abandoned coat: people left in a hurry and not all at once. The arrows point to the Main Loop, the Arcade and Emergency.",
+          "discoverable": null,
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The seated person in scrubs, lanyard in lap: a hospital employee who stopped where they sat. This is the hazard of the scene (zg_poi_001_F_1); stepping around them quietly needs no roll.",
+          "discoverable": null,
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "E",
+          "zone": "Research records",
+          "text": "A faint buzz from the records office lights, up the stair."
+        },
+        {
+          "zone_id": "G",
+          "zone": "Nelson corridor",
+          "text": "Dry silence from the corridor beyond the swing doors, with no voice in it."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "E",
+          "zone": "Research records",
+          "text": "Stairs up to records"
+        },
+        {
+          "zone_id": "G",
+          "zone": "Nelson corridor",
+          "text": "Swing doors to the long corridor"
+        }
+      ],
+      "gm_only": {
+        "groups": [
+          {
+            "id": "zg_poi_001_F_1",
+            "profile_id": "dormant",
+            "profile": "Dormant",
+            "count": 1,
+            "state": "dormant",
+            "phase": "dormant",
+            "ac": null,
+            "note": "Hospital employee in scrubs on the Phipps stair; avoidable, no forced fight"
+          }
+        ],
+        "noise": [
+          "Quiet movement (no roll): the figure on the step stays down.",
+          "Noticeable (1 on d6): knocking the signs off the wall, shouting down the stair.",
+          "Loud (1-3 on d6): sustained loud activity here wakes the figure (as a Sprinter for the scene, then Walker, then back to Dormant after a quiet turn). No earshot link joins F to E or G: noise elsewhere does not wake it."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "Placement: the ward is on a quiet upper floor of the Henry Phipps Psychiatric Clinic (Adolf Meyer Building, opened 1913, 600 N Wolfe St; verified). That an upper floor sits unused, and every interior detail, is invented; the exterior and age are real.",
+          "RESOLVED (addendum): the zone notes promised an optional first encounter; the database now holds ONE dormant in scrubs on the stair (zg_poi_001_F_1, a hospital employee; unnamed). The frightened-employee alternative is dropped. It is avoidable: the party can walk past it to G without a roll.",
+          "No supplies are modelled here; do not generate any on demand."
+        ],
+        "complication": "A PC steps on a sign that has fallen off the wall and the clatter rolls down the corridor. If the party reacted noisily, test the figure on the step; either way let them worry about what else heard it.",
+        "sources": [
+          "https://www.hopkinsmedicine.org/psychiatry/about",
+          "https://en.wikipedia.org/wiki/The_Henry_Phipps_Psychiatric_Clinic",
+          "https://www.hopkinsmedicine.org/-/media/jhm/documents/location-maps/jhh-campus-map-english.pdf",
+          "Campus map labels a 'Main Loop (Hospital Main Level)' linking the historic buildings and towers: https://www.hopkinsmedicine.org/-/media/jhm/documents/location-maps/jhh-campus-map-english.pdf",
+          "Interior layout invented for the game; no real-place claim"
+        ],
+        "earshot_out": [],
+        "earshot_in": [],
+        "mask": null,
+        "inventory": []
+      }
+    },
+    {
+      "id": "G",
+      "name": "Nelson corridor",
+      "walk_order": 7,
+      "scene_feature": "A long patient-floor corridor of closed doors under emergency lighting; at the far end a window frames the Billings dome; a stairwell door propped open by a laundry cart, a still figure slumped on the landing beyond it; a red case on the wall holds a fire axe.",
+      "read_aloud": "A long patient-floor corridor of closed doors runs away under the yellow wash of emergency lights, a handrail along each wall and a vinyl floor gone dull. At the far end a tall window frames a red-brick dome with a spire, small and far off. Handwritten notes are taped to several doors, with times and initials, and chairs are wedged under a few handles. A stairwell door is propped open with a laundry cart, and on the landing beyond it a figure sits slumped with its face to the wall, not moving. A red case on the wall holds a fire axe behind glass; beside it, a posted evacuation diagram says YOU ARE HERE.",
+      "look_closer": [
+        {
+          "text": "The evacuation diagram marks three routes in colour: a loading dock, a bridge to the garage and the Billings rotunda. Schematic only; it is not a real floor plan.",
+          "discoverable": {
+            "id": "g_evac_diagram",
+            "player_text": "A posted evacuation diagram: an arrow marked 'You are here' and colored routes to a loading dock, a skybridge and a main lobby.",
+            "gm_note": "Gives the player-visible goals S (dock), T (skybridge), U (lobby). Schematic only; not a real floor plan."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The notes on the doors say Do not open, with a time. Chairs under a few handles. What is behind them is a GM improvisation, not a supply source.",
+          "discoverable": {
+            "id": "g_door_notes",
+            "player_text": "Handwritten notes taped to several doors: 'Do not open', a time, initials. Chairs are wedged under a few handles.",
+            "gm_note": "Staff isolation attempts, Days 2-3. The rooms behind are not modelled; opening one is a GM improvisation, not a stock source."
+          },
+          "item": null,
+          "gate": {
+            "kind": "check",
+            "detail": "GM call"
+          }
+        },
+        {
+          "text": "The fire axe in its wall case: the one real weapon in the building. It needs the case key from the security pegboard, or noise.",
+          "discoverable": null,
+          "item": {
+            "id": 22,
+            "name": "fire axe (in a wall case; glass intact; the case key hangs on the security pegboard (P))",
+            "qty": 1,
+            "unit": "item"
+          },
+          "gate": {
+            "kind": "lock",
+            "lock_id": "lock_axe_case",
+            "description": "Fire axe in a wall case. The case key ('Axe case') hangs on the pegboard in P; breaking the glass is noisy."
+          }
+        },
+        {
+          "text": "A janitor's closet holds mop handles, serviceable as improvised clubs.",
+          "discoverable": null,
+          "item": {
+            "id": 23,
+            "name": "mop handles (wooden, in a janitor's closet, serviceable improvised clubs)",
+            "qty": 3,
+            "unit": "item"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "N",
+          "zone": "Outpatient pharmacy counter",
+          "text": "A low machine hum through the pharmacy wall; forced noise there would carry here."
+        },
+        {
+          "zone_id": "H",
+          "zone": "Nurses' station, Nelson",
+          "text": "Nothing from the nurses' station."
+        },
+        {
+          "zone_id": "K",
+          "zone": "Cobblestone Cafe",
+          "text": "Nothing from the cafe; its door is heavy."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "F",
+          "zone": "Phipps stair and Main Loop",
+          "text": "Swing doors to the Phipps corridor"
+        },
+        {
+          "zone_id": "H",
+          "zone": "Nurses' station, Nelson",
+          "text": "Open counter to the nurses' station"
+        },
+        {
+          "zone_id": "K",
+          "zone": "Cobblestone Cafe",
+          "text": "Heavy door to the cafe"
+        },
+        {
+          "zone_id": "N",
+          "zone": "Outpatient pharmacy counter",
+          "text": "Short passage to the pharmacy counter"
+        }
+      ],
+      "gm_only": {
+        "groups": [
+          {
+            "id": "zg_poi_001_G_1",
+            "profile_id": "dormant",
+            "profile": "Dormant",
+            "count": 1,
+            "state": "dormant",
+            "phase": "dormant",
+            "ac": null,
+            "note": "migrated from zone_hazards G/0"
+          }
+        ],
+        "noise": [
+          "Quiet movement: no roll; the stairwell figure stays down.",
+          "Noticeable (1 on d6): dragging the laundry cart, smashing the axe-case glass.",
+          "Loud (1-3 on d6): sustained loud activity here. Noise from N at Noticeable or louder reaches G (earshot), but N's generator masking turns Noticeable activity in N to quiet, so in practice a Loud forcing of the grille is what reaches G."
+        ],
+        "locks": [
+          {
+            "id": "lock_axe_case",
+            "description": "Fire axe in a wall case. The case key ('Axe case') hangs on the pegboard in P; breaking the glass is noisy.",
+            "key": {
+              "id": 44,
+              "name": "labeled key set (all but the family room key) (complete)"
+            }
+          }
+        ],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "Hub: F, H, K and N all open off it. The stairwell leads to unmodelled floors; do not generate content there unless the manager adds zones.",
+          "The axe is gated behind a noise-or-key choice; the case key hangs on the security pegboard in P.",
+          "Sightline: from the end window of a Nelson/Harvey floor the Billings dome is the iconic landmark (Billings is immediately north; both on the campus map)."
+        ],
+        "complication": "A laundry cart wheel squeaks as it settles; the figure on the landing does not move, but the party now has to decide whether to close the stairwell door.",
+        "sources": [
+          "https://www.hopkinsmedicine.org/-/media/jhm/documents/location-maps/jhh-campus-map-english.pdf",
+          "https://en.wikipedia.org/wiki/Johns_Hopkins_Hospital",
+          "https://hub.jhu.edu/gazette/2015/may-june/currents-johns-hopkins-medicine-building-renovations",
+          "Nelson/Harvey sits between Billings and the Zayed tower; position inferred from the campus map grid [UNVERIFIED beyond the grid]",
+          "Interior layout invented for the game; no real-place claim"
+        ],
+        "earshot_out": [],
+        "earshot_in": [
+          {
+            "zone_id": "N",
+            "zone": "Outpatient pharmacy counter",
+            "min_level": "noticeable",
+            "note": "Forcing the pharmacy grille carries to the stairwell"
+          }
+        ],
+        "mask": null,
+        "inventory": [
+          {
+            "id": 22,
+            "name": "fire axe (in a wall case; glass intact; the case key hangs on the security pegboard (P))",
+            "qty": 1,
+            "unit": "item"
+          },
+          {
+            "id": 23,
+            "name": "mop handles (wooden, in a janitor's closet, serviceable improvised clubs)",
+            "qty": 3,
+            "unit": "item"
+          }
+        ]
+      }
+    },
+    {
+      "id": "H",
+      "name": "Nurses' station, Nelson",
+      "walk_order": 8,
+      "scene_feature": "A curved counter of dead monitors, a whiteboard of bed numbers and initials, and a drawer of snacks kept for patients; a window over lower roofs and brick rowhouses.",
+      "read_aloud": "A curved counter of dead monitors wraps the nurses' station. Behind it a whiteboard lists bed numbers and initials in blue marker, and the entries stop mid-afternoon on a Wednesday. Below the last line, in different handwriting, someone has written three words and underlined them twice. A drawer beneath the counter is labelled for patients' snacks. A cardigan hangs on a chair, and a coffee cup with a lipstick mark sits beside a half-finished crossword. The window behind the counter looks over lower roofs to rows of two-storey brick rowhouses, their windows dark, and not one chimney smokes.",
+      "look_closer": [
+        {
+          "text": "The three underlined words are a recall order, and the board's last entry is from a Wednesday.",
+          "discoverable": {
+            "id": "h_whiteboard",
+            "player_text": "The whiteboard assignments stop on a Wednesday afternoon. Below them, in different handwriting: 'ALL STAFF TO ED', underlined twice.",
+            "gm_note": "Day 2, about 15:40: the recall to the emergency department (O). Physical evidence only."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The patient snack drawer: crackers, pudding cups, juice cartons, in date.",
+          "discoverable": {
+            "id": "h_snack_drawer",
+            "player_text": "A patient snack cabinet: crackers, pudding cups and small juice cartons, apparently untouched.",
+            "gm_note": "Inventory: 3 ration-days, 2 potable person-days."
+          },
+          "item": {
+            "id": 24,
+            "name": "crackers and pudding cups (sealed, in date)",
+            "qty": 3,
+            "unit": "ration-day"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Sealed water cups and juice cartons beside it.",
+          "discoverable": null,
+          "item": {
+            "id": 25,
+            "name": "sealed water cups and juice cartons (sealed)",
+            "qty": 2,
+            "unit": "potable person-day"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "G",
+          "zone": "Nelson corridor",
+          "text": "Nothing from the long corridor."
+        },
+        {
+          "zone_id": "I",
+          "zone": "General ward, Nelson",
+          "text": "Almost nothing from the ward; if anyone holds their breath, a faint dry sound far in."
+        },
+        {
+          "zone_id": "J",
+          "zone": "Staff locker room",
+          "text": "Nothing from the locker room."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "G",
+          "zone": "Nelson corridor",
+          "text": "Corridor back toward the Phipps stair"
+        },
+        {
+          "zone_id": "I",
+          "zone": "General ward, Nelson",
+          "text": "Swing doors to the general ward"
+        },
+        {
+          "zone_id": "J",
+          "zone": "Staff locker room",
+          "text": "Plain door to the locker room"
+        }
+      ],
+      "gm_only": {
+        "groups": [],
+        "noise": [
+          "No dormant group here. H is not in earshot of any group: noise has no wake check unless it is Extreme (adjacent zones G, I and J then hear it)."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "A safe room and quiet early win: it teaches that the building has small caches, not a store.",
+          "The recall in the whiteboard line is physical evidence only (Day 2, about 15:40, the order is to the emergency department, O).",
+          "Sightline: the East Monument rowhouses lie north and east of the campus; from a Nelson/Harvey floor window they are the city the PCs know."
+        ],
+        "complication": "The snack drawer sticks and rattles when forced. Nothing wakes, but the party hears how loud it is in the silence.",
+        "sources": [
+          "https://www.hopkinsmedicine.org/-/media/jhm/documents/location-maps/jhh-campus-map-english.pdf",
+          "https://en.wikipedia.org/wiki/Johns_Hopkins_Hospital",
+          "https://hub.jhu.edu/gazette/2015/may-june/currents-johns-hopkins-medicine-building-renovations",
+          "Nelson/Harvey sits between Billings and the Zayed tower; position inferred from the campus map grid [UNVERIFIED beyond the grid]",
+          "https://chap.baltimorecity.gov/node/3913 (East Monument Historic District: ~88 blocks of two-storey rowhouses)"
+        ],
+        "earshot_out": [],
+        "earshot_in": [],
+        "mask": null,
+        "inventory": [
+          {
+            "id": 24,
+            "name": "crackers and pudding cups (sealed, in date)",
+            "qty": 3,
+            "unit": "ration-day"
+          },
+          {
+            "id": 25,
+            "name": "sealed water cups and juice cartons (sealed)",
+            "qty": 2,
+            "unit": "potable person-day"
+          }
+        ]
+      }
+    },
+    {
+      "id": "I",
+      "name": "General ward, Nelson",
+      "walk_order": 9,
+      "scene_feature": "Eight beds behind half-drawn curtains, tall windows east over Wolfe Street; bedside lockers with get-well cards and half-finished crosswords; a sour smell that gets stronger toward the far end, where still shapes lie under blankets and a visitor sits upright in a chair with their mouth hanging open.",
+      "read_aloud": "Eight beds stand behind curtains drawn halfway, under tall windows that look east over Wolfe Street and the long brick public-health building across it. Near the door the bedside lockers are covered in get-well cards, a child's drawing, a crossword folded open to a half-finished corner. The sour smell is mild at first, then thickens the farther you look down the room. At the far end still shapes lie under blankets, and in a chair at the foot of the last bed a visitor sits upright with their head tipped back and their mouth hanging open. Nothing moves. An empty drip bag sways faintly from its pole.",
+      "look_closer": [
+        {
+          "text": "Get-well cards and a child's drawing taped to a locker: a house, a sun, GET BETTER GRANDPA.",
+          "discoverable": {
+            "id": "i_cards",
+            "player_text": "Get-well cards and a child's drawing taped to a locker: a house, a sun, 'GET BETTER GRANDPA'.",
+            "gm_note": "Ordinary-world detail; no mechanical effect."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The lockers nearest the door hold cookies, soft oranges and bottled water. Nobody is in these beds.",
+          "discoverable": {
+            "id": "i_lockers",
+            "player_text": "Bedside lockers near the door hold cookies, soft oranges and bottled water. Nobody is in these beds.",
+            "gm_note": "Inventory: 3 ration-days, 4 potable person-days, taken from the unoccupied beds nearest the door."
+          },
+          "item": {
+            "id": 26,
+            "name": "cookies and fruit from bedside lockers (stale or soft but edible)",
+            "qty": 3,
+            "unit": "ration-day"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Bottled water in the same lockers.",
+          "discoverable": null,
+          "item": {
+            "id": 27,
+            "name": "bottled water from bedside lockers (sealed)",
+            "qty": 4,
+            "unit": "potable person-day"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Behind two of the curtains at the far end comes a faint, slow, rattling breath. The floor beneath is dark and dry. This is a clear warning; no roll.",
+          "discoverable": {
+            "id": "i_curtains",
+            "player_text": "Behind two of the drawn curtains at the far end comes a faint, slow, rattling breath. The floor beneath is dark and dry.",
+            "gm_note": "Telegraph for the dormant concentration. Gives clear warning without a roll."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "H",
+          "zone": "Nurses' station, Nelson",
+          "text": "Nothing from the nurses' station."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "H",
+          "zone": "Nurses' station, Nelson",
+          "text": "Swing doors back to station"
+        }
+      ],
+      "gm_only": {
+        "groups": [
+          {
+            "id": "zg_poi_001_I_1",
+            "profile_id": "dormant",
+            "profile": "Dormant",
+            "count": 5,
+            "state": "dormant",
+            "phase": "dormant",
+            "ac": null,
+            "note": "migrated from zone_hazards I/0"
+          },
+          {
+            "id": "zg_poi_001_I_2",
+            "profile_id": "caller",
+            "profile": "Caller",
+            "count": 1,
+            "state": "dormant",
+            "phase": "dormant",
+            "ac": null,
+            "note": "The visitor in the far chair; avoidable (take the near lockers and leave)"
+          }
+        ],
+        "noise": [
+          "Quiet movement: no roll.",
+          "Noticeable (1 on d6): searching the far lockers or opening a curtain.",
+          "Loud (1-3 on d6): dropping equipment or arguing aloud.",
+          "If the Caller group wakes it screams once: an Extreme disturbance for dormants in I and the adjacent zone H (zombies.py scream)."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "Optional zone: everything of value is near the door. The party gets it all without going past the middle curtain.",
+          "The visitor in the far chair is the Caller group (zg_poi_001_I_2); the five patients are zg_poi_001_I_1. A woken dormant is a Sprinter for the scene (round-4 ruling).",
+          "Sightline: Wolfe Street and the Bloomberg School of Public Health lie east of the hospital core; Eager Park (opened 2017) lies north-east beyond Monument: https://hub.jhu.edu/2017/05/08/eager-park-centerpiece-opens"
+        ],
+        "complication": "Someone's boot catches the pole and the empty drip bag clatters to the floor. That is a Loud disturbance if the GM rules it so; roll for I_1 and I_2, and telegraph the result before anything moves.",
+        "sources": [
+          "https://www.hopkinsmedicine.org/-/media/jhm/documents/location-maps/jhh-campus-map-english.pdf",
+          "https://en.wikipedia.org/wiki/Johns_Hopkins_Hospital",
+          "https://hub.jhu.edu/gazette/2015/may-june/currents-johns-hopkins-medicine-building-renovations",
+          "Nelson/Harvey sits between Billings and the Zayed tower; position inferred from the campus map grid [UNVERIFIED beyond the grid]",
+          "https://www.globest.com/2004/04/20/hopkins-closes-door-on-decade-long-development-project (Bloomberg School of Public Health, N Wolfe St)"
+        ],
+        "earshot_out": [],
+        "earshot_in": [],
+        "mask": null,
+        "inventory": [
+          {
+            "id": 26,
+            "name": "cookies and fruit from bedside lockers (stale or soft but edible)",
+            "qty": 3,
+            "unit": "ration-day"
+          },
+          {
+            "id": 27,
+            "name": "bottled water from bedside lockers (sealed)",
+            "qty": 4,
+            "unit": "potable person-day"
+          }
+        ]
+      }
+    },
+    {
+      "id": "J",
+      "name": "Staff locker room",
+      "walk_order": 10,
+      "scene_feature": "Rows of green lockers, clean scrubs on shelves, badge reels by the door, a shower stall with its curtain drawn and a pair of bare feet showing under it, not moving, and a bulletin board still advertising Friday's potluck.",
+      "read_aloud": "Green metal lockers line both walls, a number of them hanging open. Clean scrubs are stacked on the shelves, sorted by size. Badge reels and lanyards hang from hooks by the door. A lunch bag sits on a bench with a banana inside it gone black and soft. A bulletin board still advertises Friday's potluck, a dozen names signed up and the words bring a dish! in someone's cheerful hand. Water drips somewhere, slow and uneven. At the far end a shower stall has its curtain drawn, and below its hem you can see a pair of bare feet, grey and still, resting on the pale tile.",
+      "look_closer": [
+        {
+          "text": "Several lockers hang open. Most lunch bags are spoiled, but packaged snacks and bottled water survived in a few.",
+          "discoverable": {
+            "id": "j_lunch_bags",
+            "player_text": "Several lockers hang open. Most lunch bags are spoiled, but packaged snacks and bottled water survived in a few.",
+            "gm_note": "Inventory: 5 ration-days, 2 potable person-days."
+          },
+          "item": {
+            "id": 28,
+            "name": "packaged snacks from staff lunch bags (sealed; perishables in the bags are spoiled)",
+            "qty": 5,
+            "unit": "ration-day"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Bottled water in the lockers.",
+          "discoverable": null,
+          "item": {
+            "id": 29,
+            "name": "bottled water from lockers (sealed)",
+            "qty": 2,
+            "unit": "potable person-day"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Clean scrubs on the shelves, and two power banks in an unlocked locker, about half charged. Phones from D can be woken.",
+          "discoverable": {
+            "id": "j_scrubs_chargers",
+            "player_text": "Stacks of clean scrubs in assorted sizes, and two USB power banks in an unlocked locker.",
+            "gm_note": "14 scrub sets (clothing for the gown-wearers if not yet in D) and 2 power banks (about half charged): phones from D can be woken."
+          },
+          "item": {
+            "id": 30,
+            "name": "scrubs, assorted sizes (clean)",
+            "qty": 14,
+            "unit": "set"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The power banks themselves.",
+          "discoverable": null,
+          "item": {
+            "id": 31,
+            "name": "USB power banks (about half charged)",
+            "qty": 2,
+            "unit": "item"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The bulletin board: shift swaps, a union flyer, the potluck sheet.",
+          "discoverable": {
+            "id": "j_bulletin",
+            "player_text": "A bulletin board: a shift-swap sheet, a union meeting flyer and a potluck sign-up with a dozen names and 'Friday - bring a dish!'.",
+            "gm_note": "Ordinary world intruding; ties to GM tone guidance."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "H",
+          "zone": "Nurses' station, Nelson",
+          "text": "Nothing from the nurses' station."
+        },
+        {
+          "zone_id": "Q",
+          "zone": "Bunting Chapel and family room",
+          "text": "Behind the far wall, very faintly, someone moving things about gently and then stopping."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "H",
+          "zone": "Nurses' station, Nelson",
+          "text": "Plain door back to station"
+        },
+        {
+          "zone_id": "Q",
+          "zone": "Bunting Chapel and family room",
+          "text": "Back corridor to the chapel"
+        }
+      ],
+      "gm_only": {
+        "groups": [
+          {
+            "id": "zg_poi_001_J_1",
+            "profile_id": "dormant",
+            "profile": "Dormant",
+            "count": 1,
+            "state": "dormant",
+            "phase": "dormant",
+            "ac": null,
+            "note": "migrated from zone_hazards J/0"
+          }
+        ],
+        "noise": [
+          "Quiet movement: no roll; the figure in the stall stays down.",
+          "Noticeable (1 on d6): pulling the curtain or searching the stall area."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "Safe if the stall is left alone. The spoiled lunch bags are the first sign that perishable food rotted in two weeks while sealed items survived.",
+          "The stall curtain's hem shows feet and a dark stain; there is no need to open it.",
+          "Real-place note: staff areas are not public; nothing here claims a real location."
+        ],
+        "complication": "A locker door swings shut on its own spring with a clang. Roll Noticeable for J_1; if it stirs, the shower curtain moves before the sprinting begins.",
+        "sources": [
+          "Invented back-of-house room; no real-place claim (staff-only space: NO PUBLIC INFO per https://www.hopkinsmedicine.org/-/media/jhm/documents/location-maps/jhh-campus-map-english.pdf)"
+        ],
+        "earshot_out": [],
+        "earshot_in": [],
+        "mask": null,
+        "inventory": [
+          {
+            "id": 28,
+            "name": "packaged snacks from staff lunch bags (sealed; perishables in the bags are spoiled)",
+            "qty": 5,
+            "unit": "ration-day"
+          },
+          {
+            "id": 29,
+            "name": "bottled water from lockers (sealed)",
+            "qty": 2,
+            "unit": "potable person-day"
+          },
+          {
+            "id": 30,
+            "name": "scrubs, assorted sizes (clean)",
+            "qty": 14,
+            "unit": "set"
+          },
+          {
+            "id": 31,
+            "name": "USB power banks (about half charged)",
+            "qty": 2,
+            "unit": "item"
+          }
+        ]
+      }
+    },
+    {
+      "id": "K",
+      "name": "Cobblestone Cafe",
+      "walk_order": 11,
+      "scene_feature": "A wide dining hall with chairs stacked on tables, a dark serving line behind sneeze guards, a courtyard garden gone to seed beyond tall glass, and a heavy swinging door to the kitchen. A menu board still shows Wednesday's special.",
+      "read_aloud": "Chairs are stacked on the tables in tidy rows, as if someone had meant to mop in the morning. The Cobblestone Cafe sign hangs dark over a long serving line behind sneeze guards, the steam pans scraped clean, one with a label in marker that says Thurs soup. The menu board still announces Wednesday's special in cheerful chalk. Through tall glass at the back, a small courtyard garden has gone to seed in the daylight. A heavy swinging door, its round window gone cloudy, leads on toward the kitchen, and a paper notice is taped to it. The room smells of floor cleaner and, under that, something sweet and stale.",
+      "look_closer": [
+        {
+          "text": "The serving line is wiped clean; one steam pan has a hand-written label and is empty.",
+          "discoverable": {
+            "id": "k_serving_line",
+            "player_text": "The serving line is wiped clean. One steam pan carries a hand-written label: 'Thurs soup'. It is empty.",
+            "gm_note": "Stripped but not empty elsewhere: the real stock is in the kitchen dry store (L)."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The notice on the kitchen door: closed, keys at Security. It points the party at the pegboard in P.",
+          "discoverable": {
+            "id": "k_notice",
+            "player_text": "A notice on the kitchen door: 'Kitchen closed. Keys at Security. Deliveries suspended until further notice.'",
+            "gm_note": "Points the party to the security pegboard (P) for the dry-store key."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Under the beverage counter: cases of juice and bottled water, still shrink-wrapped.",
+          "discoverable": {
+            "id": "k_beverage",
+            "player_text": "Under the beverage counter: cases of juice and bottled water, still shrink-wrapped.",
+            "gm_note": "Inventory: 4 ration-days (cereal cups, granola bars in the condiment station) and 8 potable person-days."
+          },
+          "item": {
+            "id": 33,
+            "name": "bottled water and juice cases (sealed)",
+            "qty": 8,
+            "unit": "potable person-day"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Cereal cups and granola bars from the condiment station.",
+          "discoverable": null,
+          "item": {
+            "id": 32,
+            "name": "cereal cups and granola bars (sealed, in date)",
+            "qty": 4,
+            "unit": "ration-day"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "L",
+          "zone": "Cafe kitchen and dry store",
+          "text": "Through the swinging door, something knocks, goes quiet, and knocks again."
+        },
+        {
+          "zone_id": "G",
+          "zone": "Nelson corridor",
+          "text": "Nothing from the corridor."
+        },
+        {
+          "zone_id": "P",
+          "zone": "Security office",
+          "text": "Nothing from the security office."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "G",
+          "zone": "Nelson corridor",
+          "text": "Heavy door to the Main Loop"
+        },
+        {
+          "zone_id": "L",
+          "zone": "Cafe kitchen and dry store",
+          "text": "Swinging door to the kitchen"
+        },
+        {
+          "zone_id": "P",
+          "zone": "Security office",
+          "text": "Narrow door to security"
+        }
+      ],
+      "gm_only": {
+        "groups": [],
+        "noise": [
+          "No dormant group in K and no earshot row from K: noise here has no wake check. Noise in K carries to L, but L holds only the trapped shambler, which is not a dormant group; it simply thumps harder."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "Safe room and a modest reward on the way to the larger kitchen stock in L.",
+          "From K the dry-store key is a trip K, P (security office) and back; no route needs the emergency department.",
+          "Real-place note: the cafeteria and its courtyard garden are real public spaces; the stripped serving line, kitchen notice and layout are invented."
+        ],
+        "complication": "A chair stack slides and crashes. The thumping in L becomes frantic for a moment, then slows. It is trapped; the party now knows something is in there.",
+        "sources": [
+          "https://www.hopkinsmedicine.org/patient-care/patients-visitors/services-amenities/johns-hopkins-hospital (Cobblestone Cafe is the main cafeteria 'centrally located in the main loop'; Sara's Garden is reached through the food court)",
+          "https://www.iands.design/materials-and-products/article/10174237/the-two-towers",
+          "https://www.hopkinsmedicine.org/-/media/jhm/documents/location-maps/jhh-campus-map-english.pdf",
+          "Food pickup lockers and Grubhub kiosks are [UNVERIFIED] from a search summary; not used in the text."
+        ],
+        "earshot_out": [],
+        "earshot_in": [],
+        "mask": null,
+        "inventory": [
+          {
+            "id": 32,
+            "name": "cereal cups and granola bars (sealed, in date)",
+            "qty": 4,
+            "unit": "ration-day"
+          },
+          {
+            "id": 33,
+            "name": "bottled water and juice cases (sealed)",
+            "qty": 8,
+            "unit": "potable person-day"
+          }
+        ]
+      }
+    },
+    {
+      "id": "L",
+      "name": "Cafe kitchen and dry store",
+      "walk_order": 12,
+      "scene_feature": "Stainless counters and hanging pans, a keyed dry-store door, and a walk-in cold-room door with a bent latch. Something thumps behind the cold-room door, slow and irregular.",
+      "read_aloud": "Stainless counters shine faintly under the light from the door windows, pans hanging in rows above them. A heavy door to the dry store has a lock on it. Beside it a heavy refrigerated door is shut with a latch that has been bent and hammered back. From behind that door comes a slow, irregular thump, then a pause, then another, as if something large were leaning on the inside. The thumping stops when you stop moving, and starts again when you take a step. The air smells of spoiled food, thick enough to taste.",
+      "look_closer": [
+        {
+          "text": "Behind the keyed door: shelves of canned vegetables, rice, pasta and dried beans, picked over but not emptied.",
+          "discoverable": {
+            "id": "l_dry_store",
+            "player_text": "Behind the keyed door: shelves of canned vegetables, rice, pasta and dried beans, picked over but not emptied.",
+            "gm_note": "Inventory: 14 ration-days, 6 potable person-days (juice boxes, canned broth). Key on the pegboard in P; forcing the lock is Loud sustained activity and tests adjacent O and U."
+          },
+          "item": {
+            "id": 34,
+            "name": "canned vegetables, rice, pasta, dried beans (dry store; cans in date)",
+            "qty": 14,
+            "unit": "ration-day"
+          },
+          "gate": {
+            "kind": "lock",
+            "lock_id": "lock_dry_store",
+            "description": "Kitchen dry store: a keyed door. The key ('Dry store') hangs on the security pegboard in P. Forcing it is Loud sustained activity and tests the groups in O and U."
+          }
+        },
+        {
+          "text": "Juice boxes and canned broth in the same store.",
+          "discoverable": null,
+          "item": {
+            "id": 35,
+            "name": "juice boxes and canned broth (dry store; sealed)",
+            "qty": 6,
+            "unit": "potable person-day"
+          },
+          "gate": {
+            "kind": "lock",
+            "lock_id": "lock_dry_store",
+            "description": "Kitchen dry store: a keyed door. The key ('Dry store') hangs on the security pegboard in P. Forcing it is Loud sustained activity and tests the groups in O and U."
+          }
+        },
+        {
+          "text": "The cold-room door is latched from outside. Whatever is behind it cannot open the latch; the thumping is a clear warning.",
+          "discoverable": {
+            "id": "l_cold_room",
+            "player_text": "The cold-room door is latched from outside. The thumping stops when everything in the kitchen goes still, and starts again when you move.",
+            "gm_note": "One stimulated shambler is trapped inside. It cannot open the latch. Telegraphed; no roll needed."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The reach-in refrigerators hold black, liquefied food; searching them is a stench and nothing more.",
+          "discoverable": {
+            "id": "l_spoilage",
+            "player_text": "Reach-in refrigerators hold black, liquefied food. The smell makes the whole room unpleasant to search.",
+            "gm_note": "Environmental obstacle; no food here."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Chef's knives on a magnetic strip: sharp, serviceable improvised weapons.",
+          "discoverable": null,
+          "item": {
+            "id": 36,
+            "name": "kitchen knives (chef's knives; sharp, serviceable improvised weapons)",
+            "qty": 3,
+            "unit": "item"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "O",
+          "zone": "Adult Emergency Department",
+          "text": "Nothing at all from the emergency department, which is itself unsettling."
+        },
+        {
+          "zone_id": "K",
+          "zone": "Cobblestone Cafe",
+          "text": "Nothing from the cafe."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "K",
+          "zone": "Cobblestone Cafe",
+          "text": "Swinging door to the cafe"
+        },
+        {
+          "zone_id": "O",
+          "zone": "Adult Emergency Department",
+          "text": "Service door to the emergency hall"
+        }
+      ],
+      "gm_only": {
+        "groups": [
+          {
+            "id": "zg_poi_001_L_1",
+            "profile_id": "shambler",
+            "profile": "Shambler",
+            "count": 1,
+            "state": "active",
+            "phase": "active",
+            "ac": null,
+            "note": "migrated from zone_hazards L/0"
+          }
+        ],
+        "noise": [
+          "Loud sustained activity in L (forcing the dry-store lock) carries by earshot to O and to U: a wake check (1-3 on d6) for the dormant group in each. (O and U are far apart in the real campus; the Loud sound carries through the service passages.)",
+          "The trapped shambler is active, not dormant: it is not woken by noise; banging or opening the latch stirs or releases it."
+        ],
+        "locks": [
+          {
+            "id": "lock_dry_store",
+            "description": "Kitchen dry store: a keyed door. The key ('Dry store') hangs on the security pegboard in P. Forcing it is Loud sustained activity and tests the groups in O and U.",
+            "key": {
+              "id": 44,
+              "name": "labeled key set (all but the family room key) (complete)"
+            }
+          }
+        ],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "Largest single food stock in the hospital. Intended dilemma: fetch the key from the security pegboard (P) via K, no route needs the emergency department, or force the lock and risk O and U.",
+          "If the latch is opened the shambler is released; it does not open doors itself.",
+          "PROPOSED EDGE CHANGE (not applied): L-U joins a cafe kitchen in the Zayed base to the Billings rotunda, roughly 250-300 m away along the historic corridors. Plausible only as a long service passage. Suggest removing L-U (U stays reachable via M or O) and the L-to-U earshot row; as it stands the 'long delivery passage' text keeps the edge but flags the distance."
+        ],
+        "complication": "The latch rattles as someone leans on the door. The thumping stops; the PCs hear a slow, wet scrape on the other side.",
+        "sources": [
+          "https://www.hopkinsmedicine.org/patient-care/patients-visitors/services-amenities/johns-hopkins-hospital",
+          "Interior invented: kitchen/back-of-house is NO PUBLIC INFO per https://www.hopkinsmedicine.org/-/media/jhm/documents/location-maps/jhh-campus-map-english.pdf"
+        ],
+        "earshot_out": [
+          {
+            "zone_id": "O",
+            "zone": "Adult Emergency Department",
+            "min_level": "loud",
+            "note": "Loud work in the kitchen (forcing the dry-store lock) is heard in the Emergency department"
+          }
+        ],
+        "earshot_in": [],
+        "mask": null,
+        "inventory": [
+          {
+            "id": 34,
+            "name": "canned vegetables, rice, pasta, dried beans (dry store; cans in date)",
+            "qty": 14,
+            "unit": "ration-day"
+          },
+          {
+            "id": 35,
+            "name": "juice boxes and canned broth (dry store; sealed)",
+            "qty": 6,
+            "unit": "potable person-day"
+          },
+          {
+            "id": 36,
+            "name": "kitchen knives (chef's knives; sharp, serviceable improvised weapons)",
+            "qty": 3,
+            "unit": "item"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P",
+      "name": "Security office",
+      "walk_order": 13,
+      "scene_feature": "A small windowless room with a wall of dark monitors, a pegboard of labeled keys and a stale sandwich beside a silent radio.",
+      "read_aloud": "A small windowless room, black without a light. A wall of dark monitors throws back whatever beam you carry, each screen showing only your own faces. A pegboard of labelled key rings hangs by the door, one hook empty. A sandwich on the desk has gone dry as cardboard beside a silent radio. A paper cup of coffee holds a skin of dust. A family photograph is tucked into the edge of a monitor frame: a child on a pony, grinning. The log book lies open, its last entries short, as if the writer's hand had been rushed.",
+      "look_closer": [
+        {
+          "text": "The pegboard: key rings labelled Dry store, Axe case and Pharmacy cabinet. One hook is empty and labelled Family room.",
+          "discoverable": {
+            "id": "p_pegboard",
+            "player_text": "A pegboard of labeled key rings: 'Dry store', 'Axe case', 'Pharmacy cabinet'. One hook is empty and labeled 'Family room'.",
+            "gm_note": "The key chain that gates L (dry store), G (axe) and N (cabinet). No Dock or Roof key exists: S is a crank or a loud roll door, T is reached only through Q."
+          },
+          "item": {
+            "id": 44,
+            "name": "labeled key set (all but the family room key) (complete)",
+            "qty": 1,
+            "unit": "item"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The security log. Entries get shorter; the last tells everyone to report to the emergency department.",
+          "discoverable": {
+            "id": "p_log",
+            "player_text": "A security log whose entries get shorter. The last: '19:10 doors secured. All officers to ED. Stand by.'",
+            "gm_note": "Day 2 evening. Physical evidence only."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "One monitor is frozen on the rotunda: the front doors chained, a pale smear across the glass.",
+          "discoverable": {
+            "id": "p_monitor",
+            "player_text": "One monitor is frozen on the main lobby: the entrance doors chained from the inside, and a pale smear across the glass.",
+            "gm_note": "Telegraph for U and the street. Do not state what caused the smear."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Working flashlights in a drawer, a security baton and dead two-way radios.",
+          "discoverable": null,
+          "item": {
+            "id": 42,
+            "name": "flashlights (working; batteries about half)",
+            "qty": 2,
+            "unit": "item"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "A baton in the desk drawer, serviceable.",
+          "discoverable": null,
+          "item": {
+            "id": 41,
+            "name": "security baton (in a desk drawer; serviceable)",
+            "qty": 1,
+            "unit": "item"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "K",
+          "zone": "Cobblestone Cafe",
+          "text": "Nothing from the cafeteria."
+        },
+        {
+          "zone_id": "O",
+          "zone": "Adult Emergency Department",
+          "text": "Silence; the wall between P and the emergency hall is thick."
+        },
+        {
+          "zone_id": "Q",
+          "zone": "Bunting Chapel and family room",
+          "text": "A faint, regular sound from the chapel, like a hand running along a shelf."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "K",
+          "zone": "Cobblestone Cafe",
+          "text": "Narrow door to the cafeteria"
+        },
+        {
+          "zone_id": "O",
+          "zone": "Adult Emergency Department",
+          "text": "Corridor to the emergency hall"
+        },
+        {
+          "zone_id": "Q",
+          "zone": "Bunting Chapel and family room",
+          "text": "Side door to the chapel"
+        }
+      ],
+      "gm_only": {
+        "groups": [],
+        "noise": [
+          "No dormant group in P and no earshot row from P: noise here has no wake check unless it is Extreme (K, O and Q then hear it).",
+          "Windowless: dark without a flashlight; flashlights are in the room."
+        ],
+        "locks": [],
+        "keys": [
+          {
+            "id": 44,
+            "name": "labeled key set (all but the family room key) (complete)",
+            "opens": [
+              "lock_axe_case",
+              "lock_dry_store",
+              "lock_pharmacy_bandages",
+              "lock_pharmacy_pain_relief"
+            ]
+          }
+        ],
+        "survivor": null,
+        "notes": [
+          "The key room. The labelled key set opens the dry store, the axe case and the pharmacy cabinet, and deliberately lacks the family-room key.",
+          "RESOLVED (addendum): the pegboard no longer lists 'Dock' and 'Roof' keys; they opened nothing modelled. Exit S is a manual crank or a loud roll door; exit T is reached only through Q.",
+          "Opening this room should feel like finding the plan that ties L, N and G together.",
+          "Invented location: no real-place claim."
+        ],
+        "complication": "A flashlight beam crosses the monitor frozen on the lobby. A PC realises the smear is not on the monitor; it is in the picture. The party chooses whether to look closer.",
+        "sources": [
+          "Invented location: security office, systems and keys are fiction by policy (no real-place claim, no real security details)"
+        ],
+        "earshot_out": [],
+        "earshot_in": [],
+        "mask": null,
+        "inventory": [
+          {
+            "id": 41,
+            "name": "security baton (in a desk drawer; serviceable)",
+            "qty": 1,
+            "unit": "item"
+          },
+          {
+            "id": 42,
+            "name": "flashlights (working; batteries about half)",
+            "qty": 2,
+            "unit": "item"
+          },
+          {
+            "id": 43,
+            "name": "two-way radios (batteries dead; charger dark)",
+            "qty": 3,
+            "unit": "item"
+          },
+          {
+            "id": 44,
+            "name": "labeled key set (all but the family room key) (complete)",
+            "qty": 1,
+            "unit": "item"
+          },
+          {
+            "id": 45,
+            "name": "vending snacks from the staff cupboard (sealed)",
+            "qty": 2,
+            "unit": "ration-day"
+          },
+          {
+            "id": 46,
+            "name": "water from a five-gallon cooler jug (cooler jug about half full)",
+            "qty": 4,
+            "unit": "potable person-day"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q",
+      "name": "Bunting Chapel and family room",
+      "walk_order": 14,
+      "scene_feature": "A quiet room off the chapel of mismatched armchairs, a small altar rail and an electric candle, a window onto a garden with a dry fountain. The door is locked from inside; a voice asks 'Who is it?'",
+      "read_aloud": "The door is locked. From behind it a woman's voice, steady but pitched too high, says, I can hear you. Who is it? Are you staff? Are you sick? When she is satisfied the door opens a hand's width, then wide. Mismatched armchairs fill a small quiet room off the chapel, with a little altar rail and an electric candle with a battery flicker. A window looks onto a garden of bare trees and a dry fountain. A guest book lies open on a table, filled with names and short prayers. A pantry shelf stands against one wall, every shelf labelled ask first. The room smells of instant coffee and old cloth.",
+      "look_closer": [
+        {
+          "text": "From behind the locked door the voice asks for something only staff would know. A calm answer or a reference to the hospital opens it.",
+          "discoverable": {
+            "id": "q_voice",
+            "player_text": "From behind the locked door, a woman's voice: 'I can hear you. Are you staff? Are you sick? Say something I would know.'",
+            "gm_note": "First contact with Gloria Tennant (see npcs). She opens for a calm, non-threatening answer or a reference to the hospital."
+          },
+          "item": null,
+          "gate": {
+            "kind": "lock",
+            "lock_id": "lock_family_room",
+            "description": "Chapel and family room: locked from inside by the survivor. The labeled key set deliberately lacks this key; she opens it only for someone she trusts, or it is forced."
+          }
+        },
+        {
+          "text": "The guest book: names, short prayers, dated into the second week.",
+          "discoverable": {
+            "id": "q_guest_book",
+            "player_text": "A guest book of names and short prayers, 'praying for my mother', 'for Danny', dated into the second week.",
+            "gm_note": "Ordinary-world human texture."
+          },
+          "item": null,
+          "gate": {
+            "kind": "lock",
+            "lock_id": "lock_family_room",
+            "description": "Chapel and family room: locked from inside by the survivor. The labeled key set deliberately lacks this key; she opens it only for someone she trusts, or it is forced."
+          }
+        },
+        {
+          "text": "A small pantry in tidy rows: granola bars, instant coffee, crackers. It is the occupant's own stash.",
+          "discoverable": {
+            "id": "q_pantry",
+            "player_text": "A small pantry in the family room: instant coffee, granola bars and bottled water in tidy rows, each shelf labeled 'ask first'.",
+            "gm_note": "Gloria's stash: 5 ration-days, 6 potable person-days. She shares if asked and if her fear is respected."
+          },
+          "item": {
+            "id": 47,
+            "name": "granola bars, instant coffee and crackers (sealed; the survivor's own stash)",
+            "qty": 5,
+            "unit": "ration-day"
+          },
+          "gate": {
+            "kind": "lock",
+            "lock_id": "lock_family_room",
+            "description": "Chapel and family room: locked from inside by the survivor. The labeled key set deliberately lacks this key; she opens it only for someone she trusts, or it is forced."
+          }
+        },
+        {
+          "text": "Bottled water on the same shelves.",
+          "discoverable": null,
+          "item": {
+            "id": 48,
+            "name": "bottled water (sealed; the survivor's own stash)",
+            "qty": 6,
+            "unit": "potable person-day"
+          },
+          "gate": {
+            "kind": "lock",
+            "lock_id": "lock_family_room",
+            "description": "Chapel and family room: locked from inside by the survivor. The labeled key set deliberately lacks this key; she opens it only for someone she trusts, or it is forced."
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "J",
+          "zone": "Staff locker room",
+          "text": "Muffled sound of the locker room through a thin wall."
+        },
+        {
+          "zone_id": "P",
+          "zone": "Security office",
+          "text": "Silence from the security office."
+        },
+        {
+          "zone_id": "T",
+          "zone": "Orleans Street bridge",
+          "text": "A low wind-sound from the bridge glass, across the Arcade."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "J",
+          "zone": "Staff locker room",
+          "text": "Back corridor to the locker room"
+        },
+        {
+          "zone_id": "P",
+          "zone": "Security office",
+          "text": "Side door to security office"
+        },
+        {
+          "zone_id": "T",
+          "zone": "Orleans Street bridge",
+          "text": "Glass door toward the garage bridge"
+        }
+      ],
+      "gm_only": {
+        "groups": [],
+        "noise": [
+          "No dormant group in Q and no earshot row from Q: noise has no wake check unless it is Extreme (J, P and T then hear it)."
+        ],
+        "locks": [
+          {
+            "id": "lock_family_room",
+            "description": "Chapel and family room: locked from inside by the survivor. The labeled key set deliberately lacks this key; she opens it only for someone she trusts, or it is forced.",
+            "key": null
+          }
+        ],
+        "keys": [],
+        "survivor": {
+          "id": "gloria_tennant",
+          "name": "Gloria Tennant",
+          "age": 52,
+          "job": "Environmental services (housekeeping) supervisor, 24 years at the hospital"
+        },
+        "notes": [
+          "Survivor zone: Gloria Tennant (see the NPC record). She is frightened, practical and kind; the stash is hers to give, not to loot. Stealing it ends cooperation and costs the party her knowledge.",
+          "The family-room key is missing from the set on purpose; the occupant bolted the door herself. She opens it for someone she trusts. Forcing it is possible and ends the encounter badly.",
+          "She wrongly believes the main pharmacy stock room is intact, and she knows the manual crank for the loading-dock roll door.",
+          "Real-place note: the chapel and the Laitman garden are real; the family room off it, its lock and its occupant are invented.",
+          "ROUTE (stated plainly): T (the garage bridge) connects to the hospital only through Q. Q is locked from inside; it opens only by Gloria's trust or by forcing the door. Forcing is possible but ends her cooperation. So reaching T means passing Q."
+        ],
+        "complication": "She asks each PC the same question: have you seen my sister? The first honest, specific answer sets the tone for everything she shares. The skybridge (T) is reachable only through this room.",
+        "sources": [
+          "https://hopkinsmedicine.org/the-johns-hopkins-hospital/patients-visitors/spiritual-services (Bunting Family Interfaith Chapel, main level in the Arcade, open 24 hours) [partly UNVERIFIED: sources differ on the building]",
+          "https://www.hopkinsmedicine.org/the_johns_hopkins_hospital/about/enhanced_facilities/art_architecture/exterior-landscape.html (Milton A. and Harriet F. Laitman Memorial Garden, trees and flowing water off the Zayed lobby)",
+          "https://www.hopkinsmedicine.org/patient-care/patients-visitors/services-amenities/johns-hopkins-hospital",
+          "Chapel interior appearance: NO PUBLIC INFO; the family room is invented"
+        ],
+        "earshot_out": [],
+        "earshot_in": [],
+        "mask": null,
+        "inventory": [
+          {
+            "id": 47,
+            "name": "granola bars, instant coffee and crackers (sealed; the survivor's own stash)",
+            "qty": 5,
+            "unit": "ration-day"
+          },
+          {
+            "id": 48,
+            "name": "bottled water (sealed; the survivor's own stash)",
+            "qty": 6,
+            "unit": "potable person-day"
+          }
+        ]
+      }
+    },
+    {
+      "id": "T",
+      "name": "Orleans Street bridge",
+      "walk_order": 15,
+      "scene_feature": "A glass-walled covered bridge across Orleans Street toward the parking garage. Pigeons nest in the ceiling struts; the street below is silent, and at the far end, in the garage vestibule, two figures stand perfectly still.",
+      "read_aloud": "A glass-walled covered bridge carries you across Orleans Street at the fourth level. Pigeons shuffle and coo in the ceiling struts. Through the glass the city lies silent in flat light, and not a car moves on the street below. Behind you the colored curtain wall of the tower shows its patchwork of blues and greens, flecked with white marks like drops of water. A child's drawing is taped to the glass: a hospital with a smiling sun, signed in careful capitals. Ahead, just inside the glass doors of the parking garage, two figures stand perfectly still, side by side. Your reflections walk along the glass beside you.",
+      "look_closer": [
+        {
+          "text": "The view through the glass: a still street, far smoke, a stalled line of cars on Orleans Street, no aircraft, and no movement below.",
+          "discoverable": {
+            "id": "t_view",
+            "player_text": "Through the glass: a still city. Smoke columns far off, a stalled line of cars on Orleans Street, no aircraft, and no movement on the road below.",
+            "gm_note": "Player-safe view; do not disclose the perimeter or outside conditions beyond what is visible."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The drawing is signed Mr. Tran's class, a beauty and grief beat.",
+          "discoverable": {
+            "id": "t_drawing",
+            "player_text": "A child's art-class drawing is taped to the glass: a hospital with a smiling sun, signed 'Mr. Tran's class'.",
+            "gm_note": "Ordinary beauty/grief encounter beat."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The far door into the garage is closed. Two figures stand motionless in its vestibule. It can only be opened loudly or by a careful, quiet hand on the push bar; no key is modelled.",
+          "discoverable": {
+            "id": "t_far_door",
+            "player_text": "The far door into the parking structure is visible and closed. Two figures stand motionless in its vestibule.",
+            "gm_note": "Telegraphed. Exit 2: the far door opens quietly by its push bar (Sneak check if uncertain) or loudly; no key is modelled. T is reached only through Q."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "Q",
+          "zone": "Bunting Chapel and family room",
+          "text": "A faint, small sound from the chapel behind you, like a chair settling."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "Q",
+          "zone": "Bunting Chapel and family room",
+          "text": "Glass door back toward the chapel"
+        }
+      ],
+      "gm_only": {
+        "groups": [
+          {
+            "id": "zg_poi_001_T_1",
+            "profile_id": "dormant",
+            "profile": "Dormant",
+            "count": 2,
+            "state": "dormant",
+            "phase": "dormant",
+            "ac": null,
+            "note": "migrated from zone_hazards T/0"
+          }
+        ],
+        "noise": [
+          "Quiet movement: no roll.",
+          "Noticeable (1 on d6) and Loud (1-3 on d6) activity wakes the vestibule group (it is in T itself). Crossing the bridge and opening the far door is a quiet action; a Sneak check if uncertain."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "Exit 2 (to the garage and the streets beyond): the far door opens quietly with a push bar (Sneak check if uncertain) or loudly. The pegboard's 'Roof' key no longer exists; no key is needed. Leaving does not update the city map: run the documented citymap step.",
+          "A glass bridge means the party is visible from the street. Do not describe the world beyond line of sight.",
+          "ROUTE (stated plainly): T connects to the rest of the hospital only through Q, which is locked from inside and can only be opened by Gloria or forced. Every path to this exit passes Q.",
+          "Real-place note: the bridge from the Orleans Street Garage's 4th level is real (two bridges: Hospital and Children's). The vestibule and its occupants are invented."
+        ],
+        "complication": "A pigeon bursts from the struts. Nothing is in earshot beyond the vestibule group; roll no check unless the party reacts noisily.",
+        "sources": [
+          "https://www.hopkinsmedicine.org/security_parking_transportation/parking/patient_visitor_parking/patient_visitor_parking_garage.html (Orleans Street Garage; pedestrian bridge extends across Orleans Street from the 4th level)",
+          "https://www.hopkinsmedicine.org/the_johns_hopkins_hospital/about/enhanced_facilities/art_architecture/exterior-landscape.html (two covered pedestrian bridges link the garage to the main hospital towers; Spencer Finch curtain wall, 26 shades, white marks)",
+          "https://www.hopkinsmedicine.org/-/media/jhm/documents/location-maps/jhh-campus-map-english.pdf (Hospital Bridge and Children's Bridge labelled)"
+        ],
+        "earshot_out": [],
+        "earshot_in": [],
+        "mask": null,
+        "inventory": []
+      }
+    },
+    {
+      "id": "N",
+      "name": "Outpatient pharmacy counter",
+      "walk_order": 16,
+      "scene_feature": "A pharmacy window with its security grille padlocked; behind it, bare shelves and an upturned stool. A queue display still glows red: 417.",
+      "read_aloud": "A pharmacy window with a security grille locked by a padlock. Behind it are bare shelves, an upturned stool and a stack of empty trays. A queue display above the window glows red, 417, patient and unchanged. A hand-lettered sheet is taped inside the glass, with tally marks beside each line until the page fills. A small bell on the counter has been taped down. Under the window a narrow locked cabinet shows scratches around its lock. The ceiling panels above are soft and curved, the way they are everywhere on this level. A low hum of machinery comes through the wall.",
+      "look_closer": [
+        {
+          "text": "The sheet lists what the pharmacy ran out of: insulin, inhalers, antibiotics, saline. The tally marks fill the page. Nothing is on the shelves.",
+          "discoverable": {
+            "id": "n_tally_sheet",
+            "player_text": "Taped inside the window, a hand-lettered sheet of what the pharmacy ran out of, with tally marks beside each: insulin, inhalers, antibiotics, saline. The marks fill the page.",
+            "gm_note": "Records of unmet need. Nothing on the shelves."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The locked cabinet behind the grille: scratched around the lock. It holds a small finite remainder of over-the-counter pain relief.",
+          "discoverable": {
+            "id": "n_cabinet",
+            "player_text": "Under the counter, a narrow locked cabinet is visible through the grille. Its front is scratched around the lock.",
+            "gm_note": "Small finite remainder: 3 mostly empty bottles of over-the-counter pain relief, 2 boxes of adhesive bandages. Padlock key on the pegboard (P); forcing the grille is Loud work (reaches G; quieter work is masked by the generators)."
+          },
+          "item": {
+            "id": 39,
+            "name": "over-the-counter pain relief bottles (mostly empty; locked cabinet)",
+            "qty": 3,
+            "unit": "item"
+          },
+          "gate": {
+            "kind": "lock",
+            "lock_id": "lock_pharmacy_pain_relief",
+            "description": "Pharmacy locked cabinet behind the padlocked grille. The padlock key ('Pharmacy cabinet') is on the pegboard in P; forcing the grille is Loud work (reaches G; quieter work is masked by the generators)."
+          }
+        },
+        {
+          "text": "Boxes of adhesive bandages in the same cabinet.",
+          "discoverable": null,
+          "item": {
+            "id": 40,
+            "name": "adhesive bandage boxes (locked cabinet; unopened)",
+            "qty": 2,
+            "unit": "item"
+          },
+          "gate": {
+            "kind": "lock",
+            "lock_id": "lock_pharmacy_bandages",
+            "description": "Pharmacy locked cabinet behind the padlocked grille (same padlock key as the pain relief)."
+          }
+        },
+        {
+          "text": "The red queue display glows and the bell is taped down: the building still has power.",
+          "discoverable": {
+            "id": "n_queue_display",
+            "player_text": "The red number 417 glows on the queue display, and a bell by the window is still taped down.",
+            "gm_note": "Evidence the generators (R) are running. Reinforces that the lights are on a limited supply."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "R",
+          "zone": "Plant room",
+          "text": "The steady throb of generators through the wall."
+        },
+        {
+          "zone_id": "G",
+          "zone": "Nelson corridor",
+          "text": "Nothing from the corridor."
+        },
+        {
+          "zone_id": "M",
+          "zone": "Arcade gift shop",
+          "text": "Nothing from the arcade; the glass there would be loud."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "G",
+          "zone": "Nelson corridor",
+          "text": "Short passage to the corridor"
+        },
+        {
+          "zone_id": "M",
+          "zone": "Arcade gift shop",
+          "text": "Archway to the gift shop"
+        },
+        {
+          "zone_id": "R",
+          "zone": "Plant room",
+          "text": "Steel door to plant room"
+        }
+      ],
+      "gm_only": {
+        "groups": [],
+        "noise": [
+          "N is masked up to Noticeable by the plant room's generator noise (zombie_masks): Quiet and Noticeable activity in N counts as quiet.",
+          "Loud activity (smashing or prising the grille, 1-3 on d6 for groups in earshot) carries to the stairwell figure in G (earshot row N to G). Using the key from P is quiet."
+        ],
+        "locks": [
+          {
+            "id": "lock_pharmacy_pain_relief",
+            "description": "Pharmacy locked cabinet behind the padlocked grille. The padlock key ('Pharmacy cabinet') is on the pegboard in P; forcing the grille is Loud work (reaches G; quieter work is masked by the generators).",
+            "key": {
+              "id": 44,
+              "name": "labeled key set (all but the family room key) (complete)"
+            }
+          },
+          {
+            "id": "lock_pharmacy_bandages",
+            "description": "Pharmacy locked cabinet behind the padlocked grille (same padlock key as the pain relief).",
+            "key": {
+              "id": 44,
+              "name": "labeled key set (all but the family room key) (complete)"
+            }
+          }
+        ],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "Depleted by design: the Awakening says do not generate medical supplies on demand. The employee in Q wrongly believes the main stock room is intact.",
+          "Both cabinet items share the padlock key on the pegboard in P. Forcing the grille is noisy.",
+          "Real-place note: placement is generic (an outpatient pharmacy counter on the main level). The grille, cabinet and stock are invented.",
+          "RESOLVED (addendum): the hazard text now matches the earshot model. N is masked up to Noticeable by the plant-room generators, so unlocking or quietly working the grille carries nowhere; only Loud forcing or smashing reaches the stairwell figure in G."
+        ],
+        "complication": "If anyone has been told the pharmacy's main stock room is intact, this is where the story stops matching the room: the shelves behind the window are bare and nothing here is to be invented.",
+        "sources": [
+          "https://www.hopkinsmedicine.org/-/media/jhm/documents/location-maps/jhh-campus-map-english.pdf (map legend shows a retail-pharmacy icon; exact position not public)",
+          "https://www.iands.design/materials-and-products/article/10174237/the-two-towers (sound-absorptive ceilings, fabric-wrapped panels)",
+          "Pharmacy interior, storage and access are invented by policy (no real access details)"
+        ],
+        "earshot_out": [
+          {
+            "zone_id": "G",
+            "zone": "Nelson corridor",
+            "min_level": "noticeable",
+            "note": "Forcing the pharmacy grille carries to the stairwell"
+          }
+        ],
+        "earshot_in": [],
+        "mask": {
+          "masks_up_to": "noticeable",
+          "note": "Generator noise from the plant room fills the adjacent corridor to the pharmacy"
+        },
+        "inventory": [
+          {
+            "id": 39,
+            "name": "over-the-counter pain relief bottles (mostly empty; locked cabinet)",
+            "qty": 3,
+            "unit": "item"
+          },
+          {
+            "id": 40,
+            "name": "adhesive bandage boxes (locked cabinet; unopened)",
+            "qty": 2,
+            "unit": "item"
+          }
+        ]
+      }
+    },
+    {
+      "id": "R",
+      "name": "Plant room",
+      "walk_order": 17,
+      "scene_feature": "A low, loud room of humming generators, gauges and pipes, lit by green work lights. A metal stair leads down to a roll door.",
+      "read_aloud": "Heat and noise hit you together. Two generators fill the low room, one rumbling and one dark, with pipes and gauges on every wall lit by green work lights. A hot-water tank taller than you ticks faintly as it shifts. The whole floor trembles. Your voices vanish into the din, and for the first time since you woke you cannot hear whether anything else is moving. A metal stair leads down to a roll door. A maintenance logbook lies open on a ledge, its hourly readings in neat ballpoint.",
+      "look_closer": [
+        {
+          "text": "One generator runs, one is dark. The gauge on the day tank reads about a third.",
+          "discoverable": {
+            "id": "r_generators",
+            "player_text": "Two generators: one running, one dark. A gauge on the day tank reads about a third.",
+            "gm_note": "The tank gives the lights perhaps another ten days (a narrative estimate; do not tie to the ward support clock unless the manager decides)."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The logbook: hourly readings stopped on a Saturday. The last line explains how the dock roll door can be cranked open by hand.",
+          "discoverable": {
+            "id": "r_logbook",
+            "player_text": "A maintenance logbook of hourly readings that stop on a Saturday. The last line: 'Dock roll door manual crank - hook by stair'.",
+            "gm_note": "Shows how to open the dock roll door (S) without noise: the crank, not the chain motor."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "A large insulated tank with a drain valve, the gauge nearly full. Carrying the water away is the problem.",
+          "discoverable": {
+            "id": "r_water_tank",
+            "player_text": "A large insulated hot-water storage tank with a drain valve. The sight gauge reads nearly full.",
+            "gm_note": "10 potable person-days if the party can carry it away (no containers on hand: carrying is the problem)."
+          },
+          "item": {
+            "id": 49,
+            "name": "potable water in the hot-water storage tank (drainable by valve; party has no containers yet)",
+            "qty": 10,
+            "unit": "potable person-day"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "A heavy pipe wrench on the bench, and a diesel jerry can about half full.",
+          "discoverable": null,
+          "item": {
+            "id": 50,
+            "name": "pipe wrench (heavy; serviceable improvised weapon)",
+            "qty": 1,
+            "unit": "item"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The jerry can by the day tank.",
+          "discoverable": null,
+          "item": {
+            "id": 51,
+            "name": "diesel jerry can (about half full)",
+            "qty": 1,
+            "unit": "item"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "N",
+          "zone": "Outpatient pharmacy counter",
+          "text": "Nothing: the generators drown it out."
+        },
+        {
+          "zone_id": "S",
+          "zone": "Service dock",
+          "text": "Nothing: the generators drown it out."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "N",
+          "zone": "Outpatient pharmacy counter",
+          "text": "Steel door to the pharmacy passage"
+        },
+        {
+          "zone_id": "S",
+          "zone": "Service dock",
+          "text": "Metal stair down to the dock"
+        }
+      ],
+      "gm_only": {
+        "groups": [],
+        "noise": [
+          "R is masked up to Noticeable (generator noise): Quiet and Noticeable activity in R counts as quiet; Loud still carries to neighbours. Use the masking to be less careful, not to break glass."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "A noise-masking sanctuary. It also underlines that the building runs on a finite fuel supply: perhaps another ten days at the current rate (a narrative estimate; do not tie to the ward support clock).",
+          "The potable water is carry-limited: the party has no containers yet.",
+          "Invented location: no real-place claim."
+        ],
+        "complication": "The running generator coughs, stumbles and recovers. Lights flicker across the building. Nothing wakes, but the party now knows the building is on borrowed power.",
+        "sources": [
+          "Invented location: plant room and mechanical systems are fiction by policy (no real-place claim)"
+        ],
+        "earshot_out": [],
+        "earshot_in": [],
+        "mask": {
+          "masks_up_to": "noticeable",
+          "note": "Generator noise masks Quiet and Noticeable activity (Loud still carries)"
+        },
+        "inventory": [
+          {
+            "id": 49,
+            "name": "potable water in the hot-water storage tank (drainable by valve; party has no containers yet)",
+            "qty": 10,
+            "unit": "potable person-day"
+          },
+          {
+            "id": 50,
+            "name": "pipe wrench (heavy; serviceable improvised weapon)",
+            "qty": 1,
+            "unit": "item"
+          },
+          {
+            "id": 51,
+            "name": "diesel jerry can (about half full)",
+            "qty": 1,
+            "unit": "item"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S",
+      "name": "Service dock",
+      "walk_order": 18,
+      "scene_feature": "A concrete bay with a lowered steel roll door, a pallet of shrink-wrapped boxes, and a person-sized door with a push bar. Daylight at the seam. A delivery van stands with its driver's door open, and two figures sit slumped against its front wheel, not moving.",
+      "read_aloud": "A concrete bay with a lowered steel roll door and a thin seam of daylight along its foot. A pallet of shrink-wrapped boxes stands beside it, a clipboard unsigned on top. A person-sized door with a push bar sits to one side. A delivery van waits with its driver's door open and dust settled on the dashboard, and two figures sit slumped against its front wheel, not moving. Through the seam you can see the grey of a service lane, and a stripe of painted curb. The air smells of diesel and cold concrete. Nothing makes a sound, and you realise you are all listening for traffic.",
+      "look_closer": [
+        {
+          "text": "A pallet of sealed meal trays and boxed milk, with a delivery date from the first Wednesday. Never unloaded.",
+          "discoverable": {
+            "id": "s_pallet",
+            "player_text": "A pallet of cases of sealed meal trays and boxed shelf-stable milk, with a delivery date from the first Wednesday and a clipboard unsigned.",
+            "gm_note": "Inventory: 6 ration-days, 6 potable person-days (bottled water). Never unloaded."
+          },
+          "item": {
+            "id": 52,
+            "name": "sealed meal trays and boxed milk (unopened pallet; in date)",
+            "qty": 6,
+            "unit": "ration-day"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Bottled water cases on the pallet.",
+          "discoverable": null,
+          "item": {
+            "id": 53,
+            "name": "bottled water cases (sealed)",
+            "qty": 6,
+            "unit": "potable person-day"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The person-sized door opens on a ramp, a fence and an empty service lane. A smell of smoke far off and no traffic sound.",
+          "discoverable": {
+            "id": "s_person_door",
+            "player_text": "The person-sized door opens on a ramp, a fence and an empty service lane. There is a smell of smoke far off and no sound of traffic.",
+            "gm_note": "Exit 1 to the city. See the exit step in the docs."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The delivery van: keys gone, dust on the dashboard. It does not run.",
+          "discoverable": {
+            "id": "s_van",
+            "player_text": "A delivery van with its driver's door open and the keys gone. Dust has settled on the dashboard.",
+            "gm_note": "Flavor; the van does not run (no keys, fuel unknown)."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "R",
+          "zone": "Plant room",
+          "text": "A throb of generators through the stair."
+        },
+        {
+          "zone_id": "M",
+          "zone": "Arcade gift shop",
+          "text": "Nothing from the gift shop."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "M",
+          "zone": "Arcade gift shop",
+          "text": "Service door to the Arcade"
+        },
+        {
+          "zone_id": "R",
+          "zone": "Plant room",
+          "text": "Metal stair up to plant room"
+        }
+      ],
+      "gm_only": {
+        "groups": [
+          {
+            "id": "zg_poi_001_S_1",
+            "profile_id": "dormant",
+            "profile": "Dormant",
+            "count": 2,
+            "state": "dormant",
+            "phase": "dormant",
+            "ac": null,
+            "note": "migrated from zone_hazards S/0"
+          }
+        ],
+        "noise": [
+          "S is masked up to Noticeable (generator noise reaches the dock): Quiet and Noticeable activity counts as quiet.",
+          "Loud (1-3 on d6): operating the roll door's chain motor wakes the van group. The person-sized door is quiet. The manual crank is quiet.",
+          "Earshot row M to S at Noticeable: careless crossing of the broken glass in M carries here."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "Exit 1: through the person-sized door (quiet) or the roll door (loud). Leaving does not update the city map: run the documented citymap step.",
+          "The street beyond is not modelled; keep to what can be seen from the door.",
+          "Invented location: a generic loading dock on the service side; no real-place claim. The crank is the quiet way, the roll-door chain motor the loud way."
+        ],
+        "complication": "A gust through the roll door's seam rattles the chain. The van group does not move, but the party has been reminded the dock is also the way out.",
+        "sources": [
+          "Generic service dock, invented: public/service circulation is separated (https://perkinswill.com/project/the-johns-hopkins-hospital-sheikh-zayed-tower-and-the-charlotte-r-bloomberg-childrens-center/) but real dock positions and routes are NO PUBLIC INFO"
+        ],
+        "earshot_out": [],
+        "earshot_in": [
+          {
+            "zone_id": "M",
+            "zone": "Arcade gift shop",
+            "min_level": "noticeable",
+            "note": "Careless crossing of the broken glass carries to the loading dock"
+          }
+        ],
+        "mask": {
+          "masks_up_to": "noticeable",
+          "note": "Generator noise from the plant room reaches the loading dock"
+        },
+        "inventory": [
+          {
+            "id": 52,
+            "name": "sealed meal trays and boxed milk (unopened pallet; in date)",
+            "qty": 6,
+            "unit": "ration-day"
+          },
+          {
+            "id": 53,
+            "name": "bottled water cases (sealed)",
+            "qty": 6,
+            "unit": "potable person-day"
+          }
+        ]
+      }
+    },
+    {
+      "id": "M",
+      "name": "Arcade gift shop",
+      "walk_order": 19,
+      "scene_feature": "Dark vending machines with forced doors and a gift shop with its grille half down, balloons sagging beneath the huge hanging sculptures of the atrium. Broken glass glitters across the floor. Behind the half-lowered grille a figure in a dark vest and a security badge stands without moving.",
+      "read_aloud": "Vending machines stand against the wall like open mouths, their doors pried off and their shelves bare. Overhead, in the tall base of the building, a very large painted ostrich and a school of puffer fish hang motionless from the ceiling, pale in the dim daylight. The gift shop beyond has its grille half down, and balloons sag on strings, one printed with a cheerful GET WELL SOON. Broken glass glitters across the floor and looks loud even to look at. Behind the half-lowered grille a figure in a dark vest and a security badge stands without moving. The till drawer hangs open.",
+      "look_closer": [
+        {
+          "text": "A few snacks hang wedged behind bent flaps at the bottom of one machine. They can be recovered with effort.",
+          "discoverable": {
+            "id": "m_vending",
+            "player_text": "The vending machines were forced long ago. A few snacks hang wedged behind bent flaps at the bottom of one machine.",
+            "gm_note": "Retail stripped (Awakening). Inventory: 4 ration-days of snacks recoverable with effort."
+          },
+          "item": {
+            "id": 37,
+            "name": "wedged vending snacks (sealed; some past best-before)",
+            "qty": 4,
+            "unit": "ration-day"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "A scrap of paper under the till drawer: TOOK 3 WATERS - SORRY - J.M. A human touch only.",
+          "discoverable": {
+            "id": "m_till_note",
+            "player_text": "A scrap of paper under the till drawer: 'TOOK 3 WATERS - SORRY - J.M.'",
+            "gm_note": "Human touch; no mechanical effect."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Behind the counter, a shop cooler holds cases of bottled water and sports drinks.",
+          "discoverable": {
+            "id": "m_cooler",
+            "player_text": "Behind the gift-shop counter, a shop cooler still holds several cases of bottled water and sports drinks.",
+            "gm_note": "Inventory: 8 potable person-days."
+          },
+          "item": {
+            "id": 38,
+            "name": "bottled water and sports drinks (sealed)",
+            "qty": 8,
+            "unit": "potable person-day"
+          },
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "N",
+          "zone": "Outpatient pharmacy counter",
+          "text": "The generator throb, faint."
+        },
+        {
+          "zone_id": "S",
+          "zone": "Service dock",
+          "text": "Nothing from the service dock."
+        },
+        {
+          "zone_id": "U",
+          "zone": "Billings rotunda",
+          "text": "A cold breath of air from the long corridor to the rotunda."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "N",
+          "zone": "Outpatient pharmacy counter",
+          "text": "Archway back to pharmacy"
+        },
+        {
+          "zone_id": "S",
+          "zone": "Service dock",
+          "text": "Service door to the dock"
+        },
+        {
+          "zone_id": "U",
+          "zone": "Billings rotunda",
+          "text": "Long corridor to the rotunda"
+        }
+      ],
+      "gm_only": {
+        "groups": [
+          {
+            "id": "zg_poi_001_M_1",
+            "profile_id": "armored_security",
+            "profile": "Armored zombie (security guard, stab vest)",
+            "count": 1,
+            "state": "dormant",
+            "phase": "dormant",
+            "ac": 14,
+            "note": "Security guard in a stab vest behind the gift-shop grille; avoidable (route N-R-S reaches the dock without M)"
+          }
+        ],
+        "noise": [
+          "Noticeable (1 on d6): crossing the glass carelessly. Earshot rows M to U and M to S at Noticeable carry this to the lobby and the dock, each with a dormant group.",
+          "Careful movement (sweeping the glass first) counts as quiet.",
+          "The guard is an armored profile (AC from worn armor, not auto-hit) and a Sprinter at wake."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "Mid-value stock close to the exits. The glass is the dilemma: every route to U and S that passes M is noisy unless handled.",
+          "The guard (zg_poi_001_M_1) is avoidable: route N, R, S reaches the dock without M.",
+          "Real-place note: the Arcade is the main level of the Zayed tower; the hanging sculptures are real public art in the base atrium (trade press, not the hospital's own page). The vending alcove, grille and guard are invented.",
+          "PROPOSED EDGE CHANGE (not applied): M-U likewise spans the whole campus (Zayed Arcade to Billings). Keep as the Main Loop corridor or drop in favour of O-U."
+        ],
+        "complication": "A balloon string snaps and the balloon drifts across the glass, brushing it with a small, dry rasp. It is a Quiet sound; the party's reaction to it is the test.",
+        "sources": [
+          "https://interiordesign.net/projects/the-art-of-healing-johns-hopkins-hospital-by-perkins-will/ (Robert Israel's hanging sculptures: 22-foot ostrich, puffer fish; the base atrium nicknamed 'Snow Globe')",
+          "https://perkinswill.com/project/the-johns-hopkins-hospital-sheikh-zayed-tower-and-the-charlotte-r-bloomberg-childrens-center/",
+          "https://womensboard.jhmi.edu/gift-shops/ (Women's Board gift shops, Zayed main level/Arcade)",
+          "https://www.hopkinsmedicine.org/patient-care/patients-visitors/services-amenities/johns-hopkins-hospital"
+        ],
+        "earshot_out": [
+          {
+            "zone_id": "S",
+            "zone": "Service dock",
+            "min_level": "noticeable",
+            "note": "Careless crossing of the broken glass carries to the loading dock"
+          },
+          {
+            "zone_id": "U",
+            "zone": "Billings rotunda",
+            "min_level": "noticeable",
+            "note": "Careless crossing of the broken glass carries to the Main lobby"
+          }
+        ],
+        "earshot_in": [],
+        "mask": null,
+        "inventory": [
+          {
+            "id": 37,
+            "name": "wedged vending snacks (sealed; some past best-before)",
+            "qty": 4,
+            "unit": "ration-day"
+          },
+          {
+            "id": 38,
+            "name": "bottled water and sports drinks (sealed)",
+            "qty": 8,
+            "unit": "potable person-day"
+          }
+        ]
+      }
+    },
+    {
+      "id": "U",
+      "name": "Billings rotunda",
+      "walk_order": 20,
+      "scene_feature": "A tall octagonal rotunda under a painted-over glass dome: a white marble statue of a robed man with open arms stands on the polished floor, tall front doors are chained from the inside, and pale shapes stand close together beyond the glass. Other shapes lean in the shadows near the doors.",
+      "read_aloud": "A tall octagonal rotunda rises into shadow under a glass dome that has been painted over, so the daylight is a dull flat glow. In the middle, on a pale octagon in the polished floor, a white marble figure of a robed man stands with his arms spread, taller than any person in the room. A circular information desk waits at his feet. The tall front doors are chained from the inside with a chair wedged under the push bar. Beyond the glass the terrace is dim with dust, and pale shapes stand close together, not moving. Nearer, among the shadows by the doors, other shapes lean or stand. A wall of missing-person flyers covers a pillar.",
+      "look_closer": [
+        {
+          "text": "The chained front entrance and its wedged chair. Outside lies the Broadway terrace with its bronze sundial; the crowd out there does not move. Opening these doors is not an option the building offers.",
+          "discoverable": {
+            "id": "u_doors",
+            "player_text": "The tall front doors are chained from the inside, with a chair under the push bar. Beyond the glass a terrace with a bronze sundial lies under dust, and the shapes there do not move.",
+            "gm_note": "Not an exit. Opening it would be an Extreme scene event releasing the street concentration (provisional count; Medium horde if woken; telegraph first)."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Dozens of paper flyers with photographs; some say FOUND. A grief beat with no mechanical effect.",
+          "discoverable": {
+            "id": "u_flyers",
+            "player_text": "A wall of paper flyers: missing-person notices with photographs and phone numbers, dozens of them, a few with 'FOUND' scrawled across.",
+            "gm_note": "Grief beat; no mechanical effect."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "The sign-in sheet at the information desk: names down to a Wednesday, then one line in different ink: closed to visitors. The statue above it is the building's centre.",
+          "discoverable": {
+            "id": "u_sign_in",
+            "player_text": "The information desk sign-in sheet has names down to a Wednesday, then a single line in different ink: 'closed to visitors'.",
+            "gm_note": "Day 2. Physical evidence only."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "M",
+          "zone": "Arcade gift shop",
+          "text": "Nothing from the Arcade."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "M",
+          "zone": "Arcade gift shop",
+          "text": "Long corridor to the Arcade"
+        }
+      ],
+      "gm_only": {
+        "groups": [
+          {
+            "id": "zg_poi_001_U_1",
+            "profile_id": "dormant",
+            "profile": "Dormant",
+            "count": 6,
+            "state": "dormant",
+            "phase": "dormant",
+            "ac": null,
+            "note": "migrated from zone_hazards U/0"
+          }
+        ],
+        "noise": [
+          "Noticeable (1 on d6) and Loud (1-3 on d6) activity wakes the inside group. Extreme (GM judgment, 1-5 on d6): the street concentration outside becomes an active encounter.",
+          "Earshot rows L to U (Loud) and M to U (Noticeable): noise in the kitchen or the gift shop reaches here."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "Dead end by design: it tells the party why the quiet exits (S, T) matter. It is not an exit.",
+          "Real-place note: the Billings rotunda with the Christus under the dome is real and public; the dome's glass was painted over in WWII (real) and is described here as still painted. The chained doors, desk and flyers are invented.",
+          "The street crowd outside is provisional (no population budget was supplied): do not commit a count. If it ever wakes treat it as a Medium horde after clear telegraphing.",
+          "The read-aloud now mentions the shapes inside near the doors because the database holds a dormant group in U (6 dormants, zg_poi_001_U_1): consistent.",
+          "PROPOSED EDGE CHANGES (not applied): L-U, M-U and O-U all join the Zayed base to Billings (a long Main Loop walk). Suggest keeping one (O-U or M-U) and dropping the other two plus their earshot rows."
+        ],
+        "complication": "A chair leg on the door scrapes the floor as the chain shifts in a draught. Telegraph: the shapes beyond the glass shift together, once. No roll yet.",
+        "sources": [
+          "https://www.hopkinsmedicine.org/about/history/history-of-jhh/how-jhh-was-built.html (red brick, blue sandstone, terra-cotta; the Christus slid in through the north entrance; bronze sundial on the Broadway terrace)",
+          "https://apps.mht.maryland.gov/NR/NRDetail.aspx?NRID=274 (Queen Anne style; central octagonal rotunda; glass painted over for WWII blackout)",
+          "https://en.wikipedia.org/wiki/Christus_Consolator (Carrara marble copy of Thorvaldsen, ~10.5 ft)",
+          "https://en.wikipedia.org/wiki/Johns_Hopkins_Hospital"
+        ],
+        "earshot_out": [],
+        "earshot_in": [
+          {
+            "zone_id": "M",
+            "zone": "Arcade gift shop",
+            "min_level": "noticeable",
+            "note": "Careless crossing of the broken glass carries to the Main lobby"
+          }
+        ],
+        "mask": null,
+        "inventory": []
+      }
+    },
+    {
+      "id": "O",
+      "name": "Adult Emergency Department",
+      "walk_order": 21,
+      "scene_feature": "A wide triage hall beside the main entrance of overturned gurneys and chairs, brown handprints dried on the walls, and a silence like held breath. People sit and lie where they stopped. A curved canopy shelters an empty drop-off beyond the glass.",
+      "read_aloud": "A wide triage hall opens in front of you, quiet as held breath, with glass doors on the far side. Beyond them a huge curved canopy shelters an empty drop-off lane where one car sits with its door open. Gurneys lie overturned and chairs are scattered like dropped toys. A rolling supply stand lies on its side with its drawers spilled. Brown handprints, dry and many, cross the walls at hip and shoulder height. Between the chairs and along the floor, people sit and lie where they stopped. A whiteboard near the ambulance bay door carries a column of bed numbers, a time written in marker, and in another hand, two words beside the door.",
+      "look_closer": [
+        {
+          "text": "The triage board: bed numbers, the last time-stamp a Wednesday afternoon, and SEALED - DO NOT OPEN beside the ambulance bay door.",
+          "discoverable": {
+            "id": "o_triage_board",
+            "player_text": "A triage whiteboard: a column of bed numbers, the last time-stamp a Wednesday afternoon. A different hand has written 'SEALED - DO NOT OPEN' beside the door to the ambulance bay.",
+            "gm_note": "Day 2 about 15:40. Player sees only the physical evidence; no cause is stated."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Dozens of cut hospital wristbands on the floor, all the same bright red, printed with a number and no name.",
+          "discoverable": {
+            "id": "o_wristbands",
+            "player_text": "Dozens of cut hospital wristbands on the floor, all the same bright red, printed with a number and no name.",
+            "gm_note": "GM ONLY: red wristbands are Group B subjects' ID bands. Players learn nothing from the color alone."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        },
+        {
+          "text": "Four gurneys with restraint straps cut through rather than unbuckled.",
+          "discoverable": {
+            "id": "o_straps",
+            "player_text": "Four gurneys with restraint straps neatly cut through rather than unbuckled.",
+            "gm_note": "GM ONLY: Group B subjects were restrained here on Day 2 and broke or were cut loose. Physical evidence only."
+          },
+          "item": null,
+          "gate": {
+            "kind": "none"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "zone_id": "L",
+          "zone": "Cafe kitchen and dry store",
+          "text": "Nothing from the kitchen, though the thumping would carry."
+        },
+        {
+          "zone_id": "P",
+          "zone": "Security office",
+          "text": "Nothing from the security office."
+        }
+      ],
+      "exits": [
+        {
+          "zone_id": "L",
+          "zone": "Cafe kitchen and dry store",
+          "text": "Service door to the kitchen"
+        },
+        {
+          "zone_id": "P",
+          "zone": "Security office",
+          "text": "Corridor to the security office"
+        }
+      ],
+      "gm_only": {
+        "groups": [
+          {
+            "id": "zg_poi_001_O_1",
+            "profile_id": "dormant",
+            "profile": "Dormant",
+            "count": 14,
+            "state": "dormant",
+            "phase": "dormant",
+            "ac": null,
+            "note": "migrated from zone_hazards O/0"
+          }
+        ],
+        "noise": [
+          "Noticeable (1 on d6): nearby group stirs. Loud sustained (1-3 on d6): a local group awakens. Extreme scene event (GM judgment, 1-5 on d6): the concentration becomes an active encounter; telegraph it clearly first. Woken, the dormants are Sprinters for the scene.",
+          "Earshot row L to O at Loud: forcing the dry-store lock in L is heard here."
+        ],
+        "locks": [],
+        "keys": [],
+        "survivor": null,
+        "notes": [
+          "GM only: the wreckage is aftermath of the first incidents of Day 2; the red wristbands and cut straps are physical evidence only. Players see only the wreckage and learn no cause.",
+          "Nothing of supply value; the zone exists for evidence and as the hospital's obvious danger. Entirely avoidable: bypass via K, L, U or N, M, U.",
+          "Real-place note: the adult ED is beside the main entrance on Orleans St under the sweeping canopy; the ambulance entrance faces the Jefferson/Wolfe side (not elaborated). The wreckage, evidence and interior are invented.",
+          "PROPOSED EDGE CHANGE (not applied): O-U links the Orleans-side ED to the Billings rotunda; same long Main Loop corridor as M-U."
+        ],
+        "complication": "A cut wristband sticks to a boot sole and flutters off with a dry flick. Quiet. The PCs now know the floor is covered in them; whether they look down is the real moment.",
+        "sources": [
+          "https://www.hopkinsmedicine.org/the_johns_hopkins_hospital/about/enhanced_facilities/art_architecture/exterior-landscape.html (wide curving canopy covers all public entrances, including the emergency entrance)",
+          "https://hopkinsmedicine.org/emergency-medicine/patient-information (adult ED beside the main entrance, 1800 Orleans St) [partly UNVERIFIED wording]",
+          "https://www.hopkinsmedicine.org/-/media/jhm/documents/location-maps/jhh-campus-map-english.pdf"
+        ],
+        "earshot_out": [],
+        "earshot_in": [
+          {
+            "zone_id": "L",
+            "zone": "Cafe kitchen and dry store",
+            "min_level": "loud",
+            "note": "Loud work in the kitchen (forcing the dry-store lock) is heard in the Emergency department"
+          }
+        ],
+        "mask": null,
+        "inventory": []
+      }
+    }
+  ]
+}

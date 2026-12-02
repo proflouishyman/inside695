@@ -68,7 +68,10 @@
       li.appendChild(top);
       li.appendChild(h("div", "rline", e.line));
       var bot = h("div", "rb");
-      bot.appendChild(h("b", "total", String(e.total)));
+      // Auto-hit attacks (target has no AC) have no attack total; show the damage dealt instead of "null".
+      var shown = e.total !== null && e.total !== undefined ? String(e.total)
+        : (e.damage !== null && e.damage !== undefined ? e.damage + " dmg" : "-");
+      bot.appendChild(h("b", "total", shown));
       if (outcome(e)) bot.appendChild(h("span", "badge", outcome(e)));
       var cb = h("button", "mini", "Copy");
       cb.type = "button";
@@ -85,7 +88,7 @@
 
   // Add a Dice result to the tray: who = character name or "Free roll"; label = short roll description.
   function push(res, who, label) {
-    entries.unshift({ ts: res.ts, who: who, label: label, line: res.line, total: res.total, success: res.success });
+    entries.unshift({ ts: res.ts, who: who, label: label, line: res.line, total: res.total, damage: res.damage, success: res.success });
     entries = entries.slice(0, MAX);
     save();
     renderList();

@@ -1,0 +1,28 @@
+/* GM rooms page: one card per zone, a large read-aloud box, GM-only block in amber, print styles (one zone per page). */
+#jump { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 16px; border-bottom: 1px solid #3a2c12; background: #0f0b06; position: sticky; top: 0; z-index: 2; }
+#jump a { font: 700 .85rem "SF Mono", Menlo, monospace; color: var(--gm); border: 1px solid #3a2c12; padding: 3px 9px; text-decoration: none; min-width: 34px; text-align: center; }
+#jump a:hover, #jump a:focus-visible { background: var(--gm); color: #1a1200; outline: none; }
+main#rooms-main, main { display: block; max-width: 920px; margin: 0 auto; padding: 16px; }
+.zone { background: var(--panel); border: 1px solid var(--line); padding: 18px 20px; margin: 0 0 28px; scroll-margin-top: 64px; }
+.zone h2 { margin: 0 0 12px; font-size: 1.15rem; font-weight: normal; letter-spacing: .06em; color: var(--text); }
+.zone h2 .zid { color: var(--gm); font: 700 1.15rem "SF Mono", Menlo, monospace; margin-right: 8px; }
+.zone h3 { margin: 18px 0 6px; font: 700 .78rem "SF Mono", Menlo, monospace; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+.readaloud { font: 1.3rem/1.65 Georgia, "Iowan Old Style", serif; background: #0a1417; border-left: 5px solid #3dff9a; padding: 16px 20px; margin: 0 0 8px; color: #e6f2ef; }
+.zone ul { padding-left: 20px; margin: 4px 0; }
+.zone li { margin-bottom: 6px; }
+.tie, .gate { font: .78rem "SF Mono", Menlo, monospace; color: var(--dim); }
+.gate { color: #ffb000; }
+.gmonly { border-left: 4px solid var(--gm); background: #17120a; padding: 8px 14px 10px; margin-top: 18px; }
+.gmonly h3 { color: var(--gm); margin-top: 6px; }
+.gmonly .tag { font: 700 .68rem "SF Mono", Menlo, monospace; background: var(--gm); color: #1a1200; padding: 1px 6px; letter-spacing: .06em; }
+.complication { border: 1px dashed var(--gm); padding: 6px 10px; margin-top: 8px; }
+@media print {
+  body, body.gm { background: #fff; color: #000; }
+  nav, .sitenav, #jump, footer, header .meta { display: none !important; }
+  header { border: 0; padding: 0 0 8px; }
+  .zone { break-inside: avoid-page; page-break-after: always; border: 1px solid #999; background: #fff; margin: 0; padding: 10px; }
+  .readaloud { background: #f4f4f4; border-left: 5px solid #000; color: #000; font-size: 15pt; }
+  .gmonly { background: #fff3d6; border-left-color: #b07800; }
+  .zone h2, .zone h2 .zid, .zone h3, .gmonly h3, .tie, .gate { color: #000; }
+  .zone li, .zone p { color: #000; }
+}

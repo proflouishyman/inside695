@@ -389,8 +389,9 @@
         bx1 = Math.max(bx1, z.layout.x + z.layout.w); by1 = Math.max(by1, z.layout.y + z.layout.h);
       });
       var svg = se("svg", { id: "gmmap", viewBox: (bx0 - 30) + " " + (by0 - 30) + " " + (bx1 - bx0 + 60) + " " + (by1 - by0 + 60), role: "img", "aria-label": "Hospital map with fog" });
-      var by = {};
-      site.zones.forEach(function (z) { by[z.id] = z; });
+      var by = {}, allIds = {};
+      site.zones.forEach(function (z) { by[z.id] = z; allIds[z.id] = true; });
+      window.CampusBg.draw(svg, allIds, { x0: bx0 - 30, y0: by0 - 30, x1: bx1 + 30, y1: by1 + 30 });
       var visited = {}, seen = {};
       kn.visited.forEach(function (v) { visited[v] = true; });
       site.edges.forEach(function (e) { if (visited[e[0]]) seen[e[1]] = true; if (visited[e[1]]) seen[e[0]] = true; });
