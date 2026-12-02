@@ -1,0 +1,2537 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-02T23:40:59+00:00",
+  "site_id": "poi_120",
+  "title": "Highlandtown formstone rowhouse",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_120",
+    "title": "Highlandtown formstone rowhouse",
+    "zones": [
+      {
+        "id": "B1",
+        "name": "Club room",
+        "scene_feature": "A low basement room with wood paneling, an Orioles pennant, a dartboard and a folding card table under a bare bulb gone dark.",
+        "layout": {
+          "x": 55,
+          "y": 235,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_club_pennants",
+            "player_text": "Orioles pennants and a framed photo of men in work jackets at a Sparrows Point picnic cover the paneling.",
+            "gm_note": "Texture only. Pete Nowak worked the Point until the mill closed; the club room is his."
+          },
+          {
+            "id": "hl_club_bat",
+            "player_text": "Behind the dartboard, a signed baseball bat stands in a corner beside a coil of extension cord.",
+            "gm_note": "A usable improvised weapon (club). Taking it is quiet."
+          },
+          {
+            "id": "hl_club_calendar",
+            "player_text": "A kitchen calendar from the parish carries day numbers crossed off in neat red ink up to a Friday, then three days in a different, shakier hand.",
+            "gm_note": "Teresa crossed days off until Day 9; Kasia kept it up. Pete was last seen leaving by the alley on Day 9."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "signed baseball bat (behind the dartboard)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The family's club room, the Baltimore basement tradition. Pete's retreat. The dormant Pete is in the bar corner (B3), not here; this room is the safe-looking part.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "B2",
+        "name": "Cellar stairs",
+        "scene_feature": "A steep boxed stair of painted treads climbs along the party wall to a door with a hook-and-eye latch.",
+        "layout": {
+          "x": 310,
+          "y": 235,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_stair_latch",
+            "player_text": "The hook-and-eye latch is on the stair side of the door, not the cellar side.",
+            "gm_note": "Teresa latched the cellar from above to keep Pete down; it is on the upper side of the door at G3, so someone coming up from below cannot unlatch it quietly."
+          },
+          {
+            "id": "hl_stair_marks",
+            "player_text": "The wall beside the stair is scored with shallow scratches at hand height, and a smear of old brown on the wallpaper.",
+            "gm_note": "Pete went down these stairs under his own power on Day 9 and has been waiting at the bar corner ever since."
+          }
+        ],
+        "inventory": [],
+        "gm_notes": "Stairs along the east party wall. The ninth tread creaks (hazard).",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The ninth tread creaks loudly.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Using the stair without care is a Noticeable disturbance (1 on d6) to the group in the bar corner (B3). Testing each tread or stepping to the wall side counts as quiet.",
+            "avoidance": "Step on the wall side of the ninth tread."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "B3",
+        "name": "Bar corner",
+        "scene_feature": "A knotty-pine bar with three stools, a mirror advertising National Bohemian, and a man in a work jacket sitting very still on the last stool.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_bar_mirror",
+            "player_text": "The bar mirror says 'Natty Boh' and has a bottle opener bolted under it; the glass is cracked in one corner.",
+            "gm_note": "Texture."
+          },
+          {
+            "id": "hl_bar_jacket",
+            "player_text": "The man on the stool wears a Sparrows Point work jacket with PETE stitched over the pocket; a lunch pail sits by his foot.",
+            "gm_note": "Pete. Dormant. Avoidable. A fight here is Noticeable noise to B1, B4 and G2."
+          },
+          {
+            "id": "hl_bar_stash",
+            "player_text": "Under the bar, a case of canned beans and two cases of bottled water are stacked behind the mop bucket.",
+            "gm_note": "Pete's emergency stash from before: 3 ration-days and 4 potable person-days. Taking it quietly is possible with care."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "canned beans, case (under the bar, sealed)",
+            "qty": 3,
+            "unit": "ration-day",
+            "provisional": true
+          },
+          {
+            "item": "bottled water, cases (under the bar, sealed)",
+            "qty": 4,
+            "unit": "potable person-day",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Pete Nowak, 56, the family's father, a dormant. Teresa has fed him a story ('Pete is sleeping it off') and keeps the cellar latched. Waking follows the Handbook d6 table.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "B4",
+        "name": "Furnace and laundry",
+        "scene_feature": "A concrete corner with a cold gas furnace, a wringer washer from another era, a laundry sink and a rear window at ceiling height.",
+        "layout": {
+          "x": 310,
+          "y": 90,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_laundry_hatch",
+            "player_text": "A slanted steel cellar door in the back wall leads up to daylight, with a bolt on the inside.",
+            "gm_note": "A quiet way out to the yard Y1 if unbolted slowly. Rust makes the bolt a Noticeable sound unless oiled."
+          },
+          {
+            "id": "hl_laundry_jugs",
+            "player_text": "Gallon jugs of water line the shelf over the laundry sink, with 'Teresa - boil first' on masking tape.",
+            "gm_note": "2 potable person-days."
+          },
+          {
+            "id": "hl_laundry_tools",
+            "player_text": "A coffee can of nails and a claw hammer hang on the pegboard beside a coil of clothesline.",
+            "gm_note": "A hammer is a serviceable weapon."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "water jugs (on the shelf over the sink)",
+            "qty": 2,
+            "unit": "potable person-day",
+            "provisional": true
+          },
+          {
+            "item": "claw hammer (on the pegboard)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The cellar hatch to the yard is here. Cold, damp, and quiet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "Y0",
+        "name": "Marble steps and front stoop",
+        "scene_feature": "Three scrubbed white marble steps, a painted screen in the parlor window and a neighbour in a folding chair beside the door.",
+        "layout": {
+          "x": 595,
+          "y": 525,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_steps_marble",
+            "player_text": "The steps are white Baltimore marble, scrubbed to a shine, each one worn into a shallow dish in the middle.",
+            "gm_note": "Real Baltimore tradition; texture."
+          },
+          {
+            "id": "hl_steps_screen",
+            "player_text": "The parlor window screen is painted with a red-roofed bungalow beside a lake and a waterfall, bright as a postcard.",
+            "gm_note": "A real painted-screen subject. From the street it shows a scene; from inside you see out clearly."
+          },
+          {
+            "id": "hl_steps_chair",
+            "player_text": "A neighbour in a lawn chair sits beside the door with a newspaper folded in his lap and his chin on his chest.",
+            "gm_note": "Mr. Eddie, dormant, sitting since Day 2. Avoidable but he is the loudest thing on the stoop if woken."
+          }
+        ],
+        "inventory": [],
+        "gm_notes": "Street front. The man in the chair (Mr. Eddie, from next door) is a dormant. The steps were scrubbed on Day 1; the marble is the cleanest thing on the block.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "G1",
+        "name": "Front parlor",
+        "scene_feature": "A formal front room with a sofa under plastic, a Sacred Heart picture, a china cabinet and two windows with painted screens glowing at the light.",
+        "layout": {
+          "x": 850,
+          "y": 525,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_parlor_screens",
+            "player_text": "From inside, the painted screens turn the street into soft shapes; you can see out, and no one can see in.",
+            "gm_note": "Vantage: the parlor sees the stoop and the street; a hidden watcher can see arrivals."
+          },
+          {
+            "id": "hl_parlor_cabinet",
+            "player_text": "The china cabinet has a bottle of slivovitz, a rosary and a cut-glass dish of wrapped hard candies.",
+            "gm_note": "Candy: half a ration-day."
+          },
+          {
+            "id": "hl_parlor_chair",
+            "player_text": "A kitchen chair is wedged under the front door handle, with a baseball bat's worth of dents in the wood below it.",
+            "gm_note": "Teresa's barricade. Removing it quietly is a task; breaking the door is Loud."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "hard candies and cookies (in the china cabinet)",
+            "qty": 1,
+            "unit": "ration-day",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The room kept for guests. Barricaded: sofa against the door? No: the door is bolted and a chair wedged. Teresa answers if the door is knocked on in a calm way.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "G2",
+        "name": "Dining room",
+        "scene_feature": "A narrow dining room with a table set for four and a plate with an untouched pierogi, a radio and Teresa Nowak at the table, awake.",
+        "layout": {
+          "x": 850,
+          "y": 380,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_dining_table",
+            "player_text": "The table has a place set for a man who is not in the chair; his coffee cup is full and skinned over.",
+            "gm_note": "Teresa still sets Pete's place."
+          },
+          {
+            "id": "hl_dining_radio",
+            "player_text": "A kitchen radio is turned very low; only static.",
+            "gm_note": "She listens for a signal. She would trade the hand-crank radio for company."
+          },
+          {
+            "id": "hl_dining_candles",
+            "player_text": "The sideboard holds six church candles and a box of matches.",
+            "gm_note": "6 candles (items)."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "church candles (in the sideboard drawer)",
+            "qty": 6,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Teresa's post. She holds a kitchen knife in her lap. She is the party's way in if trusted.",
+        "hazards": [],
+        "npcs": [
+          {
+            "id": "hl_teresa_nowak",
+            "name": "Teresa Nowak",
+            "age": 54,
+            "job": "School cafeteria cook, Highlandtown",
+            "want": "To keep Kasia and her mother Halina alive until help comes, and to keep her husband from being hurt.",
+            "fear": "That the party will go to the cellar and what they will do about Pete.",
+            "true_fact": "On Day 9 Pete came back from the alley changed and sat down at the bar; she latched the cellar and has told the others he is sick.",
+            "mistaken_belief": "That Pete is only sleeping and that someone will come with a doctor.",
+            "reason_to_cooperate": "She is out of insulin for Halina and will pay in food and a safe night for anyone who can get some.",
+            "gm_notes": "Tough, practical, parish-raised, speaks in short sentences. Not a fighter but will use the knife to defend her daughter. If the cellar is opened or Pete harmed she turns hostile."
+          }
+        ],
+        "exits": []
+      },
+      {
+        "id": "G3",
+        "name": "Stair hall",
+        "scene_feature": "A narrow hall along the party wall with the stairs up on one side and a latched cellar door under them.",
+        "layout": {
+          "x": 595,
+          "y": 380,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_hall_latch",
+            "player_text": "The cellar door under the stairs is latched at the top with a hook and eye and a sock stuffed in the gap.",
+            "gm_note": "Pete is down there. The sock is to deaden sound."
+          },
+          {
+            "id": "hl_hall_photos",
+            "player_text": "A row of framed first communions and wedding photos climbs the wall beside the stairs.",
+            "gm_note": "Texture; names: Halina, Teresa, Pete, Kasia."
+          }
+        ],
+        "inventory": [],
+        "gm_notes": "Stairs up to U2 and down to B2. The hall connects the front and back.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "G4",
+        "name": "Kitchen",
+        "scene_feature": "A galley kitchen with a gas range, a pot of cold soup, a pantry shelf of canned goods and a back door with three locks.",
+        "layout": {
+          "x": 595,
+          "y": 235,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_kitchen_pantry",
+            "player_text": "The pantry shelf holds tinned tomatoes, sauerkraut, kielbasa in a crock and boxes of pasta.",
+            "gm_note": "4 ration-days."
+          },
+          {
+            "id": "hl_kitchen_knives",
+            "player_text": "A magnetic strip by the window holds a carving knife and a cleaver.",
+            "gm_note": "Improvised weapons."
+          },
+          {
+            "id": "hl_kitchen_door",
+            "player_text": "The back door has a deadbolt, a chain and a broomstick brace.",
+            "gm_note": "Opening quietly takes a minute; forcing is Noticeable."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "canned and jarred pantry food (on the pantry shelf)",
+            "qty": 4,
+            "unit": "ration-day",
+            "provisional": true
+          },
+          {
+            "item": "kitchen knives (on the magnetic strip)",
+            "qty": 2,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The pantry is the main food source. The gas is out (no grid after Day 9; gas pressure fell too).",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "Y1",
+        "name": "Back yard",
+        "scene_feature": "A walled yard with a tomato garden gone leggy, a rain barrel and a back gate onto the alley.",
+        "layout": {
+          "x": 850,
+          "y": 235,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_yard_garden",
+            "player_text": "Tomato vines sag under red fruit and green peppers hang in the cage.",
+            "gm_note": "1 ration-day of produce."
+          },
+          {
+            "id": "hl_yard_barrel",
+            "player_text": "A rain barrel under the downspout is half full.",
+            "gm_note": "Water must be boiled."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "garden tomatoes and peppers (ripe, on the vine)",
+            "qty": 1,
+            "unit": "ration-day",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "A ripe tomato and pepper garden.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "Y2",
+        "name": "Alley",
+        "scene_feature": "A narrow brick-paved alley behind the row, garage doors and back gates, a trash can on its side and two figures slumped against a wall.",
+        "layout": {
+          "x": 595,
+          "y": 90,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_alley_cans",
+            "player_text": "Trash cans are overturned and the alley smells of three weeks of trash.",
+            "gm_note": "Texture."
+          },
+          {
+            "id": "hl_alley_gate",
+            "player_text": "A plank gate hangs open on the Nowak yard, its latch broken.",
+            "gm_note": "The gate can be latched quietly."
+          }
+        ],
+        "inventory": [],
+        "gm_notes": "Two dormants, former neighbours. The alley connects to Bank Street at one end and Gough Street at the other.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "U1",
+        "name": "Front bedroom",
+        "scene_feature": "A front bedroom with two windows over the street, a made single bed, and a girl on a kitchen stool by the window with a broom handle.",
+        "layout": {
+          "x": 1135,
+          "y": 235,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_front_watch",
+            "player_text": "From the window the whole block is visible, the stoop and the figure in the folding chair.",
+            "gm_note": "Vantage over the street."
+          },
+          {
+            "id": "hl_front_binoculars",
+            "player_text": "A pair of opera glasses sits on the sill beside a notebook of tally marks.",
+            "gm_note": "Kasia counts the shapes in the street."
+          },
+          {
+            "id": "hl_front_poster",
+            "player_text": "A poster of a boy band is taped over the bed.",
+            "gm_note": "Texture."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "opera glasses (on the sill)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Kasia Nowak, 16, on watch. She sees the street.",
+        "hazards": [],
+        "npcs": [
+          {
+            "id": "hl_kasia_nowak",
+            "name": "Kasia Nowak",
+            "age": 16,
+            "job": "High school student",
+            "want": "To get her grandmother help and see her father again.",
+            "fear": "The thing in the cellar, which she has heard.",
+            "true_fact": "She has seen her father through the cellar crack and knows he is not 'sleeping'.",
+            "mistaken_belief": "That adults will come back and take over.",
+            "reason_to_cooperate": "She is tired of lying to her mother and will talk if the party is kind.",
+            "gm_notes": "Smart, scared, protective. Reads the street well. She tells the truth about Pete if her mother is not in earshot."
+          }
+        ],
+        "exits": []
+      },
+      {
+        "id": "U2",
+        "name": "Upper landing",
+        "scene_feature": "A narrow landing with a closed door to the front room, one to the middle room, and a ladder stair to the attic.",
+        "layout": {
+          "x": 1390,
+          "y": 235,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_landing_attic",
+            "player_text": "A ladder-like stair climbs to a plain wooden hatch.",
+            "gm_note": "Attic access."
+          },
+          {
+            "id": "hl_landing_floor",
+            "player_text": "The floorboards by the middle door have been worn pale.",
+            "gm_note": "Texture."
+          }
+        ],
+        "inventory": [],
+        "gm_notes": "The landing is a hub.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "U3",
+        "name": "Middle bedroom",
+        "scene_feature": "A close warm room with a hospital-style bed, a pill organizer, a bowl of broth and an old woman propped against pillows.",
+        "layout": {
+          "x": 1135,
+          "y": 90,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_middle_bed",
+            "player_text": "The woman in the bed watches you without moving her head and says something in Polish.",
+            "gm_note": "Halina; she is alive and lucid in short bursts."
+          },
+          {
+            "id": "hl_middle_pills",
+            "player_text": "A pill organizer for the week is empty from the fifth day onward.",
+            "gm_note": "Halina is failing without insulin."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "glucose tablets (in the nightstand)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Halina Wozniak, 81, diabetic, in and out of sleep. She needs insulin; the family's fridge supply is gone.",
+        "hazards": [],
+        "npcs": [
+          {
+            "id": "hl_halina_wozniak",
+            "name": "Halina Wozniak",
+            "age": 81,
+            "job": "Retired seamstress",
+            "want": "To see her grandchild safe and to hear her son-in-law's voice again.",
+            "fear": "Dying before help comes.",
+            "true_fact": "She heard Pete come back and knows.",
+            "mistaken_belief": "That the radio will bring news soon.",
+            "reason_to_cooperate": "She trusts anyone who is kind and speaks a little Polish.",
+            "gm_notes": "Frail but sharp. She gives the party the truth about the street."
+          }
+        ],
+        "exits": []
+      },
+      {
+        "id": "U4",
+        "name": "Rear bedroom and bath",
+        "scene_feature": "A back room with a clawfoot tub brim-full of stale water, stockpots lined along the wall and a window over the yard.",
+        "layout": {
+          "x": 1390,
+          "y": 90,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_rear_tub",
+            "player_text": "The clawfoot tub is filled to the rim with water and covered with a sheet.",
+            "gm_note": "5 potable person-days after boiling."
+          },
+          {
+            "id": "hl_rear_window",
+            "player_text": "From the window the yard and alley are visible, the two shapes against the wall.",
+            "gm_note": "Vantage over the alley."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bathtub and pot water (tub and stockpots, stale; boil first)",
+            "qty": 5,
+            "unit": "potable person-day",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The bath is the household water store.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "T1",
+        "name": "Attic stair",
+        "scene_feature": "A steep stair rises through the hatch to a low crawl of rafters.",
+        "layout": {
+          "x": 310,
+          "y": 735,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_attic_hatch",
+            "player_text": "The hatch is propped with a broom handle.",
+            "gm_note": "Quiet."
+          }
+        ],
+        "inventory": [],
+        "gm_notes": "Connects U2 to the attic.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "T2",
+        "name": "Attic",
+        "scene_feature": "A long attic under the rafters, with trunks, a Christmas village and a dormer window onto the roofs.",
+        "layout": {
+          "x": 55,
+          "y": 735,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "hl_attic_dormer",
+            "player_text": "The dormer opens to the flat tar roofs of the next houses, one continuous run down the block.",
+            "gm_note": "Rowhouse roofs are contiguous; an escape across the roofs is possible."
+          },
+          {
+            "id": "hl_attic_trunks",
+            "player_text": "A steamer trunk holds wool blankets and a camping lantern.",
+            "gm_note": "A lantern and spare batteries."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "camping lantern with batteries (in a trunk)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The attic window opens onto the roofs of the row.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "B1",
+        "B3"
+      ],
+      [
+        "B3",
+        "B2"
+      ],
+      [
+        "B3",
+        "B4"
+      ],
+      [
+        "B4",
+        "Y1"
+      ],
+      [
+        "B2",
+        "G3"
+      ],
+      [
+        "Y0",
+        "G1"
+      ],
+      [
+        "G1",
+        "G2"
+      ],
+      [
+        "G1",
+        "G3"
+      ],
+      [
+        "G2",
+        "G3"
+      ],
+      [
+        "G2",
+        "G4"
+      ],
+      [
+        "G4",
+        "Y1"
+      ],
+      [
+        "Y1",
+        "Y2"
+      ],
+      [
+        "G3",
+        "U2"
+      ],
+      [
+        "U2",
+        "U1"
+      ],
+      [
+        "U2",
+        "U3"
+      ],
+      [
+        "U3",
+        "U4"
+      ],
+      [
+        "U2",
+        "T1"
+      ],
+      [
+        "T1",
+        "T2"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_120",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_120",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-02T23:40:59+00:00",
+    "site_id": "poi_120",
+    "title": "Highlandtown formstone rowhouse",
+    "zones": [
+      {
+        "id": "Y0",
+        "name": "Marble steps and front stoop",
+        "walk_order": 1,
+        "scene_feature": "Three scrubbed white marble steps, a painted screen in the parlor window and a neighbour in a folding chair beside the door.",
+        "read_aloud": "Three white marble steps rise to a narrow front door, each one scrubbed so clean it nearly glows against the gray stone-look siding. In the parlor window a painted screen shows a red-roofed cottage beside a blue lake and a waterfall, cheerful as a postcard. A brass knocker shaped like a hand hangs at eye level. Beside the steps an old man sits in a folding lawn chair with a folded newspaper on his lap and his chin on his chest, facing the street as if he were enjoying the evening. He has not moved since you came into view.",
+        "look_closer": [
+          {
+            "text": "The steps are real Baltimore marble, scrubbed daily by habit, each worn into a shallow dish in the middle.",
+            "discoverable": {
+              "id": "hl_steps_marble",
+              "player_text": "The steps are white Baltimore marble, scrubbed to a shine, each one worn into a shallow dish in the middle.",
+              "gm_note": "Real Baltimore tradition; texture."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The painted screen is a classic Highlandtown subject; from outside it shows only the scene, from inside the street is plain.",
+            "discoverable": {
+              "id": "hl_steps_screen",
+              "player_text": "The parlor window screen is painted with a red-roofed bungalow beside a lake and a waterfall, bright as a postcard.",
+              "gm_note": "A real painted-screen subject. From the street it shows a scene; from inside you see out clearly."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The man in the chair is a neighbour; the newspaper is dated the second day.",
+            "discoverable": {
+              "id": "hl_steps_chair",
+              "player_text": "A neighbour in a lawn chair sits beside the door with a newspaper folded in his lap and his chin on his chest.",
+              "gm_note": "Mr. Eddie, dormant, sitting since Day 2. Avoidable but he is the loudest thing on the stoop if woken."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G1",
+            "zone": "Front parlor",
+            "text": "Muffled voices and the scrape of a chair inside."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "G1",
+            "zone": "Front parlor",
+            "text": "Front door into the parlor"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_120_Y0_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Neighbour in a folding chair beside the front door; avoidable if the party uses the alley",
+              "wake": [
+                {
+                  "from": "Y0",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "G1",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "G1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Loud (1-3 on d6): breaking the parlor window or forcing the door is heard on the stoop (earshot G1 to Y0) and wakes Mr. Eddie.",
+            "Knocking calmly is Quiet."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The stoop is in view of the whole block; anyone on the steps is seen by whatever is in the street.",
+            "Mr. Eddie (zg_poi_120_Y0_1) is avoidable: the alley route (Y2, Y1, G4) never touches the stoop.",
+            "Real-place note: Formstone, marble steps and painted screens are documented Highlandtown traditions (see sources); the household and the man in the chair are invented."
+          ],
+          "complication": "A breeze lifts the newspaper's corner and flips a page with a soft dry snap.",
+          "sources": [
+            "https://chap.baltimorecity.gov/node/3947 (Patterson Park and Highlandtown Historic District: marble steps, Formstone, painted screens)"
+          ],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "G1",
+              "zone": "Front parlor",
+              "min_level": "loud",
+              "note": "Forcing or slamming the front door, or breaking the parlor window, carries to the stoop"
+            }
+          ],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "G1",
+        "name": "Front parlor",
+        "walk_order": 2,
+        "scene_feature": "A formal front room with a sofa under plastic, a Sacred Heart picture, a china cabinet and two windows with painted screens glowing at the light.",
+        "read_aloud": "A formal front room that nobody sat in except for company. A velvet sofa wears its plastic cover, a Sacred Heart picture hangs over a china cabinet, and the two windows glow green and gold through painted screens that turn the street outside into soft shapes. A kitchen chair is wedged hard under the front door handle. The air is warm, stale and smells of floor wax. From deeper in the house comes the low murmur of a woman speaking, then silence, as though she is listening for you in turn.",
+        "look_closer": [
+          {
+            "text": "From inside the screens, the street is perfectly clear; from outside no one can see in. A good lookout.",
+            "discoverable": {
+              "id": "hl_parlor_screens",
+              "player_text": "From inside, the painted screens turn the street into soft shapes; you can see out, and no one can see in.",
+              "gm_note": "Vantage: the parlor sees the stoop and the street; a hidden watcher can see arrivals."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The china cabinet holds a bottle of plum brandy, a rosary and a dish of wrapped hard candies.",
+            "discoverable": {
+              "id": "hl_parlor_cabinet",
+              "player_text": "The china cabinet has a bottle of slivovitz, a rosary and a cut-glass dish of wrapped hard candies.",
+              "gm_note": "Candy: half a ration-day."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A chair is wedged under the front handle, the wood below it dented by something heavy.",
+            "discoverable": {
+              "id": "hl_parlor_chair",
+              "player_text": "A kitchen chair is wedged under the front door handle, with a baseball bat's worth of dents in the wood below it.",
+              "gm_note": "Teresa's barricade. Removing it quietly is a task; breaking the door is Loud."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "Y0",
+            "zone": "Marble steps and front stoop",
+            "text": "The creak of a folding chair as a breeze moves it, nothing else."
+          },
+          {
+            "zone_id": "G2",
+            "zone": "Dining room",
+            "text": "A low voice, a woman's, then a chair moving."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "Y0",
+            "zone": "Marble steps and front stoop",
+            "text": "Front door to the stoop"
+          },
+          {
+            "zone_id": "G2",
+            "zone": "Dining room",
+            "text": "Archway to the dining room"
+          },
+          {
+            "zone_id": "G3",
+            "zone": "Stair hall",
+            "text": "Door to the stair hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Removing the chair quietly is a task, not a roll; breaking the door is Loud and carries to the stoop (Y0).",
+            "Teresa answers a calm knock; shouting brings Kasia to the front window, not the door."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The family bolted in on Day 3 and has not opened the front door since Day 9.",
+            "The parlor is the best fallback: it sees the stoop and the street through the screens.",
+            "Interior invented to fit the real type: parlor, dining room, kitchen with the stairs along a party wall (see sources)."
+          ],
+          "complication": "The plastic on the sofa crackles as it settles, loud as paper in the quiet.",
+          "sources": [
+            "https://baltimoreheritage.org/resources/anatomy-of-a-rowhouse/ (typical Baltimore rowhouse plan: parlor, dining room, kitchen, stairs along a party wall)"
+          ],
+          "earshot_out": [
+            {
+              "zone_id": "Y0",
+              "zone": "Marble steps and front stoop",
+              "min_level": "loud",
+              "note": "Forcing or slamming the front door, or breaking the parlor window, carries to the stoop"
+            }
+          ],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 64,
+              "name": "hard candies and cookies (in the china cabinet)",
+              "qty": 1,
+              "unit": "ration-day",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "G2",
+        "name": "Dining room",
+        "walk_order": 3,
+        "scene_feature": "A narrow dining room with a table set for four and a plate with an untouched pierogi, a radio and Teresa Nowak at the table, awake.",
+        "read_aloud": "A narrow dining room with a table set for four. A woman in an apron sits at one end with a kitchen knife flat in her lap and a hand-crank radio hushed to a hiss. Three of the places have plates; the fourth, at the head, has a coffee cup filled to the brim and skinned over, a folded napkin, and a fork laid straight. She raises her head when you appear and says, flatly, that she has nothing to give you and that you should say who you are before you come one step closer.",
+        "look_closer": [
+          {
+            "text": "A full cup of coffee has been set for a man who is not in the chair.",
+            "discoverable": {
+              "id": "hl_dining_table",
+              "player_text": "The table has a place set for a man who is not in the chair; his coffee cup is full and skinned over.",
+              "gm_note": "Teresa still sets Pete's place."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The radio is on, turned very low, and gives only static.",
+            "discoverable": {
+              "id": "hl_dining_radio",
+              "player_text": "A kitchen radio is turned very low; only static.",
+              "gm_note": "She listens for a signal. She would trade the hand-crank radio for company."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Six church candles and matches wait in the sideboard drawer.",
+            "discoverable": {
+              "id": "hl_dining_candles",
+              "player_text": "The sideboard holds six church candles and a box of matches.",
+              "gm_note": "6 candles (items)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G1",
+            "zone": "Front parlor",
+            "text": "The street, faintly, through the painted screens."
+          },
+          {
+            "zone_id": "G3",
+            "zone": "Stair hall",
+            "text": "A tread on the stairs, then the click of a latch."
+          },
+          {
+            "zone_id": "G4",
+            "zone": "Kitchen",
+            "text": "Water ticking in the kitchen pipes."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "G1",
+            "zone": "Front parlor",
+            "text": "Archway to the front parlor"
+          },
+          {
+            "zone_id": "G3",
+            "zone": "Stair hall",
+            "text": "Door to the stair hall"
+          },
+          {
+            "zone_id": "G4",
+            "zone": "Kitchen",
+            "text": "Pocket doors to the kitchen"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): a fight in G2 carries to the cellar bar (earshot G2 to B3) and wakes Pete.",
+            "Talk at conversational volume is Quiet."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": {
+            "id": "hl_teresa_nowak",
+            "name": "Teresa Nowak",
+            "age": 54,
+            "job": "School cafeteria cook, Highlandtown"
+          },
+          "notes": [
+            "Teresa Nowak: practical, tough, tired; defends her family. She will bargain: food and a safe night for insulin for Halina.",
+            "If told the truth about Pete she goes still and quiet; if the party goes down the cellar stairs without asking, she turns hostile.",
+            "Do not play Teresa as a fool; she knows the cellar door is latched for a reason."
+          ],
+          "complication": "Her hand tightens on the knife as the radio crackles with a half-word, then dies to hiss.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "B3",
+              "zone": "Bar corner",
+              "min_level": "loud",
+              "note": "Heavy noise in the dining room carries through the floor to the cellar bar"
+            }
+          ],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 65,
+              "name": "church candles (in the sideboard drawer)",
+              "qty": 6,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "G3",
+        "name": "Stair hall",
+        "walk_order": 4,
+        "scene_feature": "A narrow hall along the party wall with the stairs up on one side and a latched cellar door under them.",
+        "read_aloud": "A hallway only wide enough for one person at a time runs along the party wall. A steep staircase climbs on one side under a row of framed first communions and wedding portraits, the faces of one family growing older step by step. Under the stairs a small door is latched shut with an old hook and eye, a sock stuffed tight along the gap at the bottom. The air here is cold and smells faintly of beer and something sour beneath. Something below the floor shifts its weight, once, and goes quiet again.",
+        "look_closer": [
+          {
+            "text": "The cellar door is latched from this side, and the sock is stuffed there to stop the sound.",
+            "discoverable": {
+              "id": "hl_hall_latch",
+              "player_text": "The cellar door under the stairs is latched at the top with a hook and eye and a sock stuffed in the gap.",
+              "gm_note": "Pete is down there. The sock is to deaden sound."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The portraits show a man with a mill worker's shoulders at his wedding, a girl in a white dress, a baby, then the same girl at sixteen.",
+            "discoverable": {
+              "id": "hl_hall_photos",
+              "player_text": "A row of framed first communions and wedding photos climbs the wall beside the stairs.",
+              "gm_note": "Texture; names: Halina, Teresa, Pete, Kasia."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G1",
+            "zone": "Front parlor",
+            "text": "Floor wax and silence from the front parlor."
+          },
+          {
+            "zone_id": "B2",
+            "zone": "Cellar stairs",
+            "text": "A soft shuffling, then nothing, from the cellar."
+          },
+          {
+            "zone_id": "U2",
+            "zone": "Upper landing",
+            "text": "A floorboard creaks upstairs."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "B2",
+            "zone": "Cellar stairs",
+            "text": "Latched cellar door and stairs"
+          },
+          {
+            "zone_id": "G1",
+            "zone": "Front parlor",
+            "text": "Door to the front parlor"
+          },
+          {
+            "zone_id": "G2",
+            "zone": "Dining room",
+            "text": "Door to the dining room"
+          },
+          {
+            "zone_id": "U2",
+            "zone": "Upper landing",
+            "text": "Stairs up to bedrooms"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable (1 on d6): unlatching the cellar door carelessly, heard below by the group in B3.",
+            "Quiet: lifting the hook with a slow hand."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Hub of the house: B2, G1, G2 and U2 all open off this hall.",
+            "The cellar door is the story: the family hid Pete's fate behind a hook and a sock."
+          ],
+          "complication": "The sock slips from the gap and falls to the floor with no sound at all, and the smell grows stronger.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "G4",
+        "name": "Kitchen",
+        "walk_order": 5,
+        "scene_feature": "A galley kitchen with a gas range, a pot of cold soup, a pantry shelf of canned goods and a back door with three locks.",
+        "read_aloud": "A galley kitchen with a gas range that has gone cold and a sink full of rinsed jars. A pantry shelf runs along one wall, crowded with tinned tomatoes, a crock under a cloth, boxes of pasta and rows of preserves in old mayonnaise jars. A magnetic strip by the window holds a carving knife and a cleaver. The back door has a deadbolt, a chain and a broomstick braced under the knob. Through the window over the sink you see a brick-walled yard, tomato vines, and the plank gate to an alley.",
+        "look_closer": [
+          {
+            "text": "The pantry shelf has tinned tomatoes, sauerkraut, a crock of sausage and several boxes of pasta.",
+            "discoverable": {
+              "id": "hl_kitchen_pantry",
+              "player_text": "The pantry shelf holds tinned tomatoes, sauerkraut, kielbasa in a crock and boxes of pasta.",
+              "gm_note": "4 ration-days."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Two good knives hang on the magnetic strip by the window.",
+            "discoverable": {
+              "id": "hl_kitchen_knives",
+              "player_text": "A magnetic strip by the window holds a carving knife and a cleaver.",
+              "gm_note": "Improvised weapons."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The back door is triple-secured and braced from inside.",
+            "discoverable": {
+              "id": "hl_kitchen_door",
+              "player_text": "The back door has a deadbolt, a chain and a broomstick brace.",
+              "gm_note": "Opening quietly takes a minute; forcing is Noticeable."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G2",
+            "zone": "Dining room",
+            "text": "The murmur of the radio in the next room."
+          },
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "Leaves moving in the yard, a gate knocking softly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "G2",
+            "zone": "Dining room",
+            "text": "Pocket doors to the dining room"
+          },
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "Back door to the yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable (1 on d6): working all three locks and the chain without care, heard in the yard and alley (earshot Y1 to Y2).",
+            "Quiet: slow, oiled movement."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The pantry is the largest food stock in the house and Teresa's to share, not to loot.",
+            "Gas ran out on Day 9; the stove is useless.",
+            "The back door is the quiet exit to the alley."
+          ],
+          "complication": "A jar rolls on the shelf and clinks against its neighbour, ringing in the tiled quiet.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 66,
+              "name": "canned and jarred pantry food (on the pantry shelf)",
+              "qty": 4,
+              "unit": "ration-day",
+              "taken": 0
+            },
+            {
+              "id": 67,
+              "name": "kitchen knives (on the magnetic strip)",
+              "qty": 2,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "Y1",
+        "name": "Back yard",
+        "walk_order": 6,
+        "scene_feature": "A walled yard with a tomato garden gone leggy, a rain barrel and a back gate onto the alley.",
+        "read_aloud": "A walled brick yard, long and narrow, mostly taken up by tomato plants gone leggy in their cages, heavy with fruit nobody has picked. A rain barrel stands under the downspout beside the back steps, and a clothesline sags with three dish towels. At the far end a plank gate hangs half-open onto the alley, and through the gap you see the sloped back of a brick garage and a sleeve of shadow. In the corner by the barrel a slanted steel door lies in the ground, its bolt side hidden from view.",
+        "look_closer": [
+          {
+            "text": "The tomatoes are ripe, the peppers green; someone has been picking only what they can carry.",
+            "discoverable": {
+              "id": "hl_yard_garden",
+              "player_text": "Tomato vines sag under red fruit and green peppers hang in the cage.",
+              "gm_note": "1 ration-day of produce."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The rain barrel is half full of cloudy water that needs boiling.",
+            "discoverable": {
+              "id": "hl_yard_barrel",
+              "player_text": "A rain barrel under the downspout is half full.",
+              "gm_note": "Water must be boiled."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G4",
+            "zone": "Kitchen",
+            "text": "The refrigerator's silence and a tap dripping."
+          },
+          {
+            "zone_id": "Y2",
+            "zone": "Alley",
+            "text": "A dry scrape, as of cloth on brick, in the alley."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "G4",
+            "zone": "Kitchen",
+            "text": "Back door to the kitchen"
+          },
+          {
+            "zone_id": "Y2",
+            "zone": "Alley",
+            "text": "Plank gate to the alley"
+          },
+          {
+            "zone_id": "B4",
+            "zone": "Furnace and laundry",
+            "text": "Slanted cellar door down"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable (1 on d6): shouts or banging in the yard carry over the wall to the alley (earshot Y1 to Y2).",
+            "Quiet: staying low and silent."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The yard is the junction of three routes: alley, kitchen, and the cellar hatch.",
+            "Garden produce is worth a ration-day; it ripens on the vine."
+          ],
+          "complication": "A tomato lets go of its stem and thuds into the dirt beside the gate.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "Y2",
+              "zone": "Alley",
+              "min_level": "noticeable",
+              "note": "Noise in the yard carries over the low wall to the alley"
+            }
+          ],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 68,
+              "name": "garden tomatoes and peppers (ripe, on the vine)",
+              "qty": 1,
+              "unit": "ration-day",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "Y2",
+        "name": "Alley",
+        "walk_order": 7,
+        "scene_feature": "A narrow brick-paved alley behind the row, garage doors and back gates, a trash can on its side and two figures slumped against a wall.",
+        "read_aloud": "A narrow brick-paved alley runs behind the whole row, lined with plank gates, back steps and the blank flanks of garages. Trash cans lie overturned and the smell of weeks of garbage hangs in the heat. Two figures in house clothes sit slumped against a garage wall a few yards along with their legs out in front of them, as though they had stopped to rest and never got up. Flies crawl over them without hurry. At one end a bar of daylight shows a cross street; at the other, a chain-link fence and a dumpster.",
+        "look_closer": [
+          {
+            "text": "The cans were knocked over on the second day and never righted; there is nothing useful here.",
+            "discoverable": {
+              "id": "hl_alley_cans",
+              "player_text": "Trash cans are overturned and the alley smells of three weeks of trash.",
+              "gm_note": "Texture."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The Nowaks' plank gate hangs open, its latch broken, as if someone left in a hurry and came back by another way.",
+            "discoverable": {
+              "id": "hl_alley_gate",
+              "player_text": "A plank gate hangs open on the Nowak yard, its latch broken.",
+              "gm_note": "The gate can be latched quietly."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "The soft tick of tomato cages in the breeze."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "Plank gate into the yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_120_Y2_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 2,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Two former neighbours slumped against the alley wall",
+              "wake": [
+                {
+                  "from": "Y2",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "Y1",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "earshot"
+                },
+                {
+                  "from": "Y1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Noticeable (1 on d6): any shout or scuffle in the alley wakes the group (two dormants).",
+            "Alley noise carries to Y1 (earshot Y1 to Y2)."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The alley is the quiet way in or out but the two sitters (zg_poi_120_Y2_1) are in it. Pete came in this way on Day 9.",
+            "Baltimore alleys run behind every row and give access to the back of every house in the block."
+          ],
+          "complication": "A dry leaf skitters across the brick and strikes a can; one of the seated figures seems to turn its head.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "Y1",
+              "zone": "Back yard",
+              "min_level": "noticeable",
+              "note": "Noise in the yard carries over the low wall to the alley"
+            }
+          ],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "B2",
+        "name": "Cellar stairs",
+        "walk_order": 8,
+        "scene_feature": "A steep boxed stair of painted treads climbs along the party wall to a door with a hook-and-eye latch.",
+        "read_aloud": "Steep boxed stairs of painted gray treads drop into the cellar under a bare bulb that no longer works. The wall beside them is wallpapered in faded roses and scored with shallow scratches at the height of a hand, and a long brown smear ends at the foot. At the bottom a doorway opens into paneled darkness and a low smell of old beer and wet concrete. The ninth step from the top groans loudly under the lightest weight. Somewhere ahead in the dark there is the dry sound of fabric shifting on a wooden stool.",
+        "look_closer": [
+          {
+            "text": "The latch is on the upper side of the door at the top; from below there is nothing to open.",
+            "discoverable": {
+              "id": "hl_stair_latch",
+              "player_text": "The hook-and-eye latch is on the stair side of the door, not the cellar side.",
+              "gm_note": "Teresa latched the cellar from above to keep Pete down; it is on the upper side of the door at G3, so someone coming up from below cannot unlatch it quietly."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The marks on the wall mean Pete went down these stairs on his own feet.",
+            "discoverable": {
+              "id": "hl_stair_marks",
+              "player_text": "The wall beside the stair is scored with shallow scratches at hand height, and a smear of old brown on the wallpaper.",
+              "gm_note": "Pete went down these stairs under his own power on Day 9 and has been waiting at the bar corner ever since."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "B3",
+            "zone": "Bar corner",
+            "text": "Cloth shifting on wood, once."
+          },
+          {
+            "zone_id": "G3",
+            "zone": "Stair hall",
+            "text": "Floorboards overhead."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "B3",
+            "zone": "Bar corner",
+            "text": "Doorway into the bar corner"
+          },
+          {
+            "zone_id": "G3",
+            "zone": "Stair hall",
+            "text": "Stairs up to the hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable (1 on d6): the ninth tread creaks loudly (hazard); stepping on the wall side is quiet.",
+            "A flashlight beam is not noise."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The cellar door is latched from above; whoever comes down is locked in unless someone upstairs lets them out.",
+            "Pete (B3) wakes on the standard d6 table; the stairs are the only noise risk before the bar."
+          ],
+          "complication": "The bulb overhead ticks as it cools, though it has not had power for days.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "B3",
+        "name": "Bar corner",
+        "walk_order": 9,
+        "scene_feature": "A knotty-pine bar with three stools, a mirror advertising National Bohemian, and a man in a work jacket sitting very still on the last stool.",
+        "read_aloud": "A knotty-pine bar runs along one wall of the cellar with three stools, a bottle opener bolted under the lip, and a mirror advertising a Baltimore beer. A man in a steelworker's jacket sits on the last stool, his back to you, hands flat on the bar as though waiting to be served. A lunch pail stands by his boot. The mirror, cracked in one corner, shows a face with open eyes and a loosely hanging jaw. The air is cold and sour. Behind the bar, stacked behind a mop bucket, are a case of beans and two cases of bottled water.",
+        "look_closer": [
+          {
+            "text": "The mirror says 'Natty Boh'; the bar is a lovingly built basement tradition.",
+            "discoverable": {
+              "id": "hl_bar_mirror",
+              "player_text": "The bar mirror says 'Natty Boh' and has a bottle opener bolted under it; the glass is cracked in one corner.",
+              "gm_note": "Texture."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The jacket has PETE stitched over the pocket and a mill's name on the back; a lunch pail sits by his foot.",
+            "discoverable": {
+              "id": "hl_bar_jacket",
+              "player_text": "The man on the stool wears a Sparrows Point work jacket with PETE stitched over the pocket; a lunch pail sits by his foot.",
+              "gm_note": "Pete. Dormant. Avoidable. A fight here is Noticeable noise to B1, B4 and G2."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Behind the mop bucket, a case of beans and two cases of water wait under the bar.",
+            "discoverable": {
+              "id": "hl_bar_stash",
+              "player_text": "Under the bar, a case of canned beans and two cases of bottled water are stacked behind the mop bucket.",
+              "gm_note": "Pete's emergency stash from before: 3 ration-days and 4 potable person-days. Taking it quietly is possible with care."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "B1",
+            "zone": "Club room",
+            "text": "Quiet; the dartboard rattles in the draft."
+          },
+          {
+            "zone_id": "B2",
+            "zone": "Cellar stairs",
+            "text": "The ninth stair groaning, if anyone is on it."
+          },
+          {
+            "zone_id": "B4",
+            "zone": "Furnace and laundry",
+            "text": "Water dripping in the laundry sink."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "B1",
+            "zone": "Club room",
+            "text": "Archway to the club room"
+          },
+          {
+            "zone_id": "B2",
+            "zone": "Cellar stairs",
+            "text": "Door to the cellar stairs"
+          },
+          {
+            "zone_id": "B4",
+            "zone": "Furnace and laundry",
+            "text": "Door to the laundry"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_120_B3_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Pete Nowak on the last bar stool; the family keeps him latched in the cellar",
+              "wake": [
+                {
+                  "from": "B3",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "G2",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "B1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "B2",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "B4",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Noticeable (1 on d6): taking the beans and water carelessly wakes Pete; quiet movement leaves him asleep.",
+            "Loud noise upstairs in G2 also reaches here (earshot G2 to B3).",
+            "A woken Pete is a Sprinter for the scene, then a Walker."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Pete Nowak, 56, Teresa's husband (zg_poi_120_B3_1). Teresa believes he is sleeping it off. Harming him in her hearing ends her cooperation.",
+            "His stash is real and close: 3 ration-days, 4 potable person-days.",
+            "He did not bite anyone; he came in through the alley gate on Day 9 and sat down."
+          ],
+          "complication": "His fingers drum once on the bar, a habit from a lifetime of waiting for a drink.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "G2",
+              "zone": "Dining room",
+              "min_level": "loud",
+              "note": "Heavy noise in the dining room carries through the floor to the cellar bar"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 60,
+              "name": "canned beans, case (under the bar, sealed)",
+              "qty": 3,
+              "unit": "ration-day",
+              "taken": 0
+            },
+            {
+              "id": 61,
+              "name": "bottled water, cases (under the bar, sealed)",
+              "qty": 4,
+              "unit": "potable person-day",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "B1",
+        "name": "Club room",
+        "walk_order": 10,
+        "scene_feature": "A low basement room with wood paneling, an Orioles pennant, a dartboard and a folding card table under a bare bulb gone dark.",
+        "read_aloud": "A low rec room with wood-grain paneling, a scuffed linoleum floor and a bare bulb. Orioles pennants cover one wall and a framed photograph of men in work jackets squinting at a mill picnic hangs over a folding card table. A dartboard with a cork backing is stuck with three darts. A kitchen calendar from the parish is crossed off in neat red ink up to a Friday, then three more days in a different, shakier hand. In the corner behind the dartboard stands a baseball bat, signed in black marker, leaning as if it were put there that morning.",
+        "look_closer": [
+          {
+            "text": "The club room has the pennants, the picnic photo and the cork-backed dartboard; a family's whole social life under a joist.",
+            "discoverable": {
+              "id": "hl_club_pennants",
+              "player_text": "Orioles pennants and a framed photo of men in work jackets at a Sparrows Point picnic cover the paneling.",
+              "gm_note": "Texture only. Pete Nowak worked the Point until the mill closed; the club room is his."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A signed baseball bat leans behind the dartboard.",
+            "discoverable": {
+              "id": "hl_club_bat",
+              "player_text": "Behind the dartboard, a signed baseball bat stands in a corner beside a coil of extension cord.",
+              "gm_note": "A usable improvised weapon (club). Taking it is quiet."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The parish calendar tells the story: days crossed off by two different hands.",
+            "discoverable": {
+              "id": "hl_club_calendar",
+              "player_text": "A kitchen calendar from the parish carries day numbers crossed off in neat red ink up to a Friday, then three days in a different, shakier hand.",
+              "gm_note": "Teresa crossed days off until Day 9; Kasia kept it up. Pete was last seen leaving by the alley on Day 9."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "B3",
+            "zone": "Bar corner",
+            "text": "Cloth shifting on a wooden stool beyond the archway."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "B3",
+            "zone": "Bar corner",
+            "text": "Archway to the bar"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet unless a fight spills in from B3.",
+            "The bat comes quietly off the wall."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A Baltimore basement club room: the family's pride; ask what is behind the dartboard.",
+            "Dead end: the only exit is the bar archway."
+          ],
+          "complication": "A dart slips from the board and clicks on the linoleum.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 59,
+              "name": "signed baseball bat (behind the dartboard)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "B4",
+        "name": "Furnace and laundry",
+        "walk_order": 11,
+        "scene_feature": "A concrete corner with a cold gas furnace, a wringer washer from another era, a laundry sink and a rear window at ceiling height.",
+        "read_aloud": "A raw concrete corner at the back of the cellar. A gas furnace squats cold under a web of old ducts, beside a hand-wringer washer on rusting legs and a laundry sink with a drip that has not stopped. A narrow window at ceiling level lets a bar of daylight fall across the floor. Gallon jugs of water crowd a shelf above the sink, each labeled in marker 'boil first'. Against the back wall a slanted steel cellar door, bolted on this side, leads up to the yard. A pegboard holds a claw hammer and a coffee can of nails.",
+        "look_closer": [
+          {
+            "text": "The cellar door's bolt is rusty; oil it or it squeals.",
+            "discoverable": {
+              "id": "hl_laundry_hatch",
+              "player_text": "A slanted steel cellar door in the back wall leads up to daylight, with a bolt on the inside.",
+              "gm_note": "A quiet way out to the yard Y1 if unbolted slowly. Rust makes the bolt a Noticeable sound unless oiled."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Gallon jugs, marked in Teresa's hand, line the shelf.",
+            "discoverable": {
+              "id": "hl_laundry_jugs",
+              "player_text": "Gallon jugs of water line the shelf over the laundry sink, with 'Teresa - boil first' on masking tape.",
+              "gm_note": "2 potable person-days."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A hammer and nails hang on the pegboard.",
+            "discoverable": {
+              "id": "hl_laundry_tools",
+              "player_text": "A coffee can of nails and a claw hammer hang on the pegboard beside a coil of clothesline.",
+              "gm_note": "A hammer is a serviceable weapon."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "B3",
+            "zone": "Bar corner",
+            "text": "A dry shuffle from the bar."
+          },
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "Leaves in the yard just above."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "B3",
+            "zone": "Bar corner",
+            "text": "Door back to the bar"
+          },
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "Slanted cellar door up"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable (1 on d6): the rusty bolt squeals unless oiled.",
+            "Opening the cellar door onto the yard is a Quiet movement once the bolt is free."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Second way out of the cellar: the party can reach the yard without passing through the kitchen.",
+            "A quiet escape route from B3 if things go wrong."
+          ],
+          "complication": "The drip in the laundry sink stops for a moment, and starts again.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 62,
+              "name": "water jugs (on the shelf over the sink)",
+              "qty": 2,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            {
+              "id": 63,
+              "name": "claw hammer (on the pegboard)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "U2",
+        "name": "Upper landing",
+        "walk_order": 12,
+        "scene_feature": "A narrow landing with a closed door to the front room, one to the middle room, and a ladder stair to the attic.",
+        "read_aloud": "A narrow upper landing at the head of the stairs, no wider than a closet. Doors stand on two sides: one to a front bedroom with light under it, one to a close room where something smells of broth and medicine. Overhead a hatch with a ladder-like stair leads up to the attic. The floorboards in front of the middle door are worn pale by years of the same short walk. A runner of old carpet muffles your steps. From the front room a girl's voice calls softly down the hall, asking whether that is you, Mama.",
+        "look_closer": [
+          {
+            "text": "A steep stair climbs to a plain wooden hatch.",
+            "discoverable": {
+              "id": "hl_landing_attic",
+              "player_text": "A ladder-like stair climbs to a plain wooden hatch.",
+              "gm_note": "Attic access."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The boards before the middle door are worn pale; someone has done this walk for years.",
+            "discoverable": {
+              "id": "hl_landing_floor",
+              "player_text": "The floorboards by the middle door have been worn pale.",
+              "gm_note": "Texture."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G3",
+            "zone": "Stair hall",
+            "text": "The faint voice of the radio downstairs."
+          },
+          {
+            "zone_id": "U1",
+            "zone": "Front bedroom",
+            "text": "A stool creaking as someone shifts."
+          },
+          {
+            "zone_id": "U3",
+            "zone": "Middle bedroom",
+            "text": "An old woman's breathing, slow and wet."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "G3",
+            "zone": "Stair hall",
+            "text": "Stairs down to the hall"
+          },
+          {
+            "zone_id": "U1",
+            "zone": "Front bedroom",
+            "text": "Door to the front bedroom"
+          },
+          {
+            "zone_id": "U3",
+            "zone": "Middle bedroom",
+            "text": "Door to the middle bedroom"
+          },
+          {
+            "zone_id": "T1",
+            "zone": "Attic stair",
+            "text": "Ladder stair to the attic"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: the runner covers movement.",
+            "Shouting here brings Kasia into the hall with her broom handle."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The landing is the hub of the second floor.",
+            "Kasia will assume the first person up the stairs is her mother."
+          ],
+          "complication": "The floorboard outside the middle door complains with one loud groan.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "U1",
+        "name": "Front bedroom",
+        "walk_order": 13,
+        "scene_feature": "A front bedroom with two windows over the street, a made single bed, and a girl on a kitchen stool by the window with a broom handle.",
+        "read_aloud": "A front bedroom with two tall windows over the street, their painted screens turning the light to a soft green. A single bed is tightly made, a poster of a boy band curls over it, and a kitchen stool stands by the window with a girl of sixteen on it, a broom handle across her knees. She does not take her eyes from the street. A pair of opera glasses lies on the sill beside a school notebook full of tally marks. Below, a man in a lawn chair sits beside the marble steps, with the whole empty block beyond him.",
+        "look_closer": [
+          {
+            "text": "From the window you can see the stoop, the folding chair and the whole block; a perfect lookout.",
+            "discoverable": {
+              "id": "hl_front_watch",
+              "player_text": "From the window the whole block is visible, the stoop and the figure in the folding chair.",
+              "gm_note": "Vantage over the street."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Opera glasses and a notebook of tally marks: Kasia counts the shapes in the street.",
+            "discoverable": {
+              "id": "hl_front_binoculars",
+              "player_text": "A pair of opera glasses sits on the sill beside a notebook of tally marks.",
+              "gm_note": "Kasia counts the shapes in the street."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A faded boy-band poster over the bed.",
+            "discoverable": {
+              "id": "hl_front_poster",
+              "player_text": "A poster of a boy band is taped over the bed.",
+              "gm_note": "Texture."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "U2",
+            "zone": "Upper landing",
+            "text": "A hand on the banister, a footstep."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "U2",
+            "zone": "Upper landing",
+            "text": "Door to the landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet unless someone shouts from the windows, which carries to the stoop (Y0).",
+            "Kasia is a watchful, frightened 16-year-old with a stick."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": {
+            "id": "hl_kasia_nowak",
+            "name": "Kasia Nowak",
+            "age": 16,
+            "job": "High school student"
+          },
+          "notes": [
+            "Kasia Nowak: she has seen her father through the cellar crack and knows. She will tell the truth if her mother is not in earshot.",
+            "Vantage: the room sees the street, the stoop and the roofs."
+          ],
+          "complication": "Her broom handle slides off her knees and clatters; she freezes, listening to the street.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 69,
+              "name": "opera glasses (on the sill)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "U3",
+        "name": "Middle bedroom",
+        "walk_order": 14,
+        "scene_feature": "A close warm room with a hospital-style bed, a pill organizer, a bowl of broth and an old woman propped against pillows.",
+        "read_aloud": "A close warm bedroom, curtains drawn, smelling of broth, camphor and old linen. An old woman lies propped against three pillows in a hospital-style bed, a crocheted blanket across her lap and a rosary wound through her fingers. On the nightstand sit a bowl of cold broth and a pill organizer for the week, its last compartments empty. She turns her head slowly on the pillow to look at you, says something in Polish, then in English asks in a thin clear voice if you are the doctor, and if the doctor brought the little pen.",
+        "look_closer": [
+          {
+            "text": "The old woman is awake, lucid in short bursts, and speaks a little in Polish.",
+            "discoverable": {
+              "id": "hl_middle_bed",
+              "player_text": "The woman in the bed watches you without moving her head and says something in Polish.",
+              "gm_note": "Halina; she is alive and lucid in short bursts."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The pill organizer is empty from the fifth day on.",
+            "discoverable": {
+              "id": "hl_middle_pills",
+              "player_text": "A pill organizer for the week is empty from the fifth day onward.",
+              "gm_note": "Halina is failing without insulin."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "U2",
+            "zone": "Upper landing",
+            "text": "A board creaks in the landing."
+          },
+          {
+            "zone_id": "U4",
+            "zone": "Rear bedroom and bath",
+            "text": "Water slopping against a tub."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "U2",
+            "zone": "Upper landing",
+            "text": "Door to the landing"
+          },
+          {
+            "zone_id": "U4",
+            "zone": "Rear bedroom and bath",
+            "text": "Door to the back room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: speak softly.",
+            "Halina does not scream; she asks for her daughter."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": {
+            "id": "hl_halina_wozniak",
+            "name": "Halina Wozniak",
+            "age": 81,
+            "job": "Retired seamstress"
+          },
+          "notes": [
+            "Halina Wozniak, 81, diabetic, needs insulin (a Moderate medical problem for the party if they try to help).",
+            "She heard Pete come back and knows what he is; she may tell a kind visitor."
+          ],
+          "complication": "Her rosary slips and the beads click on the headboard.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 70,
+              "name": "glucose tablets (in the nightstand)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "U4",
+        "name": "Rear bedroom and bath",
+        "walk_order": 15,
+        "scene_feature": "A back room with a clawfoot tub brim-full of stale water, stockpots lined along the wall and a window over the yard.",
+        "read_aloud": "A back room fitted as a bath and sickroom, a big clawfoot tub dominating it, brimming to the rim with water under a gray bed sheet. Stockpots and a stewing kettle stand in a line against the wall, each filled and covered with a plate. A window over the yard shows tomato vines, the plank gate, and the long brick alley beyond, where two figures sit against a garage wall. A towel hangs on a hook, a toothbrush stands in a glass, and the room has the heavy damp quiet of a place everyone has been careful with.",
+        "look_closer": [
+          {
+            "text": "The tub and stockpots hold a household's water store, stale and needing a boil.",
+            "discoverable": {
+              "id": "hl_rear_tub",
+              "player_text": "The clawfoot tub is filled to the rim with water and covered with a sheet.",
+              "gm_note": "5 potable person-days after boiling."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The back window overlooks the yard and the alley and the two seated shapes.",
+            "discoverable": {
+              "id": "hl_rear_window",
+              "player_text": "From the window the yard and alley are visible, the two shapes against the wall.",
+              "gm_note": "Vantage over the alley."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "U3",
+            "zone": "Middle bedroom",
+            "text": "The old woman's breathing."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "U3",
+            "zone": "Middle bedroom",
+            "text": "Door to the middle bedroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: pouring water is a Noticeable sound to the alley only if the window is open.",
+            "Spilling the tub is Loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The household's water: 5 person-days.",
+            "Vantage over the alley: a look-out for the two sitters."
+          ],
+          "complication": "A slow drop falls from the faucet into the tub and a ring spreads across the sheet.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 71,
+              "name": "bathtub and pot water (tub and stockpots, stale; boil first)",
+              "qty": 5,
+              "unit": "potable person-day",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "T1",
+        "name": "Attic stair",
+        "walk_order": 16,
+        "scene_feature": "A steep stair rises through the hatch to a low crawl of rafters.",
+        "read_aloud": "A steep stair of bare treads climbs through a hatch in the ceiling into a smell of hot dust and old wool. The hatch is propped open with a broom handle. Above, rafters slope down on either side toward a long, low space lit by a single dormer window, where trunks and cardboard boxes make a landscape in shadow. The air is much warmer than the house below. Beyond the opening a Christmas village sits in a corner, plaster houses with painted windows and a little tin church, waiting for the season.",
+        "look_closer": [
+          {
+            "text": "The hatch is propped open with a broom handle; shutting it is quiet work.",
+            "discoverable": {
+              "id": "hl_attic_hatch",
+              "player_text": "The hatch is propped with a broom handle.",
+              "gm_note": "Quiet."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The treads are bare and dusty; the hot air above smells of wool and mothballs.",
+            "discoverable": {
+              "id": "hl_attic_hatch",
+              "player_text": "The hatch is propped with a broom handle.",
+              "gm_note": "Quiet."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "U2",
+            "zone": "Upper landing",
+            "text": "The house below, muffled."
+          },
+          {
+            "zone_id": "T2",
+            "zone": "Attic",
+            "text": "Roof tar ticking in the heat."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "U2",
+            "zone": "Upper landing",
+            "text": "Ladder stair down to the landing"
+          },
+          {
+            "zone_id": "T2",
+            "zone": "Attic",
+            "text": "Under the rafters to the attic"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet.",
+            "A fall here is Noticeable below (stairs are steep)."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The attic stair is the way to the roofs; it is the family's last retreat.",
+            "Short connector: nothing is stored on the stair itself."
+          ],
+          "complication": "The broom handle slips and the hatch drops an inch with a thud that carries down.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "T2",
+        "name": "Attic",
+        "walk_order": 17,
+        "scene_feature": "A long attic under the rafters, with trunks, a Christmas village and a dormer window onto the roofs.",
+        "read_aloud": "A long attic under the slope of the roof, so low you must stoop. A dormer window looks out over the roofs of the row: flat black tar, brick parapets, chimneys, one continuous skyline down the block with no gaps between the houses. Steamer trunks and cardboard boxes line the eaves, and the air smells of heat and mothballs. A plaster Christmas village glimmers dimly in the corner. On one trunk sits a camping lantern and a tin of batteries. From the dormer the street below is a small bright slot between brick walls.",
+        "look_closer": [
+          {
+            "text": "The dormer opens to the contiguous tar roofs of the row; one can walk the whole block.",
+            "discoverable": {
+              "id": "hl_attic_dormer",
+              "player_text": "The dormer opens to the flat tar roofs of the next houses, one continuous run down the block.",
+              "gm_note": "Rowhouse roofs are contiguous; an escape across the roofs is possible."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A steamer trunk holds wool blankets and a camping lantern with spare batteries.",
+            "discoverable": {
+              "id": "hl_attic_trunks",
+              "player_text": "A steamer trunk holds wool blankets and a camping lantern.",
+              "gm_note": "A lantern and spare batteries."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "T1",
+            "zone": "Attic stair",
+            "text": "The house below, muffled."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "T1",
+            "zone": "Attic stair",
+            "text": "Attic stair down"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: roof tar absorbs steps.",
+            "Climbing out onto the roof is visible from the street."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Escape route: rowhouse roofs are contiguous; a person can walk from roof to roof down the whole block.",
+            "The trunk holds the family's good wool blankets."
+          ],
+          "complication": "A gust of wind through the open dormer sets the plaster village's little tin bell ringing.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 72,
+              "name": "camping lantern with batteries (in a trunk)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "basement",
+        "label": "Basement club room",
+        "x": 40,
+        "y": 40,
+        "w": 525,
+        "h": 340,
+        "zones": [
+          "B4",
+          "B3",
+          "B2",
+          "B1"
+        ]
+      },
+      {
+        "id": "ground",
+        "label": "Ground floor",
+        "x": 580,
+        "y": 40,
+        "w": 525,
+        "h": 630,
+        "zones": [
+          "Y2",
+          "Y1",
+          "G4",
+          "G2",
+          "G3",
+          "G1",
+          "Y0"
+        ]
+      },
+      {
+        "id": "upper",
+        "label": "Second floor",
+        "x": 1120,
+        "y": 40,
+        "w": 525,
+        "h": 340,
+        "zones": [
+          "U4",
+          "U3",
+          "U2",
+          "U1"
+        ]
+      },
+      {
+        "id": "attic",
+        "label": "Attic",
+        "x": 40,
+        "y": 685,
+        "w": 525,
+        "h": 195,
+        "zones": [
+          "T1",
+          "T2"
+        ]
+      }
+    ],
+    "streets": [
+      {
+        "text": "SOUTH CLINTON STREET",
+        "x": 900,
+        "y": 1080,
+        "rot": 0
+      }
+    ],
+    "bands": []
+  }
+}

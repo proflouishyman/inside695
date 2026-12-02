@@ -12,7 +12,7 @@
 
   function el(name, attrs, parent, text) {
     var e = document.createElementNS(NS, name);
-    for (var k in attrs || {}) e.setAttribute(k, attrs[k]);
+    for (var k in attrs || {}) if (attrs[k] != null) e.setAttribute(k, attrs[k]);
     if (text != null) e.textContent = text;
     if (parent) parent.appendChild(e);
     return e;
@@ -96,7 +96,7 @@
   }
 
   function drawSheet(host, data, sheet, opts, state) {
-    var view = opts.view, gm = view === 'gm', V = sheet.view;
+    var view = opts.view, gm = view === 'gm', V = sheet.view, K = sheet.ui_scale || 1;   // K < 1: small plans (houses) shrink labels and symbols
     var svg = el('svg', { viewBox: V.x + ' ' + V.y + ' ' + V.w + ' ' + V.h, class: 'fp-svg', role: 'img', 'aria-label': 'Floor plan: ' + (sheet.title || 'sheet ' + sheet.order) }, host);
     var defs = el('defs', {}, svg);
     var pat = el('pattern', { id: 'fp-hatch-' + sheet.id, width: 1.2, height: 1.2, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' }, defs);
@@ -158,25 +158,27 @@
       var b = bbox(z.polygons), cx = z.label_at[0], cy = z.label_at[1];
       var name = (gm ? z.name : z.name) || '';
       var g = el('g', { class: 'fp-label', 'pointer-events': 'none' }, svg);
-      var thin = Math.min(b.w, b.h) < 4;
-      var fsL = thin ? 1.3 : Math.min(2.1, Math.max(1.4, Math.min(b.w, b.h) / 4.2)), fsN = thin ? 1.05 : Math.max(.85, Math.min(1.2, fsL * .6, b.h / 7.5));
+      var small = K < 1, thin = !small && Math.min(b.w, b.h) < 4;
+      var fsL = small ? Math.min(.8, Math.min(b.w, b.h) / 2.2) : thin ? 1.3 : Math.min(2.1, Math.max(1.4, Math.min(b.w, b.h) / 4.2)), fsN = small ? Math.min(.5, Math.max(.32, fsL * .6)) : thin ? 1.05 : Math.max(.85, Math.min(1.2, fsL * .6, b.h / 7.5));
       var fnd = gm && z.discoverables && z.discoverables.total > 0 ? 'found ' + z.discoverables.found + '/' + z.discoverables.total : null;
-      var lines = thin ? [] : wrap(name, fsN, Math.max(4, 2 * Math.min(cx - b.x0, b.x1 - cx) - 3.2)).slice(0, 6);
+      var lines = thin ? [] : small ? (b.w >= 2.5 && b.h >= 2 ? wrap(name, fsN, b.w - .5).slice(0, 4) : []) : wrap(name, fsN, Math.max(4, 2 * Math.min(cx - b.x0, b.x1 - cx) - 3.2)).slice(0, 6);
+      if (small && (b.w < 2.5 || b.h < 2)) fnd = null;
       if (thin) {
         var tt = el('text', { x: cx, y: cy + .38, class: 'fp-name', 'text-anchor': 'middle', 'font-size': fsN }, g);
         el('tspan', { class: 'fp-zid', 'font-size': fsL }, tt, z.zone_id);
         tt.appendChild(document.createTextNode('  ' + name + (fnd ? '  (' + z.discoverables.found + '/' + z.discoverables.total + ' found)' : '')));
       } else {
         var total = fsL + (lines.length + (fnd ? 1 : 0)) * fsN * 1.15, y = cy - total / 2 + fsL * .85 - .5;
-        el('text', { x: cx, y: y, class: 'fp-zid', 'text-anchor': 'middle', 'font-size': fsL }, g, z.zone_id);
-        lines.forEach(function (ln, i) { el('text', { x: cx, y: y + fsL * .25 + (i + 1) * fsN * 1.15, class: 'fp-name', 'text-anchor': 'middle', 'font-size': fsN }, g, ln); });
-        if (fnd) el('text', { x: cx, y: y + fsL * .25 + (lines.length + 1) * fsN * 1.15, class: 'fp-found' + (z.discoverables.found === z.discoverables.total ? ' all' : ''), 'text-anchor': 'middle' }, g, fnd);
+        if (small && !lines.length && !fnd) y = cy + fsL * .35;   // id-only label of a small room: centre it
+        el('text', { x: cx, y: y, class: 'fp-zid', 'text-anchor': 'middle', 'font-size': fsL, style: small ? 'font-size:' + fsL + 'px' : null }, g, z.zone_id);
+        lines.forEach(function (ln, i) { el('text', { x: cx, y: y + fsL * .25 + (i + 1) * fsN * 1.15, class: 'fp-name', 'text-anchor': 'middle', 'font-size': fsN, style: small ? 'font-size:' + fsN + 'px' : null }, g, ln); });
+        if (fnd) el('text', { x: cx, y: y + fsL * .25 + (lines.length + 1) * fsN * 1.15, class: 'fp-found' + (z.discoverables.found === z.discoverables.total ? ' all' : ''), 'text-anchor': 'middle', style: small ? 'font-size:' + (fsN * .9) + 'px' : null }, g, fnd);
       }
       if (gm) {                                   // live overlays: zombies (red) and discoverables found/total (amber)
         if (z.zombies > 0) {
           var cn = thin ? [b.x0 + 1.2, (b.y0 + b.y1) / 2] : cornerInside(z, b), zx = cn[0], zy = cn[1];
-          el('circle', { cx: zx, cy: zy, r: .75, class: 'fp-zbadge' }, g);
-          el('text', { x: zx, y: zy + .33, class: 'fp-zbadgen', 'text-anchor': 'middle' }, g, z.zombies);
+          el('circle', { cx: zx, cy: zy, r: .75 * K, class: 'fp-zbadge' }, g);
+          el('text', { x: zx, y: zy + .33 * K, class: 'fp-zbadgen', 'text-anchor': 'middle', style: K < 1 ? 'font-size:' + K + 'px' : null }, g, z.zombies);
         }
       }
     });
@@ -189,11 +191,11 @@
         function drawTransition(i) {
           var here = i === 0 ? t.at_a : t.at_b, otherSheet = i === 0 ? t.sheet_to : t.sheet_from, otherZone = i === 0 ? t.zone_b : t.zone_a;
           var same = otherSheet === sheet.id;
-          var g = el('g', { class: 'fp-trans k-' + t.kind + (same ? '' : ' link'), 'data-trans': t.id, transform: 'translate(' + here[0] + ',' + here[1] + ')' }, svg);
+          var g = el('g', { class: 'fp-trans k-' + t.kind + (same ? '' : ' link'), 'data-trans': t.id, transform: 'translate(' + here[0] + ',' + here[1] + ')' + (K < 1 ? ' scale(' + K + ')' : '') }, svg);
           stairIcon(g, t.kind);
           if (t.lock && gm) padlock(g, -.95, -.55);
           var txt = '\u2192 ' + (same ? otherZone : 'sheet ' + orderOf[otherSheet]);
-          el('text', { x: 1.15, y: .33, class: 'fp-translabel', 'text-anchor': 'start' }, g, txt);
+          if (K >= 1) el('text', { x: 1.15, y: .33, class: 'fp-translabel', 'text-anchor': 'start' }, g, txt);   // small plans: the symbol and its tooltip are enough
           if (!same) {
             g.setAttribute('tabindex', 0);
             var go = function () { state.selectSheet(otherSheet, true); };
@@ -207,21 +209,21 @@
     // party token
     if (data.party && data.party.sheet === sheet.id && data.party.zone) {
       var pz = byId[data.party.zone], pb = bbox(pz.polygons);
-      var tx = pb.w >= 5 ? pb.x0 + 1.3 : pz.label_at[0], ty = pb.h >= 4 ? pb.y0 + 1.3 : pz.label_at[1] - .0;
-      var tk = el('g', { class: 'fp-token', transform: 'translate(' + tx + ',' + ty + ')', 'pointer-events': 'none' }, svg);
+      var tx = pb.w >= 5 ? pb.x0 + 1.3 : K < 1 ? pb.x0 + .5 : pz.label_at[0], ty = pb.h >= 4 ? pb.y0 + 1.3 : K < 1 ? pb.y0 + .5 : pz.label_at[1] - .0;
+      var tk = el('g', { class: 'fp-token', transform: 'translate(' + tx + ',' + ty + ')' + (K < 1 ? ' scale(' + K + ')' : ''), 'pointer-events': 'none' }, svg);
       el('circle', { r: 1, class: 'fp-tokenring' }, tk);
       el('text', { y: .38, class: 'fp-tokentext', 'text-anchor': 'middle' }, tk, 'P');
       el('title', {}, tk, 'The party is here');
     }
     // scale bar (10 squares = 50 ft) and north arrow
     var sx = V.x + 3, sy = V.y + V.h - 3;
-    var sb = el('g', { class: 'fp-scale', transform: 'translate(' + sx + ',' + sy + ')' }, svg);
+    var sb = el('g', { class: 'fp-scale', transform: 'translate(' + sx + ',' + sy + ')' + (K < 1 ? ' scale(' + K + ')' : '') }, svg);
     el('rect', { x: -1.2, y: -1.8, width: 17, height: 4.4, class: 'fp-scalebg' }, sb);
     for (var i = 0; i < 10; i++) el('rect', { x: i, y: 0, width: 1, height: .5, class: i % 2 ? 'fp-sb1' : 'fp-sb0' }, sb);
     el('text', { x: 0, y: -.45, class: 'fp-sbt', 'text-anchor': 'middle' }, sb, '0');
     el('text', { x: 10, y: -.45, class: 'fp-sbt', 'text-anchor': 'middle' }, sb, '50 ft');
     el('text', { x: 0, y: 1.9, class: 'fp-sbt' }, sb, 'one square = 5 ft');
-    var na = el('g', { class: 'fp-north', transform: 'translate(' + (V.x + V.w - 4) + ',' + (V.y + 5) + ')' }, svg);
+    var na = el('g', { class: 'fp-north', transform: 'translate(' + (V.x + V.w - 4 * K) + ',' + (V.y + 5 * K) + ')' + (K < 1 ? ' scale(' + K + ')' : '') }, svg);
     el('circle', { r: 2.4, class: 'fp-ncircle' }, na);
     el('path', { d: 'M0,-2 L1,.8 L0,.2 L-1,.8 Z', class: 'fp-narrow' }, na);
     el('text', { y: -2.9, class: 'fp-nt', 'text-anchor': 'middle' }, na, 'N');

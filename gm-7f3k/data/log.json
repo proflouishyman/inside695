@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.log/1",
-  "generated_at": "2026-12-02T22:27:39+00:00",
+  "generated_at": "2026-12-02T23:40:59+00:00",
   "events": [
     {
       "id": 1,
@@ -9254,6 +9254,3218 @@
       "after": null,
       "party": null,
       "site_id": "poi_019",
+      "legacy_line": null
+    },
+    {
+      "id": 328,
+      "ts": "2026-12-02T22:44:38+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_120",
+        "source": "Patterson Park and Highlandtown Historic District (CHAP); OpenStreetMap street positions; point on the block, not a house",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_120",
+        "name": "Highlandtown formstone rowhouse, S. Clinton Street",
+        "category": "Residential",
+        "brief": "A multigenerational family's formstone rowhouse with white marble steps and painted window screens, a basement club room and a rear alley; between Bank and Gough Streets in Highlandtown.",
+        "lat": 39.288,
+        "lon": -76.5701,
+        "region_id": "reg_nbhd_highlandtown"
+      },
+      "party": null,
+      "site_id": "poi_120",
+      "legacy_line": null
+    },
+    {
+      "id": 329,
+      "ts": "2026-12-02T22:49:05+00:00",
+      "day": 14,
+      "cmd": "make_house_apply",
+      "args": {
+        "file": "poi_120_house.json",
+        "type": "formstone_rowhouse",
+        "zones": [
+          "B1",
+          "B2",
+          "B3",
+          "B4",
+          "Y0",
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "Y1",
+          "Y2",
+          "U1",
+          "U2",
+          "U3",
+          "U4",
+          "T1",
+          "T2"
+        ],
+        "edges": 18,
+        "osm_way": 336228358
+      },
+      "before": null,
+      "after": {
+        "zones": 17
+      },
+      "party": null,
+      "site_id": "poi_120",
+      "legacy_line": null
+    },
+    {
+      "id": 330,
+      "ts": "2026-12-02T22:49:11+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_120_B3_1",
+        "zone": "B3",
+        "profile": "dormant",
+        "count": 1,
+        "state": "dormant",
+        "note": "Pete Nowak on the last bar stool; the family keeps him latched in the cellar"
+      },
+      "before": null,
+      "after": {
+        "count": 1,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_120",
+      "legacy_line": null
+    },
+    {
+      "id": 331,
+      "ts": "2026-12-02T22:49:11+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_120_Y0_1",
+        "zone": "Y0",
+        "profile": "dormant",
+        "count": 1,
+        "state": "dormant",
+        "note": "Neighbour in a folding chair beside the front door; avoidable if the party uses the alley"
+      },
+      "before": null,
+      "after": {
+        "count": 1,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_120",
+      "legacy_line": null
+    },
+    {
+      "id": 332,
+      "ts": "2026-12-02T22:49:11+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_120_Y2_1",
+        "zone": "Y2",
+        "profile": "dormant",
+        "count": 2,
+        "state": "dormant",
+        "note": "Two former neighbours slumped against the alley wall"
+      },
+      "before": null,
+      "after": {
+        "count": 2,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_120",
+      "legacy_line": null
+    },
+    {
+      "id": 333,
+      "ts": "2026-12-02T22:49:11+00:00",
+      "day": 14,
+      "cmd": "zombies_import_setup",
+      "args": {
+        "file": "poi_120_zombie_setup.json",
+        "sha256": "d599496daffa7c02e4659ce2691d0a7c9b0b365a472fc0315f33d870b20a8070",
+        "provenance": "Set-piece house job 2026-12-02: standard Handbook wake rules; groups placed per the house story (Pete in the cellar bar, a neighbour on the stoop, two in the alley).",
+        "earshot": 3,
+        "masks": 0,
+        "groups": [
+          "zg_poi_120_B3_1",
+          "zg_poi_120_Y0_1",
+          "zg_poi_120_Y2_1"
+        ],
+        "scene_features": []
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_120",
+      "legacy_line": null
+    },
+    {
+      "id": 334,
+      "ts": "2026-12-02T22:50:49+00:00",
+      "day": 14,
+      "cmd": "import_descriptions",
+      "args": {
+        "file": "poi_120_descriptions.json",
+        "sha256": "2da4b963c4a4c3901dcb44d71c204acdbd1ff59996a4c438edd6256aa9eebb78",
+        "zones": 17,
+        "replaced_rows": 0,
+        "untied_look_closer": 0
+      },
+      "before": null,
+      "after": {
+        "zones": [
+          "B1",
+          "B2",
+          "B3",
+          "B4",
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "T1",
+          "T2",
+          "U1",
+          "U2",
+          "U3",
+          "U4",
+          "Y0",
+          "Y1",
+          "Y2"
+        ]
+      },
+      "party": null,
+      "site_id": "poi_120",
+      "legacy_line": null
+    },
+    {
+      "id": 335,
+      "ts": "2026-12-02T22:51:11+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_120_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_120",
+      "legacy_line": null
+    },
+    {
+      "id": 336,
+      "ts": "2026-12-02T22:51:15+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_120_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_120",
+      "legacy_line": null
+    },
+    {
+      "id": 337,
+      "ts": "2026-12-02T22:54:14+00:00",
+      "day": 14,
+      "cmd": "make_house_relayout",
+      "args": {
+        "file": "poi_120_house.json",
+        "zones": 17
+      },
+      "before": {
+        "layouts": {
+          "B1": {
+            "x": 55,
+            "y": 234,
+            "w": 240,
+            "h": 130
+          },
+          "B2": {
+            "x": 310,
+            "y": 234,
+            "w": 240,
+            "h": 130
+          },
+          "B3": {
+            "x": 55,
+            "y": 89,
+            "w": 240,
+            "h": 130
+          },
+          "B4": {
+            "x": 310,
+            "y": 89,
+            "w": 240,
+            "h": 130
+          },
+          "G1": {
+            "x": 850,
+            "y": 524,
+            "w": 240,
+            "h": 130
+          },
+          "G2": {
+            "x": 850,
+            "y": 379,
+            "w": 240,
+            "h": 130
+          },
+          "G3": {
+            "x": 595,
+            "y": 379,
+            "w": 240,
+            "h": 130
+          },
+          "G4": {
+            "x": 595,
+            "y": 234,
+            "w": 240,
+            "h": 130
+          },
+          "T1": {
+            "x": 310,
+            "y": 733,
+            "w": 240,
+            "h": 130
+          },
+          "T2": {
+            "x": 55,
+            "y": 733,
+            "w": 240,
+            "h": 130
+          },
+          "U1": {
+            "x": 1135,
+            "y": 234,
+            "w": 240,
+            "h": 130
+          },
+          "U2": {
+            "x": 1390,
+            "y": 234,
+            "w": 240,
+            "h": 130
+          },
+          "U3": {
+            "x": 1135,
+            "y": 89,
+            "w": 240,
+            "h": 130
+          },
+          "U4": {
+            "x": 1390,
+            "y": 89,
+            "w": 240,
+            "h": 130
+          },
+          "Y0": {
+            "x": 595,
+            "y": 524,
+            "w": 240,
+            "h": 130
+          },
+          "Y1": {
+            "x": 850,
+            "y": 234,
+            "w": 240,
+            "h": 130
+          },
+          "Y2": {
+            "x": 595,
+            "y": 89,
+            "w": 240,
+            "h": 130
+          }
+        }
+      },
+      "after": {
+        "zones": 17
+      },
+      "party": null,
+      "site_id": "poi_120",
+      "legacy_line": null
+    },
+    {
+      "id": 338,
+      "ts": "2026-12-02T22:57:47+00:00",
+      "day": 14,
+      "cmd": "make_house_relayout",
+      "args": {
+        "file": "poi_120_house.json",
+        "zones": 17
+      },
+      "before": {
+        "layouts": {
+          "B1": {
+            "x": 55,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "B2": {
+            "x": 310,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "B3": {
+            "x": 55,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "B4": {
+            "x": 310,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "G1": {
+            "x": 850,
+            "y": 525,
+            "w": 240,
+            "h": 130
+          },
+          "G2": {
+            "x": 850,
+            "y": 380,
+            "w": 240,
+            "h": 130
+          },
+          "G3": {
+            "x": 595,
+            "y": 380,
+            "w": 240,
+            "h": 130
+          },
+          "G4": {
+            "x": 595,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "T1": {
+            "x": 310,
+            "y": 735,
+            "w": 240,
+            "h": 130
+          },
+          "T2": {
+            "x": 55,
+            "y": 735,
+            "w": 240,
+            "h": 130
+          },
+          "U1": {
+            "x": 1135,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "U2": {
+            "x": 1390,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "U3": {
+            "x": 1135,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "U4": {
+            "x": 1390,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "Y0": {
+            "x": 595,
+            "y": 525,
+            "w": 240,
+            "h": 130
+          },
+          "Y1": {
+            "x": 850,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "Y2": {
+            "x": 595,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          }
+        }
+      },
+      "after": {
+        "zones": 17
+      },
+      "party": null,
+      "site_id": "poi_120",
+      "legacy_line": null
+    },
+    {
+      "id": 339,
+      "ts": "2026-12-02T22:59:21+00:00",
+      "day": 14,
+      "cmd": "make_house_relayout",
+      "args": {
+        "file": "poi_120_house.json",
+        "zones": 17
+      },
+      "before": {
+        "layouts": {
+          "B1": {
+            "x": 55,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "B2": {
+            "x": 310,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "B3": {
+            "x": 55,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "B4": {
+            "x": 310,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "G1": {
+            "x": 850,
+            "y": 525,
+            "w": 240,
+            "h": 130
+          },
+          "G2": {
+            "x": 850,
+            "y": 380,
+            "w": 240,
+            "h": 130
+          },
+          "G3": {
+            "x": 595,
+            "y": 380,
+            "w": 240,
+            "h": 130
+          },
+          "G4": {
+            "x": 595,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "T1": {
+            "x": 310,
+            "y": 735,
+            "w": 240,
+            "h": 130
+          },
+          "T2": {
+            "x": 55,
+            "y": 735,
+            "w": 240,
+            "h": 130
+          },
+          "U1": {
+            "x": 1135,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "U2": {
+            "x": 1390,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "U3": {
+            "x": 1135,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "U4": {
+            "x": 1390,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "Y0": {
+            "x": 595,
+            "y": 525,
+            "w": 240,
+            "h": 130
+          },
+          "Y1": {
+            "x": 850,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "Y2": {
+            "x": 595,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          }
+        }
+      },
+      "after": {
+        "zones": 17
+      },
+      "party": null,
+      "site_id": "poi_120",
+      "legacy_line": null
+    },
+    {
+      "id": 340,
+      "ts": "2026-12-02T23:03:51+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_121",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/337535828",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_121",
+        "name": "The Home Depot, Eastern Avenue",
+        "category": "Commercial",
+        "brief": "Big-box hardware and garden store at 6315 Eastern Ave (Bayview/Eastwood edge): tools, lumber, improvised weapons, propane, a huge roof.",
+        "lat": 39.28613,
+        "lon": -76.53878,
+        "region_id": "reg_nbhd_pulaski_industrial_area"
+      },
+      "party": null,
+      "site_id": "poi_121",
+      "legacy_line": null
+    },
+    {
+      "id": 341,
+      "ts": "2026-12-02T23:03:51+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_122",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_122",
+        "name": "Safeway, Boston Street (Canton)",
+        "category": "Commercial",
+        "brief": "Large Canton supermarket at 2610 Boston St near O'Donnell Square.",
+        "lat": 39.28073,
+        "lon": -76.57915,
+        "region_id": "reg_nbhd_canton"
+      },
+      "party": null,
+      "site_id": "poi_122",
+      "legacy_line": null
+    },
+    {
+      "id": 342,
+      "ts": "2026-12-02T23:03:52+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_123",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/230982022",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_123",
+        "name": "Target, Canton Crossing",
+        "category": "Commercial",
+        "brief": "Multi-department Target at 3559 Boston St in the Canton Crossing retail center.",
+        "lat": 39.27483,
+        "lon": -76.56648,
+        "region_id": "reg_nbhd_canton_industrial_area"
+      },
+      "party": null,
+      "site_id": "poi_123",
+      "legacy_line": null
+    },
+    {
+      "id": 343,
+      "ts": "2026-12-02T23:03:52+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_124",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/375844957",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_124",
+        "name": "BJ's Wholesale Club, O'Donnell Street",
+        "category": "Commercial",
+        "brief": "Warehouse club at 4701 O'Donnell St in the Canton industrial area: bulk food, water, batteries.",
+        "lat": 39.27983,
+        "lon": -76.55577,
+        "region_id": "reg_nbhd_canton_industrial_area"
+      },
+      "party": null,
+      "site_id": "poi_124",
+      "legacy_line": null
+    },
+    {
+      "id": 344,
+      "ts": "2026-12-02T23:03:52+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_125",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "node/5000428783",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_125",
+        "name": "DiPasquale's Italian Marketplace",
+        "category": "Commercial",
+        "brief": "Family Italian deli and market at 3700 Gough St, Highlandtown: cured meats, dry goods.",
+        "lat": 39.2888,
+        "lon": -76.56651,
+        "region_id": "reg_nbhd_highlandtown"
+      },
+      "party": null,
+      "site_id": "poi_125",
+      "legacy_line": null
+    },
+    {
+      "id": 345,
+      "ts": "2026-12-02T23:03:52+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_126",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/337888189",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_126",
+        "name": "Aldi, East Fayette Street",
+        "category": "Commercial",
+        "brief": "Discount supermarket at 3250 E Fayette St, Highlandtown.",
+        "lat": 39.29517,
+        "lon": -76.57161,
+        "region_id": "reg_nbhd_ellwood_park_monument"
+      },
+      "party": null,
+      "site_id": "poi_126",
+      "legacy_line": null
+    },
+    {
+      "id": 346,
+      "ts": "2026-12-02T23:03:52+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_127",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_127",
+        "name": "Beans & Bread / Fells Point food pantries",
+        "category": "Commercial",
+        "brief": "Fells Point social-services and food-pantry cluster on Eastern Ave near Broadway.",
+        "lat": 39.28572,
+        "lon": -76.59277,
+        "region_id": "reg_nbhd_fells_point"
+      },
+      "party": null,
+      "site_id": "poi_127",
+      "legacy_line": null
+    },
+    {
+      "id": 347,
+      "ts": "2026-12-02T23:03:52+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_128",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/336210500",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_128",
+        "name": "Goetze's Candy factory",
+        "category": "Industrial",
+        "brief": "Candy plant at 3900 E Monument St, Highlandtown (maker of Caramel Creams): sugar stores, a fenced industrial yard.",
+        "lat": 39.29983,
+        "lon": -76.5654,
+        "region_id": "reg_nbhd_orangeville_industrial_area"
+      },
+      "party": null,
+      "site_id": "poi_128",
+      "legacy_line": null
+    },
+    {
+      "id": 348,
+      "ts": "2026-12-02T23:03:52+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_129",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "node/8685187964",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_129",
+        "name": "Johns Hopkins Outpatient Center",
+        "category": "Core / legacy",
+        "brief": "Outpatient building at 601 N Caroline St on the Hopkins East Baltimore campus.",
+        "lat": 39.297,
+        "lon": -76.59569,
+        "region_id": "reg_nbhd_dunbar_broadway"
+      },
+      "party": null,
+      "site_id": "poi_129",
+      "legacy_line": null
+    },
+    {
+      "id": 349,
+      "ts": "2026-12-02T23:03:52+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_130",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "node/3688648581",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_130",
+        "name": "Walgreens, North Washington Street",
+        "category": "Commercial",
+        "brief": "Pharmacy at 900 N Washington St, Middle East.",
+        "lat": 39.30079,
+        "lon": -76.59005,
+        "region_id": "reg_nbhd_middle_east"
+      },
+      "party": null,
+      "site_id": "poi_130",
+      "legacy_line": null
+    },
+    {
+      "id": 350,
+      "ts": "2026-12-02T23:03:52+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_131",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/148496579",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_131",
+        "name": "Patient First, Eastern Avenue",
+        "category": "Commercial",
+        "brief": "Urgent-care clinic at 5100 Eastern Ave.",
+        "lat": 39.28807,
+        "lon": -76.55309,
+        "region_id": "reg_nbhd_hopkins_bayview"
+      },
+      "party": null,
+      "site_id": "poi_131",
+      "legacy_line": null
+    },
+    {
+      "id": 351,
+      "ts": "2026-12-02T23:03:53+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_132",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/336239960",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_132",
+        "name": "Baltimore Police Eastern District",
+        "category": "Core / legacy",
+        "brief": "Eastern District police station at 1620 Edison Hwy.",
+        "lat": 39.31002,
+        "lon": -76.57346,
+        "region_id": "reg_nbhd_berea"
+      },
+      "party": null,
+      "site_id": "poi_132",
+      "legacy_line": null
+    },
+    {
+      "id": 352,
+      "ts": "2026-12-02T23:03:53+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_133",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "node/367798118",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_133",
+        "name": "Baltimore Police Southeastern District",
+        "category": "Core / legacy",
+        "brief": "Southeastern District police station at 5710 Eastern Ave.",
+        "lat": 39.28768,
+        "lon": -76.54744,
+        "region_id": "reg_nbhd_hopkins_bayview"
+      },
+      "party": null,
+      "site_id": "poi_133",
+      "legacy_line": null
+    },
+    {
+      "id": 353,
+      "ts": "2026-12-02T23:03:53+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_134",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "node/1813681990",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_134",
+        "name": "Baltimore Police Marine Unit, Canton",
+        "category": "Core / legacy",
+        "brief": "Police marine unit on the Canton waterfront: patrol boats, docks.",
+        "lat": 39.27637,
+        "lon": -76.5716,
+        "region_id": "reg_tract_24510260605"
+      },
+      "party": null,
+      "site_id": "poi_134",
+      "legacy_line": null
+    },
+    {
+      "id": 354,
+      "ts": "2026-12-02T23:03:53+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_135",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/336272729",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_135",
+        "name": "Fire Station, 2120 Eastern Avenue",
+        "category": "Core / legacy",
+        "brief": "Baltimore City fire station at 2120 Eastern Ave, Upper Fells Point.",
+        "lat": 39.28611,
+        "lon": -76.58611,
+        "region_id": "reg_nbhd_upper_fells_point"
+      },
+      "party": null,
+      "site_id": "poi_135",
+      "legacy_line": null
+    },
+    {
+      "id": 355,
+      "ts": "2026-12-02T23:03:53+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_136",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/336213283",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_136",
+        "name": "Southeast Anchor Library (Enoch Pratt)",
+        "category": "Education",
+        "brief": "Large modern Pratt branch at 3601 Eastern Ave, Highlandtown.",
+        "lat": 39.28628,
+        "lon": -76.56674,
+        "region_id": "reg_nbhd_brewers_hill"
+      },
+      "party": null,
+      "site_id": "poi_136",
+      "legacy_line": null
+    },
+    {
+      "id": 356,
+      "ts": "2026-12-02T23:03:53+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_137",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/177620354",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_137",
+        "name": "St. Casimir Catholic Church",
+        "category": "Faith",
+        "brief": "Twin-towered Polish parish church at 2800 O'Donnell St on O'Donnell Square, Canton.",
+        "lat": 39.28011,
+        "lon": -76.57754,
+        "region_id": "reg_nbhd_canton"
+      },
+      "party": null,
+      "site_id": "poi_137",
+      "legacy_line": null
+    },
+    {
+      "id": 357,
+      "ts": "2026-12-02T23:03:53+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_138",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/336277860",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_138",
+        "name": "Holy Rosary Catholic Church",
+        "category": "Faith",
+        "brief": "Polish parish church at 400 S Chester St, Upper Fells Point.",
+        "lat": 39.28663,
+        "lon": -76.58755,
+        "region_id": "reg_nbhd_upper_fells_point"
+      },
+      "party": null,
+      "site_id": "poi_138",
+      "legacy_line": null
+    },
+    {
+      "id": 358,
+      "ts": "2026-12-02T23:03:53+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_139",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_139",
+        "name": "American Brewery building",
+        "category": "Industrial",
+        "brief": "The 1887 Victorian brewery tower at 1701 N Gay St (converted to offices), Broadway East. Coordinates approximate: verify.",
+        "lat": 39.3092,
+        "lon": -76.596,
+        "region_id": "reg_nbhd_oliver"
+      },
+      "party": null,
+      "site_id": "poi_139",
+      "legacy_line": null
+    },
+    {
+      "id": 359,
+      "ts": "2026-12-02T23:03:53+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_140",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_140",
+        "name": "National Brewing (Natty Boh) tower, Brewers Hill",
+        "category": "Industrial",
+        "brief": "Former National Brewing Co. brewery tower with the Mr. Boh sign, Brewers Hill. Coordinates approximate: verify.",
+        "lat": 39.2826,
+        "lon": -76.5658,
+        "region_id": "reg_nbhd_brewers_hill"
+      },
+      "party": null,
+      "site_id": "poi_140",
+      "legacy_line": null
+    },
+    {
+      "id": 360,
+      "ts": "2026-12-02T23:03:54+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_141",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/358249524",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_141",
+        "name": "Chick Webb Recreation Center",
+        "category": "Recreation",
+        "brief": "Rec center at 623 N Eden St next to the Hopkins campus.",
+        "lat": 39.29765,
+        "lon": -76.59878,
+        "region_id": "reg_nbhd_dunbar_broadway"
+      },
+      "party": null,
+      "site_id": "poi_141",
+      "legacy_line": null
+    },
+    {
+      "id": 361,
+      "ts": "2026-12-02T23:03:54+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_142",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/363936334",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_142",
+        "name": "Eager Park",
+        "category": "Recreation",
+        "brief": "New park at 1013 N Wolfe St in the Hopkins-area Eager Park redevelopment.",
+        "lat": 39.30252,
+        "lon": -76.59179,
+        "region_id": "reg_nbhd_middle_east"
+      },
+      "party": null,
+      "site_id": "poi_142",
+      "legacy_line": null
+    },
+    {
+      "id": 362,
+      "ts": "2026-12-02T23:03:54+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_143",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/466277905",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_143",
+        "name": "Henderson-Hopkins School",
+        "category": "Education",
+        "brief": "K-8 school at 2100 Ashland Ave, Madison-Eastend.",
+        "lat": 39.30155,
+        "lon": -76.58666,
+        "region_id": "reg_nbhd_middle_east"
+      },
+      "party": null,
+      "site_id": "poi_143",
+      "legacy_line": null
+    },
+    {
+      "id": 363,
+      "ts": "2026-12-02T23:03:54+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_144",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/316163776",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_144",
+        "name": "Helping Up Mission",
+        "category": "Core / legacy",
+        "brief": "Homeless-services mission at 1029 E Baltimore St.",
+        "lat": 39.29041,
+        "lon": -76.60202,
+        "region_id": "reg_nbhd_jonestown"
+      },
+      "party": null,
+      "site_id": "poi_144",
+      "legacy_line": null
+    },
+    {
+      "id": 364,
+      "ts": "2026-12-02T23:03:54+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_145",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/948464584",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_145",
+        "name": "Amazon fulfillment center (Holabird)",
+        "category": "Industrial",
+        "brief": "Huge Amazon fulfillment warehouse in the Holabird/Canton industrial area.",
+        "lat": 39.27314,
+        "lon": -76.54913,
+        "region_id": "reg_nbhd_canton_industrial_area"
+      },
+      "party": null,
+      "site_id": "poi_145",
+      "legacy_line": null
+    },
+    {
+      "id": 365,
+      "ts": "2026-12-02T23:03:54+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_146",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_146",
+        "name": "Bayview rail yard",
+        "category": "Transport",
+        "brief": "CSX rail yard and intermodal area at Bayview.",
+        "lat": 39.29484,
+        "lon": -76.55478,
+        "region_id": "reg_nbhd_pulaski_industrial_area"
+      },
+      "party": null,
+      "site_id": "poi_146",
+      "legacy_line": null
+    },
+    {
+      "id": 366,
+      "ts": "2026-12-02T23:03:54+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_147",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "node/2503459840",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_147",
+        "name": "Broadway Pier water taxi stop",
+        "category": "Transport",
+        "brief": "Water-taxi landing at the foot of Broadway, Fells Point.",
+        "lat": 39.28168,
+        "lon": -76.59268,
+        "region_id": "reg_tract_24510020300"
+      },
+      "party": null,
+      "site_id": "poi_147",
+      "legacy_line": null
+    },
+    {
+      "id": 367,
+      "ts": "2026-12-02T23:03:54+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_148",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/299149768",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_148",
+        "name": "Colgate elevated water tank",
+        "category": "Industrial",
+        "brief": "Elevated water tank at 440 Simmons Ave by the city line, close to the military line.",
+        "lat": 39.29101,
+        "lon": -76.5273,
+        "region_id": "reg_tract_24005420500"
+      },
+      "party": null,
+      "site_id": "poi_148",
+      "legacy_line": null
+    },
+    {
+      "id": 368,
+      "ts": "2026-12-02T23:03:54+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_149",
+        "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
+        "osm": "way/336275631",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_149",
+        "name": "Clifton Park Valve House",
+        "category": "Industrial",
+        "brief": "Historic water-works valve house at 2803 Saint Lo Dr in Clifton Park.",
+        "lat": 39.31891,
+        "lon": -76.58697,
+        "region_id": "reg_nbhd_clifton_park"
+      },
+      "party": null,
+      "site_id": "poi_149",
+      "legacy_line": null
+    },
+    {
+      "id": 369,
+      "ts": "2026-12-02T23:05:45+00:00",
+      "day": 14,
+      "cmd": "site_locate",
+      "args": {
+        "site": "poi_139",
+        "source": "OSM way/338042508 Humanim at the American Brewery (api.openstreetmap.org, retrieved 2026-12-02); Nominatim 39.3094691,-76.5872092",
+        "osm": "way/338042508",
+        "outside_ring": false
+      },
+      "before": {
+        "lat": 39.3092,
+        "lon": -76.596,
+        "region_id": "reg_nbhd_oliver",
+        "fictional_placement": 0
+      },
+      "after": {
+        "lat": 39.3094536,
+        "lon": -76.5872483,
+        "region_id": "reg_nbhd_broadway_east",
+        "fictional_placement": 0
+      },
+      "party": null,
+      "site_id": "poi_139",
+      "legacy_line": null
+    },
+    {
+      "id": 370,
+      "ts": "2026-12-02T23:05:45+00:00",
+      "day": 14,
+      "cmd": "site_locate",
+      "args": {
+        "site": "poi_140",
+        "source": "OSM way/336213420 Natty Boh Tower, 3600 O'Donnell St (Overpass, retrieved 2026-12-02); Nominatim 39.2806847,-76.5663538",
+        "osm": "way/336213420",
+        "outside_ring": false
+      },
+      "before": {
+        "lat": 39.2826,
+        "lon": -76.5658,
+        "region_id": "reg_nbhd_brewers_hill",
+        "fictional_placement": 0
+      },
+      "after": {
+        "lat": 39.2807023,
+        "lon": -76.5663559,
+        "region_id": "reg_nbhd_brewers_hill",
+        "fictional_placement": 0
+      },
+      "party": null,
+      "site_id": "poi_140",
+      "legacy_line": null
+    },
+    {
+      "id": 371,
+      "ts": "2026-12-02T23:07:27+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_150",
+        "source": "Provisional placement in the right neighbourhood; the house worker refines it with site-locate on the real block",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_150",
+        "name": "McElderry Park corner-store rowhouse",
+        "category": "Residential",
+        "brief": "Ground-floor corner grocery with Plexiglas counter and bars, owner's apartment above; a magnet for looters.",
+        "lat": 39.2975,
+        "lon": -76.5745,
+        "region_id": "reg_nbhd_ellwood_park_monument"
+      },
+      "party": null,
+      "site_id": "poi_150",
+      "legacy_line": null
+    },
+    {
+      "id": 372,
+      "ts": "2026-12-02T23:07:27+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_151",
+        "source": "Provisional placement in the right neighbourhood; the house worker refines it with site-locate on the real block",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_151",
+        "name": "Butchers Hill Italianate townhouse",
+        "category": "Residential",
+        "brief": "An 1870s Italianate townhouse facing Patterson Park, three storeys and a basement, a well-off household.",
+        "lat": 39.2955,
+        "lon": -76.581,
+        "region_id": "reg_nbhd_mcelderry_park"
+      },
+      "party": null,
+      "site_id": "poi_151",
+      "legacy_line": null
+    },
+    {
+      "id": 373,
+      "ts": "2026-12-02T23:07:27+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_152",
+        "source": "Provisional placement in the right neighbourhood; the house worker refines it with site-locate on the real block",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_152",
+        "name": "Canton rehabbed rowhouse with roof deck",
+        "category": "Residential",
+        "brief": "A rehabbed Canton rowhouse with a rooftop deck and harbor view; a young couple.",
+        "lat": 39.2838,
+        "lon": -76.579,
+        "region_id": "reg_nbhd_canton"
+      },
+      "party": null,
+      "site_id": "poi_152",
+      "legacy_line": null
+    },
+    {
+      "id": 374,
+      "ts": "2026-12-02T23:07:27+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_153",
+        "source": "Provisional placement in the right neighbourhood; the house worker refines it with site-locate on the real block",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_153",
+        "name": "Broadway East vacant rowhouse",
+        "category": "Residential",
+        "brief": "A boarded vacant rowhouse with squatters or a hiding survivor and structural hazards.",
+        "lat": 39.3025,
+        "lon": -76.5885,
+        "region_id": "reg_nbhd_middle_east"
+      },
+      "party": null,
+      "site_id": "poi_153",
+      "legacy_line": null
+    },
+    {
+      "id": 375,
+      "ts": "2026-12-02T23:08:33+00:00",
+      "day": 14,
+      "cmd": "char claim",
+      "args": {
+        "char": "josie_calloway",
+        "player": "Charlie"
+      },
+      "before": {
+        "player": null,
+        "status": "unclaimed"
+      },
+      "after": {
+        "player": "Charlie",
+        "status": "pc"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 376,
+      "ts": "2026-12-02T23:08:33+00:00",
+      "day": 14,
+      "cmd": "char claim",
+      "args": {
+        "char": "alex_mercer",
+        "player": "Mike"
+      },
+      "before": {
+        "player": null,
+        "status": "unclaimed"
+      },
+      "after": {
+        "player": "Mike",
+        "status": "pc"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 377,
+      "ts": "2026-12-02T23:13:13+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_136_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_136",
+      "legacy_line": null
+    },
+    {
+      "id": 378,
+      "ts": "2026-12-02T23:13:13+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_137_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_137",
+      "legacy_line": null
+    },
+    {
+      "id": 379,
+      "ts": "2026-12-02T23:13:13+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_138_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_138",
+      "legacy_line": null
+    },
+    {
+      "id": 380,
+      "ts": "2026-12-02T23:13:13+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_139_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_139",
+      "legacy_line": null
+    },
+    {
+      "id": 381,
+      "ts": "2026-12-02T23:13:13+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_140_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_140",
+      "legacy_line": null
+    },
+    {
+      "id": 382,
+      "ts": "2026-12-02T23:16:11+00:00",
+      "day": 14,
+      "cmd": "site_locate",
+      "args": {
+        "site": "poi_151",
+        "source": "Block on the north side of East Baltimore Street facing Patterson Park (OSM street/park geometry; MHT/CHAP survey: 2300 block E. Baltimore St three-story three-bay Italianate rows with marble raised basements), Butchers Hill; between N. Luzerne Ave and N. Glover St; not a house",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": {
+        "lat": 39.2955,
+        "lon": -76.581,
+        "region_id": "reg_nbhd_mcelderry_park",
+        "fictional_placement": 0
+      },
+      "after": {
+        "lat": 39.29235,
+        "lon": -76.58005,
+        "region_id": "reg_nbhd_patterson_park_neighborhood",
+        "fictional_placement": 0
+      },
+      "party": null,
+      "site_id": "poi_151",
+      "legacy_line": null
+    },
+    {
+      "id": 383,
+      "ts": "2026-12-02T23:16:11+00:00",
+      "day": 14,
+      "cmd": "site_edit",
+      "args": {
+        "site": "poi_151",
+        "source": "Butchers Hill Historic District (NRHP 1982; MHT, msa.maryland.gov se16-3); Baltimore CHAP; OpenStreetMap"
+      },
+      "before": {
+        "name": "Butchers Hill Italianate townhouse",
+        "brief": "An 1870s Italianate townhouse facing Patterson Park, three storeys and a basement, a well-off household.",
+        "category": "Residential"
+      },
+      "after": {
+        "name": "Butchers Hill Italianate townhouse, E. Baltimore Street facing Patterson Park",
+        "brief": "Three-storey Italianate rowhouse of the 1870s-80s on the north side of East Baltimore Street between N. Luzerne Ave and N. Glover St, its tall front windows looking south over Patterson Park; a well-off household's house.",
+        "category": "Residential"
+      },
+      "party": null,
+      "site_id": "poi_151",
+      "legacy_line": null
+    },
+    {
+      "id": 384,
+      "ts": "2026-12-02T23:16:42+00:00",
+      "day": 14,
+      "cmd": "site_locate",
+      "args": {
+        "site": "poi_150",
+        "source": "OpenStreetMap building footprint (way 336241529) at the NW corner of E. McElderry Street and N. Ellwood Avenue, McElderry Park; Overpass 2026-12-02",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": {
+        "lat": 39.2975,
+        "lon": -76.5745,
+        "region_id": "reg_nbhd_ellwood_park_monument",
+        "fictional_placement": 0
+      },
+      "after": {
+        "lat": 39.2982,
+        "lon": -76.57387,
+        "region_id": "reg_nbhd_ellwood_park_monument",
+        "fictional_placement": 0
+      },
+      "party": null,
+      "site_id": "poi_150",
+      "legacy_line": null
+    },
+    {
+      "id": 385,
+      "ts": "2026-12-02T23:16:42+00:00",
+      "day": 14,
+      "cmd": "site_edit",
+      "args": {
+        "site": "poi_150",
+        "source": "Baltimore Magazine, Southeast Baltimore corner stores (baltimoremagazine.com); Wikipedia McElderry Park; OpenStreetMap"
+      },
+      "before": {
+        "name": "McElderry Park corner-store rowhouse",
+        "brief": "Ground-floor corner grocery with Plexiglas counter and bars, owner's apartment above; a magnet for looters.",
+        "category": "Residential"
+      },
+      "after": {
+        "name": "McElderry Park corner-store rowhouse, E. McElderry Street at N. Ellwood Avenue",
+        "brief": "Rowhouse corner grocery with barred windows and a Plexiglas counter on the ground floor and the owner's apartment above, at the McElderry Street and Ellwood Avenue corner. A magnet for looters.",
+        "category": "Residential"
+      },
+      "party": null,
+      "site_id": "poi_150",
+      "legacy_line": null
+    },
+    {
+      "id": 386,
+      "ts": "2026-12-02T23:17:27+00:00",
+      "day": 14,
+      "cmd": "site_locate",
+      "args": {
+        "site": "poi_153",
+        "source": "OpenStreetMap / Nominatim reverse geocode: East Hoffman Street, Broadway East (block point, not a house); Baltimore DHCD Reinvest Baltimore Annual Report 2024",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": {
+        "lat": 39.3025,
+        "lon": -76.5885,
+        "region_id": "reg_nbhd_middle_east",
+        "fictional_placement": 0
+      },
+      "after": {
+        "lat": 39.3068,
+        "lon": -76.5893,
+        "region_id": "reg_nbhd_broadway_east",
+        "fictional_placement": 0
+      },
+      "party": null,
+      "site_id": "poi_153",
+      "legacy_line": null
+    },
+    {
+      "id": 387,
+      "ts": "2026-12-02T23:17:30+00:00",
+      "day": 14,
+      "cmd": "site_edit",
+      "args": {
+        "site": "poi_153",
+        "source": "Baltimore DHCD Reinvest Baltimore Annual Report 2024 (Broadway East Impact Investment Area; VBNs fell from over 16,000 to under 13,000); OSM Nominatim street check"
+      },
+      "before": {
+        "name": "Broadway East vacant rowhouse",
+        "brief": "A boarded vacant rowhouse with squatters or a hiding survivor and structural hazards.",
+        "category": "Residential"
+      },
+      "after": {
+        "name": "Vacant boarded rowhouse, E. Hoffman Street (Broadway East)",
+        "brief": "One of Broadway East's boarded vacant rowhouses on the 1100s-block-style row of E. Hoffman Street between N. Washington and N. Chester Streets; rotten floors, a collapsed rear wall, squatters.",
+        "category": "Residential"
+      },
+      "party": null,
+      "site_id": "poi_153",
+      "legacy_line": null
+    },
+    {
+      "id": 388,
+      "ts": "2026-12-02T23:17:32+00:00",
+      "day": 14,
+      "cmd": "site_edit",
+      "args": {
+        "site": "poi_153",
+        "source": "Baltimore DHCD Reinvest Baltimore Annual Report 2024; OSM Nominatim street check"
+      },
+      "before": {
+        "name": "Vacant boarded rowhouse, E. Hoffman Street (Broadway East)",
+        "brief": "One of Broadway East's boarded vacant rowhouses on the 1100s-block-style row of E. Hoffman Street between N. Washington and N. Chester Streets; rotten floors, a collapsed rear wall, squatters.",
+        "category": "Residential"
+      },
+      "after": {
+        "name": "Vacant boarded rowhouse, E. Hoffman Street (Broadway East)",
+        "brief": "A boarded vacant rowhouse on E. Hoffman Street between N. Washington and N. Chester Streets, Broadway East: rotten floors, a collapsed rear wall, squatters.",
+        "category": "Residential"
+      },
+      "party": null,
+      "site_id": "poi_153",
+      "legacy_line": null
+    },
+    {
+      "id": 389,
+      "ts": "2026-12-02T23:18:09+00:00",
+      "day": 14,
+      "cmd": "make_house_apply",
+      "args": {
+        "file": "poi_150_house.json",
+        "type": "corner_store_rowhouse",
+        "zones": [
+          "B1",
+          "B2",
+          "Y0",
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "Y1",
+          "Y2",
+          "U1",
+          "U2",
+          "U3",
+          "U4"
+        ],
+        "edges": 16,
+        "osm_way": 336241529
+      },
+      "before": null,
+      "after": {
+        "zones": 14
+      },
+      "party": null,
+      "site_id": "poi_150",
+      "legacy_line": null
+    },
+    {
+      "id": 390,
+      "ts": "2026-12-02T23:18:15+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_150_G1_1",
+        "zone": "G1",
+        "profile": "dormant",
+        "count": 2,
+        "state": "dormant",
+        "note": "Two customers standing at the Plexiglas counter where the line froze on Day 1"
+      },
+      "before": null,
+      "after": {
+        "count": 2,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_150",
+      "legacy_line": null
+    },
+    {
+      "id": 391,
+      "ts": "2026-12-02T23:18:15+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_150_G2_1",
+        "zone": "G2",
+        "profile": "dormant",
+        "count": 1,
+        "state": "dormant",
+        "note": "The clerk, Darnell, on his stool behind the glass; locked in by the owner"
+      },
+      "before": null,
+      "after": {
+        "count": 1,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_150",
+      "legacy_line": null
+    },
+    {
+      "id": 392,
+      "ts": "2026-12-02T23:18:15+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_150_Y2_1",
+        "zone": "Y2",
+        "profile": "dormant",
+        "count": 2,
+        "state": "dormant",
+        "note": "Two former customers slumped against the alley wall"
+      },
+      "before": null,
+      "after": {
+        "count": 2,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_150",
+      "legacy_line": null
+    },
+    {
+      "id": 393,
+      "ts": "2026-12-02T23:18:15+00:00",
+      "day": 14,
+      "cmd": "zombies_import_setup",
+      "args": {
+        "file": "poi_150_zombie_setup.json",
+        "sha256": "f0c33ac7a0c8e8260f45d2c3d6f12dc3fcf9e99ef1d9ca0f42f7e1577dcd596a",
+        "provenance": "Set-piece house job 2026-12-02: standard Handbook wake rules; groups placed per the corner-store story (shoppers frozen at the Plexiglas counter, the clerk locked behind it, two in the alley).",
+        "earshot": 4,
+        "masks": 0,
+        "groups": [
+          "zg_poi_150_G1_1",
+          "zg_poi_150_G2_1",
+          "zg_poi_150_Y2_1"
+        ],
+        "scene_features": []
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_150",
+      "legacy_line": null
+    },
+    {
+      "id": 394,
+      "ts": "2026-12-02T23:19:18+00:00",
+      "day": 14,
+      "cmd": "import_descriptions",
+      "args": {
+        "file": "poi_150_descriptions.json",
+        "sha256": "6e4631533f2879ab09e9f2255b592159c63f8edda5f04ab30bea3f5ed53d0b89",
+        "zones": 14,
+        "replaced_rows": 0,
+        "untied_look_closer": 0
+      },
+      "before": null,
+      "after": {
+        "zones": [
+          "B1",
+          "B2",
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "U1",
+          "U2",
+          "U3",
+          "U4",
+          "Y0",
+          "Y1",
+          "Y2"
+        ]
+      },
+      "party": null,
+      "site_id": "poi_150",
+      "legacy_line": null
+    },
+    {
+      "id": 395,
+      "ts": "2026-12-02T23:19:47+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_150_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_150",
+      "legacy_line": null
+    },
+    {
+      "id": 396,
+      "ts": "2026-12-02T23:22:44+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_131_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_131",
+      "legacy_line": null
+    },
+    {
+      "id": 397,
+      "ts": "2026-12-02T23:22:44+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_132_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_132",
+      "legacy_line": null
+    },
+    {
+      "id": 398,
+      "ts": "2026-12-02T23:22:44+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_133_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_133",
+      "legacy_line": null
+    },
+    {
+      "id": 399,
+      "ts": "2026-12-02T23:22:44+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_134_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_134",
+      "legacy_line": null
+    },
+    {
+      "id": 400,
+      "ts": "2026-12-02T23:22:44+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_135_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_135",
+      "legacy_line": null
+    },
+    {
+      "id": 401,
+      "ts": "2026-12-02T23:24:13+00:00",
+      "day": 14,
+      "cmd": "make_house_apply",
+      "args": {
+        "file": "poi_153_house.json",
+        "type": "vacant_rowhouse",
+        "zones": [
+          "B1",
+          "B2",
+          "Y0",
+          "G1",
+          "G2",
+          "G3",
+          "Y1",
+          "U1",
+          "U2",
+          "U3"
+        ],
+        "edges": 10,
+        "osm_way": 336283705
+      },
+      "before": null,
+      "after": {
+        "zones": 10
+      },
+      "party": null,
+      "site_id": "poi_153",
+      "legacy_line": null
+    },
+    {
+      "id": 402,
+      "ts": "2026-12-02T23:24:15+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_153_U1_1",
+        "zone": "U1",
+        "profile": "dormant",
+        "count": 2,
+        "state": "dormant",
+        "note": "Two men on mattresses under coats in the front bedroom, former squatters who did not leave"
+      },
+      "before": null,
+      "after": {
+        "count": 2,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_153",
+      "legacy_line": null
+    },
+    {
+      "id": 403,
+      "ts": "2026-12-02T23:24:15+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_153_B1_1",
+        "zone": "B1",
+        "profile": "dormant",
+        "count": 1,
+        "state": "dormant",
+        "note": "Pinned under the collapsed coal chute at the back of the flooded cellar; cannot climb out"
+      },
+      "before": null,
+      "after": {
+        "count": 1,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_153",
+      "legacy_line": null
+    },
+    {
+      "id": 404,
+      "ts": "2026-12-02T23:24:15+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_153_Y1_1",
+        "zone": "Y1",
+        "profile": "dormant",
+        "count": 1,
+        "state": "dormant",
+        "note": "Hunched against the fallen fence in the weeds; rubble noise from the kitchen wakes him"
+      },
+      "before": null,
+      "after": {
+        "count": 1,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_153",
+      "legacy_line": null
+    },
+    {
+      "id": 405,
+      "ts": "2026-12-02T23:24:15+00:00",
+      "day": 14,
+      "cmd": "zombies_import_setup",
+      "args": {
+        "file": "poi_153_zombie_setup.json",
+        "sha256": "39a27d2e68f6be47cbbc7a62096c2d221a0b101c45abcb87d4e9c032abe914b4",
+        "provenance": "Set-piece house job 2026-12-02: standard Handbook wake rules; a vacant house draws people in, so dormant sleepers lie in the upper front room, one is pinned in the cellar debris, one sits against the fallen fence in the yard.",
+        "earshot": 4,
+        "masks": 0,
+        "groups": [
+          "zg_poi_153_U1_1",
+          "zg_poi_153_B1_1",
+          "zg_poi_153_Y1_1"
+        ],
+        "scene_features": []
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_153",
+      "legacy_line": null
+    },
+    {
+      "id": 406,
+      "ts": "2026-12-02T23:24:18+00:00",
+      "day": 14,
+      "cmd": "import_descriptions",
+      "args": {
+        "file": "poi_153_descriptions.json",
+        "sha256": "77b82a76e4fb8d162d4a0713dcede6b4d90ab0e5e5312502ce87f6a79869af9b",
+        "zones": 10,
+        "replaced_rows": 0,
+        "untied_look_closer": 0
+      },
+      "before": null,
+      "after": {
+        "zones": [
+          "B1",
+          "B2",
+          "G1",
+          "G2",
+          "G3",
+          "U1",
+          "U2",
+          "U3",
+          "Y0",
+          "Y1"
+        ]
+      },
+      "party": null,
+      "site_id": "poi_153",
+      "legacy_line": null
+    },
+    {
+      "id": 407,
+      "ts": "2026-12-02T23:24:48+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_153_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_153",
+      "legacy_line": null
+    },
+    {
+      "id": 408,
+      "ts": "2026-12-02T23:27:33+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_121_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_121",
+      "legacy_line": null
+    },
+    {
+      "id": 409,
+      "ts": "2026-12-02T23:27:33+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_122_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_122",
+      "legacy_line": null
+    },
+    {
+      "id": 410,
+      "ts": "2026-12-02T23:27:33+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_123_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_123",
+      "legacy_line": null
+    },
+    {
+      "id": 411,
+      "ts": "2026-12-02T23:27:33+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_124_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_124",
+      "legacy_line": null
+    },
+    {
+      "id": 412,
+      "ts": "2026-12-02T23:27:33+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_125_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_125",
+      "legacy_line": null
+    },
+    {
+      "id": 413,
+      "ts": "2026-12-02T23:27:45+00:00",
+      "day": 14,
+      "cmd": "set_identities",
+      "args": {
+        "count": 18,
+        "source": "Louis 2026-12-02"
+      },
+      "before": {
+        "alex_mercer": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "andre_pruitt": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "anthony_delgado": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "curtis_hollins": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "daniel_price": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "denise_carter": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "elena_park": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "frank_kowalski": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "gwen_marshall": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "isaiah_brooks": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "james_mckenna": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "josie_calloway": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "marcus_reed": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "marisol_vega": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "maya_thompson": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "priya_shah": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "rachel_levin": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "sarah_whitfield": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        }
+      },
+      "after": {
+        "alex_mercer": {
+          "gender": "man",
+          "pronouns": "he/him",
+          "race_ethnicity": "white",
+          "appearance": null
+        },
+        "andre_pruitt": {
+          "gender": "man",
+          "pronouns": "he/him",
+          "race_ethnicity": "Black",
+          "appearance": null
+        },
+        "anthony_delgado": {
+          "gender": "man",
+          "pronouns": "he/him",
+          "race_ethnicity": "Latino",
+          "appearance": null
+        },
+        "curtis_hollins": {
+          "gender": "man",
+          "pronouns": "he/him",
+          "race_ethnicity": "Black",
+          "appearance": null
+        },
+        "daniel_price": {
+          "gender": "man",
+          "pronouns": "he/him",
+          "race_ethnicity": "white",
+          "appearance": null
+        },
+        "denise_carter": {
+          "gender": "woman",
+          "pronouns": "she/her",
+          "race_ethnicity": "Black",
+          "appearance": null
+        },
+        "elena_park": {
+          "gender": "woman",
+          "pronouns": "she/her",
+          "race_ethnicity": "Korean American",
+          "appearance": null
+        },
+        "frank_kowalski": {
+          "gender": "man",
+          "pronouns": "he/him",
+          "race_ethnicity": "white (Polish American)",
+          "appearance": null
+        },
+        "gwen_marshall": {
+          "gender": "woman",
+          "pronouns": "she/her",
+          "race_ethnicity": "Black",
+          "appearance": null
+        },
+        "isaiah_brooks": {
+          "gender": "man",
+          "pronouns": "he/him",
+          "race_ethnicity": "Black",
+          "appearance": null
+        },
+        "james_mckenna": {
+          "gender": "man",
+          "pronouns": "he/him",
+          "race_ethnicity": "white (Irish American)",
+          "appearance": null
+        },
+        "josie_calloway": {
+          "gender": "woman",
+          "pronouns": "she/her",
+          "race_ethnicity": "Black",
+          "appearance": null
+        },
+        "marcus_reed": {
+          "gender": "man",
+          "pronouns": "he/him",
+          "race_ethnicity": "Black",
+          "appearance": null
+        },
+        "marisol_vega": {
+          "gender": "woman",
+          "pronouns": "she/her",
+          "race_ethnicity": "Latina",
+          "appearance": null
+        },
+        "maya_thompson": {
+          "gender": "woman",
+          "pronouns": "she/her",
+          "race_ethnicity": "Black",
+          "appearance": null
+        },
+        "priya_shah": {
+          "gender": "woman",
+          "pronouns": "she/her",
+          "race_ethnicity": "South Asian (Indian American)",
+          "appearance": null
+        },
+        "rachel_levin": {
+          "gender": "woman",
+          "pronouns": "she/her",
+          "race_ethnicity": "white, Jewish",
+          "appearance": null
+        },
+        "sarah_whitfield": {
+          "gender": "woman",
+          "pronouns": "she/her",
+          "race_ethnicity": "white",
+          "appearance": null
+        }
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 414,
+      "ts": "2026-12-02T23:27:51+00:00",
+      "day": 14,
+      "cmd": "char set",
+      "args": {
+        "char": "marcus_reed",
+        "field": "appearance",
+        "value": "test"
+      },
+      "before": {
+        "appearance": null
+      },
+      "after": {
+        "appearance": "test"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 415,
+      "ts": "2026-12-02T23:27:51+00:00",
+      "day": 14,
+      "cmd": "char set",
+      "args": {
+        "char": "marcus_reed",
+        "field": "appearance",
+        "value": "null"
+      },
+      "before": {
+        "appearance": "test"
+      },
+      "after": {
+        "appearance": null
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 416,
+      "ts": "2026-12-02T23:27:51+00:00",
+      "day": 14,
+      "cmd": "char set",
+      "args": {
+        "char": "marcus_reed",
+        "field": "gender",
+        "value": "nonbinary"
+      },
+      "before": {
+        "gender": "man"
+      },
+      "after": {
+        "gender": "nonbinary"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 417,
+      "ts": "2026-12-02T23:27:51+00:00",
+      "day": 14,
+      "cmd": "char set",
+      "args": {
+        "char": "marcus_reed",
+        "field": "gender",
+        "value": "man"
+      },
+      "before": {
+        "gender": "nonbinary"
+      },
+      "after": {
+        "gender": "man"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 418,
+      "ts": "2026-12-02T23:28:51+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_147_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_147",
+      "legacy_line": null
+    },
+    {
+      "id": 419,
+      "ts": "2026-12-02T23:28:51+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_148_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_148",
+      "legacy_line": null
+    },
+    {
+      "id": 420,
+      "ts": "2026-12-02T23:28:51+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_149_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_149",
+      "legacy_line": null
+    },
+    {
+      "id": 421,
+      "ts": "2026-12-02T23:28:51+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_114_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_114",
+      "legacy_line": null
+    },
+    {
+      "id": 422,
+      "ts": "2026-12-02T23:28:51+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_014_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_014",
+      "legacy_line": null
+    },
+    {
+      "id": 423,
+      "ts": "2026-12-02T23:28:51+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_043_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_043",
+      "legacy_line": null
+    },
+    {
+      "id": 424,
+      "ts": "2026-12-02T23:28:54+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_126_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_126",
+      "legacy_line": null
+    },
+    {
+      "id": 425,
+      "ts": "2026-12-02T23:28:54+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_127_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_127",
+      "legacy_line": null
+    },
+    {
+      "id": 426,
+      "ts": "2026-12-02T23:28:54+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_128_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_128",
+      "legacy_line": null
+    },
+    {
+      "id": 427,
+      "ts": "2026-12-02T23:28:54+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_129_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_129",
+      "legacy_line": null
+    },
+    {
+      "id": 428,
+      "ts": "2026-12-02T23:28:54+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_130_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_130",
+      "legacy_line": null
+    },
+    {
+      "id": 429,
+      "ts": "2026-12-02T23:32:55+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_141_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_141",
+      "legacy_line": null
+    },
+    {
+      "id": 430,
+      "ts": "2026-12-02T23:32:55+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_142_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_142",
+      "legacy_line": null
+    },
+    {
+      "id": 431,
+      "ts": "2026-12-02T23:32:55+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_143_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_143",
+      "legacy_line": null
+    },
+    {
+      "id": 432,
+      "ts": "2026-12-02T23:32:55+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_144_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_144",
+      "legacy_line": null
+    },
+    {
+      "id": 433,
+      "ts": "2026-12-02T23:32:55+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_145_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_145",
+      "legacy_line": null
+    },
+    {
+      "id": 434,
+      "ts": "2026-12-02T23:32:55+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_146_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_146",
       "legacy_line": null
     }
   ],

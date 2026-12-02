@@ -1,0 +1,1831 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-02T23:40:59+00:00",
+  "site_id": "poi_153",
+  "title": "Boarded vacant rowhouse, Broadway East",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_153",
+    "title": "Boarded vacant rowhouse, Broadway East",
+    "zones": [
+      {
+        "id": "B1",
+        "name": "Flooded cellar",
+        "scene_feature": "A low brick cellar holding knee-deep black water, a floating mat of trash and a rusted boiler standing in the wet.",
+        "layout": {
+          "x": 310,
+          "y": 90,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "be_cellar_waterline",
+            "player_text": "A tide line of black scum stands a foot above the water, and the brick under it is furred green.",
+            "gm_note": "Water is knee-deep and rising slowly in rain. Anything dropped in is lost. Texture, and a warning that the floor is soft beneath."
+          },
+          {
+            "id": "be_cellar_boiler",
+            "player_text": "The boiler is a big cast-iron sectional unit with its jacket torn off, and a copper line has been cut out of it.",
+            "gm_note": "Already scrapped. Nothing to take but a heavy pipe wrench left on the boiler top (improvised club)."
+          },
+          {
+            "id": "be_cellar_chute",
+            "player_text": "At the back a mound of brick and splintered planks blocks the old coal chute, and a hand sticks out of it, still.",
+            "gm_note": "The dormant under the debris. A quiet, careful approach is fine; splashing is Noticeable to the cellar group."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "heavy pipe wrench (on top of the boiler)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Rainwater and a broken main have flooded the cellar. A dormant lies pinned under the collapsed coal chute at the rear, stuck in the debris, and cannot climb out. The stair from G2 comes down into the water.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "Knee-deep standing water hides broken glass and a missing floor drain.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Wading fast makes splashing: Noticeable (1 on d6) to the group in the cellar.",
+            "avoidance": "Move slowly along the wall; probe with a stick."
+          },
+          {
+            "kind": "environment",
+            "summary": "The lower steps of the cellar stair are rotten and slick.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "A fall on the stair is a Loud event heard through the floor in G2.",
+            "avoidance": "Hold the rail on the wall side and test each step."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "B2",
+        "name": "Front vault",
+        "scene_feature": "A dry brick vault under the street with an old coal bin, a ledge of broken shelving and one iron-barred light well high in the front wall.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "be_vault_ledge",
+            "player_text": "A dry ledge along the wall holds a coffee can of nails, a cracked bucket and a scrap of blanket gone stiff with mold.",
+            "gm_note": "Texture; the blanket is mold. A coffee can of hex bolts and nails is junk."
+          },
+          {
+            "id": "be_vault_lightwell",
+            "player_text": "Light falls through a barred light well at street level, and a stripe of day lies across the bricks.",
+            "gm_note": "From the light well a person on the sidewalk can look down, and people in the vault can see shoes on the pavement."
+          },
+          {
+            "id": "be_vault_stash",
+            "player_text": "Behind loose bricks in the coal bin, a plastic bag holds two cans and a lighter wrapped in a rag.",
+            "gm_note": "Lamont's emergency stash: 1 ration-day and a lighter. A search is required."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "canned food in a bag (behind loose bricks in the coal bin)",
+            "qty": 1,
+            "unit": "ration-day",
+            "provisional": true
+          },
+          {
+            "item": "butane lighter (wrapped in a rag)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The one dry part of the cellar. Squatters stashed things here; an old well-hidden stash. Raised floor of broken planks hides the water.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "Y0",
+        "name": "Front steps",
+        "scene_feature": "Three cracked concrete steps under a boarded front door, a rusty city notice and a row of boarded windows down the whole block.",
+        "layout": {
+          "x": 595,
+          "y": 380,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "be_steps_notice",
+            "player_text": "A weather-faded orange notice on the door announces that the building is vacant and unfit; it is dated years before.",
+            "gm_note": "A city vacant building notice, long out of date. Real-world texture: the city's own count of such notices is in the prep."
+          },
+          {
+            "id": "be_steps_plywood",
+            "player_text": "The plywood over the door is stamped with a contractor's spray-painted code, but one corner has no nail and the edge is scuffed bright.",
+            "gm_note": "The door panel is quietly removable: 4 screws that turn by hand with a trace of oil. Prying it off is Noticeable."
+          },
+          {
+            "id": "be_steps_row",
+            "player_text": "Every house on the block is boarded to the same gray plywood, and the shape of the row goes on in both directions like a line of closed eyes.",
+            "gm_note": "Texture; no other house on the block matters. Scouting reveals roofs are contiguous."
+          }
+        ],
+        "inventory": [],
+        "gm_notes": "Street front. Baltimore's vacant building notice is stapled up. The plywood panel over the door is on a hidden screw; Lamont installed it so it lifts out quietly.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The top step is hollow and cracked.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Stamping on it is Noticeable (1 on d6) to the front room (G1).",
+            "avoidance": "Step on the outer edge."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "G1",
+        "name": "Front room",
+        "scene_feature": "A front room of peeling plaster, a sagging ceiling, a stained mattress under the boarded window and a floor that rolls underfoot.",
+        "layout": {
+          "x": 850,
+          "y": 380,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "be_front_chalk",
+            "player_text": "Chalk arrows run across the floorboards in a zigzag from the door to the stair, each one in the same hand.",
+            "gm_note": "Lamont's safe path across the rotten floor. Following the arrows is Quiet. Straying is a roll of falling through."
+          },
+          {
+            "id": "be_front_needles",
+            "player_text": "Needles and bottle caps lie by the baseboard in a drift, and a plastic jug stands half full of something yellow.",
+            "gm_note": "Needles: stepping barefoot or sweeping blind risks a prick. Quiet. A jug of filtered rainwater: 1 potable person-day."
+          },
+          {
+            "id": "be_front_window",
+            "player_text": "Gaps between the plywood on the front window let you see a slice of the street and the next house's blank boards.",
+            "gm_note": "Vantage over Hoffman Street; hidden watching is possible."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "jug of rainwater (by the baseboard, cloudy)",
+            "qty": 1,
+            "unit": "potable person-day",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Squatters' front room. A rotten floor patch under the window (hazard) is chalk-marked by Lamont where it is safe. The dormants are upstairs; this room is quiet, with the safe path chalked in arrows.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "A section of floor under the front window is rotten through; unmarked boards flex and crack.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Stepping off the chalk path: falling through is a Loud event and drops a character to the cellar (B2), one storey, 1d6 damage.",
+            "avoidance": "Follow the chalk arrows or hug the party wall where the joists are sound."
+          },
+          {
+            "kind": "environment",
+            "summary": "Needles and trash are scattered on the floor.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Handling the pile carelessly risks a puncture; sweeping with a foot is Quiet.",
+            "avoidance": "Wear boots and look before kneeling."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "G2",
+        "name": "Middle room and stair",
+        "scene_feature": "A dim windowless middle room with a stair climbing the party wall, two treads gone, and a black hole in the floor beside it that falls to the cellar.",
+        "layout": {
+          "x": 595,
+          "y": 235,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "be_stair_treads",
+            "player_text": "Two treads of the stair are gone and a third hangs by one nail; the stringer beneath is black with age.",
+            "gm_note": "Stepping up quietly requires testing; the missing treads can be hopped with a short jump (Noticeable if a clumsy one)."
+          },
+          {
+            "id": "be_mid_hole",
+            "player_text": "A ragged hole beside the stair opens on the dark cellar, and a smell of wet brick rises from it.",
+            "gm_note": "The cellar stair is down through the hole: a wooden stair ten steps. Falling in is 1 storey, Loud."
+          },
+          {
+            "id": "be_mid_prop",
+            "player_text": "A fresh-cut two-by-four props the sagging ceiling, jammed in with wedges.",
+            "gm_note": "Lamont's prop. Knocking it out collapses a section of the ceiling: Loud and wakes the group above."
+          }
+        ],
+        "inventory": [],
+        "gm_notes": "Hub. The stair up (to U2) has two missing treads, a gap that must be stepped over; the cellar stair is a hatch-like opening in the floor. The sagging ceiling is held by a prop.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "Two stair treads are missing and the stringers are rotten.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "A misstep on the stair is a Noticeable noise (1 on d6) to the group in U1 above.",
+            "avoidance": "Step over the gap on the wall side, keeping to the stringer."
+          },
+          {
+            "kind": "environment",
+            "summary": "A hole in the floor beside the stair drops to the flooded cellar.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Falling through is a Loud event heard in G1, G3 and B1; it drops a character one storey with 1d6 damage.",
+            "avoidance": "Keep to the wall and use a light."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "G3",
+        "name": "Rear kitchen",
+        "scene_feature": "A gutted kitchen open to the sky at the back, where the rear wall has fallen out into a pile of brick and daylight pours over the broken floor.",
+        "layout": {
+          "x": 850,
+          "y": 235,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "be_kitchen_rubble",
+            "player_text": "The back wall is a slope of loose brick running out to the yard, with sun on it and weeds in the cracks.",
+            "gm_note": "The collapse: scrambling across the rubble is Noticeable (1 on d6) unless carefully done; it is the squatters' route."
+          },
+          {
+            "id": "be_kitchen_stove",
+            "player_text": "A stripped gas range stands on one wall with its burners gone, and a rust-ringed sink hangs from one pipe.",
+            "gm_note": "Scrapped long ago. Nothing to take; the gas is out."
+          },
+          {
+            "id": "be_kitchen_scraps",
+            "player_text": "A milk crate by the sink holds a camp pot, a spoon, a roll of duct tape and a half bag of dry rice.",
+            "gm_note": "Squatters' scraps: dry rice (1 ration-day), a camp pot and duct tape."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "half bag of rice (in a milk crate)",
+            "qty": 1,
+            "unit": "ration-day",
+            "provisional": true
+          },
+          {
+            "item": "camp pot and duct tape (in the milk crate)",
+            "qty": 1,
+            "unit": "set",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The rear wall collapsed into the yard some winters ago and has been propped with scrap. The floor is rotten near the wall. This is the squatters' back door.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The kitchen floor is rotten near the broken rear wall; boards give way.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Falling through is a Loud event and drops a character to the cellar (B1) with 1d6 damage.",
+            "avoidance": "Cross on the chalked line or step on the party wall edge."
+          },
+          {
+            "kind": "environment",
+            "summary": "Loose brick on the collapse slope rolls underfoot.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Dislodged brick clatters across the yard: Noticeable (1 on d6) to Y1.",
+            "avoidance": "Test each brick; move on hands and feet."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "Y1",
+        "name": "Back yard",
+        "scene_feature": "A back yard of weeds waist-high, a collapsed fence, a slope of fallen brick against the rear of the house and a shopping cart on its side.",
+        "layout": {
+          "x": 595,
+          "y": 90,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "be_yard_rope",
+            "player_text": "A thick rope with knots every foot hangs from an upper window to the weeds, tied off round a rusted bar.",
+            "gm_note": "Lamont's escape rope from U3. A quiet descent: 1 turn. Climbing up takes a round and is Quiet."
+          },
+          {
+            "id": "be_yard_cart",
+            "player_text": "A shopping cart lies in the weeds holding a heap of salvaged copper pipe and a car battery gone dead.",
+            "gm_note": "Scrap copper: trade goods, not food. The battery is dead."
+          },
+          {
+            "id": "be_yard_figure",
+            "player_text": "A man in work clothes sits hunched against the fallen fence under the weeds, hands in his lap.",
+            "gm_note": "A dormant, a former squatter. Avoidable; he is at the rubble edge so brick noise wakes him."
+          }
+        ],
+        "inventory": [],
+        "gm_notes": "The yard is overgrown. A rope hangs from the upper rear window (U3) to the weeds. The alley is not here; the yard runs to a chain-link line then a vacant lot.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "Waist-high weeds hide holes and broken glass.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Moving fast makes noise: Noticeable (1 on d6) to G3.",
+            "avoidance": "Move slowly and keep to the rubble line."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "U1",
+        "name": "Front bedroom",
+        "scene_feature": "A front bedroom with plywood across the windows, two mattresses on the floor in a nest of coats and a smell of damp and sweat.",
+        "layout": {
+          "x": 1135,
+          "y": 235,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "be_front_mattress",
+            "player_text": "Two sleepers lie under coats on the mattresses, faces turned to the wall, breathing too slow and too shallow.",
+            "gm_note": "Two dormants. A fight is Loud and wakes both. A cautious pass along the party wall is Quiet."
+          },
+          {
+            "id": "be_front_coats",
+            "player_text": "A hook by the door holds a thick canvas work jacket, and its pocket sags with something heavy.",
+            "gm_note": "A jacket with a flashlight (dead batteries) and 5 dollars in change. Taking it is quiet; the mattress sleepers do not wake."
+          },
+          {
+            "id": "be_front_plywood",
+            "player_text": "A glint of daylight at the corner of the window plywood shows the roofs of the row beyond.",
+            "gm_note": "A person may squeeze out here onto the contiguous roofs; Noticeable (1 on d6) if the board is pried."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "dead flashlight (in the jacket pocket)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The squatters' sleeping room. Two dormants lie on the mattresses, former squatters who did not leave. The floor is sound along the party wall; the middle is rotten.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The middle of the bedroom floor is rotten; the boards bow underfoot.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Falling through is a Loud event and drops a character to the front room (G1), 1d6 damage.",
+            "avoidance": "Stay on the party wall side where the joists are sound."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "U2",
+        "name": "Upper landing",
+        "scene_feature": "A narrow landing at the head of the stair, with a skylight patched with a tarp and a ladder bolted to the wall under it.",
+        "layout": {
+          "x": 1390,
+          "y": 235,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "be_land_ladder",
+            "player_text": "A steel ladder is bolted to the wall beneath the tarp-patched skylight, rungs polished by hands.",
+            "gm_note": "The roof hatch: the roofs are contiguous and the squatters use them to reach the alley end. Quiet to climb."
+          },
+          {
+            "id": "be_land_tally",
+            "player_text": "A section of plaster by the ladder is scratched with tally marks and a string of letters, dates crossed through in groups of five.",
+            "gm_note": "Tavon's tally of days; the last mark is Day 13."
+          },
+          {
+            "id": "be_land_stair",
+            "player_text": "The head of the stair has a rope handhold tied to the newel and a bucket of broken bricks stacked beside it for thrown warnings.",
+            "gm_note": "A tripwire alarm: a string of cans tied across the top step. Lamont's alarm; Noticeable if kicked."
+          }
+        ],
+        "inventory": [],
+        "gm_notes": "A hub. The ladder to the roof hatch is here. Tavon keeps watch here.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The landing boards are cracked along the stair side.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "A heavy tread is a Noticeable noise to U1 and U3.",
+            "avoidance": "Keep to the wall side."
+          }
+        ],
+        "npcs": [
+          {
+            "id": "be_tavon_gaskins",
+            "name": "Tavon Gaskins",
+            "age": 12,
+            "job": "Student",
+            "want": "To stay with his uncle and get something to eat other than rice.",
+            "fear": "Being sent away, and the sleepers in the front room.",
+            "true_fact": "He watches from the landing and counts the shapes in the street from the roof hatch every morning; he knows when the sleepers last moved.",
+            "mistaken_belief": "That the front-room sleepers are only sick and will recover.",
+            "reason_to_cooperate": "He is hungry and bored and will talk to anyone who is kind and gives him something to do.",
+            "gm_notes": "Quick, bright, frightened of adults he does not know. He will warn the party about the chalk path if approached gently. He climbs to the roof at a signal."
+          }
+        ],
+        "exits": []
+      },
+      {
+        "id": "U3",
+        "name": "Rear room",
+        "scene_feature": "A back room with a window over the yard, a sleeping bag, a camp lantern and a rope-lashed bundle by the sill.",
+        "layout": {
+          "x": 1135,
+          "y": 90,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "be_rear_bundle",
+            "player_text": "A tied bundle sits by the window with a rope coiled over it, ready to throw down.",
+            "gm_note": "Lamont's go-bag: rope and a small first-aid kit (1 set)."
+          },
+          {
+            "id": "be_rear_sleepingbag",
+            "player_text": "A sleeping bag lies on the only sound patch of floor, with a tin cup and a Bible beside it.",
+            "gm_note": "Lamont's bed; the Bible has a list of names on the flyleaf (squatter community)."
+          },
+          {
+            "id": "be_rear_roof",
+            "player_text": "Out of the window a lean-to of old tin shelters a ledge, and from it you can step to the roof of the next house.",
+            "gm_note": "A way out to the roofs; Quiet if done slowly."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "small first-aid kit (in the bundle)",
+            "qty": 1,
+            "unit": "set",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Lamont's refuge. The rope to the yard is tied here. The floor under the sill is rotten and was chalk-marked.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The floor by the rear window is rotten where rain comes in.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Falling through is a Loud event and drops a character to the kitchen (G3), 1d6 damage.",
+            "avoidance": "Step on the chalked patch by the sleeping bag."
+          }
+        ],
+        "npcs": [
+          {
+            "id": "be_lamont_gaskins",
+            "name": "Lamont Gaskins",
+            "age": 47,
+            "job": "Former Port of Baltimore dockhand, scrapper",
+            "want": "To keep his nephew Tavon alive and fed until someone organized comes.",
+            "fear": "That the party will turn out to be raiders or that Tavon will wander into the sleepers.",
+            "true_fact": "He knows every sound board in the row because he chalked them, and the sleepers in the front room are two men who shared this house before the dying started.",
+            "mistaken_belief": "That the two sleepers are sleeping off something and will wake in time.",
+            "reason_to_cooperate": "He has no food, no medicine for Tavon's cough and no way to carry what the boy needs; he will trade the roof route and what he knows about the neighbourhood for help.",
+            "gm_notes": "Low voice, heavy hands, dry humour. Not a fighter but will use the pipe on the stair to protect Tavon. Kind but frightened and watchful; trusts quiet people."
+          }
+        ],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "B1",
+        "B2"
+      ],
+      [
+        "B1",
+        "G2"
+      ],
+      [
+        "Y0",
+        "G1"
+      ],
+      [
+        "G1",
+        "G2"
+      ],
+      [
+        "G2",
+        "G3"
+      ],
+      [
+        "G3",
+        "Y1"
+      ],
+      [
+        "G2",
+        "U2"
+      ],
+      [
+        "U2",
+        "U1"
+      ],
+      [
+        "U2",
+        "U3"
+      ],
+      [
+        "U3",
+        "Y1"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_153",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_153",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-02T23:40:59+00:00",
+    "site_id": "poi_153",
+    "title": "Boarded vacant rowhouse, Broadway East",
+    "zones": [
+      {
+        "id": "Y0",
+        "name": "Front steps",
+        "walk_order": 1,
+        "scene_feature": "Three cracked concrete steps under a boarded front door, a rusty city notice and a row of boarded windows down the whole block.",
+        "read_aloud": "Three cracked concrete steps climb to a front door sealed with gray plywood, the same gray as every house on the row. An orange city notice, bleached nearly white, is stapled over the boards. Plywood fills every window up and down the block, so the street looks like a line of closed eyes. Weeds push out of the sidewalk seams. A cat skeleton lies by the bottom step, and somewhere behind the boards a dripping sound carries, slow and regular. No one is outside. The quiet is thick enough to hear your own boots.",
+        "look_closer": [
+          {
+            "text": "The orange notice says the building is vacant and unfit; the date is years old.",
+            "discoverable": {
+              "id": "be_steps_notice",
+              "player_text": "A weather-faded orange notice on the door announces that the building is vacant and unfit; it is dated years before.",
+              "gm_note": "A city vacant building notice, long out of date. Real-world texture: the city's own count of such notices is in the prep."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "One corner of the plywood has no nail, and its edge is scuffed bright by hands.",
+            "discoverable": {
+              "id": "be_steps_plywood",
+              "player_text": "The plywood over the door is stamped with a contractor's spray-painted code, but one corner has no nail and the edge is scuffed bright.",
+              "gm_note": "The door panel is quietly removable: 4 screws that turn by hand with a trace of oil. Prying it off is Noticeable."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Every house on the row is boarded the same way, in both directions.",
+            "discoverable": {
+              "id": "be_steps_row",
+              "player_text": "Every house on the block is boarded to the same gray plywood, and the shape of the row goes on in both directions like a line of closed eyes.",
+              "gm_note": "Texture; no other house on the block matters. Scouting reveals roofs are contiguous."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G1",
+            "zone": "Front room",
+            "text": "Dripping water and a faint creak of old boards."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "G1",
+            "zone": "Front room",
+            "text": "Boarded front door to front room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable (1 on d6): stamping the hollow top step or prying the plywood; heard in G1.",
+            "Quiet: lifting the loose panel by hand."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Real-place note: Baltimore's vacant building notices are real; the city count is in the prep.",
+            "The panel lifts out on four hand-turned screws: Lamont's quiet way in.",
+            "No sign of life is visible from the street by design."
+          ],
+          "complication": "A gust slaps the loose corner of the plywood against the door with a sharp knock.",
+          "sources": [
+            "https://dhcd.maryland.gov/Reinvest-Baltimore/Documents/Reinvest-Baltimore-Annual-Report-2024.pdf (DHCD Reinvest Baltimore Annual Report 2024: vacant building notices down from over 16,000 to under 13,000; 895 city-owned and 12,174 private; Broadway East is an Impact Investment Area)"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "G1",
+        "name": "Front room",
+        "walk_order": 2,
+        "scene_feature": "A front room of peeling plaster, a sagging ceiling, a stained mattress under the boarded window and a floor that rolls underfoot.",
+        "read_aloud": "Plaster hangs from the ceiling in gray scabs, and the only light is a few bright slits between the boards over the front window. The floor rolls underfoot like a plank on water. Chalk arrows in a hurried hand zigzag across the boards from the door toward the back of the house. A stained mattress lies under the window, and along the baseboard a drift of bottle caps and needles glitters. The air smells of old smoke, wet plaster and something sweetish underneath. A drip falls somewhere deeper in the house.",
+        "look_closer": [
+          {
+            "text": "The chalk arrows lead a zigzag path across the floor, each drawn in the same hand.",
+            "discoverable": {
+              "id": "be_front_chalk",
+              "player_text": "Chalk arrows run across the floorboards in a zigzag from the door to the stair, each one in the same hand.",
+              "gm_note": "Lamont's safe path across the rotten floor. Following the arrows is Quiet. Straying is a roll of falling through."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Needles and caps lie in a drift by the baseboard, beside a jug of cloudy water.",
+            "discoverable": {
+              "id": "be_front_needles",
+              "player_text": "Needles and bottle caps lie by the baseboard in a drift, and a plastic jug stands half full of something yellow.",
+              "gm_note": "Needles: stepping barefoot or sweeping blind risks a prick. Quiet. A jug of filtered rainwater: 1 potable person-day."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Through gaps in the plywood, a slice of the street and the next house's boards show.",
+            "discoverable": {
+              "id": "be_front_window",
+              "player_text": "Gaps between the plywood on the front window let you see a slice of the street and the next house's blank boards.",
+              "gm_note": "Vantage over Hoffman Street; hidden watching is possible."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "Y0",
+            "zone": "Front steps",
+            "text": "Wind knocking a loose board outside."
+          },
+          {
+            "zone_id": "G2",
+            "zone": "Middle room and stair",
+            "text": "The slow drip of water and a low creak."
+          },
+          {
+            "zone_id": "U1",
+            "zone": "Front bedroom",
+            "text": "A heavy fall from above would carry here."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "Y0",
+            "zone": "Front steps",
+            "text": "Front door out to the steps"
+          },
+          {
+            "zone_id": "G2",
+            "zone": "Middle room and stair",
+            "text": "Open doorway to the middle room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): falling through the rotten floor into the vault; heard in B2 and G2.",
+            "Quiet: following the chalk arrows."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The chalk path is Lamont's work; the rotten section is under the window.",
+            "Needles: a careless sweep or kneel risks a prick.",
+            "The room is quiet and the sleepers are upstairs."
+          ],
+          "complication": "A board shifts under your weight and the whole floor settles an inch with a groan.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "B2",
+              "zone": "Front vault",
+              "min_level": "loud",
+              "note": "A fall through the front room floor drops into the vault below"
+            }
+          ],
+          "earshot_in": [
+            {
+              "zone_id": "U1",
+              "zone": "Front bedroom",
+              "min_level": "loud",
+              "note": "A fall through the rotten bedroom floor lands in the front room below"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 95,
+              "name": "jug of rainwater (by the baseboard, cloudy)",
+              "qty": 1,
+              "unit": "potable person-day",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "G2",
+        "name": "Middle room and stair",
+        "walk_order": 3,
+        "scene_feature": "A dim windowless middle room with a stair climbing the party wall, two treads gone, and a black hole in the floor beside it that falls to the cellar.",
+        "read_aloud": "A dim middle room with no window, lit only by what drifts in from the front and the sagging rear. A stair climbs along the party wall, but two treads are simply gone and a third hangs on a single nail. Beside it a ragged hole in the floorboards opens on blackness, breathing a smell of wet brick. A freshly cut length of lumber props the sagging ceiling, wedged tight. Plaster dust lies on everything and holds the prints of boots that have walked here carefully, in a line, keeping to the wall.",
+        "look_closer": [
+          {
+            "text": "Two stair treads are missing, a third is loose, and the stringer under them is black.",
+            "discoverable": {
+              "id": "be_stair_treads",
+              "player_text": "Two treads of the stair are gone and a third hangs by one nail; the stringer beneath is black with age.",
+              "gm_note": "Stepping up quietly requires testing; the missing treads can be hopped with a short jump (Noticeable if a clumsy one)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A ragged hole beside the stair opens on the dark cellar below.",
+            "discoverable": {
+              "id": "be_mid_hole",
+              "player_text": "A ragged hole beside the stair opens on the dark cellar, and a smell of wet brick rises from it.",
+              "gm_note": "The cellar stair is down through the hole: a wooden stair ten steps. Falling in is 1 storey, Loud."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A fresh-cut two-by-four props the ceiling, and its wedges are new.",
+            "discoverable": {
+              "id": "be_mid_prop",
+              "player_text": "A fresh-cut two-by-four props the sagging ceiling, jammed in with wedges.",
+              "gm_note": "Lamont's prop. Knocking it out collapses a section of the ceiling: Loud and wakes the group above."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G1",
+            "zone": "Front room",
+            "text": "Wind in the boarded window."
+          },
+          {
+            "zone_id": "G3",
+            "zone": "Rear kitchen",
+            "text": "Brick settling and the drip of water."
+          },
+          {
+            "zone_id": "U2",
+            "zone": "Upper landing",
+            "text": "A tapping, like cans on a string."
+          },
+          {
+            "zone_id": "B1",
+            "zone": "Flooded cellar",
+            "text": "A slow splash, then nothing."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "G1",
+            "zone": "Front room",
+            "text": "Open doorway to the front room"
+          },
+          {
+            "zone_id": "G3",
+            "zone": "Rear kitchen",
+            "text": "Doorway to the rear kitchen"
+          },
+          {
+            "zone_id": "U2",
+            "zone": "Upper landing",
+            "text": "Gapped stair up to the landing"
+          },
+          {
+            "zone_id": "B1",
+            "zone": "Flooded cellar",
+            "text": "Rotten steps down to the cellar"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable (1 on d6): a misstep on the gapped stair; heard in U2 and U1.",
+            "Loud: falling through the floor hole or knocking out the prop; heard in B1, G1 and G3."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Hub of the house; everything routes through here.",
+            "The prop holds the first-floor ceiling; breaking it is Loud and drops plaster on the room.",
+            "Boot prints keep to the wall: the safe line."
+          ],
+          "complication": "Plaster dust sifts down from the ceiling and settles on the stair with a whisper.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "B1",
+              "zone": "Flooded cellar",
+              "min_level": "loud",
+              "note": "A fall through the floor or a collapsing prop carries down the cellar stair"
+            }
+          ],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "G3",
+        "name": "Rear kitchen",
+        "walk_order": 4,
+        "scene_feature": "A gutted kitchen open to the sky at the back, where the rear wall has fallen out into a pile of brick and daylight pours over the broken floor.",
+        "read_aloud": "Where the back wall should be there is only daylight. The rear of the house has fallen out in a slope of loose brick that runs down to a weedy yard, and sun lies across the floor like a spill. A cast-iron sink hangs by one pipe and a bare stove stands against the party wall, stripped of everything useful. A milk crate holds a camp pot and a roll of tape. The boards near the opening are dark and soft, and wind moves the weeds below. Everything seems to lean toward the open gap.",
+        "look_closer": [
+          {
+            "text": "A long slope of brick and weeds runs from the broken wall down to the yard.",
+            "discoverable": {
+              "id": "be_kitchen_rubble",
+              "player_text": "The back wall is a slope of loose brick running out to the yard, with sun on it and weeds in the cracks.",
+              "gm_note": "The collapse: scrambling across the rubble is Noticeable (1 on d6) unless carefully done; it is the squatters' route."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A stripped stove and a sagging sink are left; nothing in either is worth carrying.",
+            "discoverable": {
+              "id": "be_kitchen_stove",
+              "player_text": "A stripped gas range stands on one wall with its burners gone, and a rust-ringed sink hangs from one pipe.",
+              "gm_note": "Scrapped long ago. Nothing to take; the gas is out."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A milk crate holds a camp pot, tape and a half bag of rice.",
+            "discoverable": {
+              "id": "be_kitchen_scraps",
+              "player_text": "A milk crate by the sink holds a camp pot, a spoon, a roll of duct tape and a half bag of dry rice.",
+              "gm_note": "Squatters' scraps: dry rice (1 ration-day), a camp pot and duct tape."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G2",
+            "zone": "Middle room and stair",
+            "text": "Wood creaking in the dim room."
+          },
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "Wind in the tall weeds and a faint rustle."
+          },
+          {
+            "zone_id": "U3",
+            "zone": "Rear room",
+            "text": "A fall from above would carry here."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "G2",
+            "zone": "Middle room and stair",
+            "text": "Doorway to the middle room"
+          },
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "Broken wall out to yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable (1 on d6): brick rolling down the slope; heard in Y1.",
+            "Loud: falling through the rotten boards to the cellar; heard in B1 and G2."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The collapse is the squatters' real back door.",
+            "The party can cross the rubble slowly without a roll if they take their time.",
+            "The rice is Lamont's; he will notice it gone."
+          ],
+          "complication": "A loose brick slides from the pile and clacks down the slope into the yard.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "U3",
+              "zone": "Rear room",
+              "min_level": "loud",
+              "note": "A fall through the rear room floor lands in the kitchen below"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 96,
+              "name": "half bag of rice (in a milk crate)",
+              "qty": 1,
+              "unit": "ration-day",
+              "taken": 0
+            },
+            {
+              "id": 97,
+              "name": "camp pot and duct tape (in the milk crate)",
+              "qty": 1,
+              "unit": "set",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "Y1",
+        "name": "Back yard",
+        "walk_order": 5,
+        "scene_feature": "A back yard of weeds waist-high, a collapsed fence, a slope of fallen brick against the rear of the house and a shopping cart on its side.",
+        "read_aloud": "A back yard gone entirely to weeds, waist-high and bright green against the gray brick. A shopping cart lies on its side filled with twisted pipe, and the fence at the far end has fallen flat. The back of the house rises above, a ragged hole in it where the kitchen wall slid out, and above that a rope with a knot every foot hangs from an upper window. Against the fallen fence, a man in work clothes sits very still with his head bowed, like someone waiting for a bus that stopped running. Flies work the air around him.",
+        "look_closer": [
+          {
+            "text": "A knotted rope hangs from an upper window and is tied off round a rusted bar.",
+            "discoverable": {
+              "id": "be_yard_rope",
+              "player_text": "A thick rope with knots every foot hangs from an upper window to the weeds, tied off round a rusted bar.",
+              "gm_note": "Lamont's escape rope from U3. A quiet descent: 1 turn. Climbing up takes a round and is Quiet."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The shopping cart holds copper pipe and a dead car battery.",
+            "discoverable": {
+              "id": "be_yard_cart",
+              "player_text": "A shopping cart lies in the weeds holding a heap of salvaged copper pipe and a car battery gone dead.",
+              "gm_note": "Scrap copper: trade goods, not food. The battery is dead."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The man by the fence wears work clothes, hands in his lap and head down.",
+            "discoverable": {
+              "id": "be_yard_figure",
+              "player_text": "A man in work clothes sits hunched against the fallen fence under the weeds, hands in his lap.",
+              "gm_note": "A dormant, a former squatter. Avoidable; he is at the rubble edge so brick noise wakes him."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G3",
+            "zone": "Rear kitchen",
+            "text": "Brick settling in the ruined kitchen."
+          },
+          {
+            "zone_id": "U3",
+            "zone": "Rear room",
+            "text": "A creak from the upper rear window."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "G3",
+            "zone": "Rear kitchen",
+            "text": "Rubble slope up to the kitchen"
+          },
+          {
+            "zone_id": "U3",
+            "zone": "Rear room",
+            "text": "Knotted rope up to the window"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_153_Y1_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Hunched against the fallen fence in the weeds; rubble noise from the kitchen wakes him",
+              "wake": [
+                {
+                  "from": "Y1",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "G3",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "U3",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Noticeable (1 on d6): thrashing through the weeds or bringing down brick from G3.",
+            "Quiet: moving slowly along the rubble line."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The yard has no alley; it runs to a chain-link line and a vacant lot.",
+            "The man by the fence is a former squatter; he stays down unless the brick noise reaches him.",
+            "The rope is the escape from U3 and a way up for a rescuer."
+          ],
+          "complication": "The cart's wheel ticks round in the breeze with a small dry click.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "B1",
+        "name": "Flooded cellar",
+        "walk_order": 6,
+        "scene_feature": "A low brick cellar holding knee-deep black water, a floating mat of trash and a rusted boiler standing in the wet.",
+        "read_aloud": "Black water stands knee-deep across the floor, and your light turns it to oil. A film of scum clings to the brick a foot above the surface, and trash turns slowly in the current from the broken drain. A rusted boiler stands in the wet with its jacket torn off. The stair behind you is slick and dark, and every drop from the ceiling makes rings. Toward the back a mound of brick and splintered planks has slumped across the old coal chute. Something in the rubble has a hand, and it is not moving at all.",
+        "look_closer": [
+          {
+            "text": "A tide line of green scum stands a foot above the standing water.",
+            "discoverable": {
+              "id": "be_cellar_waterline",
+              "player_text": "A tide line of black scum stands a foot above the water, and the brick under it is furred green.",
+              "gm_note": "Water is knee-deep and rising slowly in rain. Anything dropped in is lost. Texture, and a warning that the floor is soft beneath."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The boiler's jacket is gone and a copper line has been cut out, with a heavy wrench left on top.",
+            "discoverable": {
+              "id": "be_cellar_boiler",
+              "player_text": "The boiler is a big cast-iron sectional unit with its jacket torn off, and a copper line has been cut out of it.",
+              "gm_note": "Already scrapped. Nothing to take but a heavy pipe wrench left on the boiler top (improvised club)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A hand sticks out of the heap of brick across the old coal chute.",
+            "discoverable": {
+              "id": "be_cellar_chute",
+              "player_text": "At the back a mound of brick and splintered planks blocks the old coal chute, and a hand sticks out of it, still.",
+              "gm_note": "The dormant under the debris. A quiet, careful approach is fine; splashing is Noticeable to the cellar group."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "B2",
+            "zone": "Front vault",
+            "text": "Muffled drip from the vault."
+          },
+          {
+            "zone_id": "G2",
+            "zone": "Middle room and stair",
+            "text": "Boards creaking above."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "B2",
+            "zone": "Front vault",
+            "text": "Broken wall to the front vault"
+          },
+          {
+            "zone_id": "G2",
+            "zone": "Middle room and stair",
+            "text": "Slick stair up to hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_153_B1_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Pinned under the collapsed coal chute at the back of the flooded cellar; cannot climb out",
+              "wake": [
+                {
+                  "from": "B1",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "G2",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "B2",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "G2",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Noticeable (1 on d6): splashing or kicking trash in the water; heard by the cellar group.",
+            "Loud: a fall on the stair; heard in G2."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The pinned figure at the back is the cellar's dormant.",
+            "Wading along the wall is Quiet; probing with a stick avoids the missing drain.",
+            "Water must be boiled; it is only dangerous to drink."
+          ],
+          "complication": "A drop falls from the joists above and the ring spreads toward the hand in the rubble.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "G2",
+              "zone": "Middle room and stair",
+              "min_level": "loud",
+              "note": "A fall through the floor or a collapsing prop carries down the cellar stair"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 92,
+              "name": "heavy pipe wrench (on top of the boiler)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "B2",
+        "name": "Front vault",
+        "walk_order": 7,
+        "scene_feature": "A dry brick vault under the street with an old coal bin, a ledge of broken shelving and one iron-barred light well high in the front wall.",
+        "read_aloud": "A dry brick vault lies under the street, the one part of the cellar the water has not reached. A stripe of day falls through a barred light well high in the front wall and lies across a pile of coal dust. A wooden bin stands in one corner with its slats half pulled out, and a ledge along the wall carries a coffee can, a cracked bucket and the stiff remains of a blanket. Overhead you can hear the faint scuff of boots on the sidewalk, or the memory of it. The air smells of coal, cold stone and mold.",
+        "look_closer": [
+          {
+            "text": "A dry ledge holds a coffee can of nails, a bucket and a moldy blanket.",
+            "discoverable": {
+              "id": "be_vault_ledge",
+              "player_text": "A dry ledge along the wall holds a coffee can of nails, a cracked bucket and a scrap of blanket gone stiff with mold.",
+              "gm_note": "Texture; the blanket is mold. A coffee can of hex bolts and nails is junk."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A barred light well at street level throws a stripe of day across the floor.",
+            "discoverable": {
+              "id": "be_vault_lightwell",
+              "player_text": "Light falls through a barred light well at street level, and a stripe of day lies across the bricks.",
+              "gm_note": "From the light well a person on the sidewalk can look down, and people in the vault can see shoes on the pavement."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Loose bricks in the coal bin hide a plastic bag with two cans and a lighter.",
+            "discoverable": {
+              "id": "be_vault_stash",
+              "player_text": "Behind loose bricks in the coal bin, a plastic bag holds two cans and a lighter wrapped in a rag.",
+              "gm_note": "Lamont's emergency stash: 1 ration-day and a lighter. A search is required."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "B1",
+            "zone": "Flooded cellar",
+            "text": "Slow dripping and a splash in the flooded part."
+          },
+          {
+            "zone_id": "G1",
+            "zone": "Front room",
+            "text": "A heavy fall from the room above would carry here."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "B1",
+            "zone": "Flooded cellar",
+            "text": "Broken wall to the flooded cellar"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: the vault is dry and sound-dead.",
+            "Loud: a fall from the front room above lands here."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Lamont's emergency stash is behind the loose bricks.",
+            "From the light well the sidewalk is visible; shoes show in the stripe of day.",
+            "A person who falls through G1 lands in this room."
+          ],
+          "complication": "Something crumbles in the coal bin and runs to the floor with a long hiss.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "G1",
+              "zone": "Front room",
+              "min_level": "loud",
+              "note": "A fall through the front room floor drops into the vault below"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 93,
+              "name": "canned food in a bag (behind loose bricks in the coal bin)",
+              "qty": 1,
+              "unit": "ration-day",
+              "taken": 0
+            },
+            {
+              "id": 94,
+              "name": "butane lighter (wrapped in a rag)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "U2",
+        "name": "Upper landing",
+        "walk_order": 8,
+        "scene_feature": "A narrow landing at the head of the stair, with a skylight patched with a tarp and a ladder bolted to the wall under it.",
+        "read_aloud": "A narrow landing at the head of the stair, bright from a skylight patched with a blue tarp. A steel ladder is bolted to the wall beneath it, the rungs worn shiny. A string of tin cans is tied across the top step, and beside it a bucket of broken brick waits like a dish of nuts. Scratches cover the plaster by the ladder, tally marks in groups of five, running down the wall as far as a child could reach. From a doorway on one side comes a smell of damp bedding, and from the other, faint and warm, comes the smell of a lantern.",
+        "look_closer": [
+          {
+            "text": "A steel ladder is bolted under the tarp-patched skylight, its rungs polished smooth.",
+            "discoverable": {
+              "id": "be_land_ladder",
+              "player_text": "A steel ladder is bolted to the wall beneath the tarp-patched skylight, rungs polished by hands.",
+              "gm_note": "The roof hatch: the roofs are contiguous and the squatters use them to reach the alley end. Quiet to climb."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Tally marks climb the plaster in groups of five, dates crossed through.",
+            "discoverable": {
+              "id": "be_land_tally",
+              "player_text": "A section of plaster by the ladder is scratched with tally marks and a string of letters, dates crossed through in groups of five.",
+              "gm_note": "Tavon's tally of days; the last mark is Day 13."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Tin cans on a string are tied across the top step, with a bucket of brick beside them.",
+            "discoverable": {
+              "id": "be_land_stair",
+              "player_text": "The head of the stair has a rope handhold tied to the newel and a bucket of broken bricks stacked beside it for thrown warnings.",
+              "gm_note": "A tripwire alarm: a string of cans tied across the top step. Lamont's alarm; Noticeable if kicked."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G2",
+            "zone": "Middle room and stair",
+            "text": "Plaster dust falling and the creak of the stair."
+          },
+          {
+            "zone_id": "U1",
+            "zone": "Front bedroom",
+            "text": "Slow breathing behind a hanging door."
+          },
+          {
+            "zone_id": "U3",
+            "zone": "Rear room",
+            "text": "A soft rustle of fabric and a low cough."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "G2",
+            "zone": "Middle room and stair",
+            "text": "Gapped stair down to the hall"
+          },
+          {
+            "zone_id": "U1",
+            "zone": "Front bedroom",
+            "text": "Hanging door to the front bedroom"
+          },
+          {
+            "zone_id": "U3",
+            "zone": "Rear room",
+            "text": "Door to the rear room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable (1 on d6): kicking the can-string or dropping the brick; heard in U1 and U3.",
+            "Quiet: climbing the ladder to the hatch."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": {
+            "id": "be_tavon_gaskins",
+            "name": "Tavon Gaskins",
+            "age": 12,
+            "job": "Student"
+          },
+          "notes": [
+            "Tavon keeps watch here and will climb to the roof if a stranger arrives; the cans warn him.",
+            "The ladder leads through the skylight hatch to the contiguous roofs.",
+            "The last tally mark is Day 13."
+          ],
+          "complication": "The tarp snaps in the wind and a bar of light swings across the landing.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "U1",
+        "name": "Front bedroom",
+        "walk_order": 9,
+        "scene_feature": "A front bedroom with plywood across the windows, two mattresses on the floor in a nest of coats and a smell of damp and sweat.",
+        "read_aloud": "Plywood covers the windows, but the daylight finds its way in through gaps and lies in thin bars across the room. Two mattresses sit on the floor under a drift of coats and blankets, and on each a man lies on his side with his face to the wall. Neither one stirs. Their breathing is shallow and slow, hardly more than a shiver in the cloth. The air is sour and damp. A hook by the door carries a canvas work jacket. The floor in the middle of the room bows alarmingly under its own weight.",
+        "look_closer": [
+          {
+            "text": "Two figures lie under coats on the mattresses, faces to the wall, breathing too slowly.",
+            "discoverable": {
+              "id": "be_front_mattress",
+              "player_text": "Two sleepers lie under coats on the mattresses, faces turned to the wall, breathing too slow and too shallow.",
+              "gm_note": "Two dormants. A fight is Loud and wakes both. A cautious pass along the party wall is Quiet."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A canvas work jacket hangs by the door, its pocket heavy.",
+            "discoverable": {
+              "id": "be_front_coats",
+              "player_text": "A hook by the door holds a thick canvas work jacket, and its pocket sags with something heavy.",
+              "gm_note": "A jacket with a flashlight (dead batteries) and 5 dollars in change. Taking it is quiet; the mattress sleepers do not wake."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "At one corner of the window plywood a gap shows the roofs of the row.",
+            "discoverable": {
+              "id": "be_front_plywood",
+              "player_text": "A glint of daylight at the corner of the window plywood shows the roofs of the row beyond.",
+              "gm_note": "A person may squeeze out here onto the contiguous roofs; Noticeable (1 on d6) if the board is pried."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "U2",
+            "zone": "Upper landing",
+            "text": "A tapping of cans on string near the stair."
+          },
+          {
+            "zone_id": "G1",
+            "zone": "Front room",
+            "text": "Boards groaning below."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "U2",
+            "zone": "Upper landing",
+            "text": "Hanging door to the landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_153_U1_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 2,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Two men on mattresses under coats in the front bedroom, former squatters who did not leave",
+              "wake": [
+                {
+                  "from": "U1",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "U2",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Loud (1-3 on d6): falling through the floor to G1, or any fight here; heard in G1 and U2.",
+            "Quiet: staying on the party wall side."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The two sleepers are the room's danger; a careful pass along the party wall is quiet.",
+            "The jacket holds a dead flashlight.",
+            "The window plywood can be forced to reach the roofs, which are contiguous down the block."
+          ],
+          "complication": "One of the sleepers draws a long breath and lets it out as a faint, wet whistle.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "G1",
+              "zone": "Front room",
+              "min_level": "loud",
+              "note": "A fall through the rotten bedroom floor lands in the front room below"
+            }
+          ],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 98,
+              "name": "dead flashlight (in the jacket pocket)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "U3",
+        "name": "Rear room",
+        "walk_order": 10,
+        "scene_feature": "A back room with a window over the yard, a sleeping bag, a camp lantern and a rope-lashed bundle by the sill.",
+        "read_aloud": "A back room with one window over the weedy yard, the glass long gone and the frame hung with a ragged curtain. A sleeping bag lies on the only sound piece of floor, with a tin cup, a battered Bible and a camp lantern beside it. By the sill a tied bundle waits with a coil of rope on top, ready to throw. Outside the window a lean-to of old tin shelters a ledge that leads to the roof of the next house. The boards near the sill are stained dark and sag where rain comes in. A man is watching the door.",
+        "look_closer": [
+          {
+            "text": "A tied bundle sits by the window with rope coiled on top, ready to go.",
+            "discoverable": {
+              "id": "be_rear_bundle",
+              "player_text": "A tied bundle sits by the window with a rope coiled over it, ready to throw down.",
+              "gm_note": "Lamont's go-bag: rope and a small first-aid kit (1 set)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A sleeping bag lies on the sound patch of floor, beside a Bible with names on its flyleaf.",
+            "discoverable": {
+              "id": "be_rear_sleepingbag",
+              "player_text": "A sleeping bag lies on the only sound patch of floor, with a tin cup and a Bible beside it.",
+              "gm_note": "Lamont's bed; the Bible has a list of names on the flyleaf (squatter community)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A tin lean-to outside the window shelters a ledge to the next roof.",
+            "discoverable": {
+              "id": "be_rear_roof",
+              "player_text": "Out of the window a lean-to of old tin shelters a ledge, and from it you can step to the roof of the next house.",
+              "gm_note": "A way out to the roofs; Quiet if done slowly."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "U2",
+            "zone": "Upper landing",
+            "text": "A small scrape of a child's shoe."
+          },
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "Wind in the tall weeds below."
+          },
+          {
+            "zone_id": "G3",
+            "zone": "Rear kitchen",
+            "text": "A fall from here would be heard in the kitchen below."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "U2",
+            "zone": "Upper landing",
+            "text": "Door to the landing"
+          },
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "Knotted rope down to the yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): falling through the floor to G3, heard in the kitchen and yard.",
+            "Quiet: stepping on the chalked patch by the sleeping bag."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": {
+            "id": "be_lamont_gaskins",
+            "name": "Lamont Gaskins",
+            "age": 47,
+            "job": "Former Port of Baltimore dockhand, scrapper"
+          },
+          "notes": [
+            "Lamont Gaskins holds this room; he knows where every board is sound.",
+            "He will trade the roof route for help with Tavon; he turns hostile if Tavon is threatened.",
+            "The rope runs down to the yard and can be climbed up as well."
+          ],
+          "complication": "The curtain lifts in a draught and shows, for a second, the whole yard and the hunched man at the fence.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "G3",
+              "zone": "Rear kitchen",
+              "min_level": "loud",
+              "note": "A fall through the rear room floor lands in the kitchen below"
+            }
+          ],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 99,
+              "name": "small first-aid kit (in the bundle)",
+              "qty": 1,
+              "unit": "set",
+              "taken": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "basement",
+        "label": "Cellar",
+        "x": 40,
+        "y": 40,
+        "w": 525,
+        "h": 195,
+        "zones": [
+          "B1",
+          "B2"
+        ]
+      },
+      {
+        "id": "ground",
+        "label": "Ground floor",
+        "x": 580,
+        "y": 40,
+        "w": 525,
+        "h": 485,
+        "zones": [
+          "Y1",
+          "G3",
+          "G2",
+          "G1",
+          "Y0"
+        ]
+      },
+      {
+        "id": "upper",
+        "label": "Second floor",
+        "x": 1120,
+        "y": 40,
+        "w": 525,
+        "h": 340,
+        "zones": [
+          "U3",
+          "U2",
+          "U1"
+        ]
+      }
+    ],
+    "streets": [
+      {
+        "text": "EAST HOFFMAN STREET",
+        "x": 900,
+        "y": 1080,
+        "rot": 0
+      }
+    ],
+    "bands": []
+  }
+}

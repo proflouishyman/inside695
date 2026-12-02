@@ -1,0 +1,2365 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-02T23:40:59+00:00",
+  "site_id": "poi_150",
+  "title": "McElderry Park corner-store rowhouse",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_150",
+    "title": "McElderry Park corner-store rowhouse",
+    "zones": [
+      {
+        "id": "B1",
+        "name": "Front cellar",
+        "scene_feature": "A low brick cellar under the shop, stacked with beer and soda cases behind a chain-link cage, a wall of sagging shelves and a rusted floor drain.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "mc_cellar_cage",
+            "player_text": "A chain-link cage fills the front half of the cellar, closed with a padlock; behind it sit pallets of shrink-wrapped water and canned goods.",
+            "gm_note": "Calvin's reserve. Cutting the cage is a Noticeable noise; the key is in the apartment. See the reserve in inventory."
+          },
+          {
+            "id": "mc_cellar_beer",
+            "player_text": "Cases of National Bohemian and malt liquor are stacked to the ceiling beams, the cardboard gone soft with damp.",
+            "gm_note": "Texture; bottles can be thrown as improvised distractions."
+          },
+          {
+            "id": "mc_cellar_marks",
+            "player_text": "Heavy boot prints cross the dust on the floor to the cage, and one corner of the chain-link has been bent back and left.",
+            "gm_note": "Looters tried the cage on Day 12 and were scared off by Calvin's shouting from the stairs. They know there is more."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bottled water, shrink-wrapped cases (on a pallet inside the cage)",
+            "qty": 12,
+            "unit": "potable person-day",
+            "provisional": true
+          },
+          {
+            "item": "canned vegetables and soup, cases (on a pallet inside the cage)",
+            "qty": 10,
+            "unit": "ration-day",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Overflow stock. The distributor's last delivery (Day 8) is still here, mostly unopened: Calvin's reserve. It sits behind a padlocked cage; the padlock key is in U1.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "B2",
+        "name": "Back cellar and bulkhead",
+        "scene_feature": "A damp back cellar with a cold furnace, a hot-water tank, a stack of cardboard bales and a slanted steel bulkhead door to the yard.",
+        "layout": {
+          "x": 310,
+          "y": 90,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "mc_back_bulkhead",
+            "player_text": "A slanted steel bulkhead door leads up to the back yard, barred on the inside with a length of pipe.",
+            "gm_note": "A quiet route to Y1. Lifting the pipe is Quiet; opening the doors is Noticeable unless eased."
+          },
+          {
+            "id": "mc_back_bales",
+            "player_text": "Flattened cardboard bales are stacked against the wall, with a hollow hidden behind them just big enough to sit in.",
+            "gm_note": "A hiding place for one person; Imani sometimes hides here."
+          },
+          {
+            "id": "mc_back_tools",
+            "player_text": "A pegboard of hand tools hangs over a workbench, a pry bar and a hand truck leaning against it.",
+            "gm_note": "A pry bar (usable as a weapon; opens crates). The hand truck moves the cage stock in two trips."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "pry bar (on the pegboard)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "hand truck (leaning on the workbench)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The bulkhead is the quiet way in or out. The old furnace area is a poor hiding place; Calvin keeps it empty.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The bulkhead hinges are rusted and shriek if opened fast.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Opening the bulkhead without care is a Noticeable disturbance to Y1 and Y2.",
+            "avoidance": "Ease it open an inch at a time; or use the stair and the store."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "Y0",
+        "name": "Corner sidewalk",
+        "scene_feature": "A bent chain-link gate and two concrete steps lead up to the shop door from the corner sidewalk, under a faded lottery sign.",
+        "layout": {
+          "x": 595,
+          "y": 525,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "mc_walk_sign",
+            "player_text": "A lit-up lottery sign hangs over the door, dark now, with a hand-lettered card taped under it reading NO CASH - EBT - CIGS.",
+            "gm_note": "Texture; the sign is the corner's landmark."
+          },
+          {
+            "id": "mc_walk_glass",
+            "player_text": "A window pane to the left of the door has been smashed, but the steel bars behind it held; the sidewalk is a glitter of glass.",
+            "gm_note": "Noticeable disturbance when crossing it without care."
+          }
+        ],
+        "inventory": [],
+        "gm_notes": "Street front on McElderry Street, side street Ellwood Avenue on the right. In the open: anyone here is seen by the whole intersection.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "G1",
+        "name": "Sales floor",
+        "scene_feature": "A narrow shop floor crowded with aisles two shoulders wide: chip racks, a dead cooler with milky windows and a wall of bread gone green. Steel bars cover the windows. The Plexiglas counter at the back is smeared and starred with impacts.",
+        "layout": {
+          "x": 850,
+          "y": 525,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "mc_floor_shoppers",
+            "player_text": "Two people in coats stand shoulder to shoulder before the Plexiglas, hands pressed to the clear plastic, facing a clerk who does not look back.",
+            "gm_note": "Two dormants at the counter. Quiet if not disturbed; they are the first thing in the room."
+          },
+          {
+            "id": "mc_floor_cooler",
+            "player_text": "The tall cooler is dark and fogged; inside, rows of milk and soda sit warm, and a few bottles of water on the bottom shelf are untouched.",
+            "gm_note": "Warm drinks only; 3 potable person-days of bottled water."
+          },
+          {
+            "id": "mc_floor_chips",
+            "player_text": "The chip rack and candy shelf near the door are picked half clean, with a few bags of pretzels and peanuts at the bottom.",
+            "gm_note": "Snacks: 2 ration-days."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "snacks, nuts and candy (rack by the door)",
+            "qty": 2,
+            "unit": "ration-day",
+            "provisional": true
+          },
+          {
+            "item": "bottled water, single bottles (bottom shelf of the cooler)",
+            "qty": 3,
+            "unit": "potable person-day",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Plexiglas counter with a hinged flap. The shoppers' dead stand at the counter where the line froze on Day 1.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "Broken glass and loose cans cover the floor between the aisles.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Rushing across the floor is a Noticeable disturbance to G2 and Y0.",
+            "avoidance": "Walk the wall side of the aisles."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "G2",
+        "name": "Behind the counter",
+        "scene_feature": "A tight cage behind the Plexiglas: cigarette racks to the ceiling, a lottery terminal, a security monitor and a cash drawer open and empty. A man in a store apron sits on a stool in the corner.",
+        "layout": {
+          "x": 595,
+          "y": 380,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "mc_counter_cigs",
+            "player_text": "The cigarette wall is nearly full: cartons by brand from floor to ceiling, untouched behind the glass.",
+            "gm_note": "Cartons are trade goods (currency in the neighborhood): 10 cartons would fetch real food."
+          },
+          {
+            "id": "mc_counter_clerk",
+            "player_text": "The man on the stool wears a red apron with a name tag reading DARNELL; his head hangs forward and one hand is clamped around the edge of the stool.",
+            "gm_note": "Darnell Teague, dormant. A fight here is Loud to G1 and G3."
+          },
+          {
+            "id": "mc_counter_bat",
+            "player_text": "A taped wooden baseball bat hangs on two hooks under the counter next to a first aid box with a cracked lid.",
+            "gm_note": "A club and a first aid kit (2 uses)."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "cigarette cartons (on the wall rack)",
+            "qty": 20,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "first aid kit (under the counter)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "wooden baseball bat (under the counter)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The clerk side. Darnell Teague, 24, the clerk, sits behind the glass: he is a dormant. Calvin locked him in on Day 2 and has not opened the flap since.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "G3",
+        "name": "Stockroom",
+        "scene_feature": "A cramped stockroom of metal shelves, case-stacked bread, toilet paper and canned goods, a floor safe, a mop sink and a side door to Ellwood Avenue. A man sits against the shelves with a bloody rag around his thigh.",
+        "layout": {
+          "x": 850,
+          "y": 380,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "mc_stock_shelves",
+            "player_text": "The metal shelves hold paper goods, rice, beans, dry pasta and canned goods; a case of canned tuna is split open on the floor.",
+            "gm_note": "Main food source: 6 ration-days."
+          },
+          {
+            "id": "mc_stock_man",
+            "player_text": "A man in a hooded sweatshirt presses a rag to a gash in his thigh and holds a tire iron across his knees; his eyes do not leave the door.",
+            "gm_note": "Tyrell Quarles, a looter, bitten by nothing but cut on the glass breaking in. He is bleeding. See npc."
+          },
+          {
+            "id": "mc_stock_safe",
+            "player_text": "A small steel floor safe is bolted beside the mop sink, its dial scratched but the door still shut.",
+            "gm_note": "Calvin's cash and the store's EBT receipts: worthless in play; a hidden bottle of antibiotics is in it (see Imani)."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "rice, beans and canned goods (metal shelves)",
+            "qty": 6,
+            "unit": "ration-day",
+            "provisional": true
+          },
+          {
+            "item": "toilet paper and paper goods (shelves)",
+            "qty": 4,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "batteries, assorted (shelf by the door)",
+            "qty": 8,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The side loading door opens onto Ellwood Avenue, but it is barred outside and chained. A wounded looter hides here.",
+        "hazards": [],
+        "npcs": [
+          {
+            "id": "mc_tyrell_quarles",
+            "name": "Tyrell Quarles",
+            "age": 27,
+            "job": "Unemployed; part-time loader",
+            "want": "To get out of the store alive and home to his sister without his crew finding him.",
+            "fear": "His crew, who left him here, and the thing in the clerk's cage.",
+            "true_fact": "His crew (three men) broke in on Day 12; he cut himself on the window and they left him. They are coming back at dusk with a truck for the cellar cage.",
+            "mistaken_belief": "That Calvin is dead and the apartment is empty.",
+            "reason_to_cooperate": "He will trade the crew's schedule and the way they come in for a bandage and a safe way out.",
+            "gm_notes": "Scared, talks fast, tries to look hard. Will not fight if the party is armed. If threatened he yells and wakes the counter dormants."
+          }
+        ],
+        "exits": []
+      },
+      {
+        "id": "G4",
+        "name": "Back stair hall",
+        "scene_feature": "A steep, narrow stair rises along the party wall beside a plain door under a cobweb-grey landing light, with a row of coats on hooks.",
+        "layout": {
+          "x": 595,
+          "y": 235,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "mc_hall_coats",
+            "player_text": "A row of work coats hangs on pegs: a hi-vis vest, a delivery jacket, a child's pink raincoat.",
+            "gm_note": "Texture; the raincoat is Imani's."
+          },
+          {
+            "id": "mc_hall_lock",
+            "player_text": "The apartment door at the stair foot has three new deadbolts and a hasp padlocked from the stair side.",
+            "gm_note": "Calvin's security. Forcing it is Loud; knocking a calm knock gets an answer in 1-2 turns."
+          }
+        ],
+        "inventory": [],
+        "gm_notes": "Stairs up to the apartment (U2) and down to the cellar (B1). The party wall is on the left.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "G5",
+        "name": "Back kitchen",
+        "scene_feature": "A back kitchen with a fryer, a flat-top grill, a hand-lettered carryout menu and a screened back window onto the yard.",
+        "layout": {
+          "x": 850,
+          "y": 235,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "mc_kit_menu",
+            "player_text": "The menu on the wall lists wings, crab cakes and half-smokes with prices crossed out and rewritten higher each week.",
+            "gm_note": "Texture; prices rose from Day 3."
+          },
+          {
+            "id": "mc_kit_oil",
+            "player_text": "A five-gallon jug of cooking oil, a bag of flour and boxes of seasoning sit under the grill hood.",
+            "gm_note": "Oil and flour: 3 ration-days."
+          },
+          {
+            "id": "mc_kit_rear",
+            "player_text": "The back door is a steel slab with a bar, and a slot for a mail drop where a note is stuck: BACK DOOR LOCKED - USE FRONT.",
+            "gm_note": "Calvin's note. The bar is on the inside; lifting is Quiet."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "flour, oil and seasonings (under the grill hood)",
+            "qty": 3,
+            "unit": "ration-day",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Calvin sold hot subs and wings through the Plexiglas turn-drawer. The gas is out. Cooking oil and canned foods remain.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "Y1",
+        "name": "Back yard",
+        "scene_feature": "A cramped concrete yard with a bulkhead, a stack of milk crates, a dumpster and a plank gate onto the alley.",
+        "layout": {
+          "x": 595,
+          "y": 90,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "mc_yard_dumpster",
+            "player_text": "A big green dumpster stands against the wall, stinking, and bulging bags have burst open around it.",
+            "gm_note": "Texture; looters check here. Search it: spoiled only."
+          },
+          {
+            "id": "mc_yard_crates",
+            "player_text": "Stacked milk crates under the window form a step up to the roof of the back kitchen.",
+            "gm_note": "Climbing up to the one-storey kitchen roof gives access to the fire escape (U4)."
+          }
+        ],
+        "inventory": [],
+        "gm_notes": "A tight yard. The dumpster and milk crates give cover.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "Y2",
+        "name": "Alley",
+        "scene_feature": "A narrow alley behind the row, with garage doors, trash cans and two figures slumped against a wall under a rusting fire escape ladder.",
+        "layout": {
+          "x": 850,
+          "y": 90,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "mc_alley_cans",
+            "player_text": "A line of trash cans lies overturned across the alley mouth, bags scattered and torn.",
+            "gm_note": "Texture; noise trap."
+          },
+          {
+            "id": "mc_alley_looters",
+            "player_text": "Fresh wheel tracks in the alley dust end at the yard gate, and a bolt cutter lies abandoned by the fence.",
+            "gm_note": "The looters' route. The bolt cutters (1 item) cut the cage padlock quietly."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bolt cutters (by the fence)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Two dormant former customers. The alley runs to Ellwood Avenue.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "U1",
+        "name": "Front living room",
+        "scene_feature": "A cluttered living room over the shop with a recliner, a couch with an afghan, a wall of family photos and windows with bars. Under the front window an old man sits with a shotgun across his lap. He is awake.",
+        "layout": {
+          "x": 1135,
+          "y": 235,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "mc_liv_window",
+            "player_text": "From the window you can see McElderry Street and the corner of Ellwood Avenue, the sidewalk empty but for glass.",
+            "gm_note": "Vantage over the intersection; sees looters coming."
+          },
+          {
+            "id": "mc_liv_photos",
+            "player_text": "Framed photos show a smiling woman in a church hat, a graduation, and a shop opening with a ribbon: 1989.",
+            "gm_note": "The shop's history; Calvin's wife Loretta died before the outbreak."
+          },
+          {
+            "id": "mc_liv_keys",
+            "player_text": "A ring of keys hangs on a hook by the recliner, one tagged CELLAR.",
+            "gm_note": "The cellar cage padlock key."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "shotgun shells (on the side table)",
+            "qty": 6,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The owner's apartment front room. Calvin watches the intersection.",
+        "hazards": [],
+        "npcs": [
+          {
+            "id": "mc_calvin_boyce",
+            "name": "Calvin Boyce",
+            "age": 66,
+            "job": "Corner store owner",
+            "want": "To keep Imani alive and to save the store's cellar stock from the crew that wants it.",
+            "fear": "That the looters come back for the cage and that Imani's leg gets worse.",
+            "true_fact": "Imani has a deep cut on her calf that went bad; the antibiotics are in the floor safe in the stockroom, where a looter now sits.",
+            "mistaken_belief": "That the National Guard checkpoint on Eastern Avenue is still handing out aid.",
+            "reason_to_cooperate": "He will trade half the cellar stock and a night's shelter for help clearing the shop and getting the antibiotics.",
+            "gm_notes": "Gruff, proud, 33 years behind that counter; calls everyone 'young man' or 'young lady.' He holds the shotgun on strangers but will talk if they put weapons down."
+          }
+        ],
+        "exits": []
+      },
+      {
+        "id": "U2",
+        "name": "Stair landing",
+        "scene_feature": "A narrow landing at the top of the stair with a closed door to the front room and one to the kitchen.",
+        "layout": {
+          "x": 1135,
+          "y": 90,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "mc_land_pegboard",
+            "player_text": "A pegboard by the stair holds work gloves, a headlamp and a hand-lettered sign for the store: OPEN.",
+            "gm_note": "A headlamp (1 item, working batteries)."
+          },
+          {
+            "id": "mc_land_threshold",
+            "player_text": "A strip of duct tape on the floor marks a line at the top of the stair with a chair beyond it.",
+            "gm_note": "Calvin's warning line."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "headlamp (on the pegboard)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Hub of the apartment.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "U3",
+        "name": "Kitchen",
+        "scene_feature": "A warm kitchen with a Formica table, a gas stove, jugs of water along the counter and a girl at the table doing something with pill bottles and a bandage.",
+        "layout": {
+          "x": 1390,
+          "y": 235,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "mc_kit_up_water",
+            "player_text": "Gallon jugs of tap water are lined up along the counter, each labeled with a day number on masking tape.",
+            "gm_note": "6 potable person-days (boil first)."
+          },
+          {
+            "id": "mc_kit_up_pantry",
+            "player_text": "A pantry shelf holds a few boxes of cereal, crackers, canned soup and a jar of peanut butter.",
+            "gm_note": "Household food: 4 ration-days."
+          },
+          {
+            "id": "mc_kit_up_leg",
+            "player_text": "On the chair, a girl's calf is wrapped in a bandage stained yellow and brown; a red line runs up toward the knee.",
+            "gm_note": "Infection: the GM can decide it becomes sepsis in 3 days without antibiotics."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "household canned goods, cereal and peanut butter (pantry)",
+            "qty": 4,
+            "unit": "ration-day",
+            "provisional": true
+          },
+          {
+            "item": "tap water jugs (counter)",
+            "qty": 6,
+            "unit": "potable person-day",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Imani is here with her leg propped on a chair. The household's food and water.",
+        "hazards": [],
+        "npcs": [
+          {
+            "id": "mc_imani_boyce",
+            "name": "Imani Boyce",
+            "age": 15,
+            "job": "High school student",
+            "want": "To walk again and to see her friends.",
+            "fear": "That her grandfather will die trying to protect the store.",
+            "true_fact": "She cut her calf on glass in the store on Day 10 and it has worsened; she has not told Calvin how bad it is.",
+            "mistaken_belief": "That the crew who tried the cage on Day 12 were just neighbours.",
+            "reason_to_cooperate": "She will tell the party about the looters' routine and the back way if they help her leg.",
+            "gm_notes": "Brave, sarcastic. She keeps a knife in her sock. She will lie about the leg if Calvin is in earshot."
+          }
+        ],
+        "exits": []
+      },
+      {
+        "id": "U4",
+        "name": "Back bedroom",
+        "scene_feature": "A back bedroom with a neatly made single bed, a wall of church programs and a window opening onto an iron fire escape.",
+        "layout": {
+          "x": 1390,
+          "y": 90,
+          "w": 240,
+          "h": 130
+        },
+        "discoverables": [
+          {
+            "id": "mc_bed_fire",
+            "player_text": "The window has a pull-down ladder on its iron fire escape, rusted in the down position and not retracted.",
+            "gm_note": "Noise: the ladder clanks if used. A route to Y1 over the kitchen roof."
+          },
+          {
+            "id": "mc_bed_bible",
+            "player_text": "A Bible with a church bulletin as a bookmark sits on the nightstand with a flashlight and a spare pair of reading glasses.",
+            "gm_note": "A flashlight (1 item)."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "flashlight (on the nightstand)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Fire-escape room. The window is the way out onto the kitchen roof and down to the yard.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "B1",
+        "B2"
+      ],
+      [
+        "B2",
+        "Y1"
+      ],
+      [
+        "B1",
+        "G4"
+      ],
+      [
+        "Y0",
+        "G1"
+      ],
+      [
+        "G1",
+        "G2"
+      ],
+      [
+        "G2",
+        "G3"
+      ],
+      [
+        "G2",
+        "G4"
+      ],
+      [
+        "G4",
+        "G5"
+      ],
+      [
+        "G3",
+        "G5"
+      ],
+      [
+        "G5",
+        "Y1"
+      ],
+      [
+        "Y1",
+        "Y2"
+      ],
+      [
+        "G4",
+        "U2"
+      ],
+      [
+        "U2",
+        "U1"
+      ],
+      [
+        "U1",
+        "U3"
+      ],
+      [
+        "U2",
+        "U3"
+      ],
+      [
+        "U2",
+        "U4"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_150",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_150",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-02T23:40:59+00:00",
+    "site_id": "poi_150",
+    "title": "McElderry Park corner-store rowhouse",
+    "zones": [
+      {
+        "id": "Y0",
+        "name": "Corner sidewalk",
+        "walk_order": 1,
+        "scene_feature": "A bent chain-link gate and two concrete steps lead up to the shop door from the corner sidewalk, under a faded lottery sign.",
+        "read_aloud": "At the corner of McElderry Street and Ellwood Avenue a brick rowhouse stands with its ground floor turned into a shop. Steel bars cover every window, and a dead lottery sign hangs over a door guarded by a rolled-up steel grate. A pane beside the door is smashed through to the bars, and the sidewalk glitters with glass. A hand-lettered card is taped under the sign. Up on the second floor, curtains stir behind a barred window. The whole intersection is empty and silent, so every step you take here seems to carry up and down both streets at once.",
+        "look_closer": [
+          {
+            "text": "The sign reads LOTTERY above a card promising EBT and CIGS; it is the landmark of the corner.",
+            "discoverable": {
+              "id": "mc_walk_sign",
+              "player_text": "A lit-up lottery sign hangs over the door, dark now, with a hand-lettered card taped under it reading NO CASH - EBT - CIGS.",
+              "gm_note": "Texture; the sign is the corner's landmark."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The broken pane lies in glittering pieces on the pavement, the bars behind it still in place.",
+            "discoverable": {
+              "id": "mc_walk_glass",
+              "player_text": "A window pane to the left of the door has been smashed, but the steel bars behind it held; the sidewalk is a glitter of glass.",
+              "gm_note": "Noticeable disturbance when crossing it without care."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G1",
+            "zone": "Sales floor",
+            "text": "A faint creak of floorboards inside the shop."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "G1",
+            "zone": "Sales floor",
+            "text": "Grated shop door, into the store"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): breaking the grate or the door is heard on the sidewalk and reaches G1.",
+            "Walking over the glass is a Noticeable crunch."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "In the open: the intersection sees you. Calvin (U1) watches this corner from above.",
+            "Real-place note: a rowhouse corner shop with the family apartment upstairs is the documented Southeast Baltimore corner-store type (see sources); the household is invented."
+          ],
+          "complication": "A strip of lottery tickets skates down the gutter in the wind with a dry, ticking rattle.",
+          "sources": [
+            "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)",
+            "https://en.wikipedia.org/wiki/McElderry_Park,_Baltimore (McElderry Park: rowhouse neighborhood bounded by Fayette, Monument, Linwood and Patterson Park Avenue)"
+          ],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "G1",
+              "zone": "Sales floor",
+              "min_level": "loud",
+              "note": "Smashing the grate or the door carries to the sidewalk"
+            }
+          ],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "G1",
+        "name": "Sales floor",
+        "walk_order": 2,
+        "scene_feature": "A narrow shop floor crowded with aisles two shoulders wide: chip racks, a dead cooler with milky windows and a wall of bread gone green. Steel bars cover the windows. The Plexiglas counter at the back is smeared and starred with impacts.",
+        "read_aloud": "A shop floor so narrow that the aisles are two shoulders wide. Chip racks lean against dim shelves of canned goods, a tall cooler stands dark and fogged, and the bread rack holds loaves turned green and furred. Bars cross every window and strip the daylight into stripes. At the back a long counter is walled off by Plexiglas, scratched and starred with impacts. Two people in winter coats stand pressed to the clear plastic as though waiting to be served, hands flat on the barrier, and the air is thick with sour milk and old smoke.",
+        "look_closer": [
+          {
+            "text": "Two figures stand at the Plexiglas with their palms on it, and neither has turned around.",
+            "discoverable": {
+              "id": "mc_floor_shoppers",
+              "player_text": "Two people in coats stand shoulder to shoulder before the Plexiglas, hands pressed to the clear plastic, facing a clerk who does not look back.",
+              "gm_note": "Two dormants at the counter. Quiet if not disturbed; they are the first thing in the room."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The cooler's windows are fogged; behind them warm sodas, milk and a few bottles of water sit in rows.",
+            "discoverable": {
+              "id": "mc_floor_cooler",
+              "player_text": "The tall cooler is dark and fogged; inside, rows of milk and soda sit warm, and a few bottles of water on the bottom shelf are untouched.",
+              "gm_note": "Warm drinks only; 3 potable person-days of bottled water."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The chip rack by the door has a few bags of pretzels and peanuts at the bottom.",
+            "discoverable": {
+              "id": "mc_floor_chips",
+              "player_text": "The chip rack and candy shelf near the door are picked half clean, with a few bags of pretzels and peanuts at the bottom.",
+              "gm_note": "Snacks: 2 ration-days."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "Y0",
+            "zone": "Corner sidewalk",
+            "text": "The faint rattle of the grate in the wind."
+          },
+          {
+            "zone_id": "G2",
+            "zone": "Behind the counter",
+            "text": "A scrape, as of a stool on tile, behind the glass."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "Y0",
+            "zone": "Corner sidewalk",
+            "text": "Grated door to the sidewalk"
+          },
+          {
+            "zone_id": "G2",
+            "zone": "Behind the counter",
+            "text": "Counter flap, behind the glass"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_150_G1_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 2,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Two customers standing at the Plexiglas counter where the line froze on Day 1",
+              "wake": [
+                {
+                  "from": "G1",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "G2",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "G2",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "Y0",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Loud (1-3 on d6): a fight on the shop floor wakes the pair at the counter (earshot G1 to G2) and carries to Y0.",
+            "Crossing the floor on glass is Noticeable; the wall side of the aisles is Quiet."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The shoppers are the line that never moved; waking them wakes the clerk behind the glass.",
+            "The Plexiglas is bullet-resistant but not zombie-proof: the flap is the weak point.",
+            "Real-place note: the barred windows and Plexiglas counter are standard in Baltimore corner stores; this shop is invented."
+          ],
+          "complication": "A can drops off a shelf in the dark and rolls to a stop in the middle of the floor.",
+          "sources": [
+            "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)"
+          ],
+          "earshot_out": [
+            {
+              "zone_id": "G2",
+              "zone": "Behind the counter",
+              "min_level": "noticeable",
+              "note": "Noise on the shop floor reaches the clerk behind the Plexiglas"
+            },
+            {
+              "zone_id": "Y0",
+              "zone": "Corner sidewalk",
+              "min_level": "loud",
+              "note": "Smashing the grate or the door carries to the sidewalk"
+            }
+          ],
+          "earshot_in": [
+            {
+              "zone_id": "G2",
+              "zone": "Behind the counter",
+              "min_level": "loud",
+              "note": "A fight behind the counter carries to the shop floor"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 77,
+              "name": "snacks, nuts and candy (rack by the door)",
+              "qty": 2,
+              "unit": "ration-day",
+              "taken": 0
+            },
+            {
+              "id": 78,
+              "name": "bottled water, single bottles (bottom shelf of the cooler)",
+              "qty": 3,
+              "unit": "potable person-day",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "G2",
+        "name": "Behind the counter",
+        "walk_order": 3,
+        "scene_feature": "A tight cage behind the Plexiglas: cigarette racks to the ceiling, a lottery terminal, a security monitor and a cash drawer open and empty. A man in a store apron sits on a stool in the corner.",
+        "read_aloud": "Behind the Plexiglas is a tight cage of a workspace: cigarette cartons racked from floor to ceiling in bright rows, a dark lottery terminal, a security monitor with a dead screen and a cash drawer standing open and empty. A taped bat hangs on two hooks. In the corner on a stool sits a young man in a red store apron, head hanging forward, one hand clamped on the edge of the seat. A name tag is pinned on his chest. He has the stillness of someone listening for a customer who will not come.",
+        "look_closer": [
+          {
+            "text": "The cigarette wall is almost full, carton after carton behind the glass.",
+            "discoverable": {
+              "id": "mc_counter_cigs",
+              "player_text": "The cigarette wall is nearly full: cartons by brand from floor to ceiling, untouched behind the glass.",
+              "gm_note": "Cartons are trade goods (currency in the neighborhood): 10 cartons would fetch real food."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The name tag on the young man's apron reads DARNELL.",
+            "discoverable": {
+              "id": "mc_counter_clerk",
+              "player_text": "The man on the stool wears a red apron with a name tag reading DARNELL; his head hangs forward and one hand is clamped around the edge of the stool.",
+              "gm_note": "Darnell Teague, dormant. A fight here is Loud to G1 and G3."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A taped baseball bat and a cracked first aid box hang under the counter.",
+            "discoverable": {
+              "id": "mc_counter_bat",
+              "player_text": "A taped wooden baseball bat hangs on two hooks under the counter next to a first aid box with a cracked lid.",
+              "gm_note": "A club and a first aid kit (2 uses)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G1",
+            "zone": "Sales floor",
+            "text": "Shoes shifting on tile in the shop."
+          },
+          {
+            "zone_id": "G3",
+            "zone": "Stockroom",
+            "text": "A soft scrape and a drip from the stockroom."
+          },
+          {
+            "zone_id": "G4",
+            "zone": "Back stair hall",
+            "text": "The faint creak of stairs."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "G1",
+            "zone": "Sales floor",
+            "text": "Flap out to the shop"
+          },
+          {
+            "zone_id": "G3",
+            "zone": "Stockroom",
+            "text": "Door to the stockroom"
+          },
+          {
+            "zone_id": "G4",
+            "zone": "Back stair hall",
+            "text": "Door to the stair hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_150_G2_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "The clerk, Darnell, on his stool behind the glass; locked in by the owner",
+              "wake": [
+                {
+                  "from": "G2",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "G1",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "earshot"
+                },
+                {
+                  "from": "G1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "G3",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "G4",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Loud (1-3 on d6): a struggle behind the counter carries to the shop floor and the stockroom.",
+            "Taking the cigarettes one carton at a time is Quiet."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Darnell Teague, 24, the clerk, is locked in by the owner. If woken he cannot get out of the cage except through the flap.",
+            "The cigarette wall is the neighborhood's currency; looters know it.",
+            "Interior invented to fit the corner-store type."
+          ],
+          "complication": "The security monitor ticks as it cools, a thin click like a clock hand.",
+          "sources": [
+            "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)"
+          ],
+          "earshot_out": [
+            {
+              "zone_id": "G1",
+              "zone": "Sales floor",
+              "min_level": "loud",
+              "note": "A fight behind the counter carries to the shop floor"
+            }
+          ],
+          "earshot_in": [
+            {
+              "zone_id": "G1",
+              "zone": "Sales floor",
+              "min_level": "noticeable",
+              "note": "Noise on the shop floor reaches the clerk behind the Plexiglas"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 79,
+              "name": "cigarette cartons (on the wall rack)",
+              "qty": 20,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 80,
+              "name": "first aid kit (under the counter)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 81,
+              "name": "wooden baseball bat (under the counter)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "G3",
+        "name": "Stockroom",
+        "walk_order": 4,
+        "scene_feature": "A cramped stockroom of metal shelves, case-stacked bread, toilet paper and canned goods, a floor safe, a mop sink and a side door to Ellwood Avenue. A man sits against the shelves with a bloody rag around his thigh.",
+        "read_aloud": "A cramped stockroom crowded with metal shelves: bread cases, toilet paper, rice, beans and canned goods stacked to the ceiling. A steel safe is bolted to the floor beside a mop sink, and a side door with a bar across it faces Ellwood Avenue. A man in a hooded sweatshirt sits on the floor against the shelves, a bloody rag knotted around his thigh and a tire iron across his knees. He raises it a few inches the moment you appear and tells you, in a low shaking voice, to stay exactly where you are.",
+        "look_closer": [
+          {
+            "text": "The shelves are packed with rice, beans, dry pasta and a split case of canned tuna.",
+            "discoverable": {
+              "id": "mc_stock_shelves",
+              "player_text": "The metal shelves hold paper goods, rice, beans, dry pasta and canned goods; a case of canned tuna is split open on the floor.",
+              "gm_note": "Main food source: 6 ration-days."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The man presses a rag to a gash in his thigh and watches the doorway.",
+            "discoverable": {
+              "id": "mc_stock_man",
+              "player_text": "A man in a hooded sweatshirt presses a rag to a gash in his thigh and holds a tire iron across his knees; his eyes do not leave the door.",
+              "gm_note": "Tyrell Quarles, a looter, bitten by nothing but cut on the glass breaking in. He is bleeding. See npc."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A small steel safe sits bolted to the floor, its dial scratched but the door shut.",
+            "discoverable": {
+              "id": "mc_stock_safe",
+              "player_text": "A small steel floor safe is bolted beside the mop sink, its dial scratched but the door still shut.",
+              "gm_note": "Calvin's cash and the store's EBT receipts: worthless in play; a hidden bottle of antibiotics is in it (see Imani)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G2",
+            "zone": "Behind the counter",
+            "text": "The scrape of a stool behind the glass."
+          },
+          {
+            "zone_id": "G5",
+            "zone": "Back kitchen",
+            "text": "Wind in the back kitchen's grease hood."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "G2",
+            "zone": "Behind the counter",
+            "text": "Door to the counter cage"
+          },
+          {
+            "zone_id": "G5",
+            "zone": "Back kitchen",
+            "text": "Door to the back kitchen"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): shouting or a fight carries through the wall to G2 and wakes the clerk.",
+            "Talking low to the man is Quiet."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": {
+            "id": "mc_tyrell_quarles",
+            "name": "Tyrell Quarles",
+            "age": 27,
+            "job": "Unemployed; part-time loader"
+          },
+          "notes": [
+            "Tyrell Quarles: scared, bleeding, wants out; he knows the crew will be back at dusk.",
+            "The safe holds Calvin's cash and the pills for Imani's leg; the combination is on a card in U1.",
+            "Hook: the stockroom is the shop's real food store; the cellar cage is the reserve."
+          ],
+          "complication": "Tyrell's breath catches and he stifles a groan; the sound carries through the thin wall.",
+          "sources": [
+            "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 82,
+              "name": "rice, beans and canned goods (metal shelves)",
+              "qty": 6,
+              "unit": "ration-day",
+              "taken": 0
+            },
+            {
+              "id": 83,
+              "name": "toilet paper and paper goods (shelves)",
+              "qty": 4,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 84,
+              "name": "batteries, assorted (shelf by the door)",
+              "qty": 8,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "G4",
+        "name": "Back stair hall",
+        "walk_order": 5,
+        "scene_feature": "A steep, narrow stair rises along the party wall beside a plain door under a cobweb-grey landing light, with a row of coats on hooks.",
+        "read_aloud": "A steep, narrow stair runs along the party wall, rising to a landing above and falling to a plank door below. A row of coats hangs on pegs beside it: a hi-vis vest, a delivery jacket and a child's pink raincoat. The bulb in the fixture overhead is dark. At the foot of the stair a door is fastened with three new deadbolts and a hasp, padlocked on this side. The air is cool, smells of damp brick and bleach, and a draft from the cellar pulls at the hem of the coats.",
+        "look_closer": [
+          {
+            "text": "The coats on the pegs include a child's pink raincoat.",
+            "discoverable": {
+              "id": "mc_hall_coats",
+              "player_text": "A row of work coats hangs on pegs: a hi-vis vest, a delivery jacket, a child's pink raincoat.",
+              "gm_note": "Texture; the raincoat is Imani's."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The door at the stair's foot has three new deadbolts and a padlock on the hasp.",
+            "discoverable": {
+              "id": "mc_hall_lock",
+              "player_text": "The apartment door at the stair foot has three new deadbolts and a hasp padlocked from the stair side.",
+              "gm_note": "Calvin's security. Forcing it is Loud; knocking a calm knock gets an answer in 1-2 turns."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G2",
+            "zone": "Behind the counter",
+            "text": "The scrape of a stool behind the glass."
+          },
+          {
+            "zone_id": "G5",
+            "zone": "Back kitchen",
+            "text": "A drip from the back kitchen."
+          },
+          {
+            "zone_id": "B1",
+            "zone": "Front cellar",
+            "text": "Wind in the cellar."
+          },
+          {
+            "zone_id": "U2",
+            "zone": "Stair landing",
+            "text": "A footfall upstairs, then silence."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "B1",
+            "zone": "Front cellar",
+            "text": "Steep stairs down to the cellar"
+          },
+          {
+            "zone_id": "G5",
+            "zone": "Back kitchen",
+            "text": "Door to the back kitchen"
+          },
+          {
+            "zone_id": "G2",
+            "zone": "Behind the counter",
+            "text": "Door to the counter cage"
+          },
+          {
+            "zone_id": "U2",
+            "zone": "Stair landing",
+            "text": "Stairs up to the apartment"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable: running the stair is heard in the apartment (U2).",
+            "Quiet: walking the wall side."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Stairs up (U2) and down (B1); the cellar door is padlocked from above by Calvin.",
+            "Calvin answers a calm knock after 1-2 turns.",
+            "Short connector."
+          ],
+          "complication": "The pink raincoat swings on its peg although there is no breeze.",
+          "sources": [
+            "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "G5",
+        "name": "Back kitchen",
+        "walk_order": 6,
+        "scene_feature": "A back kitchen with a fryer, a flat-top grill, a hand-lettered carryout menu and a screened back window onto the yard.",
+        "read_aloud": "A back kitchen smelling of cold grease: a deep fryer, a flat-top grill under a hood furred with dust, and a carryout menu hand-lettered on the wall in marker with its prices crossed out and rewritten higher. A barred window looks out on a small yard, and a steel back door stands barred from inside. A five-gallon jug of cooking oil and a bag of flour sit under the hood. Taped to the door is a scrap of paper scrawled in marker, a warning to anyone coming in from the alley.",
+        "look_closer": [
+          {
+            "text": "The menu lists wings, crab cakes and half-smokes with prices crossed out and raised again.",
+            "discoverable": {
+              "id": "mc_kit_menu",
+              "player_text": "The menu on the wall lists wings, crab cakes and half-smokes with prices crossed out and rewritten higher each week.",
+              "gm_note": "Texture; prices rose from Day 3."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A jug of cooking oil, a sack of flour and boxes of seasoning sit beneath the hood.",
+            "discoverable": {
+              "id": "mc_kit_oil",
+              "player_text": "A five-gallon jug of cooking oil, a bag of flour and boxes of seasoning sit under the grill hood.",
+              "gm_note": "Oil and flour: 3 ration-days."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A note on the steel back door tells visitors to use the front.",
+            "discoverable": {
+              "id": "mc_kit_rear",
+              "player_text": "The back door is a steel slab with a bar, and a slot for a mail drop where a note is stuck: BACK DOOR LOCKED - USE FRONT.",
+              "gm_note": "Calvin's note. The bar is on the inside; lifting is Quiet."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G3",
+            "zone": "Stockroom",
+            "text": "A man's low breathing through the wall."
+          },
+          {
+            "zone_id": "G4",
+            "zone": "Back stair hall",
+            "text": "A faint creak of stairs."
+          },
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "Dry rustling and a drip from the yard."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "G4",
+            "zone": "Back stair hall",
+            "text": "Door to the stair hall"
+          },
+          {
+            "zone_id": "G3",
+            "zone": "Stockroom",
+            "text": "Door to the stockroom"
+          },
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "Steel door to the back yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable: lifting the bar of the back door is Quiet if slow; slamming it is Loud to Y1 and Y2.",
+            "Quiet: cooking oil is slick; spilling it is Noticeable."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Calvin sold hot subs and wings through the turn-drawer; the gas has been out since Day 9.",
+            "Real-place note: carryout kitchens in corner stores are part of the Baltimore type."
+          ],
+          "complication": "A sheet of paper drifts off the grill shelf and settles on the floor.",
+          "sources": [
+            "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 85,
+              "name": "flour, oil and seasonings (under the grill hood)",
+              "qty": 3,
+              "unit": "ration-day",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "Y1",
+        "name": "Back yard",
+        "walk_order": 7,
+        "scene_feature": "A cramped concrete yard with a bulkhead, a stack of milk crates, a dumpster and a plank gate onto the alley.",
+        "read_aloud": "A cramped concrete yard hemmed in by neighbouring walls. A slanted steel bulkhead lies against the back of the house, a green dumpster stands against the wall with its lid up and bags burst around it, and a stack of milk crates sits under the window like a step. A plank gate in the rear fence opens on the alley. The smell is sour and ripe. Overhead an iron fire escape hangs from the second-floor window, its drop ladder rusted down in the lowered position, and the afternoon light slips through the iron in dark stripes.",
+        "look_closer": [
+          {
+            "text": "The dumpster has burst bags at its base; the rubbish is spoiled to nothing.",
+            "discoverable": {
+              "id": "mc_yard_dumpster",
+              "player_text": "A big green dumpster stands against the wall, stinking, and bulging bags have burst open around it.",
+              "gm_note": "Texture; looters check here. Search it: spoiled only."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The milk crates stack like a stair up under the kitchen window.",
+            "discoverable": {
+              "id": "mc_yard_crates",
+              "player_text": "Stacked milk crates under the window form a step up to the roof of the back kitchen.",
+              "gm_note": "Climbing up to the one-storey kitchen roof gives access to the fire escape (U4)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "G5",
+            "zone": "Back kitchen",
+            "text": "A drip behind the steel back door."
+          },
+          {
+            "zone_id": "B2",
+            "zone": "Back cellar and bulkhead",
+            "text": "A hollow sound from under the bulkhead."
+          },
+          {
+            "zone_id": "Y2",
+            "zone": "Alley",
+            "text": "Rustling at the alley gate."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "B2",
+            "zone": "Back cellar and bulkhead",
+            "text": "Slanted bulkhead down to cellar"
+          },
+          {
+            "zone_id": "G5",
+            "zone": "Back kitchen",
+            "text": "Steel door to the kitchen"
+          },
+          {
+            "zone_id": "Y2",
+            "zone": "Alley",
+            "text": "Plank gate to the alley"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable: noise in the yard carries over the gate to Y2.",
+            "Loud: the bulkhead shrieks if lifted fast."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The way in for people who know the place; the dumpster is searched before by looters.",
+            "Cover: the dumpster and the crates."
+          ],
+          "complication": "A rat bolts from the dumpster and darts through the plank gate, rattling it.",
+          "sources": [
+            "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)"
+          ],
+          "earshot_out": [
+            {
+              "zone_id": "Y2",
+              "zone": "Alley",
+              "min_level": "noticeable",
+              "note": "Noise in the yard carries over the plank gate to the alley"
+            }
+          ],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "Y2",
+        "name": "Alley",
+        "walk_order": 8,
+        "scene_feature": "A narrow alley behind the row, with garage doors, trash cans and two figures slumped against a wall under a rusting fire escape ladder.",
+        "read_aloud": "A narrow alley runs behind the row, floored with old cobbles gone to potholes. Garage doors with faded spray paint line one side, and overturned trash cans lie across the far mouth of the alley, bags torn open. Two figures lean against the wall beneath a rusting fire-escape ladder, a man in a delivery uniform and a woman with a grocery bag in her lap, heads down. Fresh wheel tracks have cut a groove through the dust to the plank gate of the yard, and a pair of bolt cutters lies abandoned by the fence.",
+        "look_closer": [
+          {
+            "text": "The trash cans lie in a line across the alley mouth, their bags torn.",
+            "discoverable": {
+              "id": "mc_alley_cans",
+              "player_text": "A line of trash cans lies overturned across the alley mouth, bags scattered and torn.",
+              "gm_note": "Texture; noise trap."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The wheel tracks end at the yard gate, and a bolt cutter lies on the ground beside them.",
+            "discoverable": {
+              "id": "mc_alley_looters",
+              "player_text": "Fresh wheel tracks in the alley dust end at the yard gate, and a bolt cutter lies abandoned by the fence.",
+              "gm_note": "The looters' route. The bolt cutters (1 item) cut the cage padlock quietly."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "A rustle of litter in the yard behind the gate."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "Plank gate into the yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_150_Y2_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 2,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Two former customers slumped against the alley wall",
+              "wake": [
+                {
+                  "from": "Y2",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "Y1",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "earshot"
+                },
+                {
+                  "from": "Y1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Noticeable: noise at the gate wakes the pair at the wall.",
+            "Quiet: stepping between the tracks."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The two slumped figures are former customers; the delivery uniform and the grocery bag are texture.",
+            "The looters' truck path comes up this alley at dusk."
+          ],
+          "complication": "A rat runs between the trash cans and the pair at the wall do not stir.",
+          "sources": [
+            "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)"
+          ],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "Y1",
+              "zone": "Back yard",
+              "min_level": "noticeable",
+              "note": "Noise in the yard carries over the plank gate to the alley"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 86,
+              "name": "bolt cutters (by the fence)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "B1",
+        "name": "Front cellar",
+        "walk_order": 9,
+        "scene_feature": "A low brick cellar under the shop, stacked with beer and soda cases behind a chain-link cage, a wall of sagging shelves and a rusted floor drain.",
+        "read_aloud": "A low brick cellar under the shop, damp and cold, its ceiling beams a hand's width over your head. Half the room is walled off behind a chain-link cage, closed with a heavy padlock, and behind the wire shrink-wrapped pallets of water and canned goods gleam dully. In front of the cage cases of beer are stacked to the beams, the cardboard gone soft. Boot prints cross the dust to a corner of the cage that someone has bent back and left. Water drips steadily into the floor drain, and the stair above is a pale block of light.",
+        "look_closer": [
+          {
+            "text": "The cage's padlock is shut, with pallets of water and canned goods gleaming behind the wire.",
+            "discoverable": {
+              "id": "mc_cellar_cage",
+              "player_text": "A chain-link cage fills the front half of the cellar, closed with a padlock; behind it sit pallets of shrink-wrapped water and canned goods.",
+              "gm_note": "Calvin's reserve. Cutting the cage is a Noticeable noise; the key is in the apartment. See the reserve in inventory."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Cases of beer are stacked to the beams, the cardboard gone soft with damp.",
+            "discoverable": {
+              "id": "mc_cellar_beer",
+              "player_text": "Cases of National Bohemian and malt liquor are stacked to the ceiling beams, the cardboard gone soft with damp.",
+              "gm_note": "Texture; bottles can be thrown as improvised distractions."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Boot prints in the dust lead to a bent corner of the chain-link.",
+            "discoverable": {
+              "id": "mc_cellar_marks",
+              "player_text": "Heavy boot prints cross the dust on the floor to the cage, and one corner of the chain-link has been bent back and left.",
+              "gm_note": "Looters tried the cage on Day 12 and were scared off by Calvin's shouting from the stairs. They know there is more."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "B2",
+            "zone": "Back cellar and bulkhead",
+            "text": "Steady dripping in the back cellar."
+          },
+          {
+            "zone_id": "G4",
+            "zone": "Back stair hall",
+            "text": "A creak on the stair above."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "B2",
+            "zone": "Back cellar and bulkhead",
+            "text": "Open arch to the back cellar"
+          },
+          {
+            "zone_id": "G4",
+            "zone": "Back stair hall",
+            "text": "Steep stairs up to the hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable: cutting the cage is audible upstairs (G4 and U2).",
+            "Quiet: the key from U1 opens the padlock without noise."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Calvin's reserve: 12 potable person-days and 10 ration-days of water and cans; the looters want it.",
+            "Real-place note: stock kept in the basement is a documented corner-store pattern (see sources)."
+          ],
+          "complication": "A beer bottle slides on a shelf, clinks and rolls to the edge.",
+          "sources": [
+            "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 73,
+              "name": "bottled water, shrink-wrapped cases (on a pallet inside the cage)",
+              "qty": 12,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            {
+              "id": 74,
+              "name": "canned vegetables and soup, cases (on a pallet inside the cage)",
+              "qty": 10,
+              "unit": "ration-day",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "B2",
+        "name": "Back cellar and bulkhead",
+        "walk_order": 10,
+        "scene_feature": "A damp back cellar with a cold furnace, a hot-water tank, a stack of cardboard bales and a slanted steel bulkhead door to the yard.",
+        "read_aloud": "A smaller back cellar, even damper than the front, with a cold iron furnace, a rusted hot-water tank and flattened cardboard bales piled against one wall. A workbench carries a pegboard of tools, a pry bar and a hand truck leaning beside it. In the back wall a slanted steel bulkhead rises to a square of grey daylight, barred on the inside with a length of pipe. The floor drain gurgles. Dry mouse droppings lie in the dust, and the cold air smells of rust and old coal.",
+        "look_closer": [
+          {
+            "text": "The bulkhead door is barred with a length of pipe laid across the brackets.",
+            "discoverable": {
+              "id": "mc_back_bulkhead",
+              "player_text": "A slanted steel bulkhead door leads up to the back yard, barred on the inside with a length of pipe.",
+              "gm_note": "A quiet route to Y1. Lifting the pipe is Quiet; opening the doors is Noticeable unless eased."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A gap behind the cardboard bales is just big enough for one person to sit in.",
+            "discoverable": {
+              "id": "mc_back_bales",
+              "player_text": "Flattened cardboard bales are stacked against the wall, with a hollow hidden behind them just big enough to sit in.",
+              "gm_note": "A hiding place for one person; Imani sometimes hides here."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The pegboard holds tools, with a pry bar and a hand truck beside the bench.",
+            "discoverable": {
+              "id": "mc_back_tools",
+              "player_text": "A pegboard of hand tools hangs over a workbench, a pry bar and a hand truck leaning against it.",
+              "gm_note": "A pry bar (usable as a weapon; opens crates). The hand truck moves the cage stock in two trips."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "B1",
+            "zone": "Front cellar",
+            "text": "Dripping from the front cellar."
+          },
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "A skitter of scratching claws on steel above."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "B1",
+            "zone": "Front cellar",
+            "text": "Open arch to the front cellar"
+          },
+          {
+            "zone_id": "Y1",
+            "zone": "Back yard",
+            "text": "Slanted bulkhead up to the yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable: the rusted bulkhead shrieks if lifted fast; it carries to Y1 and Y2.",
+            "Quiet: lifting it an inch at a time."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The quiet entry for anyone who knows the bulkhead; Imani hides in the bale hollow when the looters come.",
+            "The hand truck cuts the cage stock into two trips."
+          ],
+          "complication": "The pipe across the bulkhead brackets rolls an inch and clanks.",
+          "sources": [
+            "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 75,
+              "name": "pry bar (on the pegboard)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 76,
+              "name": "hand truck (leaning on the workbench)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "U2",
+        "name": "Stair landing",
+        "walk_order": 11,
+        "scene_feature": "A narrow landing at the top of the stair with a closed door to the front room and one to the kitchen.",
+        "read_aloud": "A narrow landing at the head of the stair with two doors, one to the front room, one to the kitchen, and a third at the back. A duct-tape line crosses the floorboards at the top step with a kitchen chair set beyond it, as a warning. On the wall a pegboard holds work gloves, a headlamp, a hammer and a hand-lettered sign reading OPEN with the string cut. The air is warm and stale, tinged with cooking and bleach. A thin ribbon of light from under the kitchen door falls across your boots.",
+        "look_closer": [
+          {
+            "text": "A headlamp hangs on the pegboard beside work gloves and a hand-lettered sign.",
+            "discoverable": {
+              "id": "mc_land_pegboard",
+              "player_text": "A pegboard by the stair holds work gloves, a headlamp and a hand-lettered sign for the store: OPEN.",
+              "gm_note": "A headlamp (1 item, working batteries)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A line of duct tape on the floor marks the top of the stairs, with a chair beyond it.",
+            "discoverable": {
+              "id": "mc_land_threshold",
+              "player_text": "A strip of duct tape on the floor marks a line at the top of the stair with a chair beyond it.",
+              "gm_note": "Calvin's warning line."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "U1",
+            "zone": "Front living room",
+            "text": "A low cough and the creak of a chair."
+          },
+          {
+            "zone_id": "U3",
+            "zone": "Kitchen",
+            "text": "A girl's voice, then a clink of jars."
+          },
+          {
+            "zone_id": "U4",
+            "zone": "Back bedroom",
+            "text": "Wind in the back window frame."
+          },
+          {
+            "zone_id": "G4",
+            "zone": "Back stair hall",
+            "text": "A draft from the stair below."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "U1",
+            "zone": "Front living room",
+            "text": "Door to the front room"
+          },
+          {
+            "zone_id": "U3",
+            "zone": "Kitchen",
+            "text": "Door to the kitchen"
+          },
+          {
+            "zone_id": "U4",
+            "zone": "Back bedroom",
+            "text": "Door to the back bedroom"
+          },
+          {
+            "zone_id": "G4",
+            "zone": "Back stair hall",
+            "text": "Stairs down to the hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable: crossing the tape line without calling out brings Calvin's shotgun to the door.",
+            "Quiet: stepping across with a word of greeting."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Hub of the apartment.",
+            "The tape line is a warning, not a trap."
+          ],
+          "complication": "The chair beyond the tape slides an inch on the boards with a long scrape.",
+          "sources": [
+            "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 88,
+              "name": "headlamp (on the pegboard)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "U1",
+        "name": "Front living room",
+        "walk_order": 12,
+        "scene_feature": "A cluttered living room over the shop with a recliner, a couch with an afghan, a wall of family photos and windows with bars. Under the front window an old man sits with a shotgun across his lap. He is awake.",
+        "read_aloud": "A cluttered living room above the shop, lived in for decades: a sagging recliner, a couch under a crocheted afghan, a console television gone dark and a wall of framed photographs. Bars cover the front windows, and in the one on the left an old man sits in a straight chair with a long-barrelled shotgun resting across his knees, watching the street through the slats. He does not swivel. He tells you, quietly and not unkindly, that he can hear everything that comes up those stairs and that you should state your business.",
+        "look_closer": [
+          {
+            "text": "From the window you can see the corner of McElderry Street and Ellwood Avenue.",
+            "discoverable": {
+              "id": "mc_liv_window",
+              "player_text": "From the window you can see McElderry Street and the corner of Ellwood Avenue, the sidewalk empty but for glass.",
+              "gm_note": "Vantage over the intersection; sees looters coming."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A ribbon-cutting photo shows the shop's opening in 1989 beside a woman in a church hat.",
+            "discoverable": {
+              "id": "mc_liv_photos",
+              "player_text": "Framed photos show a smiling woman in a church hat, a graduation, and a shop opening with a ribbon: 1989.",
+              "gm_note": "The shop's history; Calvin's wife Loretta died before the outbreak."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A ring of keys hangs on a hook by the recliner, one tag reading CELLAR.",
+            "discoverable": {
+              "id": "mc_liv_keys",
+              "player_text": "A ring of keys hangs on a hook by the recliner, one tagged CELLAR.",
+              "gm_note": "The cellar cage padlock key."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "U2",
+            "zone": "Stair landing",
+            "text": "A creak on the landing."
+          },
+          {
+            "zone_id": "U3",
+            "zone": "Kitchen",
+            "text": "A young voice murmuring in the kitchen."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "U2",
+            "zone": "Stair landing",
+            "text": "Door to the stair landing"
+          },
+          {
+            "zone_id": "U3",
+            "zone": "Kitchen",
+            "text": "Archway into the kitchen"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): a shot brings looters; the window faces the corner.",
+            "Quiet: calm talk."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": {
+            "id": "mc_calvin_boyce",
+            "name": "Calvin Boyce",
+            "age": 66,
+            "job": "Corner store owner"
+          },
+          "notes": [
+            "Calvin Boyce, 66: owner for 33 years; holds the shotgun on strangers; wants Imani's leg treated and the reserve guarded.",
+            "He trades half the cellar stock and a night's shelter for the antibiotics from the stockroom safe.",
+            "The safe combination is written on a card tucked behind the 1989 photo."
+          ],
+          "complication": "Calvin's chair creaks as he shifts, and the shotgun's barrel dips toward the floor.",
+          "sources": [
+            "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 87,
+              "name": "shotgun shells (on the side table)",
+              "qty": 6,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "U3",
+        "name": "Kitchen",
+        "walk_order": 13,
+        "scene_feature": "A warm kitchen with a Formica table, a gas stove, jugs of water along the counter and a girl at the table doing something with pill bottles and a bandage.",
+        "read_aloud": "A warm, close kitchen with a Formica table, a dead gas stove and a counter lined with gallon jugs of water, each marked with a day number on masking tape. A pantry shelf holds cereal, crackers and a jar of peanut butter. A girl sits at the table with her leg propped on a chair, a bandage on her calf stained yellow and brown, her hand on the handle of a paring knife. A red line runs up from the wrapping toward her knee. She looks at you and says, very flatly, that her grandfather is in the other room.",
+        "look_closer": [
+          {
+            "text": "Gallon jugs of water stand along the counter, each marked with a day number.",
+            "discoverable": {
+              "id": "mc_kit_up_water",
+              "player_text": "Gallon jugs of tap water are lined up along the counter, each labeled with a day number on masking tape.",
+              "gm_note": "6 potable person-days (boil first)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The pantry holds cereal, crackers, canned soup and a jar of peanut butter.",
+            "discoverable": {
+              "id": "mc_kit_up_pantry",
+              "player_text": "A pantry shelf holds a few boxes of cereal, crackers, canned soup and a jar of peanut butter.",
+              "gm_note": "Household food: 4 ration-days."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The girl's bandaged calf is stained yellow and brown with a red line running up from it.",
+            "discoverable": {
+              "id": "mc_kit_up_leg",
+              "player_text": "On the chair, a girl's calf is wrapped in a bandage stained yellow and brown; a red line runs up toward the knee.",
+              "gm_note": "Infection: the GM can decide it becomes sepsis in 3 days without antibiotics."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "U1",
+            "zone": "Front living room",
+            "text": "The creak of a chair in the front room."
+          },
+          {
+            "zone_id": "U2",
+            "zone": "Stair landing",
+            "text": "Footsteps on the landing."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "U1",
+            "zone": "Front living room",
+            "text": "Archway into the front room"
+          },
+          {
+            "zone_id": "U2",
+            "zone": "Stair landing",
+            "text": "Door to the stair landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: talking at a normal volume.",
+            "Noticeable: a clatter of jars carries to the street."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": {
+            "id": "mc_imani_boyce",
+            "name": "Imani Boyce",
+            "age": 15,
+            "job": "High school student"
+          },
+          "notes": [
+            "Imani Boyce, 15: hides how bad her leg is from Calvin; tells the party the truth when he is out of earshot.",
+            "She will describe the looters' routine: three men, dusk, a pickup with a hand truck.",
+            "The pills are in the stockroom safe (G3)."
+          ],
+          "complication": "A jar rolls off the counter and shatters on the floor, and the girl flinches.",
+          "sources": [
+            "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 89,
+              "name": "household canned goods, cereal and peanut butter (pantry)",
+              "qty": 4,
+              "unit": "ration-day",
+              "taken": 0
+            },
+            {
+              "id": 90,
+              "name": "tap water jugs (counter)",
+              "qty": 6,
+              "unit": "potable person-day",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "U4",
+        "name": "Back bedroom",
+        "walk_order": 14,
+        "scene_feature": "A back bedroom with a neatly made single bed, a wall of church programs and a window opening onto an iron fire escape.",
+        "read_aloud": "A small back bedroom with a neatly made single bed and a wall of church programs in plastic sleeves. A nightstand holds a Bible with a bulletin as a bookmark, a flashlight and a pair of reading glasses. The window is propped half open on an iron fire escape, its ladder rusted down toward a roof of tar and gravel, and past that a yard and an alley. The room smells of lavender and dust. The curtain moves in the draft, and the iron landing outside ticks as it cools in the sun.",
+        "look_closer": [
+          {
+            "text": "The fire escape ladder sits rusted in the down position outside the window.",
+            "discoverable": {
+              "id": "mc_bed_fire",
+              "player_text": "The window has a pull-down ladder on its iron fire escape, rusted in the down position and not retracted.",
+              "gm_note": "Noise: the ladder clanks if used. A route to Y1 over the kitchen roof."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A Bible with a bulletin for a bookmark lies beside a flashlight on the nightstand.",
+            "discoverable": {
+              "id": "mc_bed_bible",
+              "player_text": "A Bible with a church bulletin as a bookmark sits on the nightstand with a flashlight and a spare pair of reading glasses.",
+              "gm_note": "A flashlight (1 item)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "U2",
+            "zone": "Stair landing",
+            "text": "A creak of floorboards on the landing."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "U2",
+            "zone": "Stair landing",
+            "text": "Door to the stair landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable: the drop ladder clanks.",
+            "Quiet: stepping out along the iron landing wall side."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Fire-escape route: window, kitchen roof, milk crates, yard (Y1).",
+            "The room was Imani's grandmother's sewing room; it is now Imani's."
+          ],
+          "complication": "The curtain snags on the window latch and tugs with a small tearing sound.",
+          "sources": [
+            "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 91,
+              "name": "flashlight (on the nightstand)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "basement",
+        "label": "Cellar",
+        "x": 40,
+        "y": 40,
+        "w": 525,
+        "h": 195,
+        "zones": [
+          "B2",
+          "B1"
+        ]
+      },
+      {
+        "id": "ground",
+        "label": "Shop and kitchen",
+        "x": 580,
+        "y": 40,
+        "w": 525,
+        "h": 630,
+        "zones": [
+          "Y2",
+          "Y1",
+          "G5",
+          "G4",
+          "G3",
+          "G2",
+          "G1",
+          "Y0"
+        ]
+      },
+      {
+        "id": "upper",
+        "label": "Owner's apartment",
+        "x": 1120,
+        "y": 40,
+        "w": 525,
+        "h": 340,
+        "zones": [
+          "U4",
+          "U2",
+          "U3",
+          "U1"
+        ]
+      }
+    ],
+    "streets": [
+      {
+        "text": "EAST MCELDERRY STREET",
+        "x": 900,
+        "y": 1080,
+        "rot": 0
+      }
+    ],
+    "bands": []
+  }
+}

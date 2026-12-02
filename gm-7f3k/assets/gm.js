@@ -248,6 +248,8 @@
     var t = h("h2", "", c.name);
     t.appendChild(h("span", "badge", "GM"));
     s.appendChild(t);
+    var ident = [c.gender ? c.gender.charAt(0).toUpperCase() + c.gender.slice(1) : "", c.race_ethnicity || "", c.pronouns || ""].filter(Boolean).join(" \u00b7 ");
+    if (ident) s.appendChild(h("p", "lead identity", ident));
     s.appendChild(h("p", "lead", "Level " + c.level + " " + c.background + " / " + c.occupation_text + ", age " + c.age + ", XP " + c.xp +
       " - " + (c.player ? "played by " + c.player : c.status)));
     var site = c.location.split(":")[0], zone = c.location.split(":")[1];
