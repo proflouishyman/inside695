@@ -4,7 +4,7 @@
 // All text goes through textContent (never innerHTML).
 (function () {
   "use strict";
-  var SCHEMAS = { characters: "inside695.gm.characters/1", enclaves: "inside695.gm.enclaves/1", log: "inside695.gm.log/1", ward: "inside695.gm.ward/1" };
+  var SCHEMAS = { characters: "inside695.gm.characters/1", enclaves: "inside695.gm.enclaves/1", log: "inside695.gm.log/1", ward: "inside695.gm.ward/1", news: "inside695.gm.news/1", turns: "inside695.gm.turns/1" };
   var UNKNOWN = "—unknown—";
   var ATTRS = ["str", "dex", "con", "int", "wis", "cha"];
   var SAVES = ["physical", "evasion", "mental", "luck"];
@@ -92,7 +92,49 @@
     e.validators.forEach(function (v) { need(typeof v.name === "string" && typeof v.ok === "boolean", "bad validator row"); });
   }
 
-  function dashboard(e, log, ward) {
+  // Every news item of every day, approved or not, with all GM fields (the player site shows approved player_text only).
+  function newsPanel(n) {
+    need(Array.isArray(n.days), "news.json: days missing");
+    var p = panel("Daily news (all items, GM view)");
+    var rows = [];
+    n.days.slice().reverse().forEach(function (d) {
+      d.items.forEach(function (i) {
+        var filled = i.player_text !== null && i.gm_text !== null;
+        var st = i.approved ? h("span", "ok", "APPROVED") : (filled ? h("span", "tag", "filled, not approved") : h("span", "unk", "empty slot"));
+        rows.push([String(d.day), i.id, i.kind + (i.optional ? " (optional)" : ""), st, i.source === null ? h("span", "unk", UNKNOWN) : i.source,
+          i.timestamp === null ? h("span", "unk", UNKNOWN) : i.timestamp, [i.truth_status, i.confidence, i.reach].map(function (x) { return x === null ? "?" : x; }).join(" / "),
+          i.player_text === null ? h("span", "unk", UNKNOWN) : i.player_text, i.gm_text === null ? h("span", "unk", UNKNOWN) : i.gm_text]);
+      });
+    });
+    p.appendChild(rows.length ? table(["Day", "Id", "Kind", "Status", "Source", "Timestamp", "Truth / confidence / reach", "Player text", "GM text"], rows, [0])
+      : h("p", "hint", "No news drafted yet (tools/news.py draft --day N)."));
+  }
+
+  // Turns section: applied enclave months (flags first), outside weeks and clock history, from turns.json.
+  function turnsPanel(t) {
+    var p = panel("Turns (enclave months, outside weeks)");
+    if (!t.enclave_months.length && !t.outside_weeks.length) { p.appendChild(h("p", "hint", "No enclave or outside turns applied yet.")); return; }
+    t.enclave_months.forEach(function (m) {
+      p.appendChild(h("h3", "", "Enclave turn, month " + m.month));
+      need(m.ledger && Array.isArray(m.flags) && Array.isArray(m.turns), "turns.json: month " + m.month + " lacks ledger/flags/turns");
+      p.appendChild(h("p", m.flags.length ? "bad" : "ok", m.flags.length ? m.flags.map(function (f) { return f.enclave + ": " + f.flag; }).join(" | ") : "No collapse thresholds reached."));
+      p.appendChild(h("p", m.ledger.ok ? "ok" : "bad", "Dominion ledger: " + m.ledger.dominion_before + " + " + m.ledger.created + " created - " + m.ledger.destroyed + " spent/wasted = " + m.ledger.dominion_after + (m.ledger.ok ? " (PASS)" : " (FAIL)")));
+      p.appendChild(table(["#", "Enclave", "Internal", "External", "Dominion", "Cohesion", "Trouble"], m.turns.map(function (r) {
+        var ext = r.external_actions.map(function (x) { return x.result.summary; }).join("; ") || "none";
+        return [String(r.order_idx + 1), r.enclave_id, r.internal_action.result.summary, ext, r.before.dominion + " → " + r.after.dominion,
+          r.before.cohesion + " → " + r.after.cohesion, r.before.trouble + " → " + r.after.trouble];
+      }), [0]));
+    });
+    t.outside_weeks.forEach(function (w) {
+      p.appendChild(h("h3", "", "Outside, week " + w.week));
+      p.appendChild(h("p", w.flags.length ? "bad" : "ok", w.flags.length ? w.flags.map(function (f) { return f.flag; }).join(" | ") : "No decision flags."));
+    });
+    if (t.clock_history.length) p.appendChild(table(["Clock", "Week", "Before", "After", "Reason"], t.clock_history.map(function (c) {
+      return [c.clock, String(c.week), String(c.before), String(c.after), c.reason];
+    }), [1, 2, 3]));
+  }
+
+  function dashboard(e, log, ward, newsEx, turnsEx) {
     var k = mainParty(ward).knowledge;
     setClock(ward, "party in " + k.party_location + " (" + zoneName(ward, k.site_id, k.party_location) + ")");
 
@@ -137,6 +179,8 @@
         x.problems.map(function (p) { return p.name + " " + p.points; }).join("; "), x.features.join("; "), x.goal, stock];
     }), [1, 2, 3, 4]));
 
+    turnsPanel(turnsEx);
+
     var pw = panel("Sleeper cohorts and ward support", true);
     var site = ward.sites.filter(function (s) { return s.site_id === k.site_id; })[0];
     need(site && site.clocks && "support_status" in site.clocks && "maintenance_due_day" in site.clocks, "ward.json: site " + k.site_id + " lacks support_status/maintenance_due_day");
@@ -148,6 +192,8 @@
       return [id, c.scheduled_day === null ? h("span", "unk", UNKNOWN) : String(c.scheduled_day), String(pop),
         c.status === undefined ? "awake" : c.status, c.support === undefined ? "—" : c.support];
     }), [1, 2]));
+
+    newsPanel(newsEx);
 
     var pr = panel("Recent rolls (last 50)", true);
     var rolls = log.rolls.slice(-50).reverse();
@@ -387,13 +433,13 @@
 
   // ---------------- boot ----------------
   var page = document.body.getAttribute("data-page");
-  var jobs = { index: ["enclaves", "log", "ward"], characters: ["characters", "ward"], ward: ["ward"] }[page];
+  var jobs = { index: ["enclaves", "log", "ward", "news", "turns"], characters: ["characters", "ward"], ward: ["ward"] }[page];
   if (!jobs) { fail("unknown page " + page); return; }
   Promise.all(jobs.map(getJSON)).then(function (r) {
     var by = {};
     jobs.forEach(function (n, i) { by[n] = r[i]; });
     need(Array.isArray(by.ward.sites) && Array.isArray(by.ward.parties), "ward.json: sites/parties missing");
-    if (page === "index") { validateEnclaves(by.enclaves); need(Array.isArray(by.log.events) && Array.isArray(by.log.rolls), "log.json: events/rolls missing"); dashboard(by.enclaves, by.log, by.ward); }
+    if (page === "index") { validateEnclaves(by.enclaves); need(Array.isArray(by.log.events) && Array.isArray(by.log.rolls), "log.json: events/rolls missing"); need(Array.isArray(by.turns.enclave_months) && Array.isArray(by.turns.outside_weeks) && Array.isArray(by.turns.clock_history), "turns.json: enclave_months/outside_weeks/clock_history missing"); dashboard(by.enclaves, by.log, by.ward, by.news, by.turns); }
     else if (page === "characters") { need(Array.isArray(by.characters.characters), "characters.json: characters missing"); characters(by.characters, by.ward); }
     else wardPage(by.ward);
   }).catch(function (e) { fail(e.message); });
