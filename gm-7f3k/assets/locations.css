@@ -7,8 +7,8 @@ main { display: block; max-width: 1500px; margin: 0 auto; padding: 16px; }
 .curcard h2.big a { color: var(--text); text-decoration: none; }
 .curcard h2.big a:hover { color: var(--gm); }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; }
-a.btn { display: inline-block; background: var(--gm); color: #1a1200; font: 700 .9rem "SF Mono", Menlo, monospace; padding: 8px 14px; text-decoration: none; }
-a.btn:hover { filter: brightness(1.15); }
+a.btn, .runsec a.btn, .curcard a.btn { display: inline-block; background: var(--gm); color: #1a1200; font: 700 .9rem "SF Mono", Menlo, monospace; padding: 8px 14px; text-decoration: none; }
+a.btn:hover, .runsec a.btn:hover, .curcard a.btn:hover { filter: brightness(1.15); }
 .filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
 .filters input[type=search] { background: #0a1114; color: var(--text); border: 1px solid var(--line); font: .9rem "SF Mono", Menlo, monospace; padding: 6px 8px; min-width: 260px; min-height: 32px; }
 table.idx { border-collapse: collapse; width: 100%; font-size: .88rem; }
