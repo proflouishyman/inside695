@@ -32,6 +32,7 @@
       var l = z.layout;
       need(l && isInt(l.x) && isInt(l.y) && isInt(l.w) && isInt(l.h), "zone " + z.id + ": bad layout");
       if (z.state === "visited") need(typeof z.name === "string" && typeof z.scene_feature === "string", "zone " + z.id + ": visited needs name/feature");
+      need(z.read_aloud === null || (typeof z.read_aloud === "string" && z.state === "visited"), "zone " + z.id + ": read_aloud must be null, or a string for a visited zone");
       need(Array.isArray(z.found), "zone " + z.id + ": found must be an array");
       ids[z.id] = true;
     });
@@ -61,7 +62,8 @@
     var p = document.getElementById("panel");
     p.textContent = "";
     var h = document.createElement("h2"); h.textContent = z.name; p.appendChild(h);
-    var f = document.createElement("p"); f.textContent = z.scene_feature; p.appendChild(f);
+    // The read-aloud description (when one exists) replaces the one-line scene feature.
+    var f = document.createElement("p"); f.className = z.read_aloud ? "readaloud" : ""; f.textContent = z.read_aloud || z.scene_feature; p.appendChild(f);
     var h3 = document.createElement("p"); h3.className = "hint";
     h3.textContent = z.found.length ? "Found here:" : "Nothing found here yet.";
     p.appendChild(h3);
@@ -73,8 +75,8 @@
   }
 
   function render(d) {
-    document.title = "Hospital";  // the page covers the whole fictional hospital, not only the opening ward
-    document.getElementById("title").textContent = "Hospital";
+    document.title = "Johns Hopkins Hospital";
+    document.getElementById("title").textContent = "Johns Hopkins Hospital";
     document.getElementById("clock").textContent = "Day " + d.day + " · " + d.time_of_day;
     var by = {};
     d.zones.forEach(function (z) { by[z.id] = z; });
@@ -95,6 +97,10 @@
     g.appendChild(el("stop", { offset: "100%", "stop-color": "#050808" }));
     defs.appendChild(g);
     svg.appendChild(defs);
+
+    var onMap = {};
+    d.zones.forEach(function (z) { onMap[z.id] = true; });
+    window.CampusBg.draw(svg, onMap, { x0: x0 - PAD, y0: y0 - PAD, x1: x1 + PAD, y1: y1 + PAD });
 
     function center(z) { return [z.layout.x + z.layout.w / 2, z.layout.y + z.layout.h / 2]; }
     d.edges.forEach(function (e) { // drawn first so rooms cover the line ends
