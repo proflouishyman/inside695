@@ -1,6 +1,7 @@
-// GM hospital "module": a fully lit zone map (no fog) with a click-through room panel. Used by ward.html and embedded in
-// the Locations page (locations.js). Reads ONLY the GM exports ward.json (inside695.gm.ward/1) and rooms.json
-// (inside695.gm.rooms/1), already fetched and schema-checked by the caller; this file re-checks the pieces it uses.
+// GM interior "module" for ANY site that has zones: a fully lit zone map (no fog) with a click-through room panel. Used by
+// interior.html and embedded in the Locations page (locations.js). Reads ONLY one per-site GM export,
+// data/interiors/<site>.json (inside695.gm.interior/1: site, parties, rooms, background), already fetched and
+// schema-checked by the caller; this file re-checks the pieces it uses.
 // Party state is overlay only: party marker, visited/seen badge, live counts. Every text goes through textContent.
 // Connectors come from the shared ../assets/ward_layout.js (same code as the player map). Any contract violation
 // throws; the caller shows a FAILED banner.
@@ -38,15 +39,16 @@
   }
 
   function checkRooms(rooms, site) {
-    need(rooms && rooms.schema === "inside695.gm.rooms/1", "rooms.json: expected schema inside695.gm.rooms/1");
-    need(rooms.site_id === site.site_id, "rooms.json describes site " + rooms.site_id + ", not " + site.site_id);
+    need(rooms && rooms.schema === "inside695.gm.rooms/1", "interior rooms: expected schema inside695.gm.rooms/1");
+    need(rooms.site_id === site.site_id, "interior rooms describe site " + rooms.site_id + ", not " + site.site_id);
+    need(rooms.zones.length > 0, "no room descriptions are imported for " + site.site_id + ": run ward.py --site " + site.site_id + " import-descriptions FILE, then tools/publish.py");
     var by = {};
     rooms.zones.forEach(function (z) {
-      need(typeof z.id === "string" && typeof z.name === "string" && typeof z.read_aloud === "string", "rooms.json: zone without id/name/read_aloud");
-      ["look_closer", "sounds", "exits"].forEach(function (k) { need(Array.isArray(z[k]), "rooms.json zone " + z.id + ": " + k + " must be an array"); });
+      need(typeof z.id === "string" && typeof z.name === "string" && typeof z.read_aloud === "string", "interior rooms: zone without id/name/read_aloud");
+      ["look_closer", "sounds", "exits"].forEach(function (k) { need(Array.isArray(z[k]), "interior rooms zone " + z.id + ": " + k + " must be an array"); });
       var g = z.gm_only;
       need(g && Array.isArray(g.groups) && Array.isArray(g.locks) && Array.isArray(g.keys) && Array.isArray(g.notes) && Array.isArray(g.noise) &&
-           Array.isArray(g.earshot_in) && Array.isArray(g.earshot_out) && Array.isArray(g.inventory), "rooms.json zone " + z.id + ": bad gm_only");
+           Array.isArray(g.earshot_in) && Array.isArray(g.earshot_out) && Array.isArray(g.inventory), "interior rooms zone " + z.id + ": bad gm_only");
       by[z.id] = z;
     });
     // Loud failure: no blank panels. Every zone and every zone named by an edge needs a description row.
@@ -54,19 +56,22 @@
     site.zones.forEach(function (z) { want[z.id] = true; });
     site.edges.forEach(function (e) { want[e[0]] = true; want[e[1]] = true; });
     var missing = Object.keys(want).filter(function (id) { return !by[id]; });
-    need(!missing.length, "zone(s) " + missing.join(", ") + " of " + site.site_id + " have no description row in rooms.json (run ward.py import-descriptions, then publish)");
+    need(!missing.length, "zone(s) " + missing.join(", ") + " of " + site.site_id + " have no description row (run ward.py --site " + site.site_id + " import-descriptions, then publish)");
     return by;
   }
 
-  // mount(host, opts): opts = {ward, rooms, siteId, hash: {read(): zoneId|null, write(zoneId|null), onChange(fn)}, partyId, printBase}
+  // mount(host, opts): opts = {interior (inside695.gm.interior/1), hash: {read(): zoneId|null, write(zoneId|null), onChange(fn)}, partyId, printBase}
   function mount(host, opts) {
-    var ward = opts.ward, site = ward.sites.filter(function (s) { return s.site_id === opts.siteId; })[0];
-    need(site, "ward.json has no site " + opts.siteId);
-    need(ward.parties.length > 0, "ward.json: no parties");
-    var roomBy = checkRooms(opts.rooms, site);
+    var interior = opts.interior;
+    need(interior && interior.schema === "inside695.gm.interior/1", "expected an inside695.gm.interior/1 export");
+    var site = interior.site, ward = { parties: interior.parties };
+    need(site && site.site_id === interior.site_id, "interior export has no site " + interior.site_id);
+    need(ward.parties.length > 0, "interior export: no parties");
+    window.CampusBg.check(interior.background);
+    var roomBy = checkRooms(interior.rooms, site);
     var zoneBy = {};
     site.zones.forEach(function (z) { zoneBy[z.id] = z; });
-    var printBase = opts.printBase || "rooms.html";
+    var printBase = opts.printBase || ("rooms.html?site=" + encodeURIComponent(site.site_id));
     var hash = opts.hash;
 
     host.textContent = "";
@@ -78,6 +83,7 @@
     bar.appendChild(sel);
     var totals = h("span", "wm-totals"); bar.appendChild(totals);
     host.appendChild(bar);
+    if (interior.background.layout_source === "auto") host.appendChild(h("p", "wm-autonote", "auto layout: no gm/sites/" + site.site_id + "_layout.json, so the rooms sit on a grid and there is no campus background."));
     host.appendChild(h("p", "hint", "Every room is shown lit. Overlays only: green dot = party here, visited / seen badge, live counts. Click a room for its module panel (Esc closes). Padlock = locked entry; dashed line = reachable only through a lock."));
     var body = h("div", "wm-body");
     var mapWrap = h("div", "wm-map"), panel = h("aside", "wm-panel");
@@ -87,15 +93,10 @@
     var selected = null;
 
     function party() { return ward.parties.filter(function (p) { return p.id === sel.value; })[0]; }
-    function knowledge() {
-      var k = party().knowledge;
-      need(k.site_id === site.site_id, "party " + sel.value + " is at " + k.site_id + ", not at " + site.site_id + " (no party marker is drawn here)");
-      return k;
-    }
-    // Per-party overlay state (never changes the layout).
+    // Per-party overlay state (never changes the layout). knowledge.party_location is null when that party is elsewhere.
     function stateOf() {
       var k = party().knowledge, visited = {}, seen = {};
-      if (k.site_id !== site.site_id) return { k: null, visited: visited, seen: seen };
+      need(k.site_id === site.site_id, "party " + sel.value + " knowledge describes " + k.site_id + ", not " + site.site_id);
       k.visited.forEach(function (v) { visited[v] = true; });
       site.edges.forEach(function (e) { if (visited[e[0]]) seen[e[1]] = true; if (visited[e[1]]) seen[e[0]] = true; });
       return { k: k, visited: visited, seen: seen };
@@ -113,7 +114,7 @@
           if (l.scope === "zone") { (zoneLocks[z.id] = zoneLocks[z.id] || []).push(l); if (!l.key) hard[z.id] = true; }
         });
       });
-      var start = opts.rooms.zones.slice().sort(function (a, b) { return a.walk_order - b.walk_order; })[0].id;
+      var start = interior.rooms.zones.slice().sort(function (a, b) { return a.walk_order - b.walk_order; })[0].id;
       var reach = {}, queue = [start]; reach[start] = true;
       while (queue.length) {
         var c = queue.shift();
@@ -145,9 +146,9 @@
         var l = z.layout;
         bx0 = Math.min(bx0, l.x); by0 = Math.min(by0, l.y); bx1 = Math.max(bx1, l.x + l.w); by1 = Math.max(by1, l.y + l.h);
       });
-      var svg = se("svg", { id: "gmmap", viewBox: (bx0 - 30) + " " + (by0 - 30) + " " + (bx1 - bx0 + 60) + " " + (by1 - by0 + 60), role: "img", "aria-label": "Hospital map, all rooms shown" });
+      var svg = se("svg", { id: "gmmap", viewBox: (bx0 - 30) + " " + (by0 - 30) + " " + (bx1 - bx0 + 60) + " " + (by1 - by0 + 60), role: "img", "aria-label": "Interior map, all rooms shown" });
       var all = {}; site.zones.forEach(function (z) { all[z.id] = true; });
-      window.CampusBg.draw(svg, all, { x0: bx0 - 30, y0: by0 - 30, x1: bx1 + 30, y1: by1 + 30 });
+      window.CampusBg.draw(svg, all, { x0: bx0 - 30, y0: by0 - 30, x1: bx1 + 30, y1: by1 + 30 }, interior.background);
       routes.forEach(function (r) {
         var forced = topo.behind[r.a] || topo.behind[r.b] || topo.hard[r.a] || topo.hard[r.b];
         svg.appendChild(se("path", { d: window.WardLayout.pathD(r.pts), "class": "edge" + (forced ? " forced" : ""), fill: "none" }));
@@ -190,7 +191,7 @@
       });
       mapWrap.appendChild(svg);
       totals.textContent = "zombies in the building: " + counts.dormant + " dormant, " + counts.awake + " awake" +
-        (st.k ? " · party in " + st.k.party_location + " · Day " + st.k.day + " " + st.k.time_of_day : " · party is not at this site");
+        (st.k.party_location ? " · party in " + st.k.party_location + " · Day " + st.k.day + " " + st.k.time_of_day : " · party is not at this site");
     }
 
     function sect(parent, title, cls) { var s = h("section", cls || "wm-sec"); s.appendChild(h("h3", "", title)); parent.appendChild(s); return s; }

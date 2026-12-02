@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GM - Floor plans (preview)</title>
+<link rel="stylesheet" href="../assets/characters.css">
+<link rel="stylesheet" href="../assets/nav.css">
+<link rel="stylesheet" href="assets/gm.css">
+<link rel="stylesheet" href="../assets/floorplan.css">
+<style>
+  #fpwrap { padding: 16px; }
+  #picked { margin: 10px 0 0; padding: 10px 14px; border: 1px solid var(--line); background: var(--panel); font-family: "SF Mono", Menlo, monospace; font-size: .9rem; min-height: 40px; }
+</style>
+</head>
+<body class="gm" data-page="floorplan">
+<nav class="sitenav" aria-label="GM"><span class="badge">GM</span><a href="index.html">Dashboard</a><a href="locations.html">Locations</a><a href="characters.html">Characters</a><a href="map.html">Map</a></nav>
+<header>
+  <h1 id="title">Floor plans <span class="badge">GM</span></h1>
+  <p class="meta"><span id="sub">preview page: tabs, party token, click a room</span></p>
+</header>
+<div id="error" role="alert" hidden></div>
+<div id="fpwrap"><div id="plan"></div><p id="picked">Click a room.</p></div>
+<footer>GM view. Contains secrets. Standalone preview of site/assets/floorplan.js; data from site/gm-7f3k/data/floorplans/&lt;site&gt;.json (tools/floorplan.py).</footer>
+<script src="../assets/floorplan.js"></script>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), site = q.get('site'), view = q.get('view') === 'player' ? 'player' : 'gm';
+  var err = document.getElementById('error');
+  function fail(msg) { err.hidden = false; err.textContent = 'FAILED: ' + msg; throw new Error(msg); }
+  if (!site || !/^poi_[0-9]{3}$/.test(site)) fail('floorplan.html needs ?site=poi_NNN');
+  var url = (view === 'player' ? '../data/floorplans/' : 'data/floorplans/') + site + '.json';
+  fetch(url, { cache: 'no-store' }).then(function (r) {
+    if (!r.ok) fail(url + ': HTTP ' + r.status + ' (run tools/floorplan.py export or publish.py)');
+    return r.json();
+  }).then(function (data) {
+    var picked = document.getElementById('picked');
+    var h = (location.hash || '').replace('#', '');
+    window.fp = FloorPlan.render(document.getElementById('plan'), data, {
+      view: view, sheet: q.get('sheet') || undefined, select: h || undefined,
+      onZoneClick: function (id, z) { picked.textContent = 'Zone ' + id + ': ' + (z.name || 'unexplored') + ' (sheet ' + z.sheet + (z.level ? ', ' + z.level : '') + ')'; history.replaceState(null, '', '#' + id); }
+    });
+    if (h) { var z = data.zones.filter(function (x) { return x.zone_id === h; })[0]; if (z) picked.textContent = 'Zone ' + z.zone_id + ': ' + (z.name || 'unexplored') + ' (sheet ' + z.sheet + (z.level ? ', ' + z.level : '') + ')'; }
+    document.getElementById('sub').textContent = site + ' - party in ' + (data.party.zone || 'elsewhere') + ' - ' + view + ' view - generated ' + data.generated_at;
+  }).catch(function (e) { fail(e.message); });
+})();
+</script>
+</body>
+</html>

@@ -1,10 +1,10 @@
-// GM pages (index, characters, ward). Reads ONLY the GM exports in data/ written by tools/publish.py:
+// GM pages (index, characters). Reads ONLY the GM exports in data/ written by tools/publish.py:
 //   characters.json, enclaves.json, log.json, ward.json (schemas inside695.gm.*/1).
 // Every export is schema-checked on read; any mismatch or fetch failure shows a visible FAILED banner and renders nothing.
 // All text goes through textContent (never innerHTML).
 (function () {
   "use strict";
-  var SCHEMAS = { characters: "inside695.gm.characters/1", enclaves: "inside695.gm.enclaves/1", log: "inside695.gm.log/1", ward: "inside695.gm.ward/1", rooms: "inside695.gm.rooms/1", news: "inside695.gm.news/1", turns: "inside695.gm.turns/1" };
+  var SCHEMAS = { characters: "inside695.gm.characters/1", enclaves: "inside695.gm.enclaves/1", log: "inside695.gm.log/1", ward: "inside695.gm.ward/1", news: "inside695.gm.news/1", turns: "inside695.gm.turns/1" };
   var UNKNOWN = "—unknown—";
   var ATTRS = ["str", "dex", "con", "int", "wis", "cha"];
   var SAVES = ["physical", "evasion", "mental", "luck"];
@@ -350,37 +350,9 @@
     cards[idx].click();
   }
 
-  // ---------------- ward ----------------
-  var SVGNS = "http://www.w3.org/2000/svg";
-  function se(name, attrs, text) {
-    var n = document.createElementNS(SVGNS, name);
-    Object.keys(attrs || {}).forEach(function (k) { n.setAttribute(k, attrs[k]); });
-    if (text !== undefined) n.textContent = text;
-    return n;
-  }
-
-  // The ward page is the interactive hospital module (assets/ward_module.js); deep links are ward.html#<ZONE>.
-  function wardPage(ward, rooms) {
-    need(ward.sites.length > 0 && ward.parties.length > 0, "ward.json: no sites or parties");
-    setClock(ward);
-    var host = h("section", "panel");
-    host.appendChild(h("h2", "", "Hospital module"));
-    var inner = h("div");
-    host.appendChild(inner);
-    main.appendChild(host);
-    window.WardModule.mount(inner, {
-      ward: ward, rooms: rooms, siteId: rooms.site_id, printBase: "rooms.html",
-      hash: {
-        read: function () { return location.hash.length > 1 ? decodeURIComponent(location.hash.slice(1)) : null; },
-        write: function (z) { history.replaceState(null, "", z ? "#" + encodeURIComponent(z) : location.pathname + location.search); },
-        onChange: function (fn) { window.addEventListener("hashchange", function () { try { fn(); } catch (e) { fail(e.message); } }); }
-      }
-    });
-  }
-
   // ---------------- boot ----------------
   var page = document.body.getAttribute("data-page");
-  var jobs = { index: ["enclaves", "log", "ward", "news", "turns"], characters: ["characters", "ward"], ward: ["ward", "rooms"] }[page];
+  var jobs = { index: ["enclaves", "log", "ward", "news", "turns"], characters: ["characters", "ward"] }[page];
   if (!jobs) { fail("unknown page " + page); return; }
   Promise.all(jobs.map(getJSON)).then(function (r) {
     var by = {};
@@ -388,6 +360,6 @@
     need(Array.isArray(by.ward.sites) && Array.isArray(by.ward.parties), "ward.json: sites/parties missing");
     if (page === "index") { validateEnclaves(by.enclaves); need(Array.isArray(by.log.events) && Array.isArray(by.log.rolls), "log.json: events/rolls missing"); need(Array.isArray(by.turns.enclave_months) && Array.isArray(by.turns.outside_weeks) && Array.isArray(by.turns.clock_history), "turns.json: enclave_months/outside_weeks/clock_history missing"); dashboard(by.enclaves, by.log, by.ward, by.news, by.turns); }
     else if (page === "characters") { need(Array.isArray(by.characters.characters), "characters.json: characters missing"); characters(by.characters, by.ward); }
-    else wardPage(by.ward, by.rooms);
+    else fail("unknown page " + page);
   }).catch(function (e) { fail(e.message); });
 })();

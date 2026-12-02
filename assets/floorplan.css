@@ -1,0 +1,57 @@
+/* Floor plan renderer (site/assets/floorplan.js). Parchment "module" style: the plan is a light sheet inside the dark page,
+   dark ink on cream, so it reads on the dark GM theme and prints cleanly. Everything is scoped under .fp. */
+.fp { --paper: #f3e8c9; --paper2: #fbf5e3; --ink: #2a2016; --ink2: #6b5a43; --grid1: #d9c9a2; --grid5: #c2ad7c; --road: #e4d5ae;
+  --glass: #bfe0ea; --lock: #8a1c1c; --token: #1a8f4d; --zb: #b3261e; --amber: #8a5a00; }
+.fp-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+.fp-tab { background: #0a1114; color: var(--text, #cfe0dc); border: 1px solid var(--line, #1d2c30); padding: 6px 12px; font: .85rem "SF Mono", Menlo, monospace; cursor: pointer; min-height: 34px; }
+.fp-tab.on { background: var(--accent, #ffb000); color: #1a1200; border-color: var(--accent, #ffb000); font-weight: 700; }
+.fp-tab:focus-visible, .fp-zone:focus-visible, .fp-trans:focus-visible { outline: 2px solid #ffb000; outline-offset: 2px; }
+.fp-body { width: 100%; border: 1px solid #5c4a2c; background: var(--paper); }
+.fp-svg { display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto; }
+.fp-legend { margin: 8px 0 0; font: .78rem/1.4 "SF Mono", Menlo, monospace; color: var(--dim, #6f8681); }
+.fp-paper { fill: var(--paper); }
+.fp-g1 { stroke: var(--grid1); stroke-width: .04; }
+.fp-g5 { stroke: var(--grid5); stroke-width: .08; }
+.fp-street { fill: none; stroke: var(--road); stroke-width: 6; stroke-linecap: butt; stroke-linejoin: round; }
+.fp-streetname { fill: var(--ink2); font: italic 1.5px Georgia, serif; letter-spacing: .12em; paint-order: stroke; stroke: var(--road); stroke-width: .5; }
+.fp-hatchbg { fill: #e7d9b3; }
+.fp-hatchline { stroke: #cdb98a; stroke-width: .25; }
+.fp-foot { stroke: var(--ink); stroke-width: .6; stroke-linejoin: miter; }
+.fp-room { fill: var(--paper2); stroke: var(--ink); stroke-width: .38; stroke-linejoin: miter; }
+.fp-zone.seen .fp-room { fill: #ece2c6; stroke: var(--ink2); stroke-width: .3; stroke-dasharray: .9 .6; }
+.fp-zone.clickable { cursor: pointer; }
+.fp-zone.clickable:hover .fp-room { fill: #fff1b8; }
+.fp-zone.selected .fp-room { fill: #ffe38a; stroke: #7a4b00; stroke-width: .6; }
+.fp-zid { fill: var(--ink); font: 700 1.6px Georgia, serif; }
+.fp-name { fill: var(--ink); font-family: Georgia, serif; }
+.fp-gap { fill: var(--paper2); }
+.fp-leaf { stroke: var(--ink); stroke-width: .14; }
+.fp-swing { fill: none; stroke: var(--ink2); stroke-width: .07; stroke-dasharray: .25 .15; }
+.fp-jamb { stroke: var(--ink); stroke-width: .3; }
+.fp-glass { fill: var(--glass); stroke: var(--ink); stroke-width: .08; }
+.fp-glassline { stroke: #5aa2b8; stroke-width: .1; }
+.fp-grille { stroke: var(--ink); stroke-width: .18; stroke-dasharray: .2 .2; }
+.fp-secret { font: 700 1px Georgia, serif; fill: var(--ink); }
+.fp-lockbody { fill: var(--lock); stroke: #fff4d6; stroke-width: .06; }
+.fp-shackle { fill: none; stroke: var(--lock); stroke-width: .14; }
+.fp-stairbox { fill: #fffbe9; stroke: var(--ink); stroke-width: .14; }
+.fp-stairline { stroke: var(--ink2); stroke-width: .08; }
+.fp-arrow { fill: none; stroke: var(--ink); stroke-width: .14; }
+.fp-elev { font: 700 1.1px Georgia, serif; fill: var(--ink); }
+
+.fp-translabel { font: 700 1px "SF Mono", Menlo, monospace; fill: #24476b; paint-order: stroke; stroke: var(--paper2); stroke-width: .35; }
+.fp-trans.link { cursor: pointer; }
+.fp-trans.link:hover .fp-translabel { fill: #b04a00; }
+.fp-zbadge { fill: var(--zb); stroke: #fff4d6; stroke-width: .12; }
+.fp-zbadgen { fill: #fff; font: 700 1px "SF Mono", Menlo, monospace; }
+.fp-found { fill: var(--amber); font: 700 .9px "SF Mono", Menlo, monospace; }
+.fp-found.all { fill: #1a6b3a; }
+.fp-tokenring { fill: var(--token); stroke: #fff; stroke-width: .22; }
+.fp-tokentext { fill: #fff; font: 700 1.2px Georgia, serif; }
+.fp-scalebg { fill: var(--paper2); stroke: var(--ink2); stroke-width: .1; opacity: .92; }
+.fp-sb0 { fill: var(--ink); } .fp-sb1 { fill: var(--paper2); stroke: var(--ink); stroke-width: .08; }
+.fp-sbt { font: .95px "SF Mono", Menlo, monospace; fill: var(--ink); }
+.fp-ncircle { fill: var(--paper2); stroke: var(--ink); stroke-width: .12; }
+.fp-narrow { fill: var(--ink); }
+.fp-nt { font: 700 1.5px Georgia, serif; fill: var(--ink); }
+@media print { .fp-tabs { display: none; } .fp-body { border: 0; } .fp-svg { max-height: none; } }

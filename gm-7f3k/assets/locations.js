@@ -1,10 +1,11 @@
 // GM Locations: index of every site + a run-sheet page per site (hash #poi_NNN, interior room #poi_NNN/O).
-// Reads ONLY GM exports: locations.json (inside695.gm.locations/1), ward.json and rooms.json (for the hospital interior
-// module). Every export is schema-checked; any mismatch shows a FAILED banner. All text goes through textContent.
+// Reads ONLY GM exports: locations.json (inside695.gm.locations/1) and, for a site with zones, that site's
+// data/interiors/<site>.json (inside695.gm.interior/1, fetched when its run sheet opens). Every export is schema-checked; any
+// mismatch shows a FAILED banner. All text goes through textContent.
 (function () {
   "use strict";
   var main = document.getElementById("main");
-  var SCHEMAS = { locations: "inside695.gm.locations/1", ward: "inside695.gm.ward/1", rooms: "inside695.gm.rooms/1" };
+  var SCHEMAS = { locations: "inside695.gm.locations/1", interior: "inside695.gm.interior/1" };
   var SECTION_KEYS = ["at_a_glance", "approach", "threats", "people", "salvage", "interior", "secrets_leads", "consequences", "party_record", "exits"];
   var data = {}, bySite = {}, mapObj = null, geoCache = null;
 
@@ -23,6 +24,7 @@
       return r.json();
     }).then(function (d) { need(d && d.schema === SCHEMAS[name], name + ".json: expected schema " + SCHEMAS[name]); return d; });
   }
+  function getInterior(id) { return getJSON("interior", "interiors/" + encodeURIComponent(id)).then(function (d) { need(d.site_id === id, "interiors/" + id + ".json describes " + d.site_id); return d; }); }
   function link(text, href, cls) { var a = h("a", cls || "", text); a.href = href; return a; }
   function siteLink(id) { var s = bySite[id]; need(s, "link to missing site " + id); return link(id + " " + s.name, "#" + id); }
   function tag(cls, t) { return h("span", "wm-tag " + cls, t); }
@@ -34,12 +36,24 @@
   // generic label and are counted in the section heading.
   function n(x) { return x === undefined || x === null ? "?" : x; }
   function cnt(a) { return Array.isArray(a) ? a.length : n(a); }
+  // "renamed X → Y" / "brief edited" / "category X → Y" from the event's stored before/after values (locations.json adds them to
+  // site_edit events). An event without both values, or one that changed nothing we can name, is a loud failure
+  // (the row shows "(summary failed: ...)"), never a generic line.
+  function siteEditSummary(a, e) {
+    var b = e.before, af = e.after, parts = [];
+    if (!b || !af) throw new Error("site_edit event #" + e.id + " has no before/after values");
+    if (b.name !== af.name) parts.push("renamed " + b.name + " → " + af.name);
+    if (b.brief !== af.brief) parts.push("brief edited");
+    if (b.category !== undefined && af.category !== undefined && b.category !== af.category) parts.push("category " + b.category + " → " + af.category);
+    if (!parts.length) throw new Error("site_edit event #" + e.id + " changed no name, brief or category");
+    return parts.join("; ") + (a.source ? " (" + a.source + ")" : "");
+  }
   var EVENT_KINDS = {
     move: ["Move", false, function (a) { return "party moved " + (Array.isArray(a) ? "to " + a.join(", ") : "(" + JSON.stringify(a) + ")"); }],
     find: ["Find", false, function (a) { return "found " + (Array.isArray(a) ? a.join(", ") : JSON.stringify(a)); }],
     ward_take: ["Take", false, function (a) { return "took " + n(a.qty) + " " + n(a.item) + (a.zone ? " from zone " + a.zone : ""); }],
     roll_tag: ["Roll", false, function (a) { return "roll " + n(a.roll) + " tagged \"" + n(a.tag) + "\"" + (a.reason ? " (" + a.reason + ")" : ""); }],
-    site_edit: ["Site edit", true, function (a) { return "edited site " + n(a.site) + (a.source ? " (" + a.source + ")" : ""); }],
+    site_edit: ["Site edit", true, siteEditSummary],
     site_add: ["Site added", true, function (a) { return "added site " + n(a.site) + (a.osm ? " from " + a.osm : ""); }],
     site_locate: ["Site located", true, function (a) { return "placed " + n(a.site) + " on the map" + (a.osm ? " (" + a.osm + ")" : ""); }],
     hospital_real_apply: ["Hospital re-ground", true, function (a) { return "hospital re-grounded on real JHH (" + cnt(a.zones) + " zones, " + cnt(a.patches) + " patches)"; }],
@@ -69,7 +83,7 @@
     var rows = s.events.map(function (e) {
       var k = eventKind(e.cmd);
       return { e: e, known: !!k, label: k ? k[0] : "Other: " + e.cmd, maint: e.maintenance === true,
-        text: k && k[2] ? (function () { try { return k[2](e.args); } catch (x) { return "(summary failed: " + x.message + ")"; } })() : "(no summary for this kind; see details)" };
+        text: k && k[2] ? (function () { try { return k[2](e.args, e); } catch (x) { return "(summary failed: " + x.message + ")"; } })() : "(no summary for this kind; see details)" };
     });
     var maintN = rows.filter(function (r) { return r.maint; }).length, unk = rows.filter(function (r) { return !r.known; }).length;
     pr.appendChild(h("h3", "", "Recent events (" + s.events.length + " of " + s.event_count + ")"));
@@ -130,15 +144,15 @@
     card.appendChild(h("p", "eyebrow", "Current location · Day " + d.party.day + " " + d.party.time_of_day));
     var t = h("h2", "big"); t.appendChild(link(cur.name, "#" + cur.id)); card.appendChild(t);
     var sub = "Site " + cur.id + (d.party.zone ? " · zone " + d.party.zone : "");
-    if (d.party.zone && data.ward.sites.some(function (s) { return s.site_id === cur.id; })) {
-      var zn = data.ward.sites.filter(function (s) { return s.site_id === cur.id; })[0].zones.filter(function (z) { return z.id === d.party.zone; })[0];
-      if (zn) sub += " (" + zn.name + ")";
-    }
+    if (d.party.zone && d.party.zone_name) sub += " (" + d.party.zone_name + ")";
     card.appendChild(h("p", "", sub + " · " + cur.category));
     card.appendChild(h("p", "hint", cur.brief));
     var row = h("p", "actions");
     row.appendChild(link("Open the run sheet", "#" + cur.id, "btn"));
-    if (cur.has_interior) { row.appendChild(link("Open the interior module" + (d.party.zone ? " at room " + d.party.zone : ""), "#" + cur.id + "/" + (d.party.zone || "A"), "btn")); }
+    if (cur.has_interior) {
+      row.appendChild(link("Open the interior module" + (d.party.zone ? " at room " + d.party.zone : ""), "#" + cur.id + (d.party.zone ? "/" + d.party.zone : ""), "btn"));
+      row.appendChild(link("Open interior full-screen" + (d.party.zone ? " at room " + d.party.zone : ""), "interior.html?site=" + encodeURIComponent(cur.id) + (d.party.zone ? "#" + encodeURIComponent(d.party.zone) : ""), "btn"));
+    }
     card.appendChild(row);
     main.appendChild(card);
 
@@ -287,16 +301,21 @@
 
     // 6 Interior
     var it = sec(main, "interior", 6, "Interior", secStatus(s, "interior")), host = h("div", "interior");
-    var wardSite = data.ward.sites.filter(function (x) { return x.site_id === s.id; })[0];
     if (s.has_interior) {
-      need(wardSite, "locations.json says " + s.id + " has an interior but ward.json has no such site");
       if (P.interior) it.appendChild(h("p", "", P.interior.note));
+      var lk = h("p", "actions");
+      lk.appendChild(link("Open interior full-screen", "interior.html?site=" + encodeURIComponent(s.id), "btn"));
+      lk.appendChild(link("Print room cards", "rooms.html?site=" + encodeURIComponent(s.id), "btn"));
+      it.appendChild(lk);
       it.appendChild(host);
-      need(data.rooms.site_id === s.id, "rooms.json describes " + data.rooms.site_id + ", not " + s.id);
-      window.WardModule.mount(host, { ward: data.ward, rooms: data.rooms, siteId: s.id, printBase: "rooms.html",
-        hash: { read: function () { var z = currentRoute().zone; return z && z.indexOf("sec-") === 0 ? null : z; },
-                write: function (z) { history.replaceState(null, "", "#" + s.id + (z ? "/" + z : "")); },
-                onChange: function (fn) { window.addEventListener("hashchange", function () { var r = currentRoute(); if (r.id === s.id) { try { fn(); } catch (e) { fail(e.message); } } }); } } });
+      host.appendChild(h("p", "hint", "Loading the interior of " + s.id + "…"));
+      getInterior(s.id).then(function (interior) {
+        if (!host.isConnected) return;   // the GM navigated to another run sheet while this loaded
+        window.WardModule.mount(host, { interior: interior, printBase: "rooms.html?site=" + encodeURIComponent(s.id),
+          hash: { read: function () { var z = currentRoute().zone; return z && z.indexOf("sec-") === 0 ? null : z; },
+                  write: function (z) { history.replaceState(null, "", "#" + s.id + (z ? "/" + z : "")); },
+                  onChange: function (fn) { window.addEventListener("hashchange", function () { var r = currentRoute(); if (r.id === s.id) { try { fn(); } catch (e) { fail(e.message); } } }); } } });
+      }).catch(function (e) { fail("interior of " + s.id + ": " + e.message); });
     } else notPrepped(it, "no interior map yet");
 
     // 7 Secrets
@@ -379,8 +398,8 @@
     locationView(s, r.zone);
   }
 
-  Promise.all([getJSON("locations"), getJSON("ward"), getJSON("rooms")]).then(function (r) {
-    data.locations = r[0]; data.ward = r[1]; data.rooms = r[2];
+  getJSON("locations").then(function (r) {
+    data.locations = r;
     data.locations.sites.forEach(function (s) { bySite[s.id] = s; });
     validate(data.locations);
     var prevId = null;

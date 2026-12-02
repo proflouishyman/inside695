@@ -1,0 +1,7 @@
+/* Player Places page: list of places the party has been inside (the current one first). */
+.places { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; gap: 12px; }
+.places li { background: var(--panel); border: 1px solid var(--line); padding: 14px 16px; }
+.places a { color: var(--accent); font-size: 1.1rem; text-decoration: none; }
+.places a:hover, .places a:focus-visible { text-decoration: underline; outline: none; }
+.places .tag { margin-left: 10px; font: .75rem "SF Mono", Menlo, Consolas, monospace; color: #06090b; background: var(--accent); padding: 1px 6px; }
+.places .sub { margin: 4px 0 0; color: var(--dim); font-size: .9rem; }

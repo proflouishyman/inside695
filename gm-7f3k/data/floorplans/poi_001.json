@@ -1,0 +1,3047 @@
+{
+  "schema": "inside695.gm.floorplan/1",
+  "site_id": "poi_001",
+  "generated_at": "2026-12-02T21:17:08Z",
+  "provenance": {
+    "source": "OpenStreetMap (ODbL) building footprints via Overpass; interior arrangement invented",
+    "authored_on": "2026-12-02",
+    "note": "Footprints and street positions are real OSM geometry. OSM maps the main hospital block as ONE polygon (way 336294012); sheet 1 clips it to its NE corner on Wolfe St, the other sheets reuse the whole polygon as a different floor. Every room, wall and door inside is invented (realism carve-out for interior/staff layouts)."
+  },
+  "grid": {
+    "ft_per_square": 5,
+    "m_per_square": 1.524,
+    "x_axis": "east",
+    "y_axis": "south",
+    "projection": {
+      "lat0": 39.2967,
+      "lon0": -76.5915,
+      "m_per_deg_lat": 110574.0,
+      "m_per_deg_lon": 86147.953,
+      "x0_m": -190.0,
+      "y0_m": 30.0,
+      "formula": "x_sq=((lon-lon0)*m_per_deg_lon-x0_m)/m_per_square; y_sq=(y0_m-(lat-lat0)*m_per_deg_lat)/m_per_square"
+    }
+  },
+  "osm": {
+    "retrieved_on": "2026-12-02",
+    "user_agent": "inside695-campaign-tools",
+    "endpoint_used": "https://overpass.kumi.systems/api/interpreter",
+    "primary_endpoint": "https://overpass-api.de/api/interpreter returned 502 at capacity; waited 30 s and retried once, 502 again, so the fallback endpoint was used",
+    "query_bbox": [
+      39.294,
+      -76.596,
+      39.2995,
+      -76.587
+    ],
+    "osm_base_timestamp": "2026-07-24T11:04:51Z",
+    "ways": [
+      {
+        "id": 336294012,
+        "tags": {
+          "addr:housenumber": "1800",
+          "addr:street": "Orleans Street",
+          "building": "hospital",
+          "name": "The Johns Hopkins Hospital"
+        }
+      },
+      {
+        "id": 736701630,
+        "tags": {
+          "addr:housenumber": "1795",
+          "addr:street": "Orleans Street",
+          "building": "parking",
+          "name": "Orleans Street Garage"
+        }
+      },
+      {
+        "id": 336294006,
+        "tags": {
+          "building": "yes"
+        }
+      },
+      {
+        "id": 336294000,
+        "tags": {
+          "building": "yes"
+        }
+      },
+      {
+        "id": 336294011,
+        "tags": {
+          "building": "yes"
+        }
+      }
+    ]
+  },
+  "sheets": [
+    {
+      "id": "s1",
+      "order": 1,
+      "title": "Phipps upper floor",
+      "building": "Henry Phipps Psychiatric Clinic (Adolf Meyer Building), 600 N Wolfe St",
+      "level_note": "Upper floor; the ward is on a quiet floor above the Main Loop.",
+      "invented_interior": true,
+      "north": "up",
+      "view": {
+        "x": 124,
+        "y": 34,
+        "w": 50,
+        "h": 49
+      },
+      "footprints": [
+        {
+          "id": "fp_phipps",
+          "osm_id": 336294012,
+          "role": "building",
+          "clipped": true,
+          "polygon": [
+            [
+              140.0,
+              39.7
+            ],
+            [
+              149.5,
+              39.4
+            ],
+            [
+              153.6,
+              39.4
+            ],
+            [
+              153.8,
+              43.3
+            ],
+            [
+              154.5,
+              59.1
+            ],
+            [
+              154.7,
+              65.0
+            ],
+            [
+              157.8,
+              64.8
+            ],
+            [
+              158.2,
+              72.2
+            ],
+            [
+              133.2,
+              72.2
+            ],
+            [
+              133.2,
+              40.0
+            ]
+          ]
+        }
+      ],
+      "streets": [
+        {
+          "name": "Jefferson Street",
+          "osm_ids": [
+            49639286
+          ],
+          "polyline": [
+            [
+              166.8,
+              41.9
+            ],
+            [
+              172.3,
+              41.5
+            ],
+            [
+              173.9,
+              41.4
+            ]
+          ],
+          "label_at": [
+            169.6,
+            41.7
+          ],
+          "label_angle": -4
+        },
+        {
+          "name": "North Wolfe Street",
+          "osm_ids": [
+            193615078,
+            425004668
+          ],
+          "polyline": [
+            [
+              166.8,
+              41.9
+            ],
+            [
+              167.1,
+              47.6
+            ],
+            [
+              168.1,
+              64.1
+            ],
+            [
+              169.0,
+              82.7
+            ]
+          ],
+          "label_at": [
+            167.6,
+            55.8
+          ],
+          "label_angle": 87
+        },
+        {
+          "name": "North Wolfe Street",
+          "osm_ids": [
+            193615078,
+            425004668
+          ],
+          "polyline": [
+            [
+              166.4,
+              34.1
+            ],
+            [
+              166.6,
+              37.0
+            ],
+            [
+              166.8,
+              41.9
+            ]
+          ],
+          "label_at": null,
+          "label_angle": 0
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "order": 2,
+      "title": "Nelson/Harvey patient floor",
+      "building": "Nelson and Harvey patient floors",
+      "level_note": "Patient floor reached down the Phipps stair; one long corridor.",
+      "invented_interior": true,
+      "north": "up",
+      "view": {
+        "x": 44,
+        "y": 36,
+        "w": 119,
+        "h": 25
+      },
+      "footprints": [
+        {
+          "id": "fp_336294012",
+          "osm_id": 336294012,
+          "role": "building",
+          "clipped": false,
+          "polygon": [
+            [
+              91.4,
+              25.0
+            ],
+            [
+              98.6,
+              24.9
+            ],
+            [
+              98.9,
+              29.0
+            ],
+            [
+              99.4,
+              39.1
+            ],
+            [
+              123.9,
+              37.8
+            ],
+            [
+              127.7,
+              37.6
+            ],
+            [
+              127.8,
+              40.2
+            ],
+            [
+              130.2,
+              40.1
+            ],
+            [
+              132.9,
+              40.0
+            ],
+            [
+              140.0,
+              39.7
+            ],
+            [
+              153.6,
+              39.2
+            ],
+            [
+              153.8,
+              43.3
+            ],
+            [
+              154.5,
+              59.1
+            ],
+            [
+              154.7,
+              65.0
+            ],
+            [
+              157.8,
+              64.8
+            ],
+            [
+              158.7,
+              82.2
+            ],
+            [
+              155.7,
+              82.5
+            ],
+            [
+              156.3,
+              93.6
+            ],
+            [
+              159.3,
+              93.3
+            ],
+            [
+              160.0,
+              110.7
+            ],
+            [
+              154.7,
+              110.8
+            ],
+            [
+              154.6,
+              113.2
+            ],
+            [
+              151.3,
+              114.7
+            ],
+            [
+              146.2,
+              115.5
+            ],
+            [
+              139.5,
+              115.3
+            ],
+            [
+              134.3,
+              114.8
+            ],
+            [
+              129.7,
+              113.9
+            ],
+            [
+              125.5,
+              112.4
+            ],
+            [
+              125.5,
+              111.5
+            ],
+            [
+              125.2,
+              111.3
+            ],
+            [
+              125.0,
+              110.7
+            ],
+            [
+              123.0,
+              110.4
+            ],
+            [
+              115.5,
+              106.7
+            ],
+            [
+              124.7,
+              99.2
+            ],
+            [
+              124.5,
+              94.9
+            ],
+            [
+              124.1,
+              74.7
+            ],
+            [
+              100.4,
+              75.4
+            ],
+            [
+              82.2,
+              76.1
+            ],
+            [
+              81.7,
+              57.7
+            ],
+            [
+              71.1,
+              58.1
+            ],
+            [
+              71.2,
+              59.8
+            ],
+            [
+              58.9,
+              60.3
+            ],
+            [
+              58.8,
+              58.3
+            ],
+            [
+              56.8,
+              58.4
+            ],
+            [
+              54.9,
+              58.4
+            ],
+            [
+              52.9,
+              58.5
+            ],
+            [
+              51.1,
+              10.2
+            ],
+            [
+              70.2,
+              9.4
+            ],
+            [
+              82.0,
+              8.9
+            ],
+            [
+              81.6,
+              1.3
+            ],
+            [
+              88.0,
+              0.9
+            ],
+            [
+              90.5,
+              0.7
+            ]
+          ]
+        }
+      ],
+      "streets": [
+        {
+          "name": "Jefferson Street",
+          "osm_ids": [
+            357842565
+          ],
+          "polyline": [
+            [
+              44.6,
+              47.9
+            ],
+            [
+              48.4,
+              47.8
+            ]
+          ],
+          "label_at": [
+            46.5,
+            47.8
+          ],
+          "label_angle": -2
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "order": 3,
+      "title": "Zayed/Bloomberg main level",
+      "building": "Zayed and Bloomberg towers, main level (Arcade level)",
+      "level_note": "Main level: cafe, emergency department, chapel, Arcade.",
+      "invented_interior": true,
+      "north": "up",
+      "view": {
+        "x": 91,
+        "y": 43,
+        "w": 77,
+        "h": 83
+      },
+      "footprints": [
+        {
+          "id": "fp_336294012",
+          "osm_id": 336294012,
+          "role": "building",
+          "clipped": false,
+          "polygon": [
+            [
+              91.4,
+              25.0
+            ],
+            [
+              98.6,
+              24.9
+            ],
+            [
+              98.9,
+              29.0
+            ],
+            [
+              99.4,
+              39.1
+            ],
+            [
+              123.9,
+              37.8
+            ],
+            [
+              127.7,
+              37.6
+            ],
+            [
+              127.8,
+              40.2
+            ],
+            [
+              130.2,
+              40.1
+            ],
+            [
+              132.9,
+              40.0
+            ],
+            [
+              140.0,
+              39.7
+            ],
+            [
+              153.6,
+              39.2
+            ],
+            [
+              153.8,
+              43.3
+            ],
+            [
+              154.5,
+              59.1
+            ],
+            [
+              154.7,
+              65.0
+            ],
+            [
+              157.8,
+              64.8
+            ],
+            [
+              158.7,
+              82.2
+            ],
+            [
+              155.7,
+              82.5
+            ],
+            [
+              156.3,
+              93.6
+            ],
+            [
+              159.3,
+              93.3
+            ],
+            [
+              160.0,
+              110.7
+            ],
+            [
+              154.7,
+              110.8
+            ],
+            [
+              154.6,
+              113.2
+            ],
+            [
+              151.3,
+              114.7
+            ],
+            [
+              146.2,
+              115.5
+            ],
+            [
+              139.5,
+              115.3
+            ],
+            [
+              134.3,
+              114.8
+            ],
+            [
+              129.7,
+              113.9
+            ],
+            [
+              125.5,
+              112.4
+            ],
+            [
+              125.5,
+              111.5
+            ],
+            [
+              125.2,
+              111.3
+            ],
+            [
+              125.0,
+              110.7
+            ],
+            [
+              123.0,
+              110.4
+            ],
+            [
+              115.5,
+              106.7
+            ],
+            [
+              124.7,
+              99.2
+            ],
+            [
+              124.5,
+              94.9
+            ],
+            [
+              124.1,
+              74.7
+            ],
+            [
+              100.4,
+              75.4
+            ],
+            [
+              82.2,
+              76.1
+            ],
+            [
+              81.7,
+              57.7
+            ],
+            [
+              71.1,
+              58.1
+            ],
+            [
+              71.2,
+              59.8
+            ],
+            [
+              58.9,
+              60.3
+            ],
+            [
+              58.8,
+              58.3
+            ],
+            [
+              56.8,
+              58.4
+            ],
+            [
+              54.9,
+              58.4
+            ],
+            [
+              52.9,
+              58.5
+            ],
+            [
+              51.1,
+              10.2
+            ],
+            [
+              70.2,
+              9.4
+            ],
+            [
+              82.0,
+              8.9
+            ],
+            [
+              81.6,
+              1.3
+            ],
+            [
+              88.0,
+              0.9
+            ],
+            [
+              90.5,
+              0.7
+            ]
+          ]
+        }
+      ],
+      "streets": [
+        {
+          "name": "Orleans Street",
+          "osm_ids": [
+            6011510,
+            120487124,
+            425004672,
+            425004676,
+            974844861
+          ],
+          "polyline": [
+            [
+              113.4,
+              117.7
+            ],
+            [
+              100.7,
+              116.6
+            ],
+            [
+              91.9,
+              116.1
+            ]
+          ],
+          "label_at": null,
+          "label_angle": 0
+        },
+        {
+          "name": "Orleans Street",
+          "osm_ids": [
+            6011510,
+            120487124,
+            425004672,
+            425004676,
+            974844861
+          ],
+          "polyline": [
+            [
+              127.0,
+              126.0
+            ],
+            [
+              134.1,
+              125.7
+            ],
+            [
+              145.0,
+              122.5
+            ]
+          ],
+          "label_at": null,
+          "label_angle": 0
+        },
+        {
+          "name": "Orleans Street",
+          "osm_ids": [
+            6011510,
+            120487124,
+            425004672,
+            425004676,
+            974844861
+          ],
+          "polyline": [
+            [
+              133.8,
+              119.3
+            ],
+            [
+              113.4,
+              117.7
+            ]
+          ],
+          "label_at": null,
+          "label_angle": 0
+        },
+        {
+          "name": "Orleans Street",
+          "osm_ids": [
+            6011510,
+            120487124,
+            425004672,
+            425004676,
+            974844861
+          ],
+          "polyline": [
+            [
+              145.0,
+              122.5
+            ],
+            [
+              133.8,
+              119.3
+            ]
+          ],
+          "label_at": null,
+          "label_angle": 0
+        },
+        {
+          "name": "Orleans Street",
+          "osm_ids": [
+            6011510,
+            120487124,
+            425004672,
+            425004676,
+            974844861
+          ],
+          "polyline": [
+            [
+              145.0,
+              122.5
+            ],
+            [
+              164.1,
+              121.7
+            ],
+            [
+              168.0,
+              121.6
+            ]
+          ],
+          "label_at": [
+            154.6,
+            122.1
+          ],
+          "label_angle": -2
+        },
+        {
+          "name": "North Wolfe Street",
+          "osm_ids": [
+            193615078
+          ],
+          "polyline": [
+            [
+              166.8,
+              43.3
+            ],
+            [
+              167.1,
+              47.6
+            ],
+            [
+              168.0,
+              61.7
+            ]
+          ],
+          "label_at": [
+            166.9,
+            45.5
+          ],
+          "label_angle": 86
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "order": 4,
+      "title": "Orleans Street garage and service block",
+      "building": "Service level of the hospital block and the Orleans Street Garage",
+      "level_note": "Service level (plant room, dock) plus the garage-level-4 bridge across Orleans Street.",
+      "invented_interior": true,
+      "north": "up",
+      "view": {
+        "x": 93,
+        "y": 44,
+        "w": 74,
+        "h": 102
+      },
+      "footprints": [
+        {
+          "id": "fp_336294012",
+          "osm_id": 336294012,
+          "role": "building",
+          "clipped": false,
+          "polygon": [
+            [
+              91.4,
+              25.0
+            ],
+            [
+              98.6,
+              24.9
+            ],
+            [
+              98.9,
+              29.0
+            ],
+            [
+              99.4,
+              39.1
+            ],
+            [
+              123.9,
+              37.8
+            ],
+            [
+              127.7,
+              37.6
+            ],
+            [
+              127.8,
+              40.2
+            ],
+            [
+              130.2,
+              40.1
+            ],
+            [
+              132.9,
+              40.0
+            ],
+            [
+              140.0,
+              39.7
+            ],
+            [
+              153.6,
+              39.2
+            ],
+            [
+              153.8,
+              43.3
+            ],
+            [
+              154.5,
+              59.1
+            ],
+            [
+              154.7,
+              65.0
+            ],
+            [
+              157.8,
+              64.8
+            ],
+            [
+              158.7,
+              82.2
+            ],
+            [
+              155.7,
+              82.5
+            ],
+            [
+              156.3,
+              93.6
+            ],
+            [
+              159.3,
+              93.3
+            ],
+            [
+              160.0,
+              110.7
+            ],
+            [
+              154.7,
+              110.8
+            ],
+            [
+              154.6,
+              113.2
+            ],
+            [
+              151.3,
+              114.7
+            ],
+            [
+              146.2,
+              115.5
+            ],
+            [
+              139.5,
+              115.3
+            ],
+            [
+              134.3,
+              114.8
+            ],
+            [
+              129.7,
+              113.9
+            ],
+            [
+              125.5,
+              112.4
+            ],
+            [
+              125.5,
+              111.5
+            ],
+            [
+              125.2,
+              111.3
+            ],
+            [
+              125.0,
+              110.7
+            ],
+            [
+              123.0,
+              110.4
+            ],
+            [
+              115.5,
+              106.7
+            ],
+            [
+              124.7,
+              99.2
+            ],
+            [
+              124.5,
+              94.9
+            ],
+            [
+              124.1,
+              74.7
+            ],
+            [
+              100.4,
+              75.4
+            ],
+            [
+              82.2,
+              76.1
+            ],
+            [
+              81.7,
+              57.7
+            ],
+            [
+              71.1,
+              58.1
+            ],
+            [
+              71.2,
+              59.8
+            ],
+            [
+              58.9,
+              60.3
+            ],
+            [
+              58.8,
+              58.3
+            ],
+            [
+              56.8,
+              58.4
+            ],
+            [
+              54.9,
+              58.4
+            ],
+            [
+              52.9,
+              58.5
+            ],
+            [
+              51.1,
+              10.2
+            ],
+            [
+              70.2,
+              9.4
+            ],
+            [
+              82.0,
+              8.9
+            ],
+            [
+              81.6,
+              1.3
+            ],
+            [
+              88.0,
+              0.9
+            ],
+            [
+              90.5,
+              0.7
+            ]
+          ]
+        },
+        {
+          "id": "fp_736701630",
+          "osm_id": 736701630,
+          "role": "building",
+          "clipped": false,
+          "polygon": [
+            [
+              17.0,
+              173.0
+            ],
+            [
+              64.4,
+              171.1
+            ],
+            [
+              148.4,
+              165.6
+            ],
+            [
+              147.6,
+              133.5
+            ],
+            [
+              147.3,
+              133.5
+            ],
+            [
+              147.3,
+              129.9
+            ],
+            [
+              124.0,
+              131.1
+            ],
+            [
+              107.6,
+              132.0
+            ],
+            [
+              107.8,
+              134.9
+            ],
+            [
+              93.6,
+              135.5
+            ],
+            [
+              86.2,
+              135.8
+            ],
+            [
+              72.8,
+              136.8
+            ],
+            [
+              72.6,
+              133.7
+            ],
+            [
+              65.8,
+              134.1
+            ],
+            [
+              65.9,
+              135.5
+            ],
+            [
+              64.4,
+              135.6
+            ],
+            [
+              64.3,
+              134.3
+            ],
+            [
+              62.4,
+              134.4
+            ],
+            [
+              60.4,
+              134.5
+            ],
+            [
+              58.5,
+              134.6
+            ],
+            [
+              57.7,
+              134.6
+            ],
+            [
+              57.9,
+              137.3
+            ],
+            [
+              54.6,
+              137.6
+            ],
+            [
+              54.5,
+              134.6
+            ],
+            [
+              14.9,
+              136.6
+            ],
+            [
+              15.0,
+              139.9
+            ],
+            [
+              15.9,
+              154.8
+            ],
+            [
+              16.6,
+              169.7
+            ]
+          ]
+        },
+        {
+          "id": "fp_bridge",
+          "osm_id": null,
+          "role": "bridge",
+          "clipped": false,
+          "polygon": [
+            [
+              129.0,
+              114.0
+            ],
+            [
+              131.0,
+              114.0
+            ],
+            [
+              131.0,
+              132.0
+            ],
+            [
+              129.0,
+              132.0
+            ]
+          ]
+        }
+      ],
+      "streets": [
+        {
+          "name": "Orleans Street",
+          "osm_ids": [
+            6011510,
+            120487124,
+            425004672,
+            425004676,
+            974844861
+          ],
+          "polyline": [
+            [
+              113.4,
+              117.7
+            ],
+            [
+              100.7,
+              116.6
+            ],
+            [
+              93.2,
+              116.2
+            ]
+          ],
+          "label_at": null,
+          "label_angle": 0
+        },
+        {
+          "name": "Orleans Street",
+          "osm_ids": [
+            6011510,
+            120487124,
+            425004672,
+            425004676,
+            974844861
+          ],
+          "polyline": [
+            [
+              93.2,
+              127.1
+            ],
+            [
+              134.1,
+              125.7
+            ],
+            [
+              145.0,
+              122.5
+            ]
+          ],
+          "label_at": [
+            113.7,
+            126.4
+          ],
+          "label_angle": -2
+        },
+        {
+          "name": "Orleans Street",
+          "osm_ids": [
+            6011510,
+            120487124,
+            425004672,
+            425004676,
+            974844861
+          ],
+          "polyline": [
+            [
+              133.8,
+              119.3
+            ],
+            [
+              113.4,
+              117.7
+            ]
+          ],
+          "label_at": null,
+          "label_angle": 0
+        },
+        {
+          "name": "Orleans Street",
+          "osm_ids": [
+            6011510,
+            120487124,
+            425004672,
+            425004676,
+            974844861
+          ],
+          "polyline": [
+            [
+              145.0,
+              122.5
+            ],
+            [
+              133.8,
+              119.3
+            ]
+          ],
+          "label_at": null,
+          "label_angle": 0
+        },
+        {
+          "name": "Orleans Street",
+          "osm_ids": [
+            6011510,
+            120487124,
+            425004672,
+            425004676,
+            974844861
+          ],
+          "polyline": [
+            [
+              145.0,
+              122.5
+            ],
+            [
+              164.1,
+              121.7
+            ],
+            [
+              166.7,
+              121.6
+            ]
+          ],
+          "label_at": null,
+          "label_angle": 0
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "order": 5,
+      "title": "Billings rotunda",
+      "building": "Billings Building (1889), facing N Broadway",
+      "level_note": "Main level: the rotunda and its front hall.",
+      "invented_interior": true,
+      "north": "up",
+      "view": {
+        "x": -18,
+        "y": 2,
+        "w": 62,
+        "h": 39
+      },
+      "footprints": [
+        {
+          "id": "fp_336294006",
+          "osm_id": 336294006,
+          "role": "building",
+          "clipped": false,
+          "polygon": [
+            [
+              40.1,
+              19.9
+            ],
+            [
+              41.1,
+              44.4
+            ],
+            [
+              29.0,
+              44.9
+            ],
+            [
+              28.8,
+              42.3
+            ],
+            [
+              26.0,
+              42.4
+            ],
+            [
+              26.0,
+              43.9
+            ],
+            [
+              2.2,
+              44.7
+            ],
+            [
+              1.8,
+              35.1
+            ],
+            [
+              5.6,
+              35.0
+            ],
+            [
+              5.8,
+              40.7
+            ],
+            [
+              18.3,
+              40.3
+            ],
+            [
+              18.1,
+              34.4
+            ],
+            [
+              24.1,
+              34.2
+            ],
+            [
+              25.0,
+              34.1
+            ],
+            [
+              24.5,
+              22.8
+            ],
+            [
+              24.3,
+              17.1
+            ],
+            [
+              32.9,
+              16.8
+            ],
+            [
+              32.8,
+              15.3
+            ],
+            [
+              36.5,
+              15.3
+            ],
+            [
+              36.6,
+              20.0
+            ]
+          ]
+        },
+        {
+          "id": "fp_336294000",
+          "osm_id": 336294000,
+          "role": "building",
+          "clipped": false,
+          "polygon": [
+            [
+              20.4,
+              23.0
+            ],
+            [
+              20.0,
+              14.1
+            ],
+            [
+              32.8,
+              13.5
+            ],
+            [
+              32.8,
+              15.3
+            ],
+            [
+              32.9,
+              16.8
+            ],
+            [
+              24.3,
+              17.1
+            ],
+            [
+              24.5,
+              22.8
+            ]
+          ]
+        },
+        {
+          "id": "fp_336294011",
+          "osm_id": 336294011,
+          "role": "building",
+          "clipped": false,
+          "polygon": [
+            [
+              5.4,
+              33.2
+            ],
+            [
+              4.7,
+              33.3
+            ],
+            [
+              4.2,
+              22.6
+            ],
+            [
+              2.7,
+              22.6
+            ],
+            [
+              2.6,
+              21.3
+            ],
+            [
+              2.4,
+              17.7
+            ],
+            [
+              3.9,
+              17.5
+            ],
+            [
+              3.6,
+              7.2
+            ],
+            [
+              4.3,
+              7.2
+            ],
+            [
+              4.2,
+              4.7
+            ],
+            [
+              13.1,
+              4.4
+            ],
+            [
+              13.1,
+              6.8
+            ],
+            [
+              14.3,
+              6.7
+            ],
+            [
+              15.4,
+              6.7
+            ],
+            [
+              20.5,
+              6.5
+            ],
+            [
+              20.4,
+              5.3
+            ],
+            [
+              32.6,
+              4.8
+            ],
+            [
+              36.2,
+              4.7
+            ],
+            [
+              39.3,
+              4.5
+            ],
+            [
+              39.4,
+              5.8
+            ],
+            [
+              40.1,
+              19.9
+            ],
+            [
+              36.6,
+              20.0
+            ],
+            [
+              36.5,
+              15.3
+            ],
+            [
+              32.8,
+              15.3
+            ],
+            [
+              32.8,
+              13.5
+            ],
+            [
+              20.0,
+              14.1
+            ],
+            [
+              20.4,
+              23.0
+            ],
+            [
+              14.8,
+              23.3
+            ],
+            [
+              15.0,
+              32.9
+            ],
+            [
+              14.3,
+              32.9
+            ],
+            [
+              11.1,
+              33.0
+            ],
+            [
+              8.4,
+              33.1
+            ],
+            [
+              7.4,
+              33.1
+            ]
+          ]
+        }
+      ],
+      "streets": []
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "A",
+      "sheet": "s1",
+      "level": "upper floor",
+      "polygons": [
+        [
+          [
+            134,
+            49
+          ],
+          [
+            145,
+            49
+          ],
+          [
+            145,
+            56
+          ],
+          [
+            134,
+            56
+          ]
+        ]
+      ],
+      "label_at": [
+        139.5,
+        52.5
+      ],
+      "name": "Recovery room",
+      "zombies": 0,
+      "discoverables": {
+        "total": 1,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "B",
+      "sheet": "s1",
+      "level": "upper floor",
+      "polygons": [
+        [
+          [
+            134,
+            41
+          ],
+          [
+            153,
+            41
+          ],
+          [
+            153,
+            49
+          ],
+          [
+            134,
+            49
+          ]
+        ]
+      ],
+      "label_at": [
+        143.5,
+        45.0
+      ],
+      "name": "Suspended subjects",
+      "zombies": 0,
+      "discoverables": {
+        "total": 1,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "C",
+      "sheet": "s1",
+      "level": "upper floor",
+      "polygons": [
+        [
+          [
+            145,
+            49
+          ],
+          [
+            153,
+            49
+          ],
+          [
+            153,
+            56
+          ],
+          [
+            145,
+            56
+          ]
+        ]
+      ],
+      "label_at": [
+        149.0,
+        52.5
+      ],
+      "name": "Staff commons",
+      "zombies": 0,
+      "discoverables": {
+        "total": 1,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "D",
+      "sheet": "s1",
+      "level": "upper floor",
+      "polygons": [
+        [
+          [
+            134,
+            56
+          ],
+          [
+            145,
+            56
+          ],
+          [
+            145,
+            64
+          ],
+          [
+            134,
+            64
+          ]
+        ]
+      ],
+      "label_at": [
+        139.5,
+        60.0
+      ],
+      "name": "Belongings room",
+      "zombies": 0,
+      "discoverables": {
+        "total": 1,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "E",
+      "sheet": "s1",
+      "level": "upper floor",
+      "polygons": [
+        [
+          [
+            145,
+            56
+          ],
+          [
+            153,
+            56
+          ],
+          [
+            153,
+            64
+          ],
+          [
+            145,
+            64
+          ]
+        ]
+      ],
+      "label_at": [
+        149.0,
+        60.0
+      ],
+      "name": "Research records",
+      "zombies": 0,
+      "discoverables": {
+        "total": 2,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "F",
+      "sheet": "s1",
+      "level": "upper floor",
+      "polygons": [
+        [
+          [
+            134,
+            64
+          ],
+          [
+            153,
+            64
+          ],
+          [
+            153,
+            70
+          ],
+          [
+            134,
+            70
+          ]
+        ]
+      ],
+      "label_at": [
+        147.5,
+        68
+      ],
+      "name": "Phipps stair and Main Loop",
+      "zombies": 1,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "G",
+      "sheet": "s2",
+      "level": "patient floor",
+      "polygons": [
+        [
+          [
+            54,
+            47
+          ],
+          [
+            133,
+            47
+          ],
+          [
+            133,
+            49
+          ],
+          [
+            54,
+            49
+          ]
+        ]
+      ],
+      "label_at": [
+        72.0,
+        48.0
+      ],
+      "name": "Nelson corridor",
+      "zombies": 1,
+      "discoverables": {
+        "total": 2,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "H",
+      "sheet": "s2",
+      "level": "patient floor",
+      "polygons": [
+        [
+          [
+            133,
+            42
+          ],
+          [
+            143,
+            42
+          ],
+          [
+            143,
+            54
+          ],
+          [
+            133,
+            54
+          ]
+        ]
+      ],
+      "label_at": [
+        138.0,
+        48.0
+      ],
+      "name": "Nurses' station, Nelson",
+      "zombies": 0,
+      "discoverables": {
+        "total": 2,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "I",
+      "sheet": "s2",
+      "level": "patient floor",
+      "polygons": [
+        [
+          [
+            143,
+            43
+          ],
+          [
+            153,
+            43
+          ],
+          [
+            153,
+            54
+          ],
+          [
+            143,
+            54
+          ]
+        ]
+      ],
+      "label_at": [
+        148.0,
+        48.5
+      ],
+      "name": "General ward, Nelson",
+      "zombies": 6,
+      "discoverables": {
+        "total": 3,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "J",
+      "sheet": "s3",
+      "level": "main level",
+      "polygons": [
+        [
+          [
+            126,
+            88
+          ],
+          [
+            136,
+            88
+          ],
+          [
+            136,
+            100
+          ],
+          [
+            126,
+            100
+          ]
+        ]
+      ],
+      "label_at": [
+        131.0,
+        94.0
+      ],
+      "name": "Staff locker room",
+      "zombies": 1,
+      "discoverables": {
+        "total": 3,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "K",
+      "sheet": "s3",
+      "level": "main level",
+      "polygons": [
+        [
+          [
+            136,
+            84
+          ],
+          [
+            146,
+            84
+          ],
+          [
+            146,
+            100
+          ],
+          [
+            136,
+            100
+          ]
+        ]
+      ],
+      "label_at": [
+        141.0,
+        92.0
+      ],
+      "name": "Cobblestone Cafe",
+      "zombies": 0,
+      "discoverables": {
+        "total": 3,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "L",
+      "sheet": "s3",
+      "level": "main level",
+      "polygons": [
+        [
+          [
+            146,
+            84
+          ],
+          [
+            154,
+            84
+          ],
+          [
+            154,
+            100
+          ],
+          [
+            146,
+            100
+          ]
+        ]
+      ],
+      "label_at": [
+        150.0,
+        92.0
+      ],
+      "name": "Cafe kitchen and dry store",
+      "zombies": 1,
+      "discoverables": {
+        "total": 3,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "M",
+      "sheet": "s3",
+      "level": "main level",
+      "polygons": [
+        [
+          [
+            101,
+            48
+          ],
+          [
+            115,
+            48
+          ],
+          [
+            115,
+            64
+          ],
+          [
+            101,
+            64
+          ]
+        ]
+      ],
+      "label_at": [
+        108.0,
+        56.0
+      ],
+      "name": "Arcade gift shop",
+      "zombies": 1,
+      "discoverables": {
+        "total": 3,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "N",
+      "sheet": "s3",
+      "level": "main level",
+      "polygons": [
+        [
+          [
+            115,
+            50
+          ],
+          [
+            127,
+            50
+          ],
+          [
+            127,
+            63
+          ],
+          [
+            115,
+            63
+          ]
+        ]
+      ],
+      "label_at": [
+        121.0,
+        56.5
+      ],
+      "name": "Outpatient pharmacy counter",
+      "zombies": 0,
+      "discoverables": {
+        "total": 3,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "O",
+      "sheet": "s3",
+      "level": "main level",
+      "polygons": [
+        [
+          [
+            146,
+            100
+          ],
+          [
+            154,
+            100
+          ],
+          [
+            154,
+            112
+          ],
+          [
+            146,
+            112
+          ]
+        ]
+      ],
+      "label_at": [
+        150.3,
+        106.0
+      ],
+      "name": "Adult Emergency Department",
+      "zombies": 14,
+      "discoverables": {
+        "total": 3,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "P",
+      "sheet": "s3",
+      "level": "main level",
+      "polygons": [
+        [
+          [
+            136,
+            100
+          ],
+          [
+            146,
+            100
+          ],
+          [
+            146,
+            112
+          ],
+          [
+            136,
+            112
+          ]
+        ]
+      ],
+      "label_at": [
+        141.0,
+        106.0
+      ],
+      "name": "Security office",
+      "zombies": 0,
+      "discoverables": {
+        "total": 3,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "Q",
+      "sheet": "s3",
+      "level": "main level",
+      "polygons": [
+        [
+          [
+            126,
+            100
+          ],
+          [
+            136,
+            100
+          ],
+          [
+            136,
+            112
+          ],
+          [
+            126,
+            112
+          ]
+        ]
+      ],
+      "label_at": [
+        131.0,
+        105.5
+      ],
+      "name": "Bunting Chapel and family room",
+      "zombies": 0,
+      "discoverables": {
+        "total": 3,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "R",
+      "sheet": "s4",
+      "level": "service level",
+      "polygons": [
+        [
+          [
+            110,
+            47
+          ],
+          [
+            122,
+            47
+          ],
+          [
+            122,
+            57
+          ],
+          [
+            110,
+            57
+          ]
+        ]
+      ],
+      "label_at": [
+        116.0,
+        52.0
+      ],
+      "name": "Plant room",
+      "zombies": 0,
+      "discoverables": {
+        "total": 3,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "S",
+      "sheet": "s4",
+      "level": "service level",
+      "polygons": [
+        [
+          [
+            110,
+            57
+          ],
+          [
+            121,
+            57
+          ],
+          [
+            121,
+            74
+          ],
+          [
+            110,
+            74
+          ]
+        ]
+      ],
+      "label_at": [
+        115.5,
+        65.5
+      ],
+      "name": "Service dock",
+      "zombies": 2,
+      "discoverables": {
+        "total": 3,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "T",
+      "sheet": "s4",
+      "level": "bridge (garage level 4)",
+      "polygons": [
+        [
+          [
+            129,
+            114
+          ],
+          [
+            131,
+            114
+          ],
+          [
+            131,
+            131
+          ],
+          [
+            138,
+            131
+          ],
+          [
+            138,
+            143
+          ],
+          [
+            126,
+            143
+          ],
+          [
+            126,
+            131
+          ],
+          [
+            129,
+            131
+          ]
+        ]
+      ],
+      "label_at": [
+        132.0,
+        138.0
+      ],
+      "name": "Orleans Street bridge",
+      "zombies": 2,
+      "discoverables": {
+        "total": 3,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "U",
+      "sheet": "s5",
+      "level": "main level",
+      "polygons": [
+        [
+          [
+            18,
+            13
+          ],
+          [
+            22,
+            13
+          ],
+          [
+            25,
+            16
+          ],
+          [
+            25,
+            20
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            18,
+            23
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            15,
+            16
+          ]
+        ]
+      ],
+      "label_at": [
+        20,
+        17.5
+      ],
+      "name": "Billings rotunda",
+      "zombies": 6,
+      "discoverables": {
+        "total": 3,
+        "found": 0
+      }
+    }
+  ],
+  "doors": [
+    {
+      "id": "d_AB",
+      "zone_a": "A",
+      "zone_b": "B",
+      "sheet": "s1",
+      "at": [
+        139.5,
+        49.0
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "door",
+      "lock": null,
+      "label": "Glass partition door",
+      "lock_open": null
+    },
+    {
+      "id": "d_AC",
+      "zone_a": "A",
+      "zone_b": "C",
+      "sheet": "s1",
+      "at": [
+        145.0,
+        52.5
+      ],
+      "axis": "v",
+      "width": 1.5,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open doorway",
+      "lock_open": null
+    },
+    {
+      "id": "d_AD",
+      "zone_a": "A",
+      "zone_b": "D",
+      "sheet": "s1",
+      "at": [
+        139.5,
+        56.0
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "door",
+      "lock": null,
+      "label": "Narrow door",
+      "lock_open": null
+    },
+    {
+      "id": "d_BC",
+      "zone_a": "B",
+      "zone_b": "C",
+      "sheet": "s1",
+      "at": [
+        149.5,
+        49.0
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "door",
+      "lock": null,
+      "label": "Connecting door",
+      "lock_open": null
+    },
+    {
+      "id": "d_CE",
+      "zone_a": "C",
+      "zone_b": "E",
+      "sheet": "s1",
+      "at": [
+        149.5,
+        56.0
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "door",
+      "lock": null,
+      "label": "Narrow door",
+      "lock_open": null
+    },
+    {
+      "id": "d_DE",
+      "zone_a": "D",
+      "zone_b": "E",
+      "sheet": "s1",
+      "at": [
+        145.0,
+        60.5
+      ],
+      "axis": "v",
+      "width": 1.5,
+      "kind": "door",
+      "lock": null,
+      "label": "Side door",
+      "lock_open": null
+    },
+    {
+      "id": "d_EF",
+      "zone_a": "E",
+      "zone_b": "F",
+      "sheet": "s1",
+      "at": [
+        149.5,
+        64.0
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "archway",
+      "lock": null,
+      "label": "Corridor to the stair landing",
+      "lock_open": null
+    },
+    {
+      "id": "d_GH",
+      "zone_a": "G",
+      "zone_b": "H",
+      "sheet": "s2",
+      "at": [
+        133.0,
+        48.25
+      ],
+      "axis": "v",
+      "width": 1.5,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open counter",
+      "lock_open": null
+    },
+    {
+      "id": "d_HI",
+      "zone_a": "H",
+      "zone_b": "I",
+      "sheet": "s2",
+      "at": [
+        143.0,
+        48.5
+      ],
+      "axis": "v",
+      "width": 2,
+      "kind": "double",
+      "lock": null,
+      "label": "Swing doors",
+      "lock_open": null
+    },
+    {
+      "id": "d_JQ",
+      "zone_a": "J",
+      "zone_b": "Q",
+      "sheet": "s3",
+      "at": [
+        131.5,
+        100.0
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "locked",
+      "lock": "lock_family_room",
+      "label": "Back corridor door (family room)",
+      "lock_open": false
+    },
+    {
+      "id": "d_PQ",
+      "zone_a": "P",
+      "zone_b": "Q",
+      "sheet": "s3",
+      "at": [
+        136.0,
+        106.5
+      ],
+      "axis": "v",
+      "width": 1.5,
+      "kind": "locked",
+      "lock": "lock_family_room",
+      "label": "Side door (family room)",
+      "lock_open": false
+    },
+    {
+      "id": "d_KP",
+      "zone_a": "K",
+      "zone_b": "P",
+      "sheet": "s3",
+      "at": [
+        141.5,
+        100.0
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "door",
+      "lock": null,
+      "label": "Narrow door",
+      "lock_open": null
+    },
+    {
+      "id": "d_KL",
+      "zone_a": "K",
+      "zone_b": "L",
+      "sheet": "s3",
+      "at": [
+        146.0,
+        92.5
+      ],
+      "axis": "v",
+      "width": 1.5,
+      "kind": "locked",
+      "lock": "lock_dry_store",
+      "label": "Swinging kitchen door (dry store lock)",
+      "lock_open": false
+    },
+    {
+      "id": "d_LO",
+      "zone_a": "L",
+      "zone_b": "O",
+      "sheet": "s3",
+      "at": [
+        150.5,
+        100.0
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "locked",
+      "lock": "lock_dry_store",
+      "label": "Service door (dry store lock)",
+      "lock_open": false
+    },
+    {
+      "id": "d_PO",
+      "zone_a": "P",
+      "zone_b": "O",
+      "sheet": "s3",
+      "at": [
+        146.0,
+        106.5
+      ],
+      "axis": "v",
+      "width": 1.5,
+      "kind": "door",
+      "lock": null,
+      "label": "Corridor door",
+      "lock_open": null
+    },
+    {
+      "id": "d_NM",
+      "zone_a": "N",
+      "zone_b": "M",
+      "sheet": "s3",
+      "at": [
+        115.0,
+        56.5
+      ],
+      "axis": "v",
+      "width": 1.5,
+      "kind": "archway",
+      "lock": null,
+      "label": "Archway to the gift shop",
+      "lock_open": null
+    }
+  ],
+  "transitions": [
+    {
+      "id": "t_FG",
+      "kind": "stairs",
+      "zone_a": "F",
+      "zone_b": "G",
+      "sheet_from": "s1",
+      "sheet_to": "s2",
+      "at_a": [
+        136.0,
+        67.0
+      ],
+      "at_b": [
+        118.0,
+        47.5
+      ],
+      "label": "Stair down to the Nelson corridor",
+      "lock": null,
+      "lock_open": null
+    },
+    {
+      "id": "t_GK",
+      "kind": "passage",
+      "zone_a": "G",
+      "zone_b": "K",
+      "sheet_from": "s2",
+      "sheet_to": "s3",
+      "at_a": [
+        105.0,
+        47.5
+      ],
+      "at_b": [
+        139.0,
+        86.0
+      ],
+      "label": "Heavy door to the cafe",
+      "lock": null,
+      "lock_open": null
+    },
+    {
+      "id": "t_GN",
+      "kind": "passage",
+      "zone_a": "G",
+      "zone_b": "N",
+      "sheet_from": "s2",
+      "sheet_to": "s3",
+      "at_a": [
+        92.0,
+        47.5
+      ],
+      "at_b": [
+        118.0,
+        51.0
+      ],
+      "label": "Short passage to the pharmacy",
+      "lock": null,
+      "lock_open": null
+    },
+    {
+      "id": "t_HJ",
+      "kind": "stairs",
+      "zone_a": "H",
+      "zone_b": "J",
+      "sheet_from": "s2",
+      "sheet_to": "s3",
+      "at_a": [
+        134.5,
+        53.0
+      ],
+      "at_b": [
+        128.0,
+        89.5
+      ],
+      "label": "Back stair to the locker room",
+      "lock": null,
+      "lock_open": null
+    },
+    {
+      "id": "t_NR",
+      "kind": "passage",
+      "zone_a": "N",
+      "zone_b": "R",
+      "sheet_from": "s3",
+      "sheet_to": "s4",
+      "at_a": [
+        118.0,
+        61.5
+      ],
+      "at_b": [
+        111.0,
+        48.5
+      ],
+      "label": "Steel door to the plant room",
+      "lock": null,
+      "lock_open": null
+    },
+    {
+      "id": "t_MS",
+      "kind": "passage",
+      "zone_a": "M",
+      "zone_b": "S",
+      "sheet_from": "s3",
+      "sheet_to": "s4",
+      "at_a": [
+        103.0,
+        63.0
+      ],
+      "at_b": [
+        112.0,
+        61.5
+      ],
+      "label": "Service door to the dock",
+      "lock": null,
+      "lock_open": null
+    },
+    {
+      "id": "t_MU",
+      "kind": "passage",
+      "zone_a": "M",
+      "zone_b": "U",
+      "sheet_from": "s3",
+      "sheet_to": "s5",
+      "at_a": [
+        103.0,
+        49.5
+      ],
+      "at_b": [
+        24.5,
+        18.5
+      ],
+      "label": "Main Loop corridor to the rotunda",
+      "lock": null,
+      "lock_open": null
+    },
+    {
+      "id": "t_QT",
+      "kind": "bridge",
+      "zone_a": "Q",
+      "zone_b": "T",
+      "sheet_from": "s3",
+      "sheet_to": "s4",
+      "at_a": [
+        131.0,
+        111.0
+      ],
+      "at_b": [
+        130.0,
+        115.5
+      ],
+      "label": "Glass door to the garage bridge",
+      "lock": "lock_family_room",
+      "lock_open": false
+    },
+    {
+      "id": "t_RS",
+      "kind": "stairs",
+      "zone_a": "R",
+      "zone_b": "S",
+      "sheet_from": "s4",
+      "sheet_to": "s4",
+      "at_a": [
+        111.0,
+        56.0
+      ],
+      "at_b": [
+        112.0,
+        59.0
+      ],
+      "label": "Metal stair down to the dock",
+      "lock": null,
+      "lock_open": null
+    }
+  ],
+  "openings": [
+    {
+      "id": "o_A",
+      "zone": "A",
+      "sheet": "s1",
+      "at": [
+        134.0,
+        52.5
+      ],
+      "axis": "v",
+      "kind": "window",
+      "facing": "W",
+      "label": "Tall window deep in old brick"
+    },
+    {
+      "id": "o_B",
+      "zone": "B",
+      "sheet": "s1",
+      "at": [
+        134.0,
+        45.5
+      ],
+      "axis": "v",
+      "kind": "window",
+      "facing": "W",
+      "label": "Tall windows, blinds shut"
+    },
+    {
+      "id": "o_C",
+      "zone": "C",
+      "sheet": "s1",
+      "at": [
+        153.0,
+        52.5
+      ],
+      "axis": "v",
+      "kind": "window",
+      "facing": "E",
+      "label": "Looks east across Wolfe Street"
+    },
+    {
+      "id": "o_E",
+      "zone": "E",
+      "sheet": "s1",
+      "at": [
+        153.0,
+        60.5
+      ],
+      "axis": "v",
+      "kind": "window",
+      "facing": "E",
+      "label": "Deep window, blind down"
+    },
+    {
+      "id": "o_G",
+      "zone": "G",
+      "sheet": "s2",
+      "at": [
+        54.0,
+        48.5
+      ],
+      "axis": "v",
+      "kind": "window",
+      "facing": "W",
+      "label": "End window: sightline to the Billings dome"
+    },
+    {
+      "id": "o_H",
+      "zone": "H",
+      "sheet": "s2",
+      "at": [
+        138.5,
+        42.0
+      ],
+      "axis": "h",
+      "kind": "window",
+      "facing": "N",
+      "label": "Looks over lower roofs to the rowhouses"
+    },
+    {
+      "id": "o_I",
+      "zone": "I",
+      "sheet": "s2",
+      "at": [
+        153.0,
+        48.5
+      ],
+      "axis": "v",
+      "kind": "window",
+      "facing": "E",
+      "label": "Tall windows east over Wolfe Street"
+    },
+    {
+      "id": "o_K",
+      "zone": "K",
+      "sheet": "s3",
+      "at": [
+        141.5,
+        84.0
+      ],
+      "axis": "h",
+      "kind": "window",
+      "facing": "N",
+      "label": "Tall glass at the back (courtyard garden)"
+    },
+    {
+      "id": "o_Q",
+      "zone": "Q",
+      "sheet": "s3",
+      "at": [
+        126.0,
+        106.5
+      ],
+      "axis": "v",
+      "kind": "window",
+      "facing": "W",
+      "label": "Window onto the garden"
+    },
+    {
+      "id": "o_O",
+      "zone": "O",
+      "sheet": "s3",
+      "at": [
+        150.5,
+        112.0
+      ],
+      "axis": "h",
+      "kind": "double",
+      "facing": "S",
+      "label": "Glass doors to the ambulance canopy and drop-off"
+    },
+    {
+      "id": "o_S1",
+      "zone": "S",
+      "sheet": "s4",
+      "at": [
+        113.5,
+        74.0
+      ],
+      "axis": "h",
+      "kind": "double",
+      "facing": "S",
+      "label": "Roll door to the service lane (loud)"
+    },
+    {
+      "id": "o_S2",
+      "zone": "S",
+      "sheet": "s4",
+      "at": [
+        119.5,
+        74.0
+      ],
+      "axis": "h",
+      "kind": "door",
+      "facing": "S",
+      "label": "Push-bar door beside the roll door (quiet)"
+    },
+    {
+      "id": "o_T",
+      "zone": "T",
+      "sheet": "s4",
+      "at": [
+        132.5,
+        143.0
+      ],
+      "axis": "h",
+      "kind": "double",
+      "facing": "S",
+      "label": "Garage doors (exit toward the streets beyond)"
+    },
+    {
+      "id": "o_U",
+      "zone": "U",
+      "sheet": "s5",
+      "at": [
+        6.0,
+        18.5
+      ],
+      "axis": "v",
+      "kind": "double",
+      "facing": "W",
+      "label": "Front doors on N Broadway (chained from inside)"
+    }
+  ],
+  "party": {
+    "id": "main",
+    "zone": "A",
+    "sheet": "s1"
+  }
+}

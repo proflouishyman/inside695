@@ -1,5 +1,5 @@
 // Renders the player export (data/characters.json, or ?data=<name>) as a roster and full sheets.
-// The page reads ONLY the export (plus the day and zone names from data/ward_a.json); any contract
+// The page reads ONLY the export (plus the day from data/interiors/index.json and zone names from data/interiors/<site>.json); any contract
 // violation or fetch failure shows a visible error. Mirrors tools/campaign.py validate_export.
 (function () {
   "use strict";
@@ -84,11 +84,12 @@
     return t;
   }
 
+  // ward = {day, places: {siteId: {title, zones}}} built from the interiors exports; a site the party has not entered
+  // has no entry and shows its bare id.
   function locationText(loc, ward) {
-    var zone = loc.split(":")[1];
-    var z = ward && ward.zones.filter(function (x) { return x.id === zone; })[0];
-    var site = ward ? ward.title : loc.split(":")[0];
-    return site + ", zone " + zone + (z && z.name ? " (" + z.name + ")" : "");
+    var parts = loc.split(":"), place = ward.places[parts[0]];
+    var z = place && place.zones.filter(function (x) { return x.id === parts[1]; })[0];
+    return (place ? place.title : parts[0]) + ", zone " + parts[1] + (z && z.name ? " (" + z.name + ")" : "");
   }
 
   // ---- dice (needs dice.js + dice_ui.js; without them the sheet is shown read-only) ----
@@ -318,11 +319,19 @@
   if (rollsOn) DiceUI.mountTray();
   var name = new URLSearchParams(location.search).get("data") || "characters";
   if (!NAME_RE.test(name)) { fail("invalid ?data= name"); return; }
-  Promise.all([getJSON("data/" + name + ".json"), getJSON("data/ward_a.json")])
+  Promise.all([getJSON("data/" + name + ".json"), getJSON("data/interiors/index.json")])
     .then(function (r) {
       validate(r[0]);
-      need(isInt(r[1].day) && Array.isArray(r[1].zones), "ward_a.json: missing day or zones");
-      render(r[0], r[1]);
+      var idx = r[1];
+      need(idx.schema === "inside695.site.interiors/1" && isInt(idx.day) && Array.isArray(idx.places), "interiors/index.json: missing schema, day or places");
+      return Promise.all(idx.places.map(function (p) { return getJSON("data/interiors/" + p.site_id + ".json"); })).then(function (files) {
+        var ward = { day: idx.day, places: {} };
+        files.forEach(function (f) {
+          need(f.schema === "inside695.site.player/2" && Array.isArray(f.zones), "interiors/<site>.json: wrong schema or no zones");
+          ward.places[f.site_id] = { title: f.title, zones: f.zones };
+        });
+        render(r[0], ward);
+      });
     })
     .catch(function (e) { fail(e.message); });
 })();

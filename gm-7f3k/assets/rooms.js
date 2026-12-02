@@ -1,4 +1,5 @@
-// GM rooms page: reads ONLY data/rooms.json (schema inside695.gm.rooms/1), checks its shape, and renders one card per zone.
+// GM room cards for any site: rooms.html?site=poi_NNN. Reads ONLY that site's data/interiors/<site>.json (via interior_data.js; its
+// `rooms` object is inside695.gm.rooms/1), checks its shape, and renders one printable card per zone.
 // A mismatch or fetch failure shows a visible FAILED banner and renders nothing. All text goes through textContent.
 (function () {
   "use strict";
@@ -41,10 +42,11 @@
     });
   }
 
+  var siteId = null;
   function card(z) {
     var s = h("section", "zone"); s.id = z.id;
     var t = h("h2"); t.appendChild(h("span", "zid", z.id)); t.appendChild(document.createTextNode(z.name));
-    var back = h("a", "backmap", "show on map"); back.href = "ward.html#" + z.id; t.appendChild(back); s.appendChild(t);
+    var back = h("a", "backmap", "show on map"); back.href = "interior.html?site=" + encodeURIComponent(siteId) + "#" + z.id; t.appendChild(back); s.appendChild(t);
     s.appendChild(h("h3", "", "Read aloud"));
     s.appendChild(h("p", "readaloud", z.read_aloud));
 
@@ -75,7 +77,7 @@
     g.earshot_in.forEach(function (e) { items.push("Hears noise from " + e.zone + " (" + e.zone_id + ") at " + e.min_level + " or louder."); });
     g.locks.forEach(function (l) { items.push("Lock " + l.id + ": " + l.description + (l.key ? " Key: item " + l.key.id + " (" + l.key.name + ")." : " No key exists.")); });
     g.keys.forEach(function (k) { items.push("Key item " + k.id + " here: " + k.name + "; opens " + k.opens.join(", ") + "."); });
-    if (g.survivor) items.push("Survivor: " + g.survivor.name + ", " + g.survivor.age + ", " + g.survivor.job + ". Full record on the Ward page.");
+    if (g.survivor) items.push("Survivor: " + g.survivor.name + ", " + g.survivor.age + ", " + g.survivor.job + ". Full record on the interior page.");
     if (g.inventory.length) items.push("Stock here: " + g.inventory.map(function (i) { return i.name + " x" + i.qty + " " + i.unit; }).join("; ") + ".");
     g.notes.forEach(function (n) { items.push(n); });
     (g.sources || []).forEach(function (u) { items.push("Source: " + u); });
@@ -85,18 +87,19 @@
     return s;
   }
 
-  fetch("data/rooms.json", { cache: "no-store" })
-    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status + " fetching data/rooms.json"); return r.json(); })
-    .then(function (d) {
+  window.InteriorData.load()
+    .then(function (r) {
+      var d = r.interior.rooms;
+      siteId = r.interior.site_id;
       validate(d);
-      need(d.zones.length > 0, "rooms.json has no zones: run ward.py import-descriptions, then tools/publish.py");
+      need(d.zones.length > 0, "no room descriptions are imported for " + siteId + ": run ward.py --site " + siteId + " import-descriptions FILE, then tools/publish.py");
       var zs = d.zones.slice().sort(function (a, b) { return a.walk_order - b.walk_order; });
-      document.title = "GM - Rooms";
-      document.getElementById("clock").textContent = zs.length + " rooms in walking order · " + d.title;
+      document.title = "GM - Room cards - " + d.title;
+      document.getElementById("clock").textContent = siteId + " · " + zs.length + " rooms in walking order · " + d.title;
       var jump = document.getElementById("jump");
       zs.forEach(function (z) { var a = h("a", "", z.id); a.href = "#" + z.id; a.title = z.name; jump.appendChild(a); });
       zs.forEach(function (z) { main.appendChild(card(z)); });
-      // Deep links: rooms.html#O (and the older #zone-O). The cards are built after load, so scroll once they exist.
+      // Deep links: rooms.html?site=poi_001#O (and the older #zone-O). The cards are built after load, so scroll once they exist.
       var want = decodeURIComponent(location.hash.slice(1)).replace(/^zone-/, "");
       if (want) { var tgt = document.getElementById(want); need(tgt && tgt.classList.contains("zone"), "no room card for #" + want); tgt.scrollIntoView(); }
     })

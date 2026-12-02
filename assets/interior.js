@@ -1,10 +1,10 @@
-// Renders the player export (data/ward_a.json, or ?data=<name>) as an SVG fog-of-war map.
-// The page reads ONLY the export; any contract violation shows a visible error.
+// Renders one place's player interior export (data/interiors/<site>.json, chosen by ?site=poi_NNN) as an SVG fog-of-war map.
+// The page reads ONLY that export; a missing or unknown ?site=, or any contract violation, shows a visible error.
 (function () {
   "use strict";
   var SVGNS = "http://www.w3.org/2000/svg";
-  var SCHEMA = "inside695.site.player/1";
-  var NAME_RE = /^[A-Za-z0-9_-]+$/;
+  var SCHEMA = "inside695.site.player/2";
+  var SITE_RE = /^poi_\d{3}$/;
 
   function fail(msg) {
     var el = document.getElementById("error");
@@ -20,9 +20,12 @@
   function validate(d) {
     need(d && typeof d === "object", "root is not an object");
     need(d.schema === SCHEMA, "expected schema " + SCHEMA);
-    ["site_id", "title", "time_of_day", "party_location", "generated_at"].forEach(function (k) {
+    ["site_id", "title", "time_of_day", "generated_at"].forEach(function (k) {
       need(typeof d[k] === "string" && d[k], "missing string " + k);
     });
+    need(typeof d.current === "boolean", "current must be a boolean");
+    need(d.current ? typeof d.party_location === "string" : d.party_location === null, "party_location must be a zone id when current, else null");
+    window.CampusBg.check(d.background);
     need(isInt(d.day), "day must be an integer");
     need(Array.isArray(d.zones) && Array.isArray(d.edges), "zones/edges must be arrays");
     var ids = {};
@@ -36,7 +39,7 @@
       need(Array.isArray(z.found), "zone " + z.id + ": found must be an array");
       ids[z.id] = true;
     });
-    need(ids[d.party_location], "party_location not among zones");
+    need(!d.current || ids[d.party_location], "party_location not among zones");
     d.edges.forEach(function (e) { need(Array.isArray(e) && ids[e[0]] && ids[e[1]], "edge references missing zone"); });
   }
 
@@ -75,12 +78,12 @@
   }
 
   function render(d) {
-    document.title = "Johns Hopkins Hospital";
-    document.getElementById("title").textContent = "Johns Hopkins Hospital";
+    document.title = d.title;
+    document.getElementById("title").textContent = d.title;
     document.getElementById("clock").textContent = "Day " + d.day + " · " + d.time_of_day;
     var by = {};
     d.zones.forEach(function (z) { by[z.id] = z; });
-    document.getElementById("location").textContent = "Party in " + by[d.party_location].name;
+    document.getElementById("location").textContent = d.current ? "Party in " + by[d.party_location].name : "The party is not here now";
 
     var svg = document.getElementById("map");
     svg.textContent = "";
@@ -100,7 +103,7 @@
 
     var onMap = {};
     d.zones.forEach(function (z) { onMap[z.id] = true; });
-    window.CampusBg.draw(svg, onMap, { x0: x0 - PAD, y0: y0 - PAD, x1: x1 + PAD, y1: y1 + PAD });
+    window.CampusBg.draw(svg, onMap, { x0: x0 - PAD, y0: y0 - PAD, x1: x1 + PAD, y1: y1 + PAD }, d.background);
 
     function center(z) { return [z.layout.x + z.layout.w / 2, z.layout.y + z.layout.h / 2]; }
     // Connectors come from the shared router (same code as the GM map): box edge to box edge, never through a room.
@@ -132,15 +135,22 @@
       svg.appendChild(grp);
     });
 
-    var pc = center(by[d.party_location]);
-    svg.appendChild(el("circle", { cx: pc[0] + by[d.party_location].layout.w / 2 - 28, cy: pc[1] + by[d.party_location].layout.h / 2 - 28, r: 11, "class": "token" }));
-    showPanel(by[d.party_location]);
+    if (d.current) {
+      var pc = center(by[d.party_location]);
+      svg.appendChild(el("circle", { cx: pc[0] + by[d.party_location].layout.w / 2 - 28, cy: pc[1] + by[d.party_location].layout.h / 2 - 28, r: 11, "class": "token" }));
+      showPanel(by[d.party_location]);
+    }
   }
 
-  var name = new URLSearchParams(location.search).get("data") || "ward_a";
-  if (!NAME_RE.test(name)) { fail("invalid ?data= name"); return; }
-  fetch("data/" + name + ".json", { cache: "no-store" })
-    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status + " fetching data/" + name + ".json"); return r.json(); })
-    .then(function (d) { validate(d); render(d); })
+  var site = new URLSearchParams(location.search).get("site");
+  if (!site) { fail("no ?site= given; open a place from the Places page"); return; }
+  if (!SITE_RE.test(site)) { fail("invalid ?site= value " + JSON.stringify(site)); return; }
+  fetch("data/interiors/" + site + ".json", { cache: "no-store" })
+    .then(function (r) {
+      if (r.status === 404) throw new Error("the party has not been inside " + site + " (no interior is published for it)");
+      if (!r.ok) throw new Error("HTTP " + r.status + " fetching data/interiors/" + site + ".json");
+      return r.json();
+    })
+    .then(function (d) { validate(d); need(d.site_id === site, "file describes " + d.site_id + ", not " + site); render(d); })
     .catch(function (e) { fail(e.message); });
 })();
