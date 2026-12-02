@@ -29,6 +29,69 @@
   function list(parent, items) {
     var u = h("ul"); items.forEach(function (t) { var li = h("li"); if (t instanceof Node) li.appendChild(t); else li.textContent = t; u.appendChild(li); }); parent.appendChild(u); return u;
   }
+  // Event kinds -> [short label, maintenance?, summary(args)]. Play kinds are always shown; maintenance kinds
+  // (imports, migrations, prune/apply scripts, data edits) sit behind a toggle. Unknown kinds fall through to a
+  // generic label and are counted in the section heading.
+  function n(x) { return x === undefined || x === null ? "?" : x; }
+  function cnt(a) { return Array.isArray(a) ? a.length : n(a); }
+  var EVENT_KINDS = {
+    move: ["Move", false, function (a) { return "party moved " + (Array.isArray(a) ? "to " + a.join(", ") : "(" + JSON.stringify(a) + ")"); }],
+    find: ["Find", false, function (a) { return "found " + (Array.isArray(a) ? a.join(", ") : JSON.stringify(a)); }],
+    ward_take: ["Take", false, function (a) { return "took " + n(a.qty) + " " + n(a.item) + (a.zone ? " from zone " + a.zone : ""); }],
+    roll_tag: ["Roll", false, function (a) { return "roll " + n(a.roll) + " tagged \"" + n(a.tag) + "\"" + (a.reason ? " (" + a.reason + ")" : ""); }],
+    site_edit: ["Site edit", true, function (a) { return "edited site " + n(a.site) + (a.source ? " (" + a.source + ")" : ""); }],
+    site_add: ["Site added", true, function (a) { return "added site " + n(a.site) + (a.osm ? " from " + a.osm : ""); }],
+    site_locate: ["Site located", true, function (a) { return "placed " + n(a.site) + " on the map" + (a.osm ? " (" + a.osm + ")" : ""); }],
+    hospital_real_apply: ["Hospital re-ground", true, function (a) { return "hospital re-grounded on real JHH (" + cnt(a.zones) + " zones, " + cnt(a.patches) + " patches)"; }],
+    hospital_prune_rotunda_edges: ["Hospital edit", true, function (a) { return "pruned " + cnt(a.edges) + " rotunda edges"; }],
+    import_zones: ["Import", true, function (a) { return "imported zones " + cnt(a.zones) + " zones, " + n(a.edges) + " edges"; }],
+    import_descriptions: ["Import", true, function (a) { return "imported room descriptions: " + n(a.zones) + " zones"; }],
+    import_locks: ["Import", true, function (a) { return "imported " + cnt(a.locks) + " locks"; }],
+    import_geo: ["Import", true, function (a) { return "imported " + n(a.features) + " map features, " + cnt(a.unresolved) + " unresolved"; }],
+    import_site_prep: ["Import", true, function (a) { return "imported site prep, " + cnt(a.filled) + " sections filled"; }],
+    import_state: ["Import", true, function (a) { return "imported campaign state" + (a.counts ? ": " + n(a.counts.sites) + " sites" : ""); }],
+    zombies_import_setup: ["Import", true, function (a) { return "imported zombie setup: " + cnt(a.groups) + " groups, " + n(a.earshot) + " earshot, " + n(a.masks) + " masks"; }],
+    zombies_group_add: ["Zombie group", true, function (a) { return n(a.count) + " " + n(a.state) + " in zone " + n(a.zone) + " (" + n(a.group) + ")"; }],
+    city_assign_regions: ["Regions", true, function (a) { return "assigned " + n(a.regions) + " regions"; }],
+    city_init: ["City init", true, function (a) { return "city map initialised"; }],
+    enclave_link: ["Enclave link", true, function (a) { return "linked enclave " + n(a.enclave) + " to " + n(a.site); }],
+    enclave_feature_edit: ["Enclave edit", true, function (a) { return "edited features of " + cnt(a.enclaves) + " enclaves"; }],
+    stock_set: ["Stock set", true, function (a) { return n(a.holder) + " " + n(a.unit) + " = " + n(a.value); }],
+    headcount_set: ["Headcount", true, function (a) { return n(a.holder) + " headcount " + n(a.value); }]
+  };
+  // Wake events are play events; matched by prefix because their exact cmd names vary.
+  function eventKind(cmd) {
+    if (EVENT_KINDS[cmd]) return EVENT_KINDS[cmd];
+    if (/^(visit|zombie_wake|wake|ward_)/.test(cmd)) return [cmd.replace(/_/g, " "), false, null];
+    return null;
+  }
+  function recentEvents(pr, s) {
+    var rows = s.events.map(function (e) {
+      var k = eventKind(e.cmd);
+      return { e: e, known: !!k, label: k ? k[0] : "Other: " + e.cmd, maint: e.maintenance === true,
+        text: k && k[2] ? (function () { try { return k[2](e.args); } catch (x) { return "(summary failed: " + x.message + ")"; } })() : "(no summary for this kind; see details)" };
+    });
+    var maintN = rows.filter(function (r) { return r.maint; }).length, unk = rows.filter(function (r) { return !r.known; }).length;
+    pr.appendChild(h("h3", "", "Recent events (" + s.events.length + " of " + s.event_count + ")"));
+    var lab = h("label", "ev-toggle"), cb = h("input"); cb.type = "checkbox";
+    lab.appendChild(cb); lab.appendChild(document.createTextNode(" show maintenance events (" + maintN + " hidden by default)"));
+    if (unk) lab.appendChild(document.createTextNode("; " + unk + " of unknown kind shown with a generic label"));
+    pr.appendChild(lab);
+    var box = h("div", "ev-list"); pr.appendChild(box);
+    function draw() {
+      box.textContent = "";
+      var shown = rows.filter(function (r) { return cb.checked || !r.maint; });
+      if (!shown.length) { box.appendChild(h("p", "hint", s.events.length ? "Only maintenance events; tick the box to see them." : "None.")); return; }
+      list(box, shown.map(function (r) {
+        var li = h("span", "ev-row");
+        li.appendChild(h("span", "ev-day", "Day " + r.e.day)); li.appendChild(document.createTextNode(" "));
+        li.appendChild(tag(r.maint ? "ev-maint" : "ev-play", r.label)); li.appendChild(document.createTextNode(" " + r.text + (r.e.party ? " [" + r.e.party + "]" : "")));
+        var d = h("details", "ev-details"); d.appendChild(h("summary", "", "details #" + r.e.id));
+        d.appendChild(h("pre", "", JSON.stringify(r.e.args, null, 2))); li.appendChild(d); return li;
+      }));
+    }
+    cb.addEventListener("change", draw); draw();
+  }
   function kv(parent, rows) {
     var dl = h("dl", "kv");
     rows.forEach(function (r) { if (r[1] === null || r[1] === undefined) return; dl.appendChild(h("dt", "", r[0])); var dd = h("dd"); if (r[1] instanceof Node) dd.appendChild(r[1]); else dd.textContent = String(r[1]); dl.appendChild(dd); });
@@ -261,8 +324,7 @@
     if (s.map_notes.length) list(pr, s.map_notes.map(function (n) { return "Day " + n.day + ": " + n.text; })); else pr.appendChild(h("p", "hint", "None."));
     pr.appendChild(h("h3", "", "News mentioning this site"));
     if (s.news.length) list(pr, s.news.map(function (n) { return "Day " + n.day + " " + n.id + (n.approved ? " (approved)" : " (draft)") + ": " + (n.player_text || n.gm_text || "(empty)"); })); else pr.appendChild(h("p", "hint", "None."));
-    pr.appendChild(h("h3", "", "Recent events (" + s.events.length + " of " + s.event_count + ")"));
-    if (s.events.length) list(pr, s.events.map(function (e) { return "#" + e.id + " day " + e.day + " " + e.cmd + (e.party ? " [" + e.party + "]" : "") + ": " + JSON.stringify(e.args).slice(0, 160); })); else pr.appendChild(h("p", "hint", "None."));
+    recentEvents(pr, s);
     if (P.party_record) pr.appendChild(h("p", "", P.party_record.note));
 
     // 10 Exits

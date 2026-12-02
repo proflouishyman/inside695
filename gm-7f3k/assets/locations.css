@@ -25,7 +25,7 @@ h2.locname { font-size: 1.8rem; text-transform: none; letter-spacing: 0; color: 
 .runsec h2 { display: flex; align-items: center; gap: 6px; }
 .runsec h2 .num { display: inline-block; background: var(--gm); color: #1a1200; font: 700 .8rem "SF Mono", Menlo, monospace; padding: 1px 8px; }
 .runsec h3 { margin: 14px 0 4px; font: 700 .75rem "SF Mono", Menlo, monospace; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
-.runsec .readaloud { font: 1.2rem/1.6 Georgia, serif; background: #0a1417; border-left: 5px solid #3dff9a; padding: 12px 18px; margin: 0; color: #e6f2ef; }
+.runsec .readaloud { font: 1.1rem/1.6 "Courier Prime", "Courier New", Courier, monospace; background: #0a1417; border-left: 5px solid #3dff9a; padding: 12px 18px; margin: 0; color: #e6f2ef; }
 .hook { font: 1.15rem/1.5 Georgia, serif; color: #f0e6d0; border-left: 4px solid var(--gm); padding-left: 12px; margin: 0 0 10px; }
 .notprepped { border: 1px dashed #ff9a6b; color: #ff9a6b; padding: 10px 14px; margin: 6px 0; font: .9rem "SF Mono", Menlo, monospace; }
 dl.kv { display: grid; grid-template-columns: 190px 1fr; gap: 4px 14px; margin: 6px 0; }
@@ -39,3 +39,9 @@ dl.kv dd { margin: 0; }
 .npc { border-left: 3px solid #3a2c12; padding-left: 12px; margin: 10px 0; }
 .interior { margin-top: 8px; }
 @media (max-width: 700px) { dl.kv { grid-template-columns: 1fr; } .curcard h2.big { font-size: 1.5rem; } }
+
+.ev-toggle { display: block; margin: .3em 0; font-size: .9em; }
+.ev-day { font-weight: bold; }
+.ev-details { display: inline-block; margin-left: .5em; font-size: .85em; }
+.ev-details pre { max-height: 14em; overflow: auto; white-space: pre-wrap; word-break: break-word; margin: .3em 0; }
+.wm-tag.ev-maint { opacity: .65; }
