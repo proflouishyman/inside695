@@ -73,8 +73,8 @@
   }
 
   function render(d) {
-    document.title = d.title;
-    document.getElementById("title").textContent = d.title;
+    document.title = "Hospital";  // the page covers the whole fictional hospital, not only the opening ward
+    document.getElementById("title").textContent = "Hospital";
     document.getElementById("clock").textContent = "Day " + d.day + " · " + d.time_of_day;
     var by = {};
     d.zones.forEach(function (z) { by[z.id] = z; });
@@ -82,6 +82,13 @@
 
     var svg = document.getElementById("map");
     svg.textContent = "";
+    // Fit the view to the bounding box of the exported (visited + seen) rooms, so the map grows as the party explores.
+    var PAD = 40, x0 = Infinity, y0 = Infinity, x1 = 0, y1 = 0;
+    d.zones.forEach(function (z) {
+      x0 = Math.min(x0, z.layout.x); y0 = Math.min(y0, z.layout.y);
+      x1 = Math.max(x1, z.layout.x + z.layout.w); y1 = Math.max(y1, z.layout.y + z.layout.h);
+    });
+    svg.setAttribute("viewBox", (x0 - PAD) + " " + (y0 - PAD) + " " + (x1 - x0 + 2 * PAD) + " " + (y1 - y0 + 2 * PAD));
     var defs = el("defs");
     var g = el("radialGradient", { id: "fog" });
     g.appendChild(el("stop", { offset: "0%", "stop-color": "#101a1c" }));
@@ -103,7 +110,9 @@
       rects[z.id] = r;
       if (z.state === "visited") {
         grp.appendChild(el("text", { x: l.x + 14, y: l.y + 28, "class": "zid" }, z.id));
-        grp.appendChild(el("text", { x: l.x + 40, y: l.y + 28, "class": "zname" }, z.name));
+        // Long names shrink so they stay inside the room (about 10.5 px per character at 20 px).
+        var nameSize = Math.min(20, Math.floor(20 * (l.w - 54) / Math.max(1, z.name.length * 10.5)));
+        grp.appendChild(el("text", { x: l.x + 40, y: l.y + 28, "class": "zname", style: "font-size:" + nameSize + "px" }, z.name));
         wrap(grp, z.scene_feature, l.x + 14, l.y + 56, Math.floor(l.w / 7.2), 18, "zfeat", 4);
         if (z.found.length) grp.appendChild(el("text", { x: l.x + 14, y: l.y + l.h - 12, "class": "zid" }, "● " + z.found.length + " found"));
         grp.addEventListener("click", function () {

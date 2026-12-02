@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.log/1",
-  "generated_at": "2026-12-02T17:56:25+00:00",
+  "generated_at": "2026-12-02T18:54:33+00:00",
   "events": [
     {
       "id": 1,
@@ -528,6 +528,2235 @@
       "party": null,
       "site_id": null,
       "legacy_line": null
+    },
+    {
+      "id": 12,
+      "ts": "2026-12-02T18:02:38+00:00",
+      "day": 14,
+      "cmd": "site_locate",
+      "args": {
+        "site": "poi_101",
+        "source": "Louis 2026-12-02: Baltimore Police Northern District HQ, 2201 W Cold Spring Lane (OSM way 1065731448)",
+        "osm": "way/1065731448"
+      },
+      "before": {
+        "lat": null,
+        "lon": null,
+        "region_id": null,
+        "fictional_placement": null
+      },
+      "after": {
+        "lat": 39.3428688,
+        "lon": -76.6521697,
+        "region_id": "reg_nbhd_woodberry",
+        "fictional_placement": 0
+      },
+      "party": null,
+      "site_id": "poi_101",
+      "legacy_line": null
+    },
+    {
+      "id": 13,
+      "ts": "2026-12-02T18:02:38+00:00",
+      "day": 14,
+      "cmd": "site_edit",
+      "args": {
+        "site": "poi_101",
+        "source": "Louis 2026-12-02 round-2 ruling: placed at Northern District HQ"
+      },
+      "before": {
+        "name": "Municipal / police remnant",
+        "brief": "Active refuge; surviving officers and municipal staff, contested mandate and short supplies (location provisional)"
+      },
+      "after": {
+        "name": "Northern District HQ (police remnant)",
+        "brief": "Active refuge; surviving officers and municipal staff, contested mandate and short supplies"
+      },
+      "party": null,
+      "site_id": "poi_101",
+      "legacy_line": null
+    },
+    {
+      "id": 14,
+      "ts": "2026-12-02T18:02:38+00:00",
+      "day": 14,
+      "cmd": "enclave_link",
+      "args": {
+        "enclave": "police",
+        "site": "poi_101",
+        "source": "Louis 2026-12-02: police remnant enclave is at Northern District HQ (poi_101)"
+      },
+      "before": {
+        "site": null
+      },
+      "after": {
+        "site": "poi_101"
+      },
+      "party": null,
+      "site_id": "poi_101",
+      "legacy_line": null
+    },
+    {
+      "id": 15,
+      "ts": "2026-12-02T18:03:22+00:00",
+      "day": 14,
+      "cmd": "headcount_set",
+      "args": {
+        "holder": "party",
+        "value": 13,
+        "source": "Awakening: 13 A1 volunteers"
+      },
+      "before": null,
+      "after": 13,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 16,
+      "ts": "2026-12-02T18:03:22+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "party",
+        "unit": "food_person_days",
+        "value": 0,
+        "source": "Louis 2026-12-02: they have nothing"
+      },
+      "before": {
+        "food_person_days": 0
+      },
+      "after": {
+        "food_person_days": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 17,
+      "ts": "2026-12-02T18:03:22+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "party",
+        "unit": "potable_water_person_days",
+        "value": 0,
+        "source": "Louis 2026-12-02: they have nothing"
+      },
+      "before": {
+        "potable_water_person_days": 0
+      },
+      "after": {
+        "potable_water_person_days": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 18,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "prison",
+        "unit": "food_person_days",
+        "value": 5800,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "food_person_days": null
+      },
+      "after": {
+        "food_person_days": 5800
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 19,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "prison",
+        "unit": "potable_water_person_days",
+        "value": 4060,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "potable_water_person_days": null
+      },
+      "after": {
+        "potable_water_person_days": 4060
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 20,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "prison",
+        "unit": "fuel",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "fuel": null
+      },
+      "after": {
+        "fuel": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 21,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "prison",
+        "unit": "medicine",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "medicine": null
+      },
+      "after": {
+        "medicine": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 22,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "ravens",
+        "unit": "food_person_days",
+        "value": 4500,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "food_person_days": null
+      },
+      "after": {
+        "food_person_days": 4500
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 23,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "ravens",
+        "unit": "potable_water_person_days",
+        "value": 4500,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "potable_water_person_days": null
+      },
+      "after": {
+        "potable_water_person_days": 4500
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 24,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "ravens",
+        "unit": "fuel",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "fuel": null
+      },
+      "after": {
+        "fuel": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 25,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "ravens",
+        "unit": "medicine",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "medicine": null
+      },
+      "after": {
+        "medicine": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 26,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "homewood",
+        "unit": "food_person_days",
+        "value": 4200,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "food_person_days": null
+      },
+      "after": {
+        "food_person_days": 4200
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 27,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "homewood",
+        "unit": "potable_water_person_days",
+        "value": 2940,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "potable_water_person_days": null
+      },
+      "after": {
+        "potable_water_person_days": 2940
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 28,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "homewood",
+        "unit": "fuel",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "fuel": null
+      },
+      "after": {
+        "fuel": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 29,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "homewood",
+        "unit": "medicine",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "medicine": null
+      },
+      "after": {
+        "medicine": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 30,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "zoo",
+        "unit": "food_person_days",
+        "value": 1800,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "food_person_days": null
+      },
+      "after": {
+        "food_person_days": 1800
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 31,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "zoo",
+        "unit": "potable_water_person_days",
+        "value": 1260,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "potable_water_person_days": null
+      },
+      "after": {
+        "potable_water_person_days": 1260
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 32,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "zoo",
+        "unit": "fuel",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "fuel": null
+      },
+      "after": {
+        "fuel": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 33,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "zoo",
+        "unit": "medicine",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "medicine": null
+      },
+      "after": {
+        "medicine": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 34,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "mtwash",
+        "unit": "food_person_days",
+        "value": 800,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "food_person_days": null
+      },
+      "after": {
+        "food_person_days": 800
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 35,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "mtwash",
+        "unit": "potable_water_person_days",
+        "value": 1120,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "potable_water_person_days": null
+      },
+      "after": {
+        "potable_water_person_days": 1120
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 36,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "mtwash",
+        "unit": "fuel",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "fuel": null
+      },
+      "after": {
+        "fuel": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 37,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "mtwash",
+        "unit": "medicine",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "medicine": null
+      },
+      "after": {
+        "medicine": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 38,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "hampden",
+        "unit": "food_person_days",
+        "value": 1400,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "food_person_days": null
+      },
+      "after": {
+        "food_person_days": 1400
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 39,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "hampden",
+        "unit": "potable_water_person_days",
+        "value": 1960,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "potable_water_person_days": null
+      },
+      "after": {
+        "potable_water_person_days": 1960
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 40,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "hampden",
+        "unit": "fuel",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "fuel": null
+      },
+      "after": {
+        "fuel": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 41,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "hampden",
+        "unit": "medicine",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "medicine": null
+      },
+      "after": {
+        "medicine": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 42,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "sandtown",
+        "unit": "food_person_days",
+        "value": 1750,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "food_person_days": null
+      },
+      "after": {
+        "food_person_days": 1750
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 43,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "sandtown",
+        "unit": "potable_water_person_days",
+        "value": 2450,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "potable_water_person_days": null
+      },
+      "after": {
+        "potable_water_person_days": 2450
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 44,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "sandtown",
+        "unit": "fuel",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "fuel": null
+      },
+      "after": {
+        "fuel": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 45,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "sandtown",
+        "unit": "medicine",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "medicine": null
+      },
+      "after": {
+        "medicine": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 46,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "bolton",
+        "unit": "food_person_days",
+        "value": 2200,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "food_person_days": null
+      },
+      "after": {
+        "food_person_days": 2200
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 47,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "bolton",
+        "unit": "potable_water_person_days",
+        "value": 1540,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "potable_water_person_days": null
+      },
+      "after": {
+        "potable_water_person_days": 1540
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 48,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "bolton",
+        "unit": "fuel",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "fuel": null
+      },
+      "after": {
+        "fuel": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 49,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "bolton",
+        "unit": "medicine",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "medicine": null
+      },
+      "after": {
+        "medicine": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 50,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "churches",
+        "unit": "food_person_days",
+        "value": 3250,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "food_person_days": null
+      },
+      "after": {
+        "food_person_days": 3250
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 51,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "churches",
+        "unit": "potable_water_person_days",
+        "value": 4550,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "potable_water_person_days": null
+      },
+      "after": {
+        "potable_water_person_days": 4550
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 52,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "churches",
+        "unit": "fuel",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "fuel": null
+      },
+      "after": {
+        "fuel": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 53,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "churches",
+        "unit": "medicine",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "medicine": null
+      },
+      "after": {
+        "medicine": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 54,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "police",
+        "unit": "food_person_days",
+        "value": 4800,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "food_person_days": null
+      },
+      "after": {
+        "food_person_days": 4800
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 55,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "police",
+        "unit": "potable_water_person_days",
+        "value": 3360,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "potable_water_person_days": null
+      },
+      "after": {
+        "potable_water_person_days": 3360
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 56,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "police",
+        "unit": "fuel",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "fuel": null
+      },
+      "after": {
+        "fuel": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 57,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "police",
+        "unit": "medicine",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "medicine": null
+      },
+      "after": {
+        "medicine": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 58,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "woodberry",
+        "unit": "food_person_days",
+        "value": 1300,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "food_person_days": null
+      },
+      "after": {
+        "food_person_days": 1300
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 59,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "woodberry",
+        "unit": "potable_water_person_days",
+        "value": 910,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "potable_water_person_days": null
+      },
+      "after": {
+        "potable_water_person_days": 910
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 60,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "woodberry",
+        "unit": "fuel",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "fuel": null
+      },
+      "after": {
+        "fuel": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 61,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "woodberry",
+        "unit": "medicine",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "medicine": null
+      },
+      "after": {
+        "medicine": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 62,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "port",
+        "unit": "food_person_days",
+        "value": 1600,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "food_person_days": null
+      },
+      "after": {
+        "food_person_days": 1600
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 63,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "port",
+        "unit": "potable_water_person_days",
+        "value": 3200,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "potable_water_person_days": null
+      },
+      "after": {
+        "potable_water_person_days": 3200
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 64,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "port",
+        "unit": "fuel",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "fuel": null
+      },
+      "after": {
+        "fuel": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 65,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "port",
+        "unit": "medicine",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "medicine": null
+      },
+      "after": {
+        "medicine": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 66,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "reservoir",
+        "unit": "food_person_days",
+        "value": 1500,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "food_person_days": null
+      },
+      "after": {
+        "food_person_days": 1500
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 67,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "reservoir",
+        "unit": "potable_water_person_days",
+        "value": 1050,
+        "source": "manager estimate 2026-12-02 (Louis: best guess), provisional"
+      },
+      "before": {
+        "potable_water_person_days": null
+      },
+      "after": {
+        "potable_water_person_days": 1050
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 68,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "reservoir",
+        "unit": "fuel",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "fuel": null
+      },
+      "after": {
+        "fuel": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 69,
+      "ts": "2026-12-02T18:03:57+00:00",
+      "day": 14,
+      "cmd": "stock_set",
+      "args": {
+        "holder": "reservoir",
+        "unit": "medicine",
+        "value": 0,
+        "source": "manager estimate: nothing confirmed on hand"
+      },
+      "before": {
+        "medicine": null
+      },
+      "after": {
+        "medicine": 0
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 70,
+      "ts": "2026-12-02T18:05:43+00:00",
+      "day": 14,
+      "cmd": "site_edit",
+      "args": {
+        "site": "poi_101",
+        "source": "manager: neutral player-facing name (no '(police remnant)' tag), 2026-12-02"
+      },
+      "before": {
+        "name": "Northern District HQ (police remnant)",
+        "brief": "Active refuge; surviving officers and municipal staff, contested mandate and short supplies"
+      },
+      "after": {
+        "name": "Baltimore Police Northern District HQ",
+        "brief": "Active refuge; surviving officers and municipal staff, contested mandate and short supplies"
+      },
+      "party": null,
+      "site_id": "poi_101",
+      "legacy_line": null
+    },
+    {
+      "id": 71,
+      "ts": "2026-12-02T18:08:17+00:00",
+      "day": 14,
+      "cmd": "import_zones",
+      "args": {
+        "file": "poi_001_hospital_expansion.json",
+        "sha256": "1ace3f32f33007f8a5b7903c2d1717a87b1810b51b2f94898169f07053126f54",
+        "source": "GM authoring; Awakening v7 s02-03 (zone graph, optional first encounter, no weapons/medical on demand), Handbook v7 s01-03 (zombie states, noise), Prompts v7 s4/s5/s11",
+        "zones": [
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U"
+        ],
+        "edges": 20
+      },
+      "before": {
+        "zones": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "after": {
+        "zones": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U"
+        ]
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 72,
+      "ts": "2026-12-02T18:14:34+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_102",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; way/1220301007; OSM way 1220301007 'Fort McHenry'",
+        "osm": "way/1220301007",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_102",
+        "name": "Fort McHenry (Locust Point)",
+        "category": "Core / legacy",
+        "brief": "Candidate refuge; star fort on a peninsula, water on three sides, one landward approach; defensible but nothing to eat, and the water is not the party's to command.",
+        "lat": 39.2632397,
+        "lon": -76.5797893,
+        "region_id": "reg_nbhd_locust_point_industrial_area"
+      },
+      "party": null,
+      "site_id": "poi_102",
+      "legacy_line": null
+    },
+    {
+      "id": 73,
+      "ts": "2026-12-02T18:14:34+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_103",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; way/279669030; OSM way 279669030 'Fort Carroll' (islet)",
+        "osm": "way/279669030",
+        "outside_ring": true
+      },
+      "before": null,
+      "after": {
+        "id": "poi_103",
+        "name": "Fort Carroll (Patapsco River island fort)",
+        "category": "Core / legacy",
+        "brief": "Candidate refuge; abandoned granite island fort in the Patapsco, boat-only access; unreachable by anyone without a boat, and anyone who gets there cannot easily leave.",
+        "lat": 39.2146841,
+        "lon": -76.5192065,
+        "region_id": null
+      },
+      "party": null,
+      "site_id": "poi_103",
+      "legacy_line": null
+    },
+    {
+      "id": 74,
+      "ts": "2026-12-02T18:14:34+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_104",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; way/336166667; OSM way 336166667 'Fort Armistead'",
+        "osm": "way/336166667",
+        "outside_ring": true
+      },
+      "before": null,
+      "after": {
+        "id": "poi_104",
+        "name": "Fort Armistead (Hawkins Point)",
+        "category": "Core / legacy",
+        "brief": "Candidate refuge; 1890s concrete gun batteries on the bluff by the collapsed Key Bridge; dry and defensible but exposed, remote and cut off by the ring closure.",
+        "lat": 39.2087789,
+        "lon": -76.5338813,
+        "region_id": null
+      },
+      "party": null,
+      "site_id": "poi_104",
+      "legacy_line": null
+    },
+    {
+      "id": 75,
+      "ts": "2026-12-02T18:14:34+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_105",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; way/149674840; OSM way 149674840",
+        "osm": "way/149674840",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_105",
+        "name": "Baltimore County Detention Center (Towson)",
+        "category": "Core / legacy",
+        "brief": "Candidate refuge; hardened cells and secure perimeter; who is still locked in, who locked the doors, and whether holding the keys makes the party jailers.",
+        "lat": 39.4070135,
+        "lon": -76.6085939,
+        "region_id": "reg_tract_24005490303"
+      },
+      "party": null,
+      "site_id": "poi_105",
+      "legacy_line": null
+    },
+    {
+      "id": 76,
+      "ts": "2026-12-02T18:14:34+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_106",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; way/111721414; OSM way 111721414 'County Courts Building' (old courthouse is way/111721394, 400 Washington Ave)",
+        "osm": "way/111721414",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_106",
+        "name": "Baltimore County Circuit Court / courthouse complex (Towson)",
+        "category": "Core / legacy",
+        "brief": "Candidate refuge; County Courts Building and the old courthouse, stone, controlled entrances, records and holding cells; legitimacy against the people already sheltering there.",
+        "lat": 39.4004431,
+        "lon": -76.6079674,
+        "region_id": "reg_tract_24005490703"
+      },
+      "party": null,
+      "site_id": "poi_106",
+      "legacy_line": null
+    },
+    {
+      "id": 77,
+      "ts": "2026-12-02T18:14:34+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_107",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; way/337086593; OSM way 337086593",
+        "osm": "way/337086593",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_107",
+        "name": "Federal Reserve Bank of Richmond, Baltimore Branch",
+        "category": "Core / legacy",
+        "brief": "Candidate refuge; hardened building with vaults and a controlled entrance; the vaults may hold nothing edible, and getting in may cost more than the building is worth.",
+        "lat": 39.2827613,
+        "lon": -76.6181395,
+        "region_id": "reg_nbhd_otterbein"
+      },
+      "party": null,
+      "site_id": "poi_107",
+      "legacy_line": null
+    },
+    {
+      "id": 78,
+      "ts": "2026-12-02T18:14:34+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_108",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; relation/7297326; OSM relation 7297326 'U.S. Coast Guard Yard' (tagged emergency=water_rescue; name and address match)",
+        "osm": "relation/7297326",
+        "outside_ring": true
+      },
+      "before": null,
+      "after": {
+        "id": "poi_108",
+        "name": "U.S. Coast Guard Yard (Curtis Bay)",
+        "category": "Core / legacy",
+        "brief": "Candidate refuge; fenced federal shipyard with boats, drydock and workshops; the means to leave by water, but someone has to keep the yard's people fed.",
+        "lat": 39.1995332,
+        "lon": -76.568851,
+        "region_id": null
+      },
+      "party": null,
+      "site_id": "poi_108",
+      "legacy_line": null
+    },
+    {
+      "id": 79,
+      "ts": "2026-12-02T18:14:34+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_109",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; relation/6762576; OSM relation 6762576 'Montebello Water Treatment Plant' (name differs: Filtration vs Treatment; same facility per its Hillen Road location)",
+        "osm": "relation/6762576",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_109",
+        "name": "Montebello Filtration Plant",
+        "category": "Industrial",
+        "brief": "Candidate refuge; potable water treatment plant on Hillen Road; clean water without power is a short-lived asset, and whoever controls it controls the neighbourhood.",
+        "lat": 39.3351846,
+        "lon": -76.5850444,
+        "region_id": "reg_nbhd_montebello"
+      },
+      "party": null,
+      "site_id": "poi_109",
+      "legacy_line": null
+    },
+    {
+      "id": 80,
+      "ts": "2026-12-02T18:14:34+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_110",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; way/114871109; OSM way 114871109",
+        "osm": "way/114871109",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_110",
+        "name": "Ashburton Filtration Plant",
+        "category": "Industrial",
+        "brief": "Candidate refuge; potable water treatment plant and reservoir; gravity-fed water is valuable, a plant with no operators is a liability.",
+        "lat": 39.3221175,
+        "lon": -76.6616423,
+        "region_id": "reg_nbhd_liberty_square"
+      },
+      "party": null,
+      "site_id": "poi_110",
+      "legacy_line": null
+    },
+    {
+      "id": 81,
+      "ts": "2026-12-02T18:14:35+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_111",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; no match; Nominatim: no match for this plant",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_111",
+        "name": "Back River Wastewater Treatment Plant",
+        "category": "Industrial",
+        "brief": "Candidate refuge; large wastewater plant on Back River; failing treatment means disease downstream, and fixing it is a project not a refuge.",
+        "lat": null,
+        "lon": null,
+        "region_id": null
+      },
+      "party": null,
+      "site_id": "poi_111",
+      "legacy_line": null
+    },
+    {
+      "id": 82,
+      "ts": "2026-12-02T18:14:35+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_112",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; way/87334858; OSM way 87334858 (landuse industrial)",
+        "osm": "way/87334858",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_112",
+        "name": "Seagirt Marine Terminal",
+        "category": "Industrial",
+        "brief": "Candidate refuge; fenced container terminal with cranes and containers of unknown cargo; huge loot lottery, huge open ground to defend.",
+        "lat": 39.2573172,
+        "lon": -76.5468407,
+        "region_id": "reg_nbhd_canton_industrial_area"
+      },
+      "party": null,
+      "site_id": "poi_112",
+      "legacy_line": null
+    },
+    {
+      "id": 83,
+      "ts": "2026-12-02T18:14:35+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_113",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; way/87334131; OSM way 87334131 (landuse industrial)",
+        "osm": "way/87334131",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_113",
+        "name": "Dundalk Marine Terminal",
+        "category": "Industrial",
+        "brief": "Candidate refuge; fenced container and vehicle terminal, mostly open lots and warehouses; cargo of unknown value and no cover from the weather or anyone else.",
+        "lat": 39.2477368,
+        "lon": -76.5284386,
+        "region_id": "reg_tract_24005421102"
+      },
+      "party": null,
+      "site_id": "poi_113",
+      "legacy_line": null
+    },
+    {
+      "id": 84,
+      "ts": "2026-12-02T18:14:35+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_114",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; no match; Nominatim: no match for this refinery",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_114",
+        "name": "Domino Sugar refinery (Locust Point)",
+        "category": "Industrial",
+        "brief": "Candidate refuge; fenced waterfront refinery with a huge stock of calories; sugar feeds a community for months, and every other group will want it.",
+        "lat": null,
+        "lon": null,
+        "region_id": null
+      },
+      "party": null,
+      "site_id": "poi_114",
+      "legacy_line": null
+    },
+    {
+      "id": 85,
+      "ts": "2026-12-02T18:14:35+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_115",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; no match; Nominatim: no match for the grain terminal",
+        "osm": null,
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_115",
+        "name": "Locust Point grain terminal / elevator",
+        "category": "Industrial",
+        "brief": "Candidate refuge; grain elevators and silos on the waterfront; bulk calories if the grain kept dry, rot and vermin if it did not.",
+        "lat": null,
+        "lon": null,
+        "region_id": null
+      },
+      "party": null,
+      "site_id": "poi_115",
+      "legacy_line": null
+    },
+    {
+      "id": 86,
+      "ts": "2026-12-02T18:14:35+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_116",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; way/1171328455; OSM way 1171328455 'Oriole Park at Camden Yards'; B&O Warehouse not matched separately",
+        "osm": "way/1171328455",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_116",
+        "name": "Camden Yards / B&O Warehouse (Oriole Park)",
+        "category": "Recreation",
+        "brief": "Candidate refuge; ballpark and the long B&O Warehouse beside it; concourses, concession stock and shelter for many, hard to hold and visible to everyone.",
+        "lat": 39.2837383,
+        "lon": -76.6216056,
+        "region_id": "reg_nbhd_stadium_entertainment_area"
+      },
+      "party": null,
+      "site_id": "poi_116",
+      "legacy_line": null
+    },
+    {
+      "id": 87,
+      "ts": "2026-12-02T18:14:35+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_117",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; way/421695628; OSM way 421695628",
+        "osm": "way/421695628",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_117",
+        "name": "Green Mount Cemetery",
+        "category": "Cultural",
+        "brief": "Candidate refuge; walled Victorian cemetery with a gatehouse and chapel; quiet and defensible, and it is a cemetery in a city with many unburied dead.",
+        "lat": 39.3089196,
+        "lon": -76.6065073,
+        "region_id": "reg_nbhd_greenmount_cemetery"
+      },
+      "party": null,
+      "site_id": "poi_117",
+      "legacy_line": null
+    },
+    {
+      "id": 88,
+      "ts": "2026-12-02T18:14:35+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_118",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; way/85609491; OSM way 85609491 (hospital)",
+        "osm": "way/85609491",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_118",
+        "name": "Johns Hopkins Bayview Medical Center",
+        "category": "Core / legacy",
+        "brief": "Candidate refuge; large hospital campus in East Baltimore; staff, pharmacy and beds, and a question for the GM whether it has a Group B-style aftermath of its own.",
+        "lat": 39.2911064,
+        "lon": -76.5489648,
+        "region_id": "reg_nbhd_hopkins_bayview"
+      },
+      "party": null,
+      "site_id": "poi_118",
+      "legacy_line": null
+    },
+    {
+      "id": 89,
+      "ts": "2026-12-02T18:14:35+00:00",
+      "day": 14,
+      "cmd": "site_add",
+      "args": {
+        "site": "poi_119",
+        "source": "Nominatim (OpenStreetMap) geocode 2026-12-02; way/507861372; OSM way 507861372 'R Adams Cowley Shock Trauma Center' (UMMC is way/338036904)",
+        "osm": "way/507861372",
+        "outside_ring": false
+      },
+      "before": null,
+      "after": {
+        "id": "poi_119",
+        "name": "R Adams Cowley Shock Trauma Center / University of Maryland Medical Center",
+        "category": "Core / legacy",
+        "brief": "Candidate refuge; trauma centre and medical centre downtown; related to poi_042 (University of Maryland Baltimore area, same district); surgical capacity and supplies, and an open question for the GM whether it has a Group B-style aftermath.",
+        "lat": 39.2880744,
+        "lon": -76.6257346,
+        "region_id": "reg_nbhd_university_of_maryland"
+      },
+      "party": null,
+      "site_id": "poi_119",
+      "legacy_line": null
+    },
+    {
+      "id": 90,
+      "ts": "2026-12-02T18:16:22+00:00",
+      "day": 14,
+      "cmd": "site_locate",
+      "args": {
+        "site": "poi_114",
+        "source": "manager Nominatim retry 2026-12-02: 'Domino Sugar, 1100 Key Highway East'",
+        "osm": "way/301307122"
+      },
+      "before": {
+        "lat": null,
+        "lon": null,
+        "region_id": null,
+        "fictional_placement": 0
+      },
+      "after": {
+        "lat": 39.2744898,
+        "lon": -76.5958196,
+        "region_id": "reg_nbhd_locust_point_industrial_area",
+        "fictional_placement": 0
+      },
+      "party": null,
+      "site_id": "poi_114",
+      "legacy_line": null
+    },
+    {
+      "id": 91,
+      "ts": "2026-12-02T18:28:09+00:00",
+      "day": 14,
+      "cmd": "site_locate",
+      "args": {
+        "site": "poi_111",
+        "source": "OSM way/96143684 via Overpass man_made=wastewater_plant, retrieved 2026-12-02",
+        "osm": "way/96143684",
+        "outside_ring": true
+      },
+      "before": {
+        "lat": null,
+        "lon": null,
+        "region_id": null,
+        "fictional_placement": 0
+      },
+      "after": {
+        "lat": 39.2931616,
+        "lon": -76.491966,
+        "region_id": null,
+        "fictional_placement": 0
+      },
+      "party": null,
+      "site_id": "poi_111",
+      "legacy_line": null
+    },
+    {
+      "id": 92,
+      "ts": "2026-12-02T18:28:10+00:00",
+      "day": 14,
+      "cmd": "char set",
+      "args": {
+        "char": "anthony_delgado",
+        "field": "attributes.cha.score",
+        "value": "14"
+      },
+      "before": {
+        "attributes": {
+          "str": {
+            "score": 9,
+            "mod": 0
+          },
+          "dex": {
+            "score": 7,
+            "mod": -1
+          },
+          "con": {
+            "score": 11,
+            "mod": 0
+          },
+          "int": {
+            "score": 10,
+            "mod": 0
+          },
+          "wis": {
+            "score": 12,
+            "mod": 0
+          },
+          "cha": {
+            "score": 14,
+            "mod": 2
+          }
+        }
+      },
+      "after": {
+        "attributes": {
+          "str": {
+            "score": 9,
+            "mod": 0
+          },
+          "dex": {
+            "score": 7,
+            "mod": -1
+          },
+          "con": {
+            "score": 11,
+            "mod": 0
+          },
+          "int": {
+            "score": 10,
+            "mod": 0
+          },
+          "wis": {
+            "score": 12,
+            "mod": 0
+          },
+          "cha": {
+            "score": 14,
+            "mod": 1
+          }
+        }
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 93,
+      "ts": "2026-12-02T18:28:10+00:00",
+      "day": 14,
+      "cmd": "char set",
+      "args": {
+        "char": "anthony_delgado",
+        "field": "saves.mental",
+        "value": "14"
+      },
+      "before": {
+        "saves": {
+          "physical": 15,
+          "evasion": 15,
+          "mental": 13,
+          "luck": 15
+        }
+      },
+      "after": {
+        "saves": {
+          "physical": 15,
+          "evasion": 15,
+          "mental": 14,
+          "luck": 15
+        }
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 94,
+      "ts": "2026-12-02T18:29:38+00:00",
+      "day": 14,
+      "cmd": "import_locks",
+      "args": {
+        "file": "poi_001_locks.json",
+        "sha256": "31e4387d428c64fc15737a59860a21599ecaf834136652a6e8c81a70d0b86475",
+        "source": "gm/sites/poi_001_hospital_expansion.json: zone L (keyed dry-store door), G (axe case key on pegboard P), N (padlocked pharmacy grille/locked cabinet), Q (family room locked from inside), P (labeled key set, all but the family room key)",
+        "locks": [
+          "lock_dry_store",
+          "lock_axe_case",
+          "lock_pharmacy_pain_relief",
+          "lock_pharmacy_bandages",
+          "lock_family_room"
+        ]
+      },
+      "before": null,
+      "after": {
+        "locks": [
+          "lock_dry_store",
+          "lock_axe_case",
+          "lock_pharmacy_pain_relief",
+          "lock_pharmacy_bandages",
+          "lock_family_room"
+        ]
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 95,
+      "ts": "2026-12-02T18:47:02+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_001_G_1",
+        "zone": "G",
+        "profile": "dormant",
+        "count": 1,
+        "state": "dormant",
+        "note": "migrated from zone_hazards G/0"
+      },
+      "before": null,
+      "after": {
+        "count": 1,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 96,
+      "ts": "2026-12-02T18:47:02+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_001_I_1",
+        "zone": "I",
+        "profile": "dormant",
+        "count": 5,
+        "state": "dormant",
+        "note": "migrated from zone_hazards I/0"
+      },
+      "before": null,
+      "after": {
+        "count": 5,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 97,
+      "ts": "2026-12-02T18:47:02+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_001_J_1",
+        "zone": "J",
+        "profile": "dormant",
+        "count": 1,
+        "state": "dormant",
+        "note": "migrated from zone_hazards J/0"
+      },
+      "before": null,
+      "after": {
+        "count": 1,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 98,
+      "ts": "2026-12-02T18:47:02+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_001_L_1",
+        "zone": "L",
+        "profile": "shambler",
+        "count": 1,
+        "state": "active",
+        "note": "migrated from zone_hazards L/0"
+      },
+      "before": null,
+      "after": {
+        "count": 1,
+        "phase": "active"
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 99,
+      "ts": "2026-12-02T18:47:02+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_001_O_1",
+        "zone": "O",
+        "profile": "dormant",
+        "count": 14,
+        "state": "dormant",
+        "note": "migrated from zone_hazards O/0"
+      },
+      "before": null,
+      "after": {
+        "count": 14,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 100,
+      "ts": "2026-12-02T18:47:02+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_001_S_1",
+        "zone": "S",
+        "profile": "dormant",
+        "count": 2,
+        "state": "dormant",
+        "note": "migrated from zone_hazards S/0"
+      },
+      "before": null,
+      "after": {
+        "count": 2,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 101,
+      "ts": "2026-12-02T18:47:02+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_001_T_1",
+        "zone": "T",
+        "profile": "dormant",
+        "count": 2,
+        "state": "dormant",
+        "note": "migrated from zone_hazards T/0"
+      },
+      "before": null,
+      "after": {
+        "count": 2,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 102,
+      "ts": "2026-12-02T18:47:02+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_001_U_1",
+        "zone": "U",
+        "profile": "dormant",
+        "count": 6,
+        "state": "dormant",
+        "note": "migrated from zone_hazards U/0"
+      },
+      "before": null,
+      "after": {
+        "count": 6,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 103,
+      "ts": "2026-12-02T18:47:02+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_001_M_1",
+        "zone": "M",
+        "profile": "armored_security",
+        "count": 1,
+        "state": "dormant",
+        "note": "Security guard in a stab vest behind the gift-shop grille; avoidable (route N-R-S reaches the dock without M)"
+      },
+      "before": null,
+      "after": {
+        "count": 1,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 104,
+      "ts": "2026-12-02T18:47:02+00:00",
+      "day": 14,
+      "cmd": "zombies_group_add",
+      "args": {
+        "group": "zg_poi_001_I_2",
+        "zone": "I",
+        "profile": "caller",
+        "count": 1,
+        "state": "dormant",
+        "note": "The visitor in the far chair; avoidable (take the near lockers and leave)"
+      },
+      "before": null,
+      "after": {
+        "count": 1,
+        "phase": "dormant"
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 105,
+      "ts": "2026-12-02T18:47:02+00:00",
+      "day": 14,
+      "cmd": "zombies_import_setup",
+      "args": {
+        "file": "poi_001_zombie_setup.json",
+        "sha256": "7d659c42c81960ee6428077e6671726bd52f2fe2a217964fa12045fd68b07d18",
+        "provenance": "Round-4 zombie job, 2026-12-02: earshot/mask data from the GM noise_trigger text of gm/sites/poi_001_hospital_expansion.json (zone_hazards); new placements and scene-text warning signs per plans/specs/job_zombies.md item 5.",
+        "earshot": 5,
+        "masks": 3,
+        "groups": [
+          "zg_poi_001_M_1",
+          "zg_poi_001_I_2"
+        ],
+        "scene_features": [
+          {
+            "zone": "G",
+            "old": "A long corridor of closed doors under emergency lighting; a stairwell door propped open by a laundry cart; a red case on the wall holds a fire axe.",
+            "new": "A long corridor of closed doors under emergency lighting; a stairwell door propped open by a laundry cart, a still figure slumped on the landing beyond it; a red case on the wall holds a fire axe."
+          },
+          {
+            "zone": "I",
+            "old": "Eight beds behind half-drawn curtains; bedside lockers with get-well cards and half-finished crosswords; a sour smell that gets stronger toward the far end.",
+            "new": "Eight beds behind half-drawn curtains; bedside lockers with get-well cards and half-finished crosswords; a sour smell that gets stronger toward the far end, where still shapes lie under blankets and a visitor sits upright in a chair with their mouth hanging open."
+          },
+          {
+            "zone": "J",
+            "old": "Rows of green lockers, clean scrubs on shelves, a shower stall with its curtain drawn, and a bulletin board still advertising Friday's potluck.",
+            "new": "Rows of green lockers, clean scrubs on shelves, a shower stall with its curtain drawn and a pair of bare feet showing under it, not moving, and a bulletin board still advertising Friday's potluck."
+          },
+          {
+            "zone": "M",
+            "old": "Dark vending machines with forced doors, a gift shop with its grille half down, and balloons sagging from the ceiling. Broken glass glitters across the floor.",
+            "new": "Dark vending machines with forced doors, a gift shop with its grille half down, and balloons sagging from the ceiling. Broken glass glitters across the floor. Behind the half-lowered grille a figure in a dark vest and a security badge stands without moving."
+          },
+          {
+            "zone": "S",
+            "old": "A concrete bay with a lowered steel roll door, a pallet of shrink-wrapped boxes, and a person-sized door with a push bar. Daylight at the seam. A delivery van stands with its driver's door open.",
+            "new": "A concrete bay with a lowered steel roll door, a pallet of shrink-wrapped boxes, and a person-sized door with a push bar. Daylight at the seam. A delivery van stands with its driver's door open, and two figures sit slumped against its front wheel, not moving."
+          },
+          {
+            "zone": "T",
+            "old": "A glass-walled skybridge across a service road toward a parking structure. Pigeons nest in the ceiling struts; the city lies silent beyond the glass.",
+            "new": "A glass-walled skybridge across a service road toward a parking structure. Pigeons nest in the ceiling struts; the city lies silent beyond the glass, and at the far end, in the parking structure's vestibule, two figures stand perfectly still."
+          }
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 106,
+      "ts": "2026-12-02T18:47:24+00:00",
+      "day": 14,
+      "cmd": "roll_tag",
+      "args": {
+        "roll": 15,
+        "tag": "test",
+        "reason": "seeded attack roll made by the manager while testing; not part of the fiction"
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
     }
   ],
   "rolls": [
@@ -543,7 +2772,9 @@
       "label": "manager smoke test",
       "character_id": null,
       "seed": 7,
-      "source": "script"
+      "source": "script",
+      "tag": "test",
+      "tag_reason": "labelled \"manager smoke test\" by the manager"
     },
     {
       "id": 2,
@@ -556,7 +2787,9 @@
       "label": "enclave turn month 1: turn-order roll for sandtown",
       "character_id": null,
       "seed": 195641268882441,
-      "source": "script"
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
     },
     {
       "id": 3,
@@ -569,7 +2802,9 @@
       "label": "enclave turn month 1: turn-order roll for homewood",
       "character_id": null,
       "seed": 195641268882441,
-      "source": "script"
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
     },
     {
       "id": 4,
@@ -582,7 +2817,9 @@
       "label": "enclave turn month 1: turn-order roll for churches",
       "character_id": null,
       "seed": 195641268882441,
-      "source": "script"
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
     },
     {
       "id": 5,
@@ -595,7 +2832,9 @@
       "label": "enclave turn month 1: turn-order roll for ravens",
       "character_id": null,
       "seed": 195641268882441,
-      "source": "script"
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
     },
     {
       "id": 6,
@@ -608,7 +2847,9 @@
       "label": "enclave turn month 1: turn-order roll for bolton",
       "character_id": null,
       "seed": 195641268882441,
-      "source": "script"
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
     },
     {
       "id": 7,
@@ -621,7 +2862,9 @@
       "label": "enclave turn month 1: turn-order roll for reservoir",
       "character_id": null,
       "seed": 195641268882441,
-      "source": "script"
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
     },
     {
       "id": 8,
@@ -634,7 +2877,9 @@
       "label": "enclave turn month 1: turn-order roll for woodberry",
       "character_id": null,
       "seed": 195641268882441,
-      "source": "script"
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
     },
     {
       "id": 9,
@@ -647,7 +2892,9 @@
       "label": "enclave turn month 1: turn-order roll for hampden",
       "character_id": null,
       "seed": 195641268882441,
-      "source": "script"
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
     },
     {
       "id": 10,
@@ -660,7 +2907,9 @@
       "label": "enclave turn month 1: turn-order roll for zoo",
       "character_id": null,
       "seed": 195641268882441,
-      "source": "script"
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
     },
     {
       "id": 11,
@@ -673,7 +2922,9 @@
       "label": "enclave turn month 1: turn-order roll for port",
       "character_id": null,
       "seed": 195641268882441,
-      "source": "script"
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
     },
     {
       "id": 12,
@@ -686,7 +2937,9 @@
       "label": "enclave turn month 1: turn-order roll for prison",
       "character_id": null,
       "seed": 195641268882441,
-      "source": "script"
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
     },
     {
       "id": 13,
@@ -699,7 +2952,9 @@
       "label": "enclave turn month 1: turn-order roll for police",
       "character_id": null,
       "seed": 195641268882441,
-      "source": "script"
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
     },
     {
       "id": 14,
@@ -712,7 +2967,24 @@
       "label": "enclave turn month 1: turn-order roll for mtwash",
       "character_id": null,
       "seed": 195641268882441,
-      "source": "script"
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
+    },
+    {
+      "id": 15,
+      "ts": "2026-12-02T18:29:13+00:00",
+      "expr": "1d2+1",
+      "dice": [
+        1
+      ],
+      "total": 2,
+      "label": "damage Unarmed attack",
+      "character_id": "marcus_reed",
+      "seed": 3,
+      "source": "script",
+      "tag": "test",
+      "tag_reason": "seeded attack roll made by the manager while testing; not part of the fiction"
     }
   ]
 }

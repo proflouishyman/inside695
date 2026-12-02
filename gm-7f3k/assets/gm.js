@@ -382,7 +382,13 @@
       var site = ward.sites.filter(function (s) { return s.site_id === kn.site_id; })[0];
       need(site, "no site " + kn.site_id + " for party " + party.id);
       svgWrap.textContent = "";
-      var svg = se("svg", { id: "gmmap", viewBox: "0 0 1000 700", role: "img", "aria-label": "Ward map with fog" });
+      // The GM sees every zone, so fit the view to the bounding box of all of them.
+      var bx0 = Infinity, by0 = Infinity, bx1 = 0, by1 = 0;
+      site.zones.forEach(function (z) {
+        bx0 = Math.min(bx0, z.layout.x); by0 = Math.min(by0, z.layout.y);
+        bx1 = Math.max(bx1, z.layout.x + z.layout.w); by1 = Math.max(by1, z.layout.y + z.layout.h);
+      });
+      var svg = se("svg", { id: "gmmap", viewBox: (bx0 - 30) + " " + (by0 - 30) + " " + (bx1 - bx0 + 60) + " " + (by1 - by0 + 60), role: "img", "aria-label": "Hospital map with fog" });
       var by = {};
       site.zones.forEach(function (z) { by[z.id] = z; });
       var visited = {}, seen = {};
@@ -425,6 +431,17 @@
         if (z.inventory.length) detail.appendChild(table(["Inventory", "Qty", "Unit", "Provisional"], z.inventory.map(function (i) {
           return [i.item, String(i.qty), i.unit, i.provisional ? "yes" : "no"];
         }), [1]));
+        // Hazards, survivors and exits exist only for expansion zones (optional keys in the GM export).
+        (z.hazards || []).forEach(function (hz) {
+          var counts = Object.keys(hz.counts).map(function (t) { return hz.counts[t] + " " + t; }).join(", ");
+          gmField(detail, "hazard (" + hz.kind + (hz.state !== "none" ? ", " + hz.state : "") + (counts ? ": " + counts : "") + ")",
+            hz.summary + " | noise: " + (hz.noise_trigger || "n/a") + " | avoid: " + hz.avoidance + (hz.stat_ref ? " | stats: " + hz.stat_ref : ""));
+        });
+        (z.npcs || []).forEach(function (n) {
+          gmField(detail, "survivor", n.name + ", " + n.age + ", " + n.job + ". Want: " + n.want + " Fear: " + n.fear +
+            " True: " + n.true_fact + " Mistaken: " + n.mistaken_belief + " Cooperates because: " + n.reason_to_cooperate + " " + n.gm_notes);
+        });
+        (z.exits || []).forEach(function (e) { gmField(detail, "exit to the city", e.destination + ". " + e.gm_note); });
       });
     }
     sel.addEventListener("change", draw);

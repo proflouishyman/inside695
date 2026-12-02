@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.ward/1",
-  "generated_at": "2026-12-02T17:56:25+00:00",
+  "generated_at": "2026-12-02T18:54:33+00:00",
   "sites": [
     {
       "schema": "inside695.site.gm/1",
@@ -38,7 +38,10 @@
               "provisional": true
             }
           ],
-          "gm_notes": "Thirteen A1 volunteers awaken with memory intact; immunity is secret. Ordinary clinical furniture; no useful weapons by default."
+          "gm_notes": "Thirteen A1 volunteers awaken with memory intact; immunity is secret. Ordinary clinical furniture; no useful weapons by default.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
         },
         {
           "id": "B",
@@ -65,7 +68,10 @@
               "provisional": true
             }
           ],
-          "gm_notes": "Autonomous fictional support. Counts for later sleepers (A2 8, A3 8, A4 8, A5 4) are a proposal."
+          "gm_notes": "Autonomous fictional support. Counts for later sleepers (A2 8, A3 8, A4 8, A5 4) are a proposal.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
         },
         {
           "id": "C",
@@ -98,7 +104,10 @@
               "provisional": true
             }
           ],
-          "gm_notes": "Communal stock, not a per-PC reward."
+          "gm_notes": "Communal stock, not a per-PC reward.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
         },
         {
           "id": "D",
@@ -125,7 +134,10 @@
               "provisional": true
             }
           ],
-          "gm_notes": "Individualized; no profession-specific equipment unless GM approves."
+          "gm_notes": "Individualized; no profession-specific equipment unless GM approves.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
         },
         {
           "id": "E",
@@ -163,7 +175,10 @@
               "provisional": true
             }
           ],
-          "gm_notes": "Three distinct clue records live here or nearby; no single clue is required."
+          "gm_notes": "Three distinct clue records live here or nearby; no single clue is required.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
         },
         {
           "id": "F",
@@ -177,7 +192,867 @@
           },
           "discoverables": [],
           "inventory": [],
-          "gm_notes": "Optional first encounter: one motionless zombie, or a frightened hospital employee with incomplete information. Avoid forcing a fight."
+          "gm_notes": "Optional first encounter: one motionless zombie, or a frightened hospital employee with incomplete information. Avoid forcing a fight.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "G",
+          "name": "Ward corridor and stairwell",
+          "scene_feature": "A long corridor of closed doors under emergency lighting; a stairwell door propped open by a laundry cart, a still figure slumped on the landing beyond it; a red case on the wall holds a fire axe.",
+          "layout": {
+            "x": 1000,
+            "y": 490,
+            "w": 240,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "g_evac_diagram",
+              "player_text": "A posted evacuation diagram: an arrow marked 'You are here' and colored routes to a loading dock, a skybridge and a main lobby.",
+              "gm_note": "Gives the player-visible goals S (dock), T (skybridge), U (lobby). Schematic only; not a real floor plan."
+            },
+            {
+              "id": "g_door_notes",
+              "player_text": "Handwritten notes taped to several doors: 'Do not open', a time, initials. Chairs are wedged under a few handles.",
+              "gm_note": "Staff isolation attempts, Days 2-3. The rooms behind are not modelled; opening one is a GM improvisation, not a stock source."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "fire axe (in a wall case; glass intact; the case key hangs on the security pegboard (P))",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "mop handles (wooden, in a janitor's closet, serviceable improvised clubs)",
+              "qty": 3,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Hub of the hospital: F, H, K and N all open off it. The axe is the one real weapon in the building and is deliberately gated behind a noise-or-key choice. The stairwell leads to unmodelled floors; do not generate content there unless a manager decides to add zones.",
+          "hazards": [
+            {
+              "kind": "zombies",
+              "summary": "One motionless figure slumped on the stairwell landing, face to the wall.",
+              "state": "dormant",
+              "counts": {
+                "dormant": 1
+              },
+              "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
+              "noise_trigger": "Loud sustained activity (1-3 on d6): a local group awakens. Dragging the laundry cart or smashing the axe-case glass is Noticeable activity. Quiet movement (no roll): dormants stay asleep.",
+              "avoidance": "Leave the stairwell alone; nothing needed is up or down it. The axe case can be opened with the key from P without noise."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "H",
+          "name": "Nurses' station",
+          "scene_feature": "A curved counter of dead monitors, a whiteboard of bed numbers and initials, and a drawer of snacks kept for patients.",
+          "layout": {
+            "x": 1000,
+            "y": 270,
+            "w": 240,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "h_whiteboard",
+              "player_text": "The whiteboard assignments stop on a Wednesday afternoon. Below them, in different handwriting: 'ALL STAFF TO ED', underlined twice.",
+              "gm_note": "Day 2, about 15:40: the recall to the emergency department (O). Physical evidence only."
+            },
+            {
+              "id": "h_snack_drawer",
+              "player_text": "A patient snack cabinet: crackers, pudding cups and small juice cartons, apparently untouched.",
+              "gm_note": "Inventory: 3 ration-days, 2 potable person-days."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "crackers and pudding cups (sealed, in date)",
+              "qty": 3,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "sealed water cups and juice cartons (sealed)",
+              "qty": 2,
+              "unit": "potable person-day",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Safe room. A quiet early win that teaches the party the building has small caches, not a store.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "I",
+          "name": "General ward",
+          "scene_feature": "Eight beds behind half-drawn curtains; bedside lockers with get-well cards and half-finished crosswords; a sour smell that gets stronger toward the far end, where still shapes lie under blankets and a visitor sits upright in a chair with their mouth hanging open.",
+          "layout": {
+            "x": 1000,
+            "y": 50,
+            "w": 240,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "i_cards",
+              "player_text": "Get-well cards and a child's drawing taped to a locker: a house, a sun, 'GET BETTER GRANDPA'.",
+              "gm_note": "Ordinary-world detail; no mechanical effect."
+            },
+            {
+              "id": "i_lockers",
+              "player_text": "Bedside lockers near the door hold cookies, soft oranges and bottled water. Nobody is in these beds.",
+              "gm_note": "Inventory: 3 ration-days, 4 potable person-days, taken from the unoccupied beds nearest the door."
+            },
+            {
+              "id": "i_curtains",
+              "player_text": "Behind two of the drawn curtains at the far end comes a faint, slow, rattling breath. The floor beneath is dark and dry.",
+              "gm_note": "Telegraph for the dormant concentration. Gives clear warning without a roll."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "cookies and fruit from bedside lockers (stale or soft but edible)",
+              "qty": 3,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "bottled water from bedside lockers (sealed)",
+              "qty": 4,
+              "unit": "potable person-day",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "The far beds hold the staff-and-patient casualties of Days 2-3 who were never moved. Optional zone: the supplies are all near the door.",
+          "hazards": [
+            {
+              "kind": "zombies",
+              "summary": "Five motionless patients and one visitor in the far beds, behind curtains.",
+              "state": "dormant",
+              "counts": {
+                "dormant": 5
+              },
+              "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
+              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Searching the far lockers or opening a curtain is Noticeable activity; dropping equipment or arguing aloud is Loud. Quiet movement (no roll): dormants stay asleep.",
+              "avoidance": "Take the near lockers and leave; the party gets everything of value without going past the middle curtain."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "J",
+          "name": "Staff locker room",
+          "scene_feature": "Rows of green lockers, clean scrubs on shelves, a shower stall with its curtain drawn and a pair of bare feet showing under it, not moving, and a bulletin board still advertising Friday's potluck.",
+          "layout": {
+            "x": 1280,
+            "y": 270,
+            "w": 240,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "j_lunch_bags",
+              "player_text": "Several lockers hang open. Most lunch bags are spoiled, but packaged snacks and bottled water survived in a few.",
+              "gm_note": "Inventory: 5 ration-days, 2 potable person-days."
+            },
+            {
+              "id": "j_bulletin",
+              "player_text": "A bulletin board: a shift-swap sheet, a union meeting flyer and a potluck sign-up with a dozen names and 'Friday - bring a dish!'.",
+              "gm_note": "Ordinary world intruding; ties to GM tone guidance."
+            },
+            {
+              "id": "j_scrubs_chargers",
+              "player_text": "Stacks of clean scrubs in assorted sizes, and two USB power banks in an unlocked locker.",
+              "gm_note": "14 scrub sets (clothing for the gown-wearers if not yet in D) and 2 power banks (about half charged): phones from D can be woken."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "packaged snacks from staff lunch bags (sealed; perishables in the bags are spoiled)",
+              "qty": 5,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "bottled water from lockers (sealed)",
+              "qty": 2,
+              "unit": "potable person-day",
+              "provisional": true
+            },
+            {
+              "item": "scrubs, assorted sizes (clean)",
+              "qty": 14,
+              "unit": "set",
+              "provisional": true
+            },
+            {
+              "item": "USB power banks (about half charged)",
+              "qty": 2,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Safe if the stall is left alone. The lunch bags are the first place the party can see that food rotted in two weeks: perishables are gone, sealed items survive.",
+          "hazards": [
+            {
+              "kind": "zombies",
+              "summary": "One motionless figure in the shower stall behind the drawn curtain.",
+              "state": "dormant",
+              "counts": {
+                "dormant": 1
+              },
+              "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
+              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Pulling the curtain or searching the stall area is Noticeable activity. Quiet movement (no roll): dormants stay asleep.",
+              "avoidance": "The curtain's bottom edge shows feet and a dark stain; no need to open it."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "K",
+          "name": "Cafeteria",
+          "scene_feature": "A wide dining hall with chairs stacked on tables, a dark serving line behind sneeze guards, and a heavy swinging door to the kitchen. A menu board still shows Wednesday's special.",
+          "layout": {
+            "x": 1280,
+            "y": 490,
+            "w": 240,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "k_serving_line",
+              "player_text": "The serving line is wiped clean. One steam pan carries a hand-written label: 'Thurs soup'. It is empty.",
+              "gm_note": "Stripped but not empty elsewhere: the real stock is in the kitchen dry store (L)."
+            },
+            {
+              "id": "k_notice",
+              "player_text": "A notice on the kitchen door: 'Kitchen closed. Keys at Security. Deliveries suspended until further notice.'",
+              "gm_note": "Points the party to the security pegboard (P) for the dry-store key."
+            },
+            {
+              "id": "k_beverage",
+              "player_text": "Under the beverage counter: cases of juice and bottled water, still shrink-wrapped.",
+              "gm_note": "Inventory: 4 ration-days (cereal cups, granola bars in the condiment station) and 8 potable person-days."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "cereal cups and granola bars (sealed, in date)",
+              "qty": 4,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "bottled water and juice cases (sealed)",
+              "qty": 8,
+              "unit": "potable person-day",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Safe room, a modest reward on the way to the larger kitchen stock. Noise in the cafeteria carries to L but not beyond.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "L",
+          "name": "Kitchen and dry store",
+          "scene_feature": "Stainless counters and hanging pans, a keyed dry-store door, and a walk-in cold-room door with a bent latch. Something thumps behind the cold-room door, slow and irregular.",
+          "layout": {
+            "x": 1280,
+            "y": 710,
+            "w": 240,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "l_dry_store",
+              "player_text": "Behind the keyed door: shelves of canned vegetables, rice, pasta and dried beans, picked over but not emptied.",
+              "gm_note": "Inventory: 14 ration-days, 6 potable person-days (juice boxes, canned broth). Key on the pegboard in P; forcing the lock is Loud sustained activity and tests adjacent O and U."
+            },
+            {
+              "id": "l_cold_room",
+              "player_text": "The cold-room door is latched from outside. The thumping stops when everything in the kitchen goes still, and starts again when you move.",
+              "gm_note": "One stimulated shambler is trapped inside. It cannot open the latch. Telegraphed; no roll needed."
+            },
+            {
+              "id": "l_spoilage",
+              "player_text": "Reach-in refrigerators hold black, liquefied food. The smell makes the whole room unpleasant to search.",
+              "gm_note": "Environmental obstacle; no food here."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "canned vegetables, rice, pasta, dried beans (dry store; cans in date)",
+              "qty": 14,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "juice boxes and canned broth (dry store; sealed)",
+              "qty": 6,
+              "unit": "potable person-day",
+              "provisional": true
+            },
+            {
+              "item": "kitchen knives (chef's knives; sharp, serviceable improvised weapons)",
+              "qty": 3,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Largest single stock in the hospital (14 of about 58 food). Intended dilemma: fetch the key from P (through K, G, no route needs ED) or force the lock and risk O and U.",
+          "hazards": [
+            {
+              "kind": "zombies",
+              "summary": "One shambler trapped in the walk-in cold room, pressing against the inside of the door.",
+              "state": "active",
+              "counts": {
+                "shambler": 1
+              },
+              "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
+              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Banging, shouting or opening the latch releases or stirs it. If released: 1 shambler, 1 HP, +0 attack, 1d6 damage, Move 5 m. Quiet movement (no roll): dormants stay asleep.",
+              "avoidance": "Leave the latch shut. It does not open doors; nothing in the cold room is worth the risk."
+            },
+            {
+              "kind": "environment",
+              "summary": "Loud work here is heard in the neighbouring Emergency department (O) and Main lobby (U).",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": "Loud sustained activity in L (for example forcing the dry-store lock) requires a wake check of 1 on d6 for the group in O and for the group in U. Quiet movement (no roll): dormants stay asleep.",
+              "avoidance": "Use the dry-store key from P. This is the intended 'do it quietly' choice."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "M",
+          "name": "Vending alcove and gift shop",
+          "scene_feature": "Dark vending machines with forced doors, a gift shop with its grille half down, and balloons sagging from the ceiling. Broken glass glitters across the floor. Behind the half-lowered grille a figure in a dark vest and a security badge stands without moving.",
+          "layout": {
+            "x": 1000,
+            "y": 900,
+            "w": 240,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "m_vending",
+              "player_text": "The vending machines were forced long ago. A few snacks hang wedged behind bent flaps at the bottom of one machine.",
+              "gm_note": "Retail stripped (Awakening). Inventory: 4 ration-days of snacks recoverable with effort."
+            },
+            {
+              "id": "m_till_note",
+              "player_text": "A scrap of paper under the till drawer: 'TOOK 3 WATERS - SORRY - J.M.'",
+              "gm_note": "Human touch; no mechanical effect."
+            },
+            {
+              "id": "m_cooler",
+              "player_text": "Behind the gift-shop counter, a shop cooler still holds several cases of bottled water and sports drinks.",
+              "gm_note": "Inventory: 8 potable person-days."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "wedged vending snacks (sealed; some past best-before)",
+              "qty": 4,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "bottled water and sports drinks (sealed)",
+              "qty": 8,
+              "unit": "potable person-day",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Mid-value stock close to the exits. The glass is the dilemma: every route to U and S that passes M is noisy unless handled.",
+          "hazards": [
+            {
+              "kind": "environment",
+              "summary": "Broken glass covers the floor of the alcove.",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": "Noticeable activity (1 on d6) for anyone crossing carelessly; the sound carries to the Main lobby (U) and the loading dock (S), which each have a dormant group.",
+              "avoidance": "Sneak or boot-sweep the glass first; careful movement counts as Quiet movement."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "N",
+          "name": "Outpatient pharmacy",
+          "scene_feature": "A pharmacy window with its security grille padlocked; behind it, bare shelves and an upturned stool. A queue display still glows red: 417.",
+          "layout": {
+            "x": 1000,
+            "y": 710,
+            "w": 240,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "n_tally_sheet",
+              "player_text": "Taped inside the window, a hand-lettered sheet of what the pharmacy ran out of, with tally marks beside each: insulin, inhalers, antibiotics, saline. The marks fill the page.",
+              "gm_note": "Records of unmet need. Nothing on the shelves."
+            },
+            {
+              "id": "n_cabinet",
+              "player_text": "Under the counter, a narrow locked cabinet is visible through the grille. Its front is scratched around the lock.",
+              "gm_note": "Small finite remainder: 3 mostly empty bottles of over-the-counter pain relief, 2 boxes of adhesive bandages. Padlock key on the pegboard (P); forcing the grille is noisy."
+            },
+            {
+              "id": "n_queue_display",
+              "player_text": "The red number 417 glows on the queue display, and a bell by the window is still taped down.",
+              "gm_note": "Evidence the generators (R) are running. Reinforces that the lights are on a limited supply."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "over-the-counter pain relief bottles (mostly empty; locked cabinet)",
+              "qty": 3,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "adhesive bandage boxes (locked cabinet; unopened)",
+              "qty": 2,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Depleted by design (Awakening: do not generate medical supplies on demand). The employee in Q wrongly believes the main stock room is intact, so the party may be sent here and find it empty.",
+          "hazards": [
+            {
+              "kind": "environment",
+              "summary": "The padlocked grille and the cabinet lock.",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": "Noticeable activity (1 on d6) to force the grille quietly; Loud sustained if smashed. The sound reaches the stairwell (G), which holds one dormant figure.",
+              "avoidance": "Fetch the pharmacy key from P; or leave it."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "O",
+          "name": "Emergency department",
+          "scene_feature": "A wide triage hall of overturned gurneys and chairs, brown handprints dried on the walls, and a silence like held breath. People sit and lie where they stopped.",
+          "layout": {
+            "x": 1560,
+            "y": 710,
+            "w": 240,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "o_triage_board",
+              "player_text": "A triage whiteboard: a column of bed numbers, the last time-stamp a Wednesday afternoon. A different hand has written 'SEALED - DO NOT OPEN' beside the door to the ambulance bay.",
+              "gm_note": "Day 2 about 15:40. Player sees only the physical evidence; no cause is stated."
+            },
+            {
+              "id": "o_wristbands",
+              "player_text": "Dozens of cut hospital wristbands on the floor, all the same bright red, printed with a number and no name.",
+              "gm_note": "GM ONLY: red wristbands are Group B subjects' ID bands. Players learn nothing from the color alone."
+            },
+            {
+              "id": "o_straps",
+              "player_text": "Four gurneys with restraint straps neatly cut through rather than unbuckled.",
+              "gm_note": "GM ONLY: Group B subjects were restrained here on Day 2 and broke or were cut loose. Physical evidence only."
+            }
+          ],
+          "inventory": [],
+          "gm_notes": "GM ONLY: Group B aftermath. The first incidents of Day 2 happened here. Players see only the wreckage. Nothing of supply value; the zone exists for evidence and as the hospital's obvious danger. An extreme scene event here must be telegraphed before combat.",
+          "hazards": [
+            {
+              "kind": "zombies",
+              "summary": "A dormant concentration among the chairs and gurneys: staff, patients and others who never left.",
+              "state": "dormant",
+              "counts": {
+                "dormant": 14
+              },
+              "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
+              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Loud sustained activity (1-3 on d6): a local group awakens. Extreme scene event (GM judgment / 1-5 on d6): concentration becomes an active encounter. If it becomes an active encounter treat it as a Small horde (Handbook v7 s01: 5 HD, AC none, +5, 1d6, Save 13+; AWN p. 223 horde rules) after clear telegraphing. Quiet movement (no roll): dormants stay asleep.",
+              "avoidance": "Entirely avoidable: it can be bypassed via K-L-U or N-M-U. Entering means walking between sleepers; only the evidence is worth it."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "P",
+          "name": "Security office",
+          "scene_feature": "A small windowless room with a wall of dark monitors, a pegboard of labeled keys and a stale sandwich beside a silent radio.",
+          "layout": {
+            "x": 1560,
+            "y": 490,
+            "w": 240,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "p_pegboard",
+              "player_text": "A pegboard of labeled key rings: 'Dry store', 'Axe case', 'Pharmacy cabinet', 'Dock', 'Roof'. One hook is empty and labeled 'Family room'.",
+              "gm_note": "The key chain that gates L, G (axe), N (cabinet), S (roll door) and T (skybridge)."
+            },
+            {
+              "id": "p_log",
+              "player_text": "A security log whose entries get shorter. The last: '19:10 doors secured. All officers to ED. Stand by.'",
+              "gm_note": "Day 2 evening. Physical evidence only."
+            },
+            {
+              "id": "p_monitor",
+              "player_text": "One monitor is frozen on the main lobby: the entrance doors chained from the inside, and a pale smear across the glass.",
+              "gm_note": "Telegraph for U and the street. Do not state what caused the smear."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "security baton (in a desk drawer; serviceable)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "flashlights (working; batteries about half)",
+              "qty": 2,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "two-way radios (batteries dead; charger dark)",
+              "qty": 3,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "labeled key set (all but the family room key) (complete)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "vending snacks from the staff cupboard (sealed)",
+              "qty": 2,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "water from a five-gallon cooler jug (cooler jug about half full)",
+              "qty": 4,
+              "unit": "potable person-day",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "The key room. Opening it should feel like finding the 'plan' that ties L, N, G, S and T together.",
+          "hazards": [
+            {
+              "kind": "environment",
+              "summary": "A windowless room: dark without a flashlight.",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": null,
+              "avoidance": "The flashlights are the cure: they are also in the room."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "Q",
+          "name": "Chapel and family room",
+          "scene_feature": "A quiet room of mismatched armchairs, a small altar rail and an electric candle. The door is locked from inside; a voice asks 'Who is it?'",
+          "layout": {
+            "x": 1560,
+            "y": 270,
+            "w": 240,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "q_voice",
+              "player_text": "From behind the locked door, a woman's voice: 'I can hear you. Are you staff? Are you sick? Say something I would know.'",
+              "gm_note": "First contact with Gloria Tennant (see npcs). She opens for a calm, non-threatening answer or a reference to the hospital."
+            },
+            {
+              "id": "q_guest_book",
+              "player_text": "A guest book of names and short prayers, 'praying for my mother', 'for Danny', dated into the second week.",
+              "gm_note": "Ordinary-world human texture."
+            },
+            {
+              "id": "q_pantry",
+              "player_text": "A small pantry in the family room: instant coffee, granola bars and bottled water in tidy rows, each shelf labeled 'ask first'.",
+              "gm_note": "Gloria's stash: 5 ration-days, 6 potable person-days. She shares if asked and if her fear is respected."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "granola bars, instant coffee and crackers (sealed; the survivor's own stash)",
+              "qty": 5,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "bottled water (sealed; the survivor's own stash)",
+              "qty": 6,
+              "unit": "potable person-day",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Survivor zone. The stash is hers to give, not to loot: stealing it ends cooperation and costs the party her knowledge. She is one person from the dispersed living population; mark her in the population ledger when persisted (not done by import-zones).",
+          "hazards": [],
+          "npcs": [
+            {
+              "id": "gloria_tennant",
+              "name": "Gloria Tennant",
+              "age": 52,
+              "job": "Environmental services (housekeeping) supervisor, 24 years at the hospital",
+              "want": "To reach her sister Lorraine in Dundalk, alive, and not to be alone when the lights go out.",
+              "fear": "The crowd she saw gathering at the main lobby doors, and the dark of the plant room stairs.",
+              "true_fact": "On the second Thursday she locked the kitchen dry store herself to stop the stock being fought over; the key is on the security pegboard.",
+              "mistaken_belief": "That the outpatient pharmacy's main stock room is still full and locked, because 'nobody had a key to it'. It was emptied.",
+              "reason_to_cooperate": "She knows every service route in the building and the manual crank for the loading dock roll door, and she wants company for the trip to the street.",
+              "gm_notes": "Frightened, practical, kind. Uses lightweight NPC stats if needed (no combat training). Speaks to the party in what she knows firsthand; she has no idea what happened beyond the ward doors."
+            }
+          ],
+          "exits": []
+        },
+        {
+          "id": "R",
+          "name": "Plant room",
+          "scene_feature": "A low, loud room of humming generators, gauges and pipes, lit by green work lights. A metal stair leads down to a roll door.",
+          "layout": {
+            "x": 740,
+            "y": 710,
+            "w": 240,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "r_generators",
+              "player_text": "Two generators: one running, one dark. A gauge on the day tank reads about a third.",
+              "gm_note": "The tank gives the lights perhaps another ten days (a narrative estimate; do not tie to the ward support clock unless the manager decides)."
+            },
+            {
+              "id": "r_logbook",
+              "player_text": "A maintenance logbook of hourly readings that stop on a Saturday. The last line: 'Dock roll door manual crank - hook by stair'.",
+              "gm_note": "Shows how to open the dock roll door (S) without noise: the crank, not the chain motor."
+            },
+            {
+              "id": "r_water_tank",
+              "player_text": "A large insulated hot-water storage tank with a drain valve. The sight gauge reads nearly full.",
+              "gm_note": "10 potable person-days if the party can carry it away (no containers on hand: carrying is the problem)."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "potable water in the hot-water storage tank (drainable by valve; party has no containers yet)",
+              "qty": 10,
+              "unit": "potable person-day",
+              "provisional": true
+            },
+            {
+              "item": "pipe wrench (heavy; serviceable improvised weapon)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "diesel jerry can (about half full)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "A noise-masking sanctuary. It also underlines that the building runs on a finite fuel supply.",
+          "hazards": [
+            {
+              "kind": "environment",
+              "summary": "Generator noise fills the room and the adjacent corridor to the pharmacy and dock.",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": "Generator noise masks Quiet and Noticeable activity in R, N and S; Loud sustained activity still carries (1-3 on d6 for neighbours).",
+              "avoidance": "Use the masking to be less careful; do not use it to break glass."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "S",
+          "name": "Loading dock",
+          "scene_feature": "A concrete bay with a lowered steel roll door, a pallet of shrink-wrapped boxes, and a person-sized door with a push bar. Daylight at the seam. A delivery van stands with its driver's door open, and two figures sit slumped against its front wheel, not moving.",
+          "layout": {
+            "x": 740,
+            "y": 900,
+            "w": 240,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "s_pallet",
+              "player_text": "A pallet of cases of sealed meal trays and boxed shelf-stable milk, with a delivery date from the first Wednesday and a clipboard unsigned.",
+              "gm_note": "Inventory: 6 ration-days, 6 potable person-days (bottled water). Never unloaded."
+            },
+            {
+              "id": "s_person_door",
+              "player_text": "The person-sized door opens on a ramp, a fence and an empty service lane. There is a smell of smoke far off and no sound of traffic.",
+              "gm_note": "Exit 1 to the city. See the exit step in the docs."
+            },
+            {
+              "id": "s_van",
+              "player_text": "A delivery van with its driver's door open and the keys gone. Dust has settled on the dashboard.",
+              "gm_note": "Flavor; the van does not run (no keys, fuel unknown)."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "sealed meal trays and boxed milk (unopened pallet; in date)",
+              "qty": 6,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "bottled water cases (sealed)",
+              "qty": 6,
+              "unit": "potable person-day",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Exit 1. The street beyond is quiet and not modelled here. Leaving is a choice with consequences: set the city-map step (docs/tools/hospital.md).",
+          "hazards": [
+            {
+              "kind": "zombies",
+              "summary": "Two motionless figures slumped against the van's front wheel: a driver and a guard.",
+              "state": "dormant",
+              "counts": {
+                "dormant": 2
+              },
+              "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
+              "noise_trigger": "Loud sustained activity (1-3 on d6): a local group awakens. Operating the roll door's chain motor is Loud; the person-sized door is quiet. Quiet movement (no roll): dormants stay asleep.",
+              "avoidance": "Use the person-sized door or the manual crank from R."
+            }
+          ],
+          "npcs": [],
+          "exits": [
+            {
+              "destination": "East service lane and the surrounding streets",
+              "gm_note": "Exit via the person-sized door (quiet) or the roll door (loud). Leaving does not auto-update the city map: run the documented citymap step."
+            }
+          ]
+        },
+        {
+          "id": "T",
+          "name": "Skybridge and roof",
+          "scene_feature": "A glass-walled skybridge across a service road toward a parking structure. Pigeons nest in the ceiling struts; the city lies silent beyond the glass, and at the far end, in the parking structure's vestibule, two figures stand perfectly still.",
+          "layout": {
+            "x": 1560,
+            "y": 50,
+            "w": 240,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "t_view",
+              "player_text": "Through the glass: a still city. Smoke columns far off, a stalled line of cars on a highway, no aircraft, and no movement on the road below.",
+              "gm_note": "Player-safe view; do not disclose the perimeter or outside conditions beyond what is visible."
+            },
+            {
+              "id": "t_drawing",
+              "player_text": "A child's art-class drawing is taped to the glass: a hospital with a smiling sun, signed 'Mr. Tran's class'.",
+              "gm_note": "Ordinary beauty/grief encounter beat."
+            },
+            {
+              "id": "t_far_door",
+              "player_text": "The far door into the parking structure is visible and closed. Two figures stand motionless in its vestibule.",
+              "gm_note": "Telegraphed. Exit 2 requires the 'Roof' key from the pegboard (P) at the hospital end."
+            }
+          ],
+          "inventory": [],
+          "gm_notes": "Exit 2. A glass bridge means the party is visible from the street; keep the crossing quiet. Do not describe the world beyond line of sight.",
+          "hazards": [
+            {
+              "kind": "zombies",
+              "summary": "Two motionless figures in the far vestibule of the parking structure.",
+              "state": "dormant",
+              "counts": {
+                "dormant": 2
+              },
+              "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
+              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Loud sustained activity (1-3 on d6): a local group awakens. Crossing the bridge and opening the far door is a quiet action with a Sneak check if uncertain. Quiet movement (no roll): dormants stay asleep.",
+              "avoidance": "Look first from the glass; the far end is visible and unambiguous."
+            }
+          ],
+          "npcs": [],
+          "exits": [
+            {
+              "destination": "Parking structure and the streets beyond",
+              "gm_note": "Exit via the far door after the skybridge; requires the Roof key or a loud entry. Leaving does not auto-update the city map."
+            }
+          ]
+        },
+        {
+          "id": "U",
+          "name": "Main lobby",
+          "scene_feature": "A tall lobby of glass and marble: a circular information desk, a dead fountain and entrance doors chained from inside. Beyond the glass the street is dim with dust, and pale shapes stand close together.",
+          "layout": {
+            "x": 1280,
+            "y": 900,
+            "w": 240,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "u_doors",
+              "player_text": "The revolving door is jammed and the main doors are chained from the inside, with a chair under the push bar. The shapes beyond the glass do not move.",
+              "gm_note": "Not an exit. Opening it would be an Extreme scene event releasing the street concentration (provisional count; Medium horde if woken; telegraph first)."
+            },
+            {
+              "id": "u_flyers",
+              "player_text": "A wall of paper flyers: missing-person notices with photographs and phone numbers, dozens of them, a few with 'FOUND' scrawled across.",
+              "gm_note": "Grief beat; no mechanical effect."
+            },
+            {
+              "id": "u_sign_in",
+              "player_text": "The information desk sign-in sheet has names down to a Wednesday, then a single line in different ink: 'closed to visitors'.",
+              "gm_note": "Day 2. Physical evidence only."
+            }
+          ],
+          "inventory": [],
+          "gm_notes": "Dead end by design: it tells the party why the quiet exits (S, T) matter. The street crowd is a provisional GM concentration, not a count.",
+          "hazards": [
+            {
+              "kind": "zombies",
+              "summary": "Six motionless figures near the chained doors inside, and a dense still crowd outside.",
+              "state": "dormant",
+              "counts": {
+                "dormant": 6
+              },
+              "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
+              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Loud sustained activity (1-3 on d6): a local group awakens. Extreme scene event (GM judgment / 1-5 on d6): concentration becomes an active encounter. The street concentration outside is provisional (no population budget supplied): do not commit a count; if it ever wakes treat it as a Medium horde (Handbook v7 s01: 15 HD, +10, 2d6, Save 8+) after telegraphing. Quiet movement (no roll): dormants stay asleep.",
+              "avoidance": "Not an exit; there is no reason to open the doors. Stay quiet and move on."
+            }
+          ],
+          "npcs": [],
+          "exits": []
         }
       ],
       "edges": [
@@ -208,6 +1083,86 @@
         [
           "E",
           "F"
+        ],
+        [
+          "F",
+          "G"
+        ],
+        [
+          "G",
+          "H"
+        ],
+        [
+          "H",
+          "I"
+        ],
+        [
+          "H",
+          "J"
+        ],
+        [
+          "J",
+          "Q"
+        ],
+        [
+          "Q",
+          "T"
+        ],
+        [
+          "G",
+          "K"
+        ],
+        [
+          "K",
+          "L"
+        ],
+        [
+          "K",
+          "P"
+        ],
+        [
+          "P",
+          "Q"
+        ],
+        [
+          "P",
+          "O"
+        ],
+        [
+          "L",
+          "O"
+        ],
+        [
+          "G",
+          "N"
+        ],
+        [
+          "N",
+          "M"
+        ],
+        [
+          "M",
+          "U"
+        ],
+        [
+          "L",
+          "U"
+        ],
+        [
+          "N",
+          "R"
+        ],
+        [
+          "R",
+          "S"
+        ],
+        [
+          "M",
+          "S"
+        ],
+        [
+          "O",
+          "U"
         ]
       ],
       "clocks": {

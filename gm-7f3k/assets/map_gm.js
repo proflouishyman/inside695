@@ -28,6 +28,8 @@
     need(d && d.schema === GM_SCHEMA, "expected schema " + GM_SCHEMA);
     ["regions", "sites", "enclaves", "parties"].forEach(function (k) { need(Array.isArray(d[k]), k + " must be an array"); });
     need(d.parties.some(function (p) { return p.id === "main"; }), "no main party");
+    need(d.cordon && typeof d.cordon.label === "string" && typeof d.cordon.outside_label === "string" &&
+      Array.isArray(d.cordon.closure_segments), "cordon");
   }
 
   function viewFromGM(d) {
@@ -40,13 +42,14 @@
     d.enclaves.forEach(function (e) { if (e.site_id) (enc[e.site_id] = enc[e.site_id] || []).push(e); });
     var sites = d.sites.filter(function (s) { return s.lat !== null; }).map(function (s) {
       return { id: s.id, name: s.name, lat: s.lat, lon: s.lon, brief: s.brief, category: s.category, region: s.region_id,
-        enclaves: enc[s.id] || [], known: p.known_sites.indexOf(s.id) >= 0, visited: p.visited_sites.indexOf(s.id) >= 0,
+        enclaves: enc[s.id] || [], beyond: !!s.beyond_line, label: !!s.beyond_line, known: p.known_sites.indexOf(s.id) >= 0, visited: p.visited_sites.indexOf(s.id) >= 0,
         notes: notes[s.id] || [] };
     });
     var info = {};
     d.regions.forEach(function (r) { info[r.id] = r; });
     view = { day: p.day, time: p.time_of_day, loc: p.site_id, revealed: revealed, sites: sites, trail: p.trail, enclaves: d.enclaves,
-      regionInfo: info, unplaced: d.sites.length - sites.length };
+      regionInfo: info, unplaced: d.sites.length - sites.length,
+      line: { label: d.cordon.label, outside_label: d.cordon.outside_label, closures: d.cordon.closure_segments } };
     CHORO.forEach(function (m) {
       scales[m[0]] = { key: m[1], fn: quantileScale(Object.keys(info).map(function (id) { return info[id].demographics[m[1]]; })) };
     });
@@ -95,6 +98,7 @@
     siteStyle: function (s, o) {
       var color = CATEGORY_COLORS[cats.indexOf(s.category) % CATEGORY_COLORS.length];
       var dim = !s.known;
+      if (s.beyond) color = "#8a8a8a";   // beyond the military line: grey
       o.color = color;
       o.fillColor = color;
       o.weight = s.enclaves.length ? 3 : 2;
@@ -122,6 +126,7 @@
     sitePanel: function (ctx, s) {
       ctx.panel.appendChild(ctx.h("h3", "GM: brief"));
       ctx.panel.appendChild(ctx.h("p", s.brief, "brief"));
+      if (s.beyond) ctx.panel.appendChild(ctx.h("p", "BEYOND THE LINE: outside the I-695 military limit. Can be known, never visited; a natural military staging or picket point.", "brief"));
       ctx.dl([["category", s.category], ["region", s.region ? (view.regionInfo[s.region] || {}).name : "none (outside regions)"]]);
       s.enclaves.forEach(function (e) { ctx.panel.appendChild(ctx.h("h3", "Enclave: " + e.name)); enclaveRows(ctx, e); });
       return true;
@@ -141,6 +146,8 @@
         var dot = ctx.h("i"); dot.style.background = CATEGORY_COLORS[i % CATEGORY_COLORS.length];
         lg.appendChild(dot); lg.appendChild(ctx.h("span", c));
       });
+      var bd = ctx.h("i"); bd.style.background = "#8a8a8a";
+      lg.appendChild(bd); lg.appendChild(ctx.h("span", "beyond the line (" + view.sites.filter(function (s) { return s.beyond; }).length + " sites, grey)"));
       if (view.unplaced) lg.appendChild(ctx.h("div", view.unplaced + " sites have no coordinates and are not shown."));
     }
   };
