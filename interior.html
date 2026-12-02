@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interior</title>
+<link rel="stylesheet" href="assets/interior.css">
+<link rel="stylesheet" href="assets/nav.css">
+</head>
+<body>
+<nav class="sitenav" aria-label="Site"><a href="index.html">Home</a><a href="characters.html">Characters</a><a href="map.html">Map</a><a href="places.html" aria-current="page">Places</a><a href="news.html">News</a><a href="recaps.html">Recaps</a><a href="dice.html">Dice</a><a href="guide.html">Player Guide</a></nav>
+<header>
+  <h1 id="title">Interior</h1>
+  <p class="meta"><span id="clock">&hellip;</span> &middot; <span id="location"></span></p>
+</header>
+<div id="error" role="alert" hidden></div>
+<main>
+  <div class="map-wrap"><svg id="map" viewBox="0 0 1000 700" role="img" aria-label="Schematic interior map"></svg></div>
+  <aside id="panel"><p class="hint">Select a lit room to see what the party knows.</p></aside>
+</main>
+<footer>Stylised schematic; not to scale. <a href="places.html">All places</a></footer>
+<script src="assets/campus_bg.js"></script>
+<script src="assets/ward_layout.js"></script>
+<script src="assets/interior.js"></script>
+</body>
+</html>

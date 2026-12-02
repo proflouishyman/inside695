@@ -1,0 +1,330 @@
+{
+  "schema": "inside695.site.floorplan.player/1",
+  "site_id": "poi_001",
+  "generated_at": "2026-12-02T21:17:08Z",
+  "sheets": [
+    {
+      "id": "s1",
+      "order": 1,
+      "title": "Phipps upper floor",
+      "view": {
+        "x": 124,
+        "y": 34,
+        "w": 50,
+        "h": 49
+      },
+      "north": "up",
+      "footprints": [
+        {
+          "id": "fp_phipps",
+          "polygon": [
+            [
+              140.0,
+              39.7
+            ],
+            [
+              149.5,
+              39.4
+            ],
+            [
+              153.6,
+              39.4
+            ],
+            [
+              153.8,
+              43.3
+            ],
+            [
+              154.5,
+              59.1
+            ],
+            [
+              154.7,
+              65.0
+            ],
+            [
+              157.8,
+              64.8
+            ],
+            [
+              158.2,
+              72.2
+            ],
+            [
+              133.2,
+              72.2
+            ],
+            [
+              133.2,
+              40.0
+            ]
+          ]
+        }
+      ],
+      "streets": [
+        {
+          "name": "Jefferson Street",
+          "polyline": [
+            [
+              166.8,
+              41.9
+            ],
+            [
+              172.3,
+              41.5
+            ],
+            [
+              173.9,
+              41.4
+            ]
+          ],
+          "label_at": [
+            169.6,
+            41.7
+          ],
+          "label_angle": -4
+        },
+        {
+          "name": "North Wolfe Street",
+          "polyline": [
+            [
+              166.8,
+              41.9
+            ],
+            [
+              167.1,
+              47.6
+            ],
+            [
+              168.1,
+              64.1
+            ],
+            [
+              169.0,
+              82.7
+            ]
+          ],
+          "label_at": [
+            167.6,
+            55.8
+          ],
+          "label_angle": 87
+        },
+        {
+          "name": "North Wolfe Street",
+          "polyline": [
+            [
+              166.4,
+              34.1
+            ],
+            [
+              166.6,
+              37.0
+            ],
+            [
+              166.8,
+              41.9
+            ]
+          ],
+          "label_at": null,
+          "label_angle": 0
+        }
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "A",
+      "sheet": "s1",
+      "state": "visited",
+      "name": "Recovery room",
+      "polygons": [
+        [
+          [
+            134,
+            49
+          ],
+          [
+            145,
+            49
+          ],
+          [
+            145,
+            56
+          ],
+          [
+            134,
+            56
+          ]
+        ]
+      ],
+      "label_at": [
+        139.5,
+        52.5
+      ]
+    },
+    {
+      "zone_id": "B",
+      "sheet": "s1",
+      "state": "seen",
+      "name": null,
+      "polygons": [
+        [
+          [
+            134,
+            41
+          ],
+          [
+            153,
+            41
+          ],
+          [
+            153,
+            49
+          ],
+          [
+            134,
+            49
+          ]
+        ]
+      ],
+      "label_at": [
+        143.5,
+        45.0
+      ]
+    },
+    {
+      "zone_id": "C",
+      "sheet": "s1",
+      "state": "seen",
+      "name": null,
+      "polygons": [
+        [
+          [
+            145,
+            49
+          ],
+          [
+            153,
+            49
+          ],
+          [
+            153,
+            56
+          ],
+          [
+            145,
+            56
+          ]
+        ]
+      ],
+      "label_at": [
+        149.0,
+        52.5
+      ]
+    },
+    {
+      "zone_id": "D",
+      "sheet": "s1",
+      "state": "seen",
+      "name": null,
+      "polygons": [
+        [
+          [
+            134,
+            56
+          ],
+          [
+            145,
+            56
+          ],
+          [
+            145,
+            64
+          ],
+          [
+            134,
+            64
+          ]
+        ]
+      ],
+      "label_at": [
+        139.5,
+        60.0
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "d_AB",
+      "sheet": "s1",
+      "at": [
+        139.5,
+        49.0
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "door",
+      "zone_a": "A",
+      "zone_b": "B"
+    },
+    {
+      "id": "d_AC",
+      "sheet": "s1",
+      "at": [
+        145.0,
+        52.5
+      ],
+      "axis": "v",
+      "width": 1.5,
+      "kind": "archway",
+      "zone_a": "A",
+      "zone_b": "C"
+    },
+    {
+      "id": "d_AD",
+      "sheet": "s1",
+      "at": [
+        139.5,
+        56.0
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "door",
+      "zone_a": "A",
+      "zone_b": "D"
+    },
+    {
+      "id": "d_BC",
+      "sheet": "s1",
+      "at": [
+        149.5,
+        49.0
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "door",
+      "zone_a": "B",
+      "zone_b": "C"
+    }
+  ],
+  "transitions": [],
+  "openings": [
+    {
+      "id": "o_A",
+      "zone": "A",
+      "sheet": "s1",
+      "at": [
+        134.0,
+        52.5
+      ],
+      "axis": "v",
+      "kind": "window",
+      "facing": "W"
+    }
+  ],
+  "party": {
+    "zone": "A",
+    "sheet": "s1"
+  }
+}
