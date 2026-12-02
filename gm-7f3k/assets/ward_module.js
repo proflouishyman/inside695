@@ -3,7 +3,8 @@
 // data/interiors/<site>.json (inside695.gm.interior/1: site, parties, rooms, background), already fetched and
 // schema-checked by the caller; this file re-checks the pieces it uses.
 // Party state is overlay only: party marker, visited/seen badge, live counts. Every text goes through textContent.
-// Connectors come from the shared ../assets/ward_layout.js (same code as the player map). Any contract violation
+// Connectors come from the shared ../assets/ward_layout.js (same code as the player map). Optional floor-plan view
+// (../assets/floorplan.js, toggle "Floor plan" | "Connections"). Any contract violation
 // throws; the caller shows a FAILED banner.
 (function (root) {
   "use strict";
@@ -38,6 +39,34 @@
     else parent.appendChild(document.createTextNode(text));
   }
 
+  // ---- floor plan (optional per site): data/floorplans/<site>.json, schema inside695.gm.floorplan/1 (tools/floorplan.py).
+  // loadPlan resolves to the export, or to null ONLY when the file does not exist (404: the site has no plan). Any other
+  // failure (HTTP error, bad JSON, wrong schema, wrong site) rejects, so a broken plan is a visible FAILED, never a silent fallback.
+  var PLAN_SCHEMA = "inside695.gm.floorplan/1", VIEW_KEY = "inside695.interior.view";
+  function loadPlan(siteId) {
+    return fetch("data/floorplans/" + encodeURIComponent(siteId) + ".json", { cache: "no-store" }).then(function (r) {
+      if (r.status === 404) return null;
+      if (!r.ok) throw new Error("HTTP " + r.status + " fetching data/floorplans/" + siteId + ".json");
+      return r.json();
+    }).then(function (d) {
+      if (d === null) return null;
+      need(d && d.schema === PLAN_SCHEMA, "floorplans/" + siteId + ".json: expected schema " + PLAN_SCHEMA);
+      need(d.site_id === siteId, "floorplans/" + siteId + ".json describes " + d.site_id);
+      return d;
+    });
+  }
+  function checkPlan(plan, site) {
+    need(window.FloorPlan, "floorplan.js is not loaded on this page");
+    var have = {};
+    plan.zones.forEach(function (z) { have[z.zone_id] = z; });
+    var missing = site.zones.filter(function (z) { return !have[z.id]; }).map(function (z) { return z.id; });
+    need(!missing.length, "floor plan of " + site.site_id + " has no room for zone(s) " + missing.join(", "));
+    return have;
+  }
+  // Saved choice of view (per viewer, this browser). Storage may be blocked; then the page simply forgets the choice.
+  function savedView() { try { var v = localStorage.getItem(VIEW_KEY); return v === "plan" || v === "connections" ? v : null; } catch (e) { return null; } }
+  function saveView(v) { try { localStorage.setItem(VIEW_KEY, v); } catch (e) { /* blocked storage: choice is not remembered */ } }
+
   function checkRooms(rooms, site) {
     need(rooms && rooms.schema === "inside695.gm.rooms/1", "interior rooms: expected schema inside695.gm.rooms/1");
     need(rooms.site_id === site.site_id, "interior rooms describe site " + rooms.site_id + ", not " + site.site_id);
@@ -60,7 +89,9 @@
     return by;
   }
 
-  // mount(host, opts): opts = {interior (inside695.gm.interior/1), hash: {read(): zoneId|null, write(zoneId|null), onChange(fn)}, partyId, printBase}
+  // mount(host, opts): opts = {interior (inside695.gm.interior/1), hash: {read(): zoneId|null, write(zoneId|null), onChange(fn)}, partyId, printBase,
+//   floorplan (inside695.gm.floorplan/1 from loadPlan, or null/absent = no plan: Connections only, no toggle),
+//   view ("plan"|"connections"|absent: explicit request, beats the saved choice; "plan" without a floorplan throws)}
   function mount(host, opts) {
     var interior = opts.interior;
     need(interior && interior.schema === "inside695.gm.interior/1", "expected an inside695.gm.interior/1 export");
@@ -73,6 +104,12 @@
     site.zones.forEach(function (z) { zoneBy[z.id] = z; });
     var printBase = opts.printBase || ("rooms.html?site=" + encodeURIComponent(site.site_id));
     var hash = opts.hash;
+    var plan = opts.floorplan || null, planZones = plan ? checkPlan(plan, site) : null;
+    need(opts.view === undefined || opts.view === null || opts.view === "plan" || opts.view === "connections", "view must be plan or connections, got " + opts.view);
+    need(!(opts.view === "plan" && !plan), "view=plan requested but " + site.site_id + " has no floor plan");
+    // Default: the floor plan when the site has one, else Connections. An explicit request beats the saved choice.
+    var view = !plan ? "connections" : (opts.view || savedView() || "plan");
+    var fp = null, planSheet = null;
 
     host.textContent = "";
     var bar = h("div", "wm-bar");
@@ -81,10 +118,24 @@
     sel.value = opts.partyId || "main";
     need(ward.parties.some(function (p) { return p.id === sel.value; }), "no party " + sel.value);
     bar.appendChild(sel);
+    var viewBtns = {};
+    if (plan) {
+      var tg = h("span", "wm-viewtoggle"); tg.setAttribute("role", "group"); tg.setAttribute("aria-label", "View");
+      [["plan", "Floor plan"], ["connections", "Connections"]].forEach(function (v) {
+        var b = h("button", "wm-view", v[1]); b.type = "button"; b.dataset.view = v[0];
+        b.addEventListener("click", function () { setView(v[0]); });
+        tg.appendChild(b); viewBtns[v[0]] = b;
+      });
+      bar.appendChild(tg);
+    }
     var totals = h("span", "wm-totals"); bar.appendChild(totals);
     host.appendChild(bar);
     if (interior.background.layout_source === "auto") host.appendChild(h("p", "wm-autonote", "auto layout: no gm/sites/" + site.site_id + "_layout.json, so the rooms sit on a grid and there is no campus background."));
-    host.appendChild(h("p", "hint", "Every room is shown lit. Overlays only: green dot = party here, visited / seen badge, live counts. Click a room for its module panel (Esc closes). Padlock = locked entry; dashed line = reachable only through a lock."));
+    var hint = h("p", "hint"); host.appendChild(hint);
+    var HINTS = {
+      connections: "Every room is shown lit. Overlays only: green dot = party here, visited / seen badge, live counts. Click a room for its module panel (Esc closes). Padlock = locked entry; dashed line = reachable only through a lock.",
+      plan: "Module-style floor plan: every room is shown, nothing is fogged. P = party here, red number = zombies, found a/b = discoverables the selected party has found. Click a room for its module panel (Esc closes); click a stair or bridge symbol to jump to its sheet."
+    };
     var body = h("div", "wm-body");
     var mapWrap = h("div", "wm-map"), panel = h("aside", "wm-panel");
     panel.setAttribute("id", "wm-panel"); panel.setAttribute("aria-live", "polite");
@@ -138,7 +189,47 @@
       return g;
     }
 
+    // Totals line, identical in both views.
+    function updateTotals() {
+      var st = stateOf(), counts = { dormant: 0, awake: 0 };
+      site.zones.forEach(function (z) { var zc = zombieCounts(roomBy[z.id]); counts.dormant += zc.dormant; counts.awake += zc.awake; });
+      totals.textContent = "zombies in the building: " + counts.dormant + " dormant, " + counts.awake + " awake" +
+        (st.k.party_location ? " · party in " + st.k.party_location + " · Day " + st.k.day + " " + st.k.time_of_day : " · party is not at this site");
+    }
+
+    // The plan export with the selected party's overlays: party token on its zone, found counts from its knowledge.
+    function planForParty() {
+      var k = stateOf().k, zoneOf = k.party_location ? planZones[k.party_location] : null;
+      var d = Object.assign({}, plan);
+      d.party = { id: sel.value, zone: zoneOf ? zoneOf.zone_id : null, sheet: zoneOf ? zoneOf.sheet : null };
+      d.zones = plan.zones.map(function (pz) {
+        var sz = zoneBy[pz.zone_id], c = Object.assign({}, pz);
+        c.discoverables = { total: sz.discoverables.length, found: sz.discoverables.filter(function (x) { return k.found.indexOf(x.id) >= 0; }).length };
+        return c;
+      });
+      return d;
+    }
+    function drawPlan() {
+      mapWrap.textContent = "";
+      var box = h("div", "wm-plan"); mapWrap.appendChild(box);
+      fp = window.FloorPlan.render(box, planForParty(), {
+        view: "gm", sheet: planSheet || undefined, select: selected || undefined,
+        onZoneClick: function (id) { choose(id, true); },
+        onSheet: function (id) { planSheet = id; }
+      });
+    }
+    function setView(v) {
+      need(v === "plan" || v === "connections", "unknown view " + v);
+      need(v === "connections" || plan, "no floor plan for " + site.site_id);
+      view = v; saveView(v); drawMap();
+    }
+
     function drawMap() {
+      hint.textContent = HINTS[view];
+      Object.keys(viewBtns).forEach(function (k) { viewBtns[k].classList.toggle("on", k === view); viewBtns[k].setAttribute("aria-pressed", k === view ? "true" : "false"); });
+      updateTotals();
+      if (view === "plan") { drawPlan(); return; }
+      fp = null;
       mapWrap.textContent = "";
       var st = stateOf();
       var bx0 = Infinity, by0 = Infinity, bx1 = 0, by1 = 0;
@@ -156,10 +247,8 @@
           if (topo.zoneLocks[pair[0]]) svg.appendChild(padlock(pair[1][0], pair[1][1], topo.hard[pair[0]] ? "hard" : ""));
         });
       });
-      var counts = { dormant: 0, awake: 0 };
       site.zones.forEach(function (z) {
         var l = z.layout, r = roomBy[z.id], zc = zombieCounts(r), state = st.visited[z.id] ? "visited" : st.seen[z.id] ? "seen" : "";
-        counts.dormant += zc.dormant; counts.awake += zc.awake;
         var g = se("g", { "class": "wm-zone", tabindex: 0, role: "button", "data-zone": z.id, "aria-label": "Room " + z.id + " " + z.name });
         g.appendChild(se("rect", { x: l.x, y: l.y, width: l.w, height: l.h, rx: 6, "class": "room" + (state ? " " + state : "") + (selected === z.id ? " selected" : "") }));
         g.appendChild(se("text", { x: l.x + 12, y: l.y + 25, "class": "zid" }, z.id));
@@ -190,8 +279,6 @@
         svg.appendChild(g);
       });
       mapWrap.appendChild(svg);
-      totals.textContent = "zombies in the building: " + counts.dormant + " dormant, " + counts.awake + " awake" +
-        (st.k.party_location ? " · party in " + st.k.party_location + " · Day " + st.k.day + " " + st.k.time_of_day : " · party is not at this site");
     }
 
     function sect(parent, title, cls) { var s = h("section", cls || "wm-sec"); s.appendChild(h("h3", "", title)); parent.appendChild(s); return s; }
@@ -314,7 +401,8 @@
     function choose(id, write) {
       need(id === null || zoneBy[id], "unknown zone " + id);
       selected = id;
-      drawMap(); drawPanel();
+      if (view === "plan" && fp) fp.selectZone(id); else drawMap();   // plan: keep the current sheet and zoom, just move the highlight
+      drawPanel();
       if (write) hash.write(id);
     }
     sel.addEventListener("change", function () { drawMap(); drawPanel(); });
@@ -332,5 +420,5 @@
     return { select: function (id) { choose(id, true); } };
   }
 
-  root.WardModule = { mount: mount };
+  root.WardModule = { mount: mount, loadPlan: loadPlan };
 })(window);

@@ -28,8 +28,49 @@
   function link(text, href, cls) { var a = h("a", cls || "", text); a.href = href; return a; }
   function siteLink(id) { var s = bySite[id]; need(s, "link to missing site " + id); return link(id + " " + s.name, "#" + id); }
   function tag(cls, t) { return h("span", "wm-tag " + cls, t); }
+  // Prep text is a string or {text, invented: true}. rich() returns a string, or a node with a small "invented" tag.
+  function rich(v) {
+    if (v === null || v === undefined || typeof v === "string" || v instanceof Node) return v;
+    need(v && typeof v.text === "string" && v.invented === true, "bad prep text item " + JSON.stringify(v));
+    var sp = h("span"); sp.appendChild(document.createTextNode(v.text + " ")); sp.appendChild(tag("invented", "invented")); return sp;
+  }
+  function tx(v) { return typeof v === "string" ? v : v.text; }
+  function para(cls, v) { var r = rich(v), p = h("p", cls); if (r instanceof Node) p.appendChild(r); else p.textContent = r; return p; }
+  function statusBadge(st) { return tag(st === "reviewed" ? "ok" : st === "draft" ? "seen" : "lock", st ? "status: " + st : "status unknown"); }
+  // Photo strip for section 2: thumbnail (click to enlarge in a dialog) with a visible credit line under each.
+  var LIC_OK = /^(CC0|PD|CC-BY-\d(\.\d)*|CC-BY-SA-\d(\.\d)*)$/;
+  function creditLine(p) {
+    var c = h("figcaption", "photo-credit");
+    c.appendChild(h("span", "photo-caption", p.caption + " "));
+    c.appendChild(document.createTextNode("Photo: " + p.author + ", "));
+    c.appendChild(link(p.license, p.license_url)); c.lastChild.target = "_blank"; c.lastChild.rel = "noopener";
+    c.appendChild(document.createTextNode(", "));
+    c.appendChild(link("source", p.source_page)); c.lastChild.target = "_blank"; c.lastChild.rel = "noopener";
+    c.appendChild(document.createTextNode(" (" + p.capture_date + ")"));
+    return c;
+  }
+  function photoStrip(parent, photos) {
+    var strip = h("div", "photo-strip");
+    photos.forEach(function (p) {
+      need(LIC_OK.test(p.license) && typeof p.file === "string" && p.file, "photo " + p.file + ": bad license or file");
+      var fig = h("figure", "photo " + p.role), img = h("img"), b = h("button", "photo-btn");
+      img.src = p.file; img.alt = p.caption; img.loading = "lazy";
+      img.addEventListener("error", function () { fail("photo " + p.file + " did not load"); });
+      b.type = "button"; b.title = "Click to enlarge"; b.appendChild(img);
+      b.addEventListener("click", function () {
+        var dlg = h("dialog", "photo-dlg"), big = h("img"), f2 = h("figure"), x = h("button", "photo-close", "Close");
+        big.src = p.file; big.alt = p.caption; f2.appendChild(big); f2.appendChild(creditLine(p));
+        x.type = "button"; x.addEventListener("click", function () { dlg.close(); });
+        dlg.addEventListener("close", function () { dlg.remove(); });
+        dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+        dlg.appendChild(f2); dlg.appendChild(x); document.body.appendChild(dlg); dlg.showModal();
+      });
+      fig.appendChild(b); fig.appendChild(creditLine(p)); strip.appendChild(fig);
+    });
+    parent.appendChild(strip);
+  }
   function list(parent, items) {
-    var u = h("ul"); items.forEach(function (t) { var li = h("li"); if (t instanceof Node) li.appendChild(t); else li.textContent = t; u.appendChild(li); }); parent.appendChild(u); return u;
+    var u = h("ul"); items.forEach(function (t) { var li = h("li"); t = rich(t); if (t instanceof Node) li.appendChild(t); else li.textContent = t; u.appendChild(li); }); parent.appendChild(u); return u;
   }
   // Event kinds -> [short label, maintenance?, summary(args)]. Play kinds are always shown; maintenance kinds
   // (imports, migrations, prune/apply scripts, data edits) sit behind a toggle. Unknown kinds fall through to a
@@ -125,7 +166,7 @@
     d.sites.forEach(function (s) {
       ["id", "name", "category", "brief", "status"].forEach(function (k) { need(typeof s[k] === "string", "site " + (s.id || "?") + ": missing " + k); });
       need(Array.isArray(s.enclaves) && Array.isArray(s.events) && Array.isArray(s.news) && Array.isArray(s.map_notes) && Array.isArray(s.salvage), "site " + s.id + ": list fields missing");
-      need(s.prep && Array.isArray(s.prep.filled) && s.prep.sections, "site " + s.id + ": prep missing");
+      need(s.prep && Array.isArray(s.prep.filled) && s.prep.sections && (s.prep.status === null || s.prep.status === "draft" || s.prep.status === "reviewed"), "site " + s.id + ": prep missing");
       SECTION_KEYS.forEach(function (k) { need(k in s.prep.sections, "site " + s.id + ": prep.sections." + k + " missing"); });
     });
     d.sites.forEach(function (s) {
@@ -168,12 +209,13 @@
     var regions = []; d.sites.forEach(function (s) { if (s.region && regions.indexOf(s.region.name) < 0) regions.push(s.region.name); }); regions.sort();
     var cat = select("loc-cat", "category", d.categories), sta = select("loc-status", "status", ["current", "visited", "known", "unknown"]),
         reg = select("loc-region", "region", regions), line = select("loc-line", "line", ["inside the line", "beyond the line"]),
-        prep = select("loc-prep", "prep", ["has prep", "not prepped"]);
-    [q, cat, sta, reg, line, prep].forEach(function (x) { bar.appendChild(x); });
+        prep = select("loc-prep", "prep", ["has prep", "not prepped"]),
+        pst = select("loc-pstatus", "prep status", ["draft", "reviewed", "status unknown"]);
+    [q, cat, sta, reg, line, prep, pst].forEach(function (x) { bar.appendChild(x); });
     var count = h("span", "hint"); bar.appendChild(count);
     idx.appendChild(bar);
     var wrap = h("div", "tscroll"), tb = h("table", "idx"), head = h("tr");
-    ["ID", "Name", "Category", "Region", "Status", "Distance", "Enclave", "Prep"].forEach(function (c) { head.appendChild(h("th", "", c)); });
+    ["ID", "Name", "Category", "Region", "Status", "Distance", "Enclave", "Prep", "Prep status"].forEach(function (c) { head.appendChild(h("th", "", c)); });
     tb.appendChild(head); wrap.appendChild(tb); idx.appendChild(wrap); main.appendChild(idx);
     var rows = d.sites.map(function (s) {
       var tr = h("tr", s.id === cur.id ? "here" : "");
@@ -188,6 +230,7 @@
       tr.appendChild(h("td", "", s.enclaves.map(function (e) { return e.name; }).join(", ")));
       var pt = h("td", "", s.prep.filled.length + "/10"); pt.title = s.prep.authored_sections.length + " authored, " + s.prep.derived_sections.length + " derived from the database";
       if (s.prep.authored_sections.length) pt.className = "prepped"; tr.appendChild(pt);
+      var ps = h("td"); if (s.prep.authored_sections.length) ps.appendChild(statusBadge(s.prep.status)); else ps.textContent = "—"; tr.appendChild(ps);
       tb.appendChild(tr);
       return { s: s, tr: tr, hay: (s.id + " " + s.name + " " + s.brief + " " + (s.region ? s.region.name : "") + " " + s.category).toLowerCase() };
     });
@@ -196,12 +239,13 @@
       rows.forEach(function (r) {
         var s = r.s, ok = (!text || r.hay.indexOf(text) >= 0) && (!cat.value || s.category === cat.value) && (!sta.value || s.status === sta.value) &&
           (!reg.value || (s.region && s.region.name === reg.value)) && (!line.value || (line.value === "beyond the line") === s.beyond_line) &&
-          (!prep.value || (prep.value === "has prep") === (s.prep.authored_sections.length > 0));
+          (!prep.value || (prep.value === "has prep") === (s.prep.authored_sections.length > 0)) &&
+          (!pst.value || (s.prep.authored_sections.length > 0 && (s.prep.status || "status unknown") === pst.value));
         r.tr.hidden = !ok; if (ok) n++;
       });
       count.textContent = n + " of " + rows.length + " shown";
     }
-    [q, cat, sta, reg, line, prep].forEach(function (x) { x.addEventListener(x === q ? "input" : "change", apply); });
+    [q, cat, sta, reg, line, prep, pst].forEach(function (x) { x.addEventListener(x === q ? "input" : "change", apply); });
     apply();
   }
 
@@ -221,7 +265,7 @@
     document.title = "GM - " + s.name;
     document.getElementById("clock").textContent = s.id + " · " + s.category + " · prep " + s.prep.filled.length + "/10";
     var top = h("p", "crumbs"); top.appendChild(link("← All locations", "#")); main.appendChild(top);
-    var title = h("h2", "locname", s.name); main.appendChild(title);
+    var title = h("h2", "locname", s.name + " "); if (s.prep.authored_sections.length) title.appendChild(statusBadge(s.prep.status)); main.appendChild(title);
     var toc = h("nav", "toc"); toc.setAttribute("aria-label", "Run sheet sections");
     data.locations.sections.forEach(function (x, i) { toc.appendChild(link((i + 1) + " " + x.title, "#" + s.id + "/sec-" + x.key, "")); });
     main.appendChild(toc);
@@ -232,7 +276,7 @@
     var g = P.at_a_glance;
     if (g) left.appendChild(h("p", "hook", g.hook)); else notPrepped(left, "hook, status, holder, threat level, address");
     var here = bySite[data.locations.party.site_id];
-    kv(left, [["Category", s.category], ["Status", g ? g.status : null], ["Held by", g ? g.held_by : null], ["Threat level", g ? g.threat_level : null],
+    kv(left, [["Category", s.category], ["Status", g ? g.status : null], ["Held by", g ? rich(g.held_by) : null], ["Threat level", g ? g.threat_level : null],
       ["Address", g && g.address ? g.address : null], ["Address source", g && g.address_source ? g.address_source : null],
       ["Brief", s.brief], ["Coordinates", s.lat === null ? "not placed on the map yet" : s.lat.toFixed(5) + ", " + s.lon.toFixed(5) + (s.fictional_placement ? " (fictional placement)" : "")],
       ["Region", s.region ? s.region.name + " (" + s.region.kind + ", " + (s.region.county || "?") + ")" : "no region (no coordinates, or outside the ring)"],
@@ -250,10 +294,13 @@
     var ap = sec(main, "approach", 2, "Approach", secStatus(s, "approach")), A = P.approach;
     if (!A) notPrepped(ap, "exterior read-aloud, routes and blockers, sightlines, what is seen or heard, time and weather");
     else {
-      ap.appendChild(h("h3", "", "Exterior read-aloud")); ap.appendChild(h("p", "readaloud", A.exterior_read_aloud));
+      ap.appendChild(h("h3", "", "Exterior read-aloud")); ap.appendChild(para("readaloud", A.exterior_read_aloud));
+      if (A.photos && A.photos.length) photoStrip(ap, A.photos);
       ap.appendChild(h("h3", "", "Routes and what blocks them"));
-      list(ap, A.routes.map(function (r) { return r.route + (r.blocked_by ? " — BLOCKED BY: " + r.blocked_by : " — open"); }));
-      kv(ap, [["Sightlines and cover", A.sightlines], ["Seen or heard from outside", A.seen_heard_from_outside], ["Time of day and weather", A.time_weather]]);
+      list(ap, A.routes.map(function (r) {
+        var sp = h("span"); sp.appendChild(document.createTextNode(r.route + (r.blocked_by ? " — BLOCKED BY: " : " — open")));
+        if (r.blocked_by) { var b = rich(r.blocked_by); sp.appendChild(b instanceof Node ? b : document.createTextNode(b)); } return sp; }));
+      kv(ap, [["Sightlines and cover", rich(A.sightlines)], ["Seen or heard from outside", rich(A.seen_heard_from_outside)], ["Time of day and weather", rich(A.time_weather)]]);
     }
 
     // 3 Threats
@@ -261,9 +308,9 @@
     if (s.zombies) th.appendChild(h("p", "", "Live: " + s.zombies.dormant + " dormant and " + s.zombies.awake + " awake zombies in " + s.zombies.groups + " groups" + (s.has_interior ? " (per room in the interior module below)." : ".")));
     if (!T) notPrepped(th, "zombie presence and noise sensitivity, hazards, hostile survivors, complications, book page refs");
     else {
-      th.appendChild(h("h3", "", "Zombies")); th.appendChild(h("p", "", T.zombies));
+      th.appendChild(h("h3", "", "Zombies")); th.appendChild(para("", T.zombies));
       if (T.hazards.length) { th.appendChild(h("h3", "", "Hazards")); list(th, T.hazards); }
-      if (T.survivors) kv(th, [["Hostile or wary survivors", T.survivors]]);
+      if (T.survivors) kv(th, [["Hostile or wary survivors", rich(T.survivors)]]);
       if (T.complications.length) { th.appendChild(h("h3", "", "Likely complications")); list(th, T.complications); }
       if (T.book_refs.length) kv(th, [["Rules (page refs only)", T.book_refs.map(function (r) { return "bk " + r.bk + " " + r.topic; }).join("; ")]]);
     }
@@ -272,10 +319,10 @@
     var pe = sec(main, "people", 4, "People", secStatus(s, "people")), PE = P.people;
     if (PE) {
       PE.npcs.forEach(function (n) {
-        var b = h("div", "npc"); b.appendChild(h("h3", "", n.name + " — " + n.role));
-        kv(b, [["Wants", n.want], ["Fears", n.fear], ["Secret", n.secret], ["Attitude to the party", n.attitude], ["Will trade", n.trade]]); pe.appendChild(b);
+        var b = h("div", "npc"); var h3 = h("h3"); h3.appendChild(document.createTextNode(tx(n.name) + " — " + tx(n.role) + " ")); if (typeof n.name !== "string" || typeof n.role !== "string") h3.appendChild(tag("invented", "invented")); b.appendChild(h3);
+        kv(b, [["Wants", rich(n.want)], ["Fears", rich(n.fear)], ["Secret", rich(n.secret)], ["Attitude to the party", rich(n.attitude)], ["Will trade", rich(n.trade)]]); pe.appendChild(b);
       });
-      if (PE.enclave_relationships) pe.appendChild(h("p", "", PE.enclave_relationships));
+      if (PE.enclave_relationships) pe.appendChild(para("", PE.enclave_relationships));
     }
     s.enclaves.forEach(function (e) {
       var b = h("div", "npc"); b.appendChild(h("h3", "", "Enclave: " + e.name + " (live)"));
@@ -297,21 +344,22 @@
       tw.appendChild(t); sv.appendChild(tw);
     }
     if (!S) notPrepped(sv, s.salvage.length ? "search time, checks, encumbrance notes (stock above is live)" : "what can be found, search time, checks, encumbrance");
-    else { sv.appendChild(h("p", "", S.notes)); kv(sv, [["Search time", S.search && S.search.time], ["Check", S.search && S.search.check], ["Difficulty", S.search && S.search.difficulty], ["Encumbrance", S.encumbrance]]); }
+    else { sv.appendChild(para("", S.notes)); kv(sv, [["Search time", S.search && rich(S.search.time)], ["Check", S.search && rich(S.search.check)], ["Difficulty", S.search && rich(S.search.difficulty)], ["Encumbrance", rich(S.encumbrance)]]); }
 
     // 6 Interior
     var it = sec(main, "interior", 6, "Interior", secStatus(s, "interior")), host = h("div", "interior");
     if (s.has_interior) {
-      if (P.interior) it.appendChild(h("p", "", P.interior.note));
+      if (P.interior) it.appendChild(para("", P.interior.note));
       var lk = h("p", "actions");
       lk.appendChild(link("Open interior full-screen", "interior.html?site=" + encodeURIComponent(s.id), "btn"));
       lk.appendChild(link("Print room cards", "rooms.html?site=" + encodeURIComponent(s.id), "btn"));
       it.appendChild(lk);
       it.appendChild(host);
       host.appendChild(h("p", "hint", "Loading the interior of " + s.id + "…"));
-      getInterior(s.id).then(function (interior) {
+      Promise.all([getInterior(s.id), window.WardModule.loadPlan(s.id)]).then(function (got) {
+        var interior = got[0];
         if (!host.isConnected) return;   // the GM navigated to another run sheet while this loaded
-        window.WardModule.mount(host, { interior: interior, printBase: "rooms.html?site=" + encodeURIComponent(s.id),
+        window.WardModule.mount(host, { interior: interior, floorplan: got[1], printBase: "rooms.html?site=" + encodeURIComponent(s.id),
           hash: { read: function () { var z = currentRoute().zone; return z && z.indexOf("sec-") === 0 ? null : z; },
                   write: function (z) { history.replaceState(null, "", "#" + s.id + (z ? "/" + z : "")); },
                   onChange: function (fn) { window.addEventListener("hashchange", function () { var r = currentRoute(); if (r.id === s.id) { try { fn(); } catch (e) { fail(e.message); } } }); } } });
@@ -323,7 +371,7 @@
     if (!X) notPrepped(sc, "clues here, where they lead, GM secrets");
     else {
       sc.appendChild(h("h3", "", "Clues and where they lead"));
-      list(sc, X.clues.map(function (c) { var n = h("span"); n.appendChild(document.createTextNode(c.text + " ")); if (c.leads_to_site) { n.appendChild(document.createTextNode("→ ")); n.appendChild(siteLink(c.leads_to_site)); } return n; }));
+      list(sc, X.clues.map(function (c) { var n = h("span"); var ct = rich(c.text); n.appendChild(ct instanceof Node ? ct : document.createTextNode(ct + " ")); if (ct instanceof Node) n.appendChild(document.createTextNode(" ")); if (c.leads_to_site) { n.appendChild(document.createTextNode("→ ")); n.appendChild(siteLink(c.leads_to_site)); } return n; }));
       var gm = h("div", "gmfield"); gm.appendChild(tag("gm", "GM ONLY")); gm.appendChild(h("h3", "", "Secrets")); list(gm, X.gm_secrets); sc.appendChild(gm);
     }
 

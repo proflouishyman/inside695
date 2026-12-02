@@ -5,6 +5,7 @@
   var SVGNS = "http://www.w3.org/2000/svg";
   var SCHEMA = "inside695.site.player/2";
   var SITE_RE = /^poi_\d{3}$/;
+  var PLAN_SCHEMA = "inside695.site.floorplan.player/1", VIEW_KEY = "inside695.interior.view";
 
   function fail(msg) {
     var el = document.getElementById("error");
@@ -112,6 +113,13 @@
     });
 
     var rects = {};
+    // Select a visited room (connections view): highlight, panel and URL hash. Shared with the floor-plan view.
+    function pick(id, writeHash) {
+      Object.keys(rects).forEach(function (k) { rects[k].classList.remove("selected"); });
+      if (rects[id]) rects[id].classList.add("selected");
+      showPanel(by[id]);
+      if (writeHash) { try { history.replaceState(null, "", "#" + encodeURIComponent(id)); } catch (e) { /* URL not updatable: harmless */ } }
+    }
     d.zones.forEach(function (z) {
       var l = z.layout, grp = el("g");
       var r = el("rect", { x: l.x, y: l.y, width: l.w, height: l.h, rx: 6, "class": "room " + z.state });
@@ -124,11 +132,7 @@
         grp.appendChild(el("text", { x: l.x + 40, y: l.y + 28, "class": "zname", style: "font-size:" + nameSize + "px" }, z.name));
         wrap(grp, z.scene_feature, l.x + 14, l.y + 56, Math.floor(l.w / 7.2), 18, "zfeat", 4);
         if (z.found.length) grp.appendChild(el("text", { x: l.x + 14, y: l.y + l.h - 12, "class": "zid" }, "● " + z.found.length + " found"));
-        grp.addEventListener("click", function () {
-          Object.keys(rects).forEach(function (k) { rects[k].classList.remove("selected"); });
-          r.classList.add("selected");
-          showPanel(z);
-        });
+        grp.addEventListener("click", function () { pick(z.id, true); });
       } else {
         grp.appendChild(el("text", { x: l.x + l.w / 2, y: l.y + l.h / 2 + 6, "text-anchor": "middle", "class": "zunk" }, "Unexplored"));
       }
@@ -140,6 +144,54 @@
       svg.appendChild(el("circle", { cx: pc[0] + by[d.party_location].layout.w / 2 - 28, cy: pc[1] + by[d.party_location].layout.h / 2 - 28, r: 11, "class": "token" }));
       showPanel(by[d.party_location]);
     }
+    return { by: by, pick: pick };
+  }
+
+  // ---- floor plan (optional per site): data/floorplans/<site>.json, fogged export inside695.site.floorplan.player/1.
+  // Resolves to the export, or null ONLY on 404 (this site has no plan, or the party has not entered it). Anything else rejects.
+  function loadPlan(site) {
+    return fetch("data/floorplans/" + site + ".json", { cache: "no-store" }).then(function (r) {
+      if (r.status === 404) return null;
+      if (!r.ok) throw new Error("HTTP " + r.status + " fetching data/floorplans/" + site + ".json");
+      return r.json();
+    }).then(function (p) {
+      if (p === null) return null;
+      need(p && p.schema === PLAN_SCHEMA, "floorplans/" + site + ".json: expected schema " + PLAN_SCHEMA);
+      need(p.site_id === site, "floorplans/" + site + ".json describes " + p.site_id);
+      return p;
+    });
+  }
+  function savedView() { try { var v = localStorage.getItem(VIEW_KEY); return v === "plan" || v === "connections" ? v : null; } catch (e) { return null; } }
+  function saveView(v) { try { localStorage.setItem(VIEW_KEY, v); } catch (e) { /* blocked storage: choice is not remembered */ } }
+
+  // Wire the "Floor plan" | "Connections" toggle and the plan host. ?view= (explicit) beats the saved choice; default is the plan.
+  // Without a plan the toggle stays hidden and the connections map is the only view; ?view=plan then fails loudly.
+  function setupPlan(d, plan, ctx) {
+    var q = new URLSearchParams(location.search).get("view");
+    need(q === null || q === "plan" || q === "connections", "invalid ?view= value " + JSON.stringify(q) + " (plan or connections)");
+    need(!(q === "plan" && !plan), "view=plan requested but no floor plan is available for " + d.site_id);
+    if (!plan) return;
+    need(window.FloorPlan, "floorplan.js is not loaded");
+    var known = {};
+    d.zones.forEach(function (z) { known[z.id] = true; });
+    plan.zones.forEach(function (pz) { need(known[pz.zone_id], "floor plan zone " + pz.zone_id + " is not in the interior export"); });
+    var bar = document.getElementById("viewbar"), planBox = document.getElementById("plan"), map = document.getElementById("map"), fp = null;
+    bar.hidden = false;
+    var view = q || savedView() || "plan";
+    var hz = location.hash.length > 1 ? decodeURIComponent(location.hash.slice(1)) : null;
+    var sel = hz || (d.current ? d.party_location : null);
+    function select(id) { ctx.pick(id, true); if (fp) fp.selectZone(id); }
+    function show(v, user) {
+      view = v; if (user) saveView(v);
+      Array.prototype.forEach.call(bar.querySelectorAll("button"), function (b) { b.classList.toggle("on", b.dataset.view === v); b.setAttribute("aria-pressed", b.dataset.view === v ? "true" : "false"); });
+      if (v === "plan") {
+        map.style.display = "none"; planBox.hidden = false;
+        if (!fp) fp = window.FloorPlan.render(planBox, plan, { view: "player", select: sel || undefined, onZoneClick: function (id) { sel = id; ctx.pick(id, true); } });
+        else if (sel) fp.selectZone(sel);
+      } else { map.style.display = ""; planBox.hidden = true; if (sel) ctx.pick(sel, false); }
+    }
+    Array.prototype.forEach.call(bar.querySelectorAll("button"), function (b) { b.addEventListener("click", function () { show(b.dataset.view, true); }); });
+    show(view, false);
   }
 
   var site = new URLSearchParams(location.search).get("site");
@@ -151,6 +203,12 @@
       if (!r.ok) throw new Error("HTTP " + r.status + " fetching data/interiors/" + site + ".json");
       return r.json();
     })
-    .then(function (d) { validate(d); need(d.site_id === site, "file describes " + d.site_id + ", not " + site); render(d); })
+    .then(function (d) {
+      validate(d); need(d.site_id === site, "file describes " + d.site_id + ", not " + site);
+      var ctx = render(d), hz = location.hash.length > 1 ? decodeURIComponent(location.hash.slice(1)) : null;
+      // A deep link #ROOM must name a room the party has visited; the panel opens on it.
+      if (hz !== null) { need(ctx.by[hz] && ctx.by[hz].state === "visited", "no visited room " + JSON.stringify(hz) + " to open (#" + hz + ")"); ctx.pick(hz, false); }
+      return loadPlan(site).then(function (plan) { setupPlan(d, plan, ctx); });
+    })
     .catch(function (e) { fail(e.message); });
 })();

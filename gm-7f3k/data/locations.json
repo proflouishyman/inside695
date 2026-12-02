@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.locations/1",
-  "generated_at": "2026-12-02T21:17:10+00:00",
+  "generated_at": "2026-12-02T21:32:35+00:00",
   "party": {
     "id": "main",
     "site_id": "poi_001",
@@ -99,6 +99,115 @@
       "has_interior": true,
       "map_notes": [],
       "events": [
+        {
+          "id": 255,
+          "day": 14,
+          "cmd": "import_descriptions",
+          "party": null,
+          "args": {
+            "file": "poi_001_descriptions.json",
+            "sha256": "1f499be1c08bf7f9b8190c1da01c6973e7468b5ddc5f31d137f8063e5ea6cfd1",
+            "zones": 21,
+            "replaced_rows": 21,
+            "untied_look_closer": 2
+          },
+          "maintenance": true
+        },
+        {
+          "id": 254,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_001_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
+          "id": 253,
+          "day": 14,
+          "cmd": "import_descriptions",
+          "party": null,
+          "args": {
+            "file": "poi_001_descriptions.json",
+            "sha256": "3cc5e7df04a6ba0c667a2b29b4627419909fbf3131019ce337caff90b5b7f155",
+            "zones": 21,
+            "replaced_rows": 21,
+            "untied_look_closer": 2
+          },
+          "maintenance": true
+        },
+        {
+          "id": 251,
+          "day": 14,
+          "cmd": "opening_six_apply",
+          "party": null,
+          "args": {
+            "zone_A": {
+              "old": [
+                "Thirteen awake volunteers in a high-ceilinged room on an upper floor of the old Phipps building; quiet hum; status display.",
+                "Thirteen A1 volunteers awaken with memory intact; immunity is secret. Ordinary clinical furniture; no useful weapons by default."
+              ],
+              "new": [
+                "Six awake volunteers in a high-ceilinged room on an upper floor of the old Phipps building; quiet hum; status display.",
+                "The six PCs the players chose awaken with memory intact; immunity is secret. The other pregens are not in the ward (the roster is a menu). Ordinary clinical furniture; no useful weapons by default."
+              ]
+            },
+            "items": [
+              {
+                "zone": "A",
+                "name": "hospital gowns",
+                "old": 13,
+                "new": 6
+              },
+              {
+                "zone": "A",
+                "name": "bedding sets",
+                "old": 13,
+                "new": 6
+              },
+              {
+                "zone": "D",
+                "name": "personal bags (clothing, ID, keys, wallet, phone if appropriate)",
+                "old": 13,
+                "new": 6
+              }
+            ]
+          },
+          "maintenance": true
+        },
+        {
+          "id": 240,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_001_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
         {
           "id": 214,
           "day": 14,
@@ -583,114 +692,6 @@
           "maintenance": true
         },
         {
-          "id": 205,
-          "day": 14,
-          "cmd": "zombies_group_add",
-          "party": null,
-          "args": {
-            "group": "zg_poi_001_F_1",
-            "zone": "F",
-            "profile": "dormant",
-            "count": 1,
-            "state": "dormant",
-            "note": "Hospital employee in scrubs on the Phipps stair; avoidable, no forced fight"
-          },
-          "maintenance": true
-        },
-        {
-          "id": 108,
-          "day": 14,
-          "cmd": "import_descriptions",
-          "party": null,
-          "args": {
-            "file": "poi_001_descriptions.json",
-            "sha256": "65c1867b9bcd2f00e6b3c3257fac31b64f293fddeb244c51c928d0efbea33f8d",
-            "zones": 21,
-            "replaced_rows": 21,
-            "untied_look_closer": 2
-          },
-          "maintenance": true
-        },
-        {
-          "id": 107,
-          "day": 14,
-          "cmd": "import_descriptions",
-          "party": null,
-          "args": {
-            "file": "poi_001_descriptions.json",
-            "sha256": "3329dcbc4768bd92a5006f9a874d1e96e21fd7351aaa1f78b2cf65aa4b5cd9ea",
-            "zones": 21,
-            "replaced_rows": 0,
-            "untied_look_closer": 2
-          },
-          "maintenance": true
-        },
-        {
-          "id": 105,
-          "day": 14,
-          "cmd": "zombies_import_setup",
-          "party": null,
-          "args": {
-            "file": "poi_001_zombie_setup.json",
-            "sha256": "7d659c42c81960ee6428077e6671726bd52f2fe2a217964fa12045fd68b07d18",
-            "provenance": "Round-4 zombie job, 2026-12-02: earshot/mask data from the GM noise_trigger text of gm/sites/poi_001_hospital_expansion.json (zone_hazards); new placements and scene-text warning signs per plans/specs/job_zombies.md item 5.",
-            "earshot": 5,
-            "masks": 3,
-            "groups": [
-              "zg_poi_001_M_1",
-              "zg_poi_001_I_2"
-            ],
-            "scene_features": [
-              {
-                "zone": "G",
-                "old": "A long corridor of closed doors under emergency lighting; a stairwell door propped open by a laundry cart; a red case on the wall holds a fire axe.",
-                "new": "A long corridor of closed doors under emergency lighting; a stairwell door propped open by a laundry cart, a still figure slumped on the landing beyond it; a red case on the wall holds a fire axe."
-              },
-              {
-                "zone": "I",
-                "old": "Eight beds behind half-drawn curtains; bedside lockers with get-well cards and half-finished crosswords; a sour smell that gets stronger toward the far end.",
-                "new": "Eight beds behind half-drawn curtains; bedside lockers with get-well cards and half-finished crosswords; a sour smell that gets stronger toward the far end, where still shapes lie under blankets and a visitor sits upright in a chair with their mouth hanging open."
-              },
-              {
-                "zone": "J",
-                "old": "Rows of green lockers, clean scrubs on shelves, a shower stall with its curtain drawn, and a bulletin board still advertising Friday's potluck.",
-                "new": "Rows of green lockers, clean scrubs on shelves, a shower stall with its curtain drawn and a pair of bare feet showing under it, not moving, and a bulletin board still advertising Friday's potluck."
-              },
-              {
-                "zone": "M",
-                "old": "Dark vending machines with forced doors, a gift shop with its grille half down, and balloons sagging from the ceiling. Broken glass glitters across the floor.",
-                "new": "Dark vending machines with forced doors, a gift shop with its grille half down, and balloons sagging from the ceiling. Broken glass glitters across the floor. Behind the half-lowered grille a figure in a dark vest and a security badge stands without moving."
-              },
-              {
-                "zone": "S",
-                "old": "A concrete bay with a lowered steel roll door, a pallet of shrink-wrapped boxes, and a person-sized door with a push bar. Daylight at the seam. A delivery van stands with its driver's door open.",
-                "new": "A concrete bay with a lowered steel roll door, a pallet of shrink-wrapped boxes, and a person-sized door with a push bar. Daylight at the seam. A delivery van stands with its driver's door open, and two figures sit slumped against its front wheel, not moving."
-              },
-              {
-                "zone": "T",
-                "old": "A glass-walled skybridge across a service road toward a parking structure. Pigeons nest in the ceiling struts; the city lies silent beyond the glass.",
-                "new": "A glass-walled skybridge across a service road toward a parking structure. Pigeons nest in the ceiling struts; the city lies silent beyond the glass, and at the far end, in the parking structure's vestibule, two figures stand perfectly still."
-              }
-            ]
-          },
-          "maintenance": true
-        },
-        {
-          "id": 104,
-          "day": 14,
-          "cmd": "zombies_group_add",
-          "party": null,
-          "args": {
-            "group": "zg_poi_001_I_2",
-            "zone": "I",
-            "profile": "caller",
-            "count": 1,
-            "state": "dormant",
-            "note": "The visitor in the far chair; avoidable (take the near lockers and leave)"
-          },
-          "maintenance": true
-        },
-        {
           "id": 4,
           "day": 14,
           "cmd": "find",
@@ -721,20 +722,20 @@
           "maintenance": false
         }
       ],
-      "event_count": 28,
+      "event_count": 33,
       "news": [],
       "salvage": [
         {
           "zone": "A",
           "item": "hospital gowns",
-          "qty": 13,
+          "qty": 6,
           "unit": "gown",
           "taken": 0
         },
         {
           "zone": "A",
           "item": "bedding sets",
-          "qty": 13,
+          "qty": 6,
           "unit": "set",
           "taken": 0
         },
@@ -762,7 +763,7 @@
         {
           "zone": "D",
           "item": "personal bags (clothing, ID, keys, wallet, phone if appropriate)",
-          "qty": 13,
+          "qty": 6,
           "unit": "bag",
           "taken": 0
         },
@@ -1040,8 +1041,9 @@
           "party_record",
           "exits"
         ],
+        "status": "draft",
         "source": "Compiled 2026-12-02 from gm/sites/poi_001_hospital_expansion.json, poi_001_descriptions.json, poi_001_zombie_setup.json, poi_001_locks.json and docs/tools/hospital.md; nothing new invented, only reorganised into the run-sheet sections",
-        "updated_at": "2026-12-02T20:11:07+00:00",
+        "updated_at": "2026-12-02T21:23:25+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "The party wakes here on Day 14 with nothing: every ration, drop of water and weapon they will have for the first days is somewhere in this building, and the only ways out are a loading dock and a skybridge.",
@@ -1088,7 +1090,7 @@
             "complications": [
               "A cut red wristband sticks to a boot sole and flutters off with a dry flick (O).",
               "A chair leg on the chained door scrapes as the chain shifts; the shapes beyond the glass shift together, once (U).",
-              "Two unselected volunteers ask conflicting questions at once: where are the staff, and what about the people still asleep (A)."
+              "Two of the waking volunteers ask conflicting questions at once: where are the staff, and what about the people still asleep (A)."
             ],
             "book_refs": [
               {
@@ -1262,6 +1264,7 @@
         "filled": [
           "people"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -1359,6 +1362,7 @@
         "filled": [
           "people"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -1456,6 +1460,7 @@
         "filled": [
           "people"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -1553,6 +1558,7 @@
         "filled": [
           "people"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -1649,6 +1655,7 @@
         "filled": [
           "people"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -1745,6 +1752,7 @@
         "filled": [
           "people"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -1841,6 +1849,7 @@
         "filled": [
           "people"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -1938,6 +1947,7 @@
         "filled": [
           "people"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -2102,6 +2112,7 @@
           "people",
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -2199,6 +2210,7 @@
         "filled": [
           "people"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -2295,6 +2307,7 @@
         "filled": [
           "people"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -2354,6 +2367,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -2413,6 +2427,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -2472,6 +2487,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -2531,6 +2547,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -2590,6 +2607,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -2673,6 +2691,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -2725,6 +2744,28 @@
       "map_notes": [],
       "events": [
         {
+          "id": 244,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_019_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
           "id": 231,
           "day": 14,
           "cmd": "import_site_prep",
@@ -2747,7 +2788,7 @@
           "maintenance": true
         }
       ],
-      "event_count": 1,
+      "event_count": 2,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -2779,13 +2820,17 @@
           "party_record",
           "exits"
         ],
+        "status": "draft",
         "source": "OSM Overpass (way/189382280 Virginia Baker Recreation Center and neighbours, retrieved 2026-12-02); Wikipedia St._Elizabeth_of_Hungary_Catholic_Church_(Baltimore); Commons photo (Baltimore Heritage CC0, 1974 building) and Mapillary frame (talllguy, CC-BY-SA-4.0); poi_019/02 REJECTED (stranger's hand dominates); DB; Campaign Notes v8 s04 table",
-        "updated_at": "2026-12-02T21:07:33+00:00",
+        "updated_at": "2026-12-02T21:20:52+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "The park's recreation centre, named in the campaign notes as a candidate temporary mass shelter: it may hold a crowd of survivors, a failed shelter or both.",
             "status": "occupied",
-            "held_by": "[invented] A shelter committee (about 25 people) that has dwindled; the GM decides whether they are alive.",
+            "held_by": {
+              "text": "A shelter committee (about 25 people) that has dwindled; the GM decides whether they are alive.",
+              "invented": true
+            },
             "threat_level": "high",
             "address": "Virginia S. Baker Recreation Center (Patterson Park Rec Center), 2601 E Baltimore St, Baltimore, MD 21224",
             "address_source": "OSM way/189382280 (amenity=community_centre, building=sports_centre, addr:housenumber 2601, addr:street East Baltimore Street); Commons photo caption '(1974), 2601 E. Baltimore Street'",
@@ -2808,19 +2853,52 @@
               }
             ],
             "sightlines": "The building is low and set on the park edge. Park trees and the Central Pavilion (182 m) and The Casino (151 m) are landmarks [OSM way/189385959, way/189386239].",
-            "seen_heard_from_outside": "[invented] Faint singing or a hymn from inside in the evening; in the morning only the hum of a failing generator.",
-            "time_weather": "Morning (DB: Day 14); [invented] warm and calm."
+            "seen_heard_from_outside": {
+              "text": "Faint singing or a hymn from inside in the evening; in the morning only the hum of a failing generator.",
+              "invented": true
+            },
+            "time_weather": "Morning (DB: Day 14); [invented] warm and calm.",
+            "photos": [
+              {
+                "file": "assets/img/locations/poi_019/01.jpg",
+                "caption": "Virginia S. Baker Recreation Center (Patterson Park Rec Center, 1974), caption confirms the building",
+                "author": "Baltimore Heritage from Baltimore, MD, USA",
+                "license": "CC0",
+                "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source_page": "https://commons.wikimedia.org/wiki/File%3AVirginia_S._Baker_Recreation_Center_Patterson_Park_Recreation_Center_%281974%29%2C_2601_E._Baltimore_Street%2C_Baltimore%2C_MD_21224_%2846764402144%29.jpg",
+                "capture_date": "2019-03-28 10:39",
+                "role": "main"
+              }
+            ]
           },
           "threats": {
-            "zombies": "[invented] Mixed: a handful of dormant near the entrance, ~10 in the gym where the shelter failed, a Caller in a storage room (GM option). Sports halls were crowded gathering places; failed shelters leave dormants (Campaign Notes v8 s04/s06). Waking per the Handbook d6 table; woken groups are Sprinters for the scene.",
+            "zombies": {
+              "text": "Mixed: a handful of dormant near the entrance, ~10 in the gym where the shelter failed, a Caller in a storage room (GM option). Sports halls were crowded gathering places; failed shelters leave dormants (Campaign Notes v8 s04/s06). Waking per the Handbook d6 table; woken groups are Sprinters for the scene.",
+              "invented": true
+            },
             "hazards": [
-              "[invented] A barricade of folded tables behind the doors that falls noisily",
-              "[invented] Broken glass on the entrance steps"
+              {
+                "text": "A barricade of folded tables behind the doors that falls noisily",
+                "invented": true
+              },
+              {
+                "text": "Broken glass on the entrance steps",
+                "invented": true
+              }
             ],
-            "survivors": "[invented] Possible survivors in a locked office: the shelter committee's leaders.",
+            "survivors": {
+              "text": "Possible survivors in a locked office: the shelter committee's leaders.",
+              "invented": true
+            },
             "complications": [
-              "[invented] A second faction (neighbours who left the shelter) may return for supplies",
-              "[invented] A locked storeroom is rumoured to hold the shelter's rations"
+              {
+                "text": "A second faction (neighbours who left the shelter) may return for supplies",
+                "invented": true
+              },
+              {
+                "text": "A locked storeroom is rumoured to hold the shelter's rations",
+                "invented": true
+              }
             ],
             "book_refs": [
               {
@@ -2836,7 +2914,10 @@
           "people": {
             "npcs": [
               {
-                "name": "[invented] Coach Theodore 'Teddy' Banks, recreation aide, 50s",
+                "name": {
+                  "text": "Coach Theodore 'Teddy' Banks, recreation aide, 50s",
+                  "invented": true
+                },
                 "role": "Ran the shelter's roster; may be dead or locked in the office",
                 "want": "To get the surviving residents to a better-defended place",
                 "fear": "Having to count the dead",
@@ -2862,16 +2943,25 @@
           "secrets_leads": {
             "clues": [
               {
-                "text": "[invented] A roster pinned in the lobby lists neighbours by street, many marked 'to Park House'.",
+                "text": {
+                  "text": "A roster pinned in the lobby lists neighbours by street, many marked 'to Park House'.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_084"
               },
               {
-                "text": "[invented] A note says a group went north to the market on Chester St for food.",
+                "text": {
+                  "text": "A note says a group went north to the market on Chester St for food.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_064"
               }
             ],
             "gm_secrets": [
-              "[invented] The shelter failed on Day 8 when a sick person was brought in; the back hall is the origin of the dead in the gym.",
+              {
+                "text": "The shelter failed on Day 8 when a sick person was brought in; the back hall is the origin of the dead in the gym.",
+                "invented": true
+              },
               "No cause hints here."
             ]
           },
@@ -2885,7 +2975,10 @@
               "Outside clocks (campaign day 14): sterilization pressure 3/12, public accountability 1/12, civilian reconstruction 2/12, research commitment 6/12 (DB clocks, external scope); none moves because of anything here unless the GM rules a major event."
             ],
             "passive": [
-              "[invented] Water in the storeroom is clear for about a week"
+              {
+                "text": "Water in the storeroom is clear for about a week",
+                "invented": true
+              }
             ]
           },
           "party_record": {
@@ -2947,6 +3040,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -3006,6 +3100,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -3065,6 +3160,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -3161,6 +3257,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -3212,6 +3309,28 @@
       "has_interior": false,
       "map_notes": [],
       "events": [
+        {
+          "id": 247,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_024_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
         {
           "id": 236,
           "day": 14,
@@ -3267,7 +3386,7 @@
           }
         }
       ],
-      "event_count": 3,
+      "event_count": 4,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -3299,8 +3418,9 @@
           "party_record",
           "exits"
         ],
+        "status": "draft",
         "source": "Overpass: FAILED (main 502, mirror timeout; one query per the manager's allowance) - no OSM facts; Wikipedia Highlandtown_Arts_District; Commons street sign photo (Baltimore Heritage CC0, minor) and Mapillary frame (mdroads CC-BY-SA-4.0, 2017); data/geo/region_demographics.json reg_nbhd_patterson_park; DB; Campaign Notes v8 s06",
-        "updated_at": "2026-12-02T21:07:33+00:00",
+        "updated_at": "2026-12-02T21:20:52+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "A typical formstone-and-brick Highlandtown rowhouse block: uneven survival, domestic traces and supplies someone moved before leaving.",
@@ -3320,26 +3440,72 @@
               },
               {
                 "route": "Front steps",
-                "blocked_by": "[invented] Most doors locked"
+                "blocked_by": {
+                  "text": "Most doors locked",
+                  "invented": true
+                }
               },
               {
                 "route": "Rear alleys",
-                "blocked_by": "[invented] Gated yards"
+                "blocked_by": {
+                  "text": "Gated yards",
+                  "invented": true
+                }
               }
             ],
             "sightlines": "Straight street between continuous fronts; short sightlines; corner at E Pratt St is the only wide view.",
-            "seen_heard_from_outside": "[invented] A clock ticking behind an open door; a radio static hiss.",
-            "time_weather": "Morning (DB: Day 14); [invented] warm."
+            "seen_heard_from_outside": {
+              "text": "A clock ticking behind an open door; a radio static hiss.",
+              "invented": true
+            },
+            "time_weather": "Morning (DB: Day 14); [invented] warm.",
+            "photos": [
+              {
+                "file": "assets/img/locations/poi_024/01.jpg",
+                "caption": "neighborhood sign at E. Pratt St and S. Ellwood Ave, 143 m away (corner context, not the block)",
+                "author": "Baltimore Heritage from Baltimore, MD, USA",
+                "license": "CC0",
+                "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source_page": "https://commons.wikimedia.org/wiki/File%3APatterson_Park_neighborhood_sign_on_street_light_pole%2C_E._Pratt_Street_and_S._Ellwood_Avenue_%28southewest_corner%29%2C_Baltimore%2C_MD_21224_%2847559930671%29.jpg",
+                "capture_date": "2019-03-30 14:22",
+                "role": "minor"
+              },
+              {
+                "file": "assets/img/locations/poi_024/02.jpg",
+                "caption": "street-level frame within 60 m, not facing the site; captured 2017-08-11; content not inspected",
+                "author": "mdroads",
+                "license": "CC-BY-SA-4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "source_page": "https://www.mapillary.com/app/?pKey=294807908905035",
+                "capture_date": "2017-08-11",
+                "role": "main"
+              }
+            ]
           },
           "threats": {
-            "zombies": "[invented] Dense rowhouses: heavy losses, dormants in buildings (Campaign Notes v8 s06): ~10 dormant across five houses, 1-2 per house. Waking uses the Handbook d6 table.",
+            "zombies": {
+              "text": "Dense rowhouses: heavy losses, dormants in buildings (Campaign Notes v8 s06): ~10 dormant across five houses, 1-2 per house. Waking uses the Handbook d6 table.",
+              "invented": true
+            },
             "hazards": [
-              "[invented] Rotten stairs",
-              "[invented] Gas appliances left on"
+              {
+                "text": "Rotten stairs",
+                "invented": true
+              },
+              {
+                "text": "Gas appliances left on",
+                "invented": true
+              }
             ],
-            "survivors": "[invented] None certain.",
+            "survivors": {
+              "text": "None certain.",
+              "invented": true
+            },
             "complications": [
-              "[invented] A locked basement door with sounds behind it"
+              {
+                "text": "A locked basement door with sounds behind it",
+                "invented": true
+              }
             ],
             "book_refs": [
               {
@@ -3367,12 +3533,18 @@
           "secrets_leads": {
             "clues": [
               {
-                "text": "[invented] A resident's note: 'We went to the park'.",
+                "text": {
+                  "text": "A resident's note: 'We went to the park'.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_084"
               }
             ],
             "gm_secrets": [
-              "[invented] A man moved the neighbours' food to one house, then left on Day 9.",
+              {
+                "text": "A man moved the neighbours' food to one house, then left on Day 9.",
+                "invented": true
+              },
               "No cause hints here."
             ]
           },
@@ -3489,6 +3661,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -3585,6 +3758,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -3644,6 +3818,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -3703,6 +3878,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -3762,6 +3938,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -3858,6 +4035,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -3917,6 +4095,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -3976,6 +4155,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4035,6 +4215,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4094,6 +4275,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4153,6 +4335,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4212,6 +4395,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4271,6 +4455,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4330,6 +4515,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4389,6 +4575,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4448,6 +4635,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4507,6 +4695,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4566,6 +4755,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4625,6 +4815,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4684,6 +4875,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4743,6 +4935,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4802,6 +4995,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4861,6 +5055,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -4957,6 +5152,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -5053,6 +5249,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -5136,6 +5333,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -5195,6 +5393,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -5291,6 +5490,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -5387,6 +5587,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -5483,6 +5684,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -5579,6 +5781,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -5675,6 +5878,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -5726,6 +5930,28 @@
       "has_interior": false,
       "map_notes": [],
       "events": [
+        {
+          "id": 248,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_057_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
         {
           "id": 237,
           "day": 14,
@@ -5781,7 +6007,7 @@
           }
         }
       ],
-      "event_count": 3,
+      "event_count": 4,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -5813,8 +6039,9 @@
           "party_record",
           "exits"
         ],
+        "status": "draft",
         "source": "OSM Overpass (Eastern Ave at East Ave, retrieved 2026-12-02: way/948331274, way/336232932, node/7835520567, way/1395749010); Wikipedia Haussner's_Restaurant, Highlandtown_Arts_District; Mapillary frame (mdroads CC-BY-SA-4.0, 2023-09-14; shows East Ave sign and Creative Alliance marquee); data/geo/region_demographics.json reg_nbhd_canton; DB; Atlas v8 (print shop fictional)",
-        "updated_at": "2026-12-02T21:07:33+00:00",
+        "updated_at": "2026-12-02T21:20:52+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "An unnamed print shop on Eastern Avenue where Highlandtown meets Canton: paper stock, a working press and a half-finished community notice that could rally or warn survivors.",
@@ -5830,11 +6057,17 @@
             "routes": [
               {
                 "route": "Along Eastern Ave from the park side (about 2.1 km from poi_001)",
-                "blocked_by": "[invented] A stalled car in the lane"
+                "blocked_by": {
+                  "text": "A stalled car in the lane",
+                  "invented": true
+                }
               },
               {
                 "route": "Shop front door",
-                "blocked_by": "[invented] Locked"
+                "blocked_by": {
+                  "text": "Locked",
+                  "invented": true
+                }
               },
               {
                 "route": "Rear via S Robinson St rowhouse terraces [OSM way/336234608]",
@@ -5842,18 +6075,48 @@
               }
             ],
             "sightlines": "Eastern Ave is a primary road [OSM way/948331274] with a wide view along it. The Creative Alliance at the Patterson theatre is 41 m away [OSM way/336232932] with a marquee visible from far down the street. A public art sculpture, three letters B U S, stands 34 m away [OSM way/1395749010].",
-            "seen_heard_from_outside": "[invented] A sheet flapping from an upper window; the smell of ink and solvent when the wind is right.",
-            "time_weather": "Morning (DB: Day 14); [invented] sunny, still."
+            "seen_heard_from_outside": {
+              "text": "A sheet flapping from an upper window; the smell of ink and solvent when the wind is right.",
+              "invented": true
+            },
+            "time_weather": "Morning (DB: Day 14); [invented] sunny, still.",
+            "photos": [
+              {
+                "file": "assets/img/locations/poi_057/01.jpg",
+                "caption": "street-level frame within 60 m, facing the site; captured 2023-09-14; content not inspected",
+                "author": "mdroads",
+                "license": "CC-BY-SA-4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "source_page": "https://www.mapillary.com/app/?pKey=1016832892852580",
+                "capture_date": "2023-09-14",
+                "role": "main"
+              }
+            ]
           },
           "threats": {
-            "zombies": "[invented] Few: a commercial street emptied early. 2-4 dormant in the bus shelter and cafes; one in the shop's back office. Waking uses the Handbook d6 table.",
+            "zombies": {
+              "text": "Few: a commercial street emptied early. 2-4 dormant in the bus shelter and cafes; one in the shop's back office. Waking uses the Handbook d6 table.",
+              "invented": true
+            },
             "hazards": [
-              "[invented] Solvent fumes in the press room",
-              "[invented] Heavy paper cutter blade (injury)"
+              {
+                "text": "Solvent fumes in the press room",
+                "invented": true
+              },
+              {
+                "text": "Heavy paper cutter blade (injury)",
+                "invented": true
+              }
             ],
-            "survivors": "[invented] None certain.",
+            "survivors": {
+              "text": "None certain.",
+              "invented": true
+            },
             "complications": [
-              "[invented] A half-written notice names people to find"
+              {
+                "text": "A half-written notice names people to find",
+                "invented": true
+              }
             ],
             "book_refs": [
               {
@@ -5865,7 +6128,10 @@
           "people": {
             "npcs": [
               {
-                "name": "[invented] Walter Kessler, shop owner, 60s",
+                "name": {
+                  "text": "Walter Kessler, shop owner, 60s",
+                  "invented": true
+                },
                 "role": "Wrote the notice; may be upstairs",
                 "want": "To finish and post the notice",
                 "fear": "Being alone with the press",
@@ -5891,12 +6157,18 @@
           "secrets_leads": {
             "clues": [
               {
-                "text": "[invented] The notice reads 'Meet at the park Tuesday' - dated Day 6.",
+                "text": {
+                  "text": "The notice reads 'Meet at the park Tuesday' - dated Day 6.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_084"
               }
             ],
             "gm_secrets": [
-              "[invented] The notice was a trap for no one; it was simply a wrong rumour that cost lives.",
+              {
+                "text": "The notice was a trap for no one; it was simply a wrong rumour that cost lives.",
+                "invented": true
+              },
               "No cause hints."
             ]
           },
@@ -6013,6 +6285,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -6109,6 +6382,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -6205,6 +6479,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -6301,6 +6576,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -6360,6 +6636,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -6412,6 +6689,28 @@
       "map_notes": [],
       "events": [
         {
+          "id": 242,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_063_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
           "id": 232,
           "day": 14,
           "cmd": "import_site_prep",
@@ -6434,7 +6733,7 @@
           "maintenance": true
         }
       ],
-      "event_count": 1,
+      "event_count": 2,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -6466,8 +6765,9 @@
           "party_record",
           "exits"
         ],
+        "status": "draft",
         "source": "OSM Overpass (way/206041502 Broadway Market and neighbours, retrieved 2026-12-02); Wikipedia Fells_Point; data/geo/region_demographics.json reg_nbhd_fells_point; Commons photos (Aspifi CC BY-SA 4.0; Baltimore Heritage CC0) and Mapillary frame (mdroads CC-BY-SA-4.0); gm/campaign.db; Campaign Notes v8 s06",
-        "updated_at": "2026-12-02T21:07:33+00:00",
+        "updated_at": "2026-12-02T21:20:52+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "A waterfront public market whose vendors were mid-trade when the Day 4 rush hit: spoiled food, vendors' notes, and a sightline over Fells Point.",
@@ -6495,20 +6795,73 @@
               }
             ],
             "sightlines": "Flat sightlines along S Broadway and Fleet St. A five-storey apartment building within 60 m [OSM way/987219389] and three-storey houses opposite [OSM way/336295301] give lookouts; the party is visible from upper windows.",
-            "seen_heard_from_outside": "[invented] A banging shutter somewhere inside; through the door glass a green ladder is visible (it is in Commons photo 02). Smell of old fish at the sides.",
-            "time_weather": "Morning (DB: Day 14 morning); [invented] still and humid by the harbor."
+            "seen_heard_from_outside": {
+              "text": "A banging shutter somewhere inside; through the door glass a green ladder is visible (it is in Commons photo 02). Smell of old fish at the sides.",
+              "invented": true
+            },
+            "time_weather": "Morning (DB: Day 14 morning); [invented] still and humid by the harbor.",
+            "photos": [
+              {
+                "file": "assets/img/locations/poi_063/01.jpg",
+                "caption": "concourse of Broadway Market North Pavilion (caption confirms the market)",
+                "author": "Aspifi",
+                "license": "CC-BY-SA-4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source_page": "https://commons.wikimedia.org/wiki/File%3ABroadwayMarketInterior.jpg",
+                "capture_date": "2026-10-10 15:20:05",
+                "role": "main"
+              },
+              {
+                "file": "assets/img/locations/poi_063/02.jpg",
+                "caption": "entrance to the closed North Pavilion, Broadway Market (2017)",
+                "author": "Baltimore Heritage from Baltimore, MD, USA",
+                "license": "CC0",
+                "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source_page": "https://commons.wikimedia.org/wiki/File%3AEntrance%2C_Closed_North_Pavilion%2C_Broadway_Market%2C_S._Broadway%2C_Baltimore%2C_MD_%2826974546049%29.jpg",
+                "capture_date": "2017-11-28 12:45",
+                "role": "main"
+              },
+              {
+                "file": "assets/img/locations/poi_063/03.jpg",
+                "caption": "street-level frame within 60 m, facing the site; captured 2020-12-31",
+                "author": "mdroads",
+                "license": "CC-BY-SA-4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "source_page": "https://www.mapillary.com/app/?pKey=144432577700612",
+                "capture_date": "2020-12-31",
+                "role": "main"
+              }
+            ]
           },
           "threats": {
-            "zombies": "[invented] Dormant groups to seed (no DB zones exist yet): ~8 in the concourse, ~4 in the stall corridors, 2-3 in the vestibule. Retail districts see panic buying and failed gathering places (Campaign Notes v8 s06). Waking uses the Handbook d6 table; woken groups are Sprinters for the scene.",
+            "zombies": {
+              "text": "Dormant groups to seed (no DB zones exist yet): ~8 in the concourse, ~4 in the stall corridors, 2-3 in the vestibule. Retail districts see panic buying and failed gathering places (Campaign Notes v8 s06). Waking uses the Handbook d6 table; woken groups are Sprinters for the scene.",
+              "invented": true
+            },
             "hazards": [
-              "[invented] Spoiled fish and meat in the stalls (stench)",
-              "[invented] Broken glass in the vestibule",
-              "[invented] Loose wiring in the ATM alcove (an M&T ATM sign is in Commons photo 02)"
+              {
+                "text": "Spoiled fish and meat in the stalls (stench)",
+                "invented": true
+              },
+              {
+                "text": "Broken glass in the vestibule",
+                "invented": true
+              },
+              {
+                "text": "Loose wiring in the ATM alcove (an M&T ATM sign is in Commons photo 02)",
+                "invented": true
+              }
             ],
-            "survivors": "[invented] None resident. A pair of scavengers could be working the Aliceanna St side.",
+            "survivors": {
+              "text": "None resident. A pair of scavengers could be working the Aliceanna St side.",
+              "invented": true
+            },
             "complications": [
               "A banner in Commons photo 02 says the market reopened across the street at 1641 Aliceanna St: looters may have gone there instead",
-              "[invented] A dormant group near the harbor side wakes if the party is loud there"
+              {
+                "text": "A dormant group near the harbor side wakes if the party is loud there",
+                "invented": true
+              }
             ],
             "book_refs": [
               {
@@ -6524,7 +6877,10 @@
           "people": {
             "npcs": [
               {
-                "name": "[invented] Rosalind 'Roz' Ibarra, seafood vendor, 40s",
+                "name": {
+                  "text": "Rosalind 'Roz' Ibarra, seafood vendor, 40s",
+                  "invented": true
+                },
                 "role": "Left a note taped to a stall: locked up and went to her sister's",
                 "want": "To get back to her stock and regulars",
                 "fear": "That the market is where her neighbours turned",
@@ -6550,16 +6906,25 @@
           "secrets_leads": {
             "clues": [
               {
-                "text": "[invented] A vendor's note says the Fells Point regulars went to the Thames St apartments.",
+                "text": {
+                  "text": "A vendor's note says the Fells Point regulars went to the Thames St apartments.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_079"
               },
               {
-                "text": "[invented] A harbor-side note mentions a marina crew that never came back.",
+                "text": {
+                  "text": "A harbor-side note mentions a marina crew that never came back.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_099"
               }
             ],
             "gm_secrets": [
-              "[invented] The old market building was used as a refuge by locals on Day 4: the dead inside are neighbours, not shoppers.",
+              {
+                "text": "The old market building was used as a refuge by locals on Day 4: the dead inside are neighbours, not shoppers.",
+                "invented": true
+              },
               "No cause hints here; physical traces only."
             ]
           },
@@ -6573,7 +6938,10 @@
               "Outside clocks (campaign day 14): sterilization pressure 3/12, public accountability 1/12, civilian reconstruction 2/12, research commitment 6/12 (DB clocks, external scope); none moves because of anything here unless the GM rules a major event."
             ],
             "passive": [
-              "[invented] Stench grows each hour near the fish stalls"
+              {
+                "text": "Stench grows each hour near the fish stalls",
+                "invented": true
+              }
             ]
           },
           "party_record": {
@@ -6640,6 +7008,28 @@
       "map_notes": [],
       "events": [
         {
+          "id": 241,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_064_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
           "id": 230,
           "day": 14,
           "cmd": "import_site_prep",
@@ -6662,7 +7052,7 @@
           "maintenance": true
         }
       ],
-      "event_count": 1,
+      "event_count": 2,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -6694,8 +7084,9 @@
           "party_record",
           "exits"
         ],
+        "status": "draft",
         "source": "OSM Overpass (way/336277861 and neighbours, retrieved 2026-12-02); Wikipedia Northeast_Market; data/geo/region_demographics.json reg_nbhd_care; Commons photo (Baltimore Heritage, CC0) and Mapillary frame (kylejamal, CC-BY-SA-4.0); gm/campaign.db; docs/Inside_695_Campaign_Notes_v8 s06 and Atlas v8",
-        "updated_at": "2026-12-02T21:07:32+00:00",
+        "updated_at": "2026-12-02T21:20:52+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "A public market a short walk from the hospital: the party's likeliest first supply run, picked over by panic-buyers on Day 4 and now holding mostly stale stock, a mutual-aid ledger and the dormant dead of the Day 3-5 crowds.",
@@ -6724,19 +7115,62 @@
             ],
             "sightlines": "Monument St is open and straight, so the party is visible from the east and west along the street. Nearby: Chester St rowhouse frontage; a surface lot of 43 spaces within 60 m [OSM way/370358540]; two-storey buildings across Monument [OSM way/736701635, 2024 Building, 2 levels]. Washington Garage (multi-storey) is 153 m away and gives a vantage over the roofs [OSM way/336278612].",
             "seen_heard_from_outside": "Quiet. Wind in the door hardware. A smell of old food from the market. [invented] A faint rhythmic tapping from inside on the first approach (a loose roller shutter).",
-            "time_weather": "Morning, early September heat [Day-14 state: campaign.state.calendar day 14 morning; season is a proposed value]. [invented] Warm, still; flies at the doors."
+            "time_weather": "Morning, early September heat [Day-14 state: campaign.state.calendar day 14 morning; season is a proposed value]. [invented] Warm, still; flies at the doors.",
+            "photos": [
+              {
+                "file": "assets/img/locations/poi_064/01.jpg",
+                "caption": "Chester Street entrance of Northeast Market, 2101 E. Monument St (caption confirms the market)",
+                "author": "Baltimore Heritage",
+                "license": "CC0",
+                "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source_page": "https://commons.wikimedia.org/wiki/File%3AChester_Street_entrance%2C_Northeast_Market%2C_2101_E._Monument_Street%2C_Baltimore%2C_MD_21205.jpg",
+                "capture_date": "2019-07-12 13:10:19",
+                "role": "main"
+              },
+              {
+                "file": "assets/img/locations/poi_064/02.jpg",
+                "caption": "street-level frame within 60 m; not facing the site (no facing image available); captured 2020-01-23",
+                "author": "kylejamal",
+                "license": "CC-BY-SA-4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "source_page": "https://www.mapillary.com/app/?pKey=159971729398860",
+                "capture_date": "2020-01-23",
+                "role": "main"
+              }
+            ]
           },
           "threats": {
-            "zombies": "[invented] Dormant, counts for the GM to seed (no zones exist in the DB yet): a loose group of ~6-8 in the market hall where the Day 4 rush trapped shoppers, 2-3 more in the entrance vestibule, and a few on the street. Heavy losses are the rule for dense rowhouse districts and failed retail gatherings (Campaign Notes v8 s06). Use the Handbook d6 waking table (disturbance: noticeable wakes a group on d6 = 1, loud on d6 <= 3); a woken group wakes as Sprinters for the scene.",
+            "zombies": {
+              "text": "Dormant, counts for the GM to seed (no zones exist in the DB yet): a loose group of ~6-8 in the market hall where the Day 4 rush trapped shoppers, 2-3 more in the entrance vestibule, and a few on the street. Heavy losses are the rule for dense rowhouse districts and failed retail gatherings (Campaign Notes v8 s06). Use the Handbook d6 waking table (disturbance: noticeable wakes a group on d6 = 1, loud on d6 <= 3); a woken group wakes as Sprinters for the scene.",
+              "invented": true
+            },
             "hazards": [
-              "[invented] Spoiled meat and produce stalls: nausea and a Noticeable smell that draws attention downwind",
-              "[invented] Broken refrigerator cases and glass underfoot: noisy unless handled",
-              "[invented] Roller shutters that rattle loudly when forced"
+              {
+                "text": "Spoiled meat and produce stalls: nausea and a Noticeable smell that draws attention downwind",
+                "invented": true
+              },
+              {
+                "text": "Broken refrigerator cases and glass underfoot: noisy unless handled",
+                "invented": true
+              },
+              {
+                "text": "Roller shutters that rattle loudly when forced",
+                "invented": true
+              }
             ],
-            "survivors": "[invented] None resident. One scavenger could be passing through; GM's call.",
+            "survivors": {
+              "text": "None resident. One scavenger could be passing through; GM's call.",
+              "invented": true
+            },
             "complications": [
-              "[invented] A second party (neighbours from the Chester St rowhouses) arrives to search the same market on the same morning",
-              "[invented] The Day 4-5 chaos left a barricaded back storeroom the party can hear but not open quickly"
+              {
+                "text": "A second party (neighbours from the Chester St rowhouses) arrives to search the same market on the same morning",
+                "invented": true
+              },
+              {
+                "text": "The Day 4-5 chaos left a barricaded back storeroom the party can hear but not open quickly",
+                "invented": true
+              }
             ],
             "book_refs": [
               {
@@ -6752,7 +7186,10 @@
           "people": {
             "npcs": [
               {
-                "name": "[invented] Mr. Dorsey Hale, stallholder in his 60s (Day 5 volunteer ledger-keeper)",
+                "name": {
+                  "text": "Mr. Dorsey Hale, stallholder in his 60s (Day 5 volunteer ledger-keeper)",
+                  "invented": true
+                },
                 "role": "Left a hand-written mutual-aid ledger on the market's volunteer table; may himself be alive in a nearby rowhouse",
                 "want": "To know the ledger was found and that the neighbours he listed were fed",
                 "fear": "That the sprinters in the market are the people on his list",
@@ -6778,20 +7215,32 @@
           "secrets_leads": {
             "clues": [
               {
-                "text": "[invented] The volunteer ledger lists streets and house counts from Chester, Duncan and Castle Sts: the first hint that neighbours organised on Day 5.",
+                "text": {
+                  "text": "The volunteer ledger lists streets and house counts from Chester, Duncan and Castle Sts: the first hint that neighbours organised on Day 5.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_081"
               },
               {
-                "text": "[invented] A flyer on the door announces a gathering at the Patterson Park recreation centre.",
+                "text": {
+                  "text": "A flyer on the door announces a gathering at the Patterson Park recreation centre.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_019"
               },
               {
-                "text": "[invented] Taped notice: 'Gone to the Hopkins ED, ask for Lena'. Nothing further.",
+                "text": {
+                  "text": "Taped notice: 'Gone to the Hopkins ED, ask for Lena'. Nothing further.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_001"
               }
             ],
             "gm_secrets": [
-              "[invented] The market was never a shelter; the crowd came for food on Day 4 and was trapped when the front doors were chained from outside by panicked staff.",
+              {
+                "text": "The market was never a shelter; the crowd came for food on Day 4 and was trapped when the front doors were chained from outside by panicked staff.",
+                "invented": true
+              },
               "The cause of the outbreak must not surface here; only physical traces."
             ]
           },
@@ -6879,6 +7328,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -6938,6 +7388,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -6997,6 +7448,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -7093,6 +7545,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -7189,6 +7642,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -7285,6 +7739,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -7381,6 +7836,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -7477,6 +7933,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -7573,6 +8030,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -7669,6 +8127,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -7765,6 +8224,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -7861,6 +8321,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -7957,6 +8418,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -8053,6 +8515,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -8104,6 +8567,28 @@
       "has_interior": false,
       "map_notes": [],
       "events": [
+        {
+          "id": 246,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_079_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
         {
           "id": 235,
           "day": 14,
@@ -8159,7 +8644,7 @@
           }
         }
       ],
-      "event_count": 3,
+      "event_count": 4,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -8191,8 +8676,9 @@
           "party_record",
           "exits"
         ],
+        "status": "draft",
         "source": "OSM Overpass (way/6012918 Thames Street and 60 m neighbours, retrieved 2026-12-02); Wikipedia The_Horse_You_Came_In_On_Saloon, Fells_Point; Commons night photo (Deans Charbal CC BY-SA 4.0) and Mapillary frame (mimit CC-BY-SA-4.0, 2020-01-20); data/geo/region_demographics.json reg_nbhd_fells_point; DB; Campaign Notes v8",
-        "updated_at": "2026-12-02T21:07:33+00:00",
+        "updated_at": "2026-12-02T21:20:52+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "A block of waterfront flats and shops on Thames Street in Fells Point: a household's lost contact and conflicting accounts of how the street evacuated.",
@@ -8220,20 +8706,66 @@
               }
             ],
             "sightlines": "Narrow street, continuous 3-storey fronts [OSM way/336301656 etc., building:levels 3]: sightlines are short and enclosed; upper windows overlook the street. Fells Point is a historic harbor neighbourhood (Wikipedia Fells_Point).",
-            "seen_heard_from_outside": "[invented] A bar sign swinging at The Horse You Came In On Saloon (1626 Thames St; OSM node/3028967706; Wikipedia says established 1972, predecessor the Fountain Inn 1775). Water slapping at the pier ends.",
-            "time_weather": "Morning (DB: Day 14); [invented] humid harbor haze."
+            "seen_heard_from_outside": {
+              "text": "A bar sign swinging at The Horse You Came In On Saloon (1626 Thames St; OSM node/3028967706; Wikipedia says established 1972, predecessor the Fountain Inn 1775). Water slapping at the pier ends.",
+              "invented": true
+            },
+            "time_weather": "Morning (DB: Day 14); [invented] humid harbor haze.",
+            "photos": [
+              {
+                "file": "assets/img/locations/poi_079/01.jpg",
+                "caption": "night view along Thames St from S. Bond St (caption confirms Thames St)",
+                "author": "Deans Charbal",
+                "license": "CC-BY-SA-4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source_page": "https://commons.wikimedia.org/wiki/File%3A%282026-05-01%29_Thames_Street_looking_west_from_South_Bond_Street%2C_Fells_Point%2C_Baltimore%2C_Maryland%2C_USA.jpg",
+                "capture_date": "2026-05-01 04:04:21",
+                "role": "main"
+              },
+              {
+                "file": "assets/img/locations/poi_079/02.jpg",
+                "caption": "street-level frame within 60 m, facing the site; captured 2020-01-20",
+                "author": "mimit",
+                "license": "CC-BY-SA-4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "source_page": "https://www.mapillary.com/app/?pKey=2858868114362557",
+                "capture_date": "2020-01-20",
+                "role": "main"
+              }
+            ]
           },
           "threats": {
-            "zombies": "[invented] Apartment/institutional style: all-or-nothing outcomes (Campaign Notes v8 s06). Suggest ~5 dormant in the bars and shops at street level, ~6 in one stairwell where a failed evacuation jammed, 1-2 Drowned/bloated at the water's edge (waterfront only, Louis ruling round 4). Waking uses the Handbook d6 table.",
+            "zombies": {
+              "text": "Apartment/institutional style: all-or-nothing outcomes (Campaign Notes v8 s06). Suggest ~5 dormant in the bars and shops at street level, ~6 in one stairwell where a failed evacuation jammed, 1-2 Drowned/bloated at the water's edge (waterfront only, Louis ruling round 4). Waking uses the Handbook d6 table.",
+              "invented": true
+            },
             "hazards": [
-              "[invented] Slippery waterfront edge",
-              "[invented] Stairwell choke point",
-              "[invented] Broken windows over the sidewalk"
+              {
+                "text": "Slippery waterfront edge",
+                "invented": true
+              },
+              {
+                "text": "Stairwell choke point",
+                "invented": true
+              },
+              {
+                "text": "Broken windows over the sidewalk",
+                "invented": true
+              }
             ],
-            "survivors": "[invented] One family in a top-floor flat who sent conflicting messages.",
+            "survivors": {
+              "text": "One family in a top-floor flat who sent conflicting messages.",
+              "invented": true
+            },
             "complications": [
-              "[invented] Two accounts of the evacuation (by water vs by road) conflict",
-              "[invented] A bar's cellar door opens onto the harbor drains"
+              {
+                "text": "Two accounts of the evacuation (by water vs by road) conflict",
+                "invented": true
+              },
+              {
+                "text": "A bar's cellar door opens onto the harbor drains",
+                "invented": true
+              }
             ],
             "book_refs": [
               {
@@ -8249,7 +8781,10 @@
           "people": {
             "npcs": [
               {
-                "name": "[invented] Desmond Pryce, harbor pilot's son, 30s",
+                "name": {
+                  "text": "Desmond Pryce, harbor pilot's son, 30s",
+                  "invented": true
+                },
                 "role": "Resident who left conflicting evacuation messages",
                 "want": "To get his mother off the roof",
                 "fear": "That the boats won't come",
@@ -8275,16 +8810,25 @@
           "secrets_leads": {
             "clues": [
               {
-                "text": "[invented] A hand-painted sign: 'Boats at the marina, ask for Pryce'.",
+                "text": {
+                  "text": "A hand-painted sign: 'Boats at the marina, ask for Pryce'.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_099"
               },
               {
-                "text": "[invented] A note to meet at the Broadway Market.",
+                "text": {
+                  "text": "A note to meet at the Broadway Market.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_063"
               }
             ],
             "gm_secrets": [
-              "[invented] The evacuation by road jammed on Day 4; the boats never came.",
+              {
+                "text": "The evacuation by road jammed on Day 4; the boats never came.",
+                "invented": true
+              },
               "No cause hints here."
             ]
           },
@@ -8298,7 +8842,10 @@
               "Outside clocks (campaign day 14): sterilization pressure 3/12, public accountability 1/12, civilian reconstruction 2/12, research commitment 6/12 (DB clocks, external scope); none moves because of anything here unless the GM rules a major event."
             ],
             "passive": [
-              "[invented] Tide changes the pier approach"
+              {
+                "text": "Tide changes the pier approach",
+                "invented": true
+              }
             ]
           },
           "party_record": {
@@ -8403,6 +8950,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -8454,6 +9002,28 @@
       "has_interior": false,
       "map_notes": [],
       "events": [
+        {
+          "id": 243,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_081_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
         {
           "id": 234,
           "day": 14,
@@ -8509,7 +9079,7 @@
           }
         }
       ],
-      "event_count": 3,
+      "event_count": 4,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -8541,13 +9111,17 @@
           "party_record",
           "exits"
         ],
+        "status": "draft",
         "source": "Commons photo (Baltimore Heritage, CC0, 'Rowhouses, S. Linwood Avenue') and Mapillary frame (mdroads, CC-BY-SA-4.0, 2025-06-21); Overpass re-query 2026-12-02 (thin: neighbourhood node Patterson Park, a traffic signal, bollards); Wikipedia St._Elizabeth_of_Hungary_Catholic_Church_(Baltimore), Highlandtown,_Baltimore; data/geo/region_demographics.json reg_nbhd_patterson_park_neighborhood; DB; Campaign Notes v8 s06",
-        "updated_at": "2026-12-02T21:07:33+00:00",
+        "updated_at": "2026-12-02T21:20:52+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "A long block of brick rowhouses facing Patterson Park, where a small mutual-aid group is holding out in a patchwork of empty homes and the party can learn who survived on the east side.",
             "status": "occupied",
-            "held_by": "[invented] A small neighbourhood mutual-aid group (about 10-14 people) sheltering in two adjoining rowhouses.",
+            "held_by": {
+              "text": "A small neighbourhood mutual-aid group (about 10-14 people) sheltering in two adjoining rowhouses.",
+              "invented": true
+            },
             "threat_level": "moderate",
             "address": "South Linwood Avenue, Patterson Park neighbourhood, Baltimore, MD 21224 (block-level, house numbers withheld by policy)",
             "address_source": "DB site brief; Commons photo caption places the block on S. Linwood Avenue (Baltimore Heritage); Overpass re-query node/1420205872 'Patterson Park' neighbourhood",
@@ -8562,28 +9136,80 @@
               },
               {
                 "route": "Front steps of any rowhouse",
-                "blocked_by": "[invented] Most doors locked; a few forced"
+                "blocked_by": {
+                  "text": "Most doors locked; a few forced",
+                  "invented": true
+                }
               },
               {
                 "route": "Rear alley (typical for Baltimore blocks)",
-                "blocked_by": "[invented] Fences and bins; alley access is a GM assumption, not a staging fact"
+                "blocked_by": {
+                  "text": "Fences and bins; alley access is a GM assumption, not a staging fact",
+                  "invented": true
+                }
               }
             ],
             "sightlines": "Long, straight street with continuous three-storey fronts [Commons photo 01]: anyone in upper windows sees the whole block; the park on the east side is open.",
-            "seen_heard_from_outside": "[invented] A radio murmuring in one house; the smell of cooking smoke; a sheet hung in a window as a signal.",
-            "time_weather": "Morning (DB: Day 14); [invented] overcast and cool."
+            "seen_heard_from_outside": {
+              "text": "A radio murmuring in one house; the smell of cooking smoke; a sheet hung in a window as a signal.",
+              "invented": true
+            },
+            "time_weather": "Morning (DB: Day 14); [invented] overcast and cool.",
+            "photos": [
+              {
+                "file": "assets/img/locations/poi_081/01.jpg",
+                "caption": "rowhouses at 1-31 S. Linwood Ave (caption confirms the block)",
+                "author": "Baltimore Heritage from Baltimore, MD, USA",
+                "license": "CC0",
+                "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source_page": "https://commons.wikimedia.org/wiki/File%3ARowhouses%2C_1-31_S._Linwood_Avenue%2C_Baltimore%2C_MD_21224_%2832617339957%29.jpg",
+                "capture_date": "2019-03-30 14:31",
+                "role": "main"
+              },
+              {
+                "file": "assets/img/locations/poi_081/02.jpg",
+                "caption": "street-level frame within 60 m, facing the site; captured 2025-06-21",
+                "author": "mdroads",
+                "license": "CC-BY-SA-4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "source_page": "https://www.mapillary.com/app/?pKey=1056956666539896",
+                "capture_date": "2025-06-21",
+                "role": "main"
+              }
+            ]
           },
           "threats": {
-            "zombies": "[invented] Dormant, seeded by house: dense rowhouse districts show heavy losses and dormant zombies in buildings (Campaign Notes v8 s06). Suggest 1-3 dormant per boarded house, ~12 in total, plus 3-4 loose on the street near the park. Waking uses the Handbook d6 table; a woken group is Sprinters for the scene.",
+            "zombies": {
+              "text": "Dormant, seeded by house: dense rowhouse districts show heavy losses and dormant zombies in buildings (Campaign Notes v8 s06). Suggest 1-3 dormant per boarded house, ~12 in total, plus 3-4 loose on the street near the park. Waking uses the Handbook d6 table; a woken group is Sprinters for the scene.",
+              "invented": true
+            },
             "hazards": [
-              "[invented] Open stair wells and rotten floors in the empty houses",
-              "[invented] Gas smell in one basement",
-              "[invented] Boarded windows hide drops to the basement"
+              {
+                "text": "Open stair wells and rotten floors in the empty houses",
+                "invented": true
+              },
+              {
+                "text": "Gas smell in one basement",
+                "invented": true
+              },
+              {
+                "text": "Boarded windows hide drops to the basement",
+                "invented": true
+              }
             ],
-            "survivors": "[invented] The mutual-aid group: see People.",
+            "survivors": {
+              "text": "The mutual-aid group: see People.",
+              "invented": true
+            },
             "complications": [
-              "[invented] The group fears outsiders and may post a lookout with a thrown-bottle trap",
-              "[invented] A forced door and fresh blood on a step suggest someone was recently attacked"
+              {
+                "text": "The group fears outsiders and may post a lookout with a thrown-bottle trap",
+                "invented": true
+              },
+              {
+                "text": "A forced door and fresh blood on a step suggest someone was recently attacked",
+                "invented": true
+              }
             ],
             "book_refs": [
               {
@@ -8599,7 +9225,10 @@
           "people": {
             "npcs": [
               {
-                "name": "[invented] Marguerite Okafor, retired school secretary, 67",
+                "name": {
+                  "text": "Marguerite Okafor, retired school secretary, 67",
+                  "invented": true
+                },
                 "role": "Organiser of the block's mutual-aid group",
                 "want": "To keep her neighbours fed and to find a medic for a diabetic neighbour",
                 "fear": "Hunger and strangers who will take the stored food",
@@ -8625,16 +9254,25 @@
           "secrets_leads": {
             "clues": [
               {
-                "text": "[invented] A chalkboard in the group's window lists names and 'gone to the rec centre' with day numbers.",
+                "text": {
+                  "text": "A chalkboard in the group's window lists names and 'gone to the rec centre' with day numbers.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_019"
               },
               {
-                "text": "[invented] A scrap says the Ellwood Ave rowhouses are all empty now.",
+                "text": {
+                  "text": "A scrap says the Ellwood Ave rowhouses are all empty now.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_024"
               }
             ],
             "gm_secrets": [
-              "[invented] Marguerite's hoard of other people's food is the group's real fault line; two members suspect.",
+              {
+                "text": "Marguerite's hoard of other people's food is the group's real fault line; two members suspect.",
+                "invented": true
+              },
               "No cause hints here."
             ]
           },
@@ -8648,7 +9286,10 @@
               "Outside clocks (campaign day 14): sterilization pressure 3/12, public accountability 1/12, civilian reconstruction 2/12, research commitment 6/12 (DB clocks, external scope); none moves because of anything here unless the GM rules a major event."
             ],
             "passive": [
-              "[invented] The group's food runs out in about four days without help"
+              {
+                "text": "The group's food runs out in about four days without help",
+                "invented": true
+              }
             ]
           },
           "party_record": {
@@ -8759,6 +9400,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -8855,6 +9497,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -8907,6 +9550,28 @@
       "map_notes": [],
       "events": [
         {
+          "id": 245,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_084_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
           "id": 233,
           "day": 14,
           "cmd": "import_site_prep",
@@ -8929,7 +9594,7 @@
           "maintenance": true
         }
       ],
-      "event_count": 1,
+      "event_count": 2,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -8961,8 +9626,9 @@
           "party_record",
           "exits"
         ],
+        "status": "draft",
         "source": "OSM Overpass (relation/12764420 Patterson Park and neighbours, retrieved 2026-12-02); Wikipedia Patterson_Park; Commons aerial photo (Matthew Binebrink, CC BY-SA 4.0, Oct 2022); data/geo/region_demographics.json reg_nbhd_patterson_park; DB; Campaign Notes v8",
-        "updated_at": "2026-12-02T21:07:33+00:00",
+        "updated_at": "2026-12-02T21:20:52+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "A large urban park of lawns, boat lake and pavilion: quiet open ground, traces of gatherings, and a chance of one ordinary moment of beauty in a dead city.",
@@ -8990,19 +9656,52 @@
               }
             ],
             "sightlines": "The park is open and flat: sightlines of hundreds of metres, little cover. Boat Lake [OSM relation/2558966, start_date 1874] and the culverts of the old Harford Run/Harris Creek drainage run under the grass [OSM way/800951626]. The park also holds Pulaski Monument (247 m) and fields.",
-            "seen_heard_from_outside": "[invented] Distant crows; a swing creaking in the playground; a sprinkler left running by a failed timer.",
-            "time_weather": "Morning (DB: Day 14); [invented] clear, light breeze."
+            "seen_heard_from_outside": {
+              "text": "Distant crows; a swing creaking in the playground; a sprinkler left running by a failed timer.",
+              "invented": true
+            },
+            "time_weather": "Morning (DB: Day 14); [invented] clear, light breeze.",
+            "photos": [
+              {
+                "file": "assets/img/locations/poi_084/01.jpg",
+                "caption": "aerial photo of Patterson Park, Oct 2022 (park-scale context; caption confirms the park)",
+                "author": "Matthew Binebrink",
+                "license": "CC-BY-SA-4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source_page": "https://commons.wikimedia.org/wiki/File%3APatterson_Park_October_Aerial.jpg",
+                "capture_date": "2022-10-28 13:31:25",
+                "role": "main"
+              }
+            ]
           },
           "threats": {
-            "zombies": "[invented] Open land has lower exposure (Campaign Notes v8 s06): a few dormant clusters (2-4 each) at the pavilion, the playground and the ice rink, plus wanderers on paths. Waking uses the Handbook d6 table; a woken group is Sprinters for the scene and can see you across the grass.",
+            "zombies": {
+              "text": "Open land has lower exposure (Campaign Notes v8 s06): a few dormant clusters (2-4 each) at the pavilion, the playground and the ice rink, plus wanderers on paths. Waking uses the Handbook d6 table; a woken group is Sprinters for the scene and can see you across the grass.",
+              "invented": true
+            },
             "hazards": [
-              "[invented] Open exposure: no cover from a woken group",
-              "[invented] Stagnant boat lake water: not safe to drink"
+              {
+                "text": "Open exposure: no cover from a woken group",
+                "invented": true
+              },
+              {
+                "text": "Stagnant boat lake water: not safe to drink",
+                "invented": true
+              }
             ],
-            "survivors": "[invented] A lone dog-walker or two.",
+            "survivors": {
+              "text": "A lone dog-walker or two.",
+              "invented": true
+            },
             "complications": [
-              "[invented] A gathering of the dead near the playground where a Day 5 picnic stood",
-              "[invented] An unexpected calm moment (a heron on the lake)"
+              {
+                "text": "A gathering of the dead near the playground where a Day 5 picnic stood",
+                "invented": true
+              },
+              {
+                "text": "An unexpected calm moment (a heron on the lake)",
+                "invented": true
+              }
             ],
             "book_refs": [
               {
@@ -9030,16 +9729,25 @@
           "secrets_leads": {
             "clues": [
               {
-                "text": "[invented] A group's note on a pavilion pillar: 'Meeting at the rec centre, bring food'.",
+                "text": {
+                  "text": "A group's note on a pavilion pillar: 'Meeting at the rec centre, bring food'.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_019"
               },
               {
-                "text": "[invented] A child's drawing of the harbor left on a bench.",
+                "text": {
+                  "text": "A child's drawing of the harbor left on a bench.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_099"
               }
             ],
             "gm_secrets": [
-              "[invented] The quiet is real: no zombies wake unless the party is loud.",
+              {
+                "text": "The quiet is real: no zombies wake unless the party is loud.",
+                "invented": true
+              },
               "No cause hints here."
             ]
           },
@@ -9053,7 +9761,10 @@
               "Outside clocks (campaign day 14): sterilization pressure 3/12, public accountability 1/12, civilian reconstruction 2/12, research commitment 6/12 (DB clocks, external scope); none moves because of anything here unless the GM rules a major event."
             ],
             "passive": [
-              "[invented] A calm scene suits a Stress recovery moment"
+              {
+                "text": "A calm scene suits a Stress recovery moment",
+                "invented": true
+              }
             ]
           },
           "party_record": {
@@ -9127,6 +9838,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -9186,6 +9898,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -9245,6 +9958,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -9304,6 +10018,7 @@
         "authored_sections": [],
         "derived_sections": [],
         "filled": [],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -9387,6 +10102,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -9483,6 +10199,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -9579,6 +10296,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -9675,6 +10393,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -9771,6 +10490,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -9867,6 +10587,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -9963,6 +10684,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -10059,6 +10781,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -10155,6 +10878,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -10251,6 +10975,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -10302,6 +11027,28 @@
       "has_interior": false,
       "map_notes": [],
       "events": [
+        {
+          "id": 249,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_099_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
         {
           "id": 238,
           "day": 14,
@@ -10357,7 +11104,7 @@
           }
         }
       ],
-      "event_count": 3,
+      "event_count": 4,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -10389,8 +11136,9 @@
           "party_record",
           "exits"
         ],
+        "status": "draft",
         "source": "Overpass re-query 2026-12-02 (w80317875 Anchorage Marina leisure=marina; w80317878/881/882 piers; w953960600 Professor Trash Wheel; r11521309 Anchorage Promenade Park; Boston Street businesses); no Wikipedia article and no photo (counted gaps); data/geo/region_demographics.json reg_tract_24510010400; DB; Atlas v8",
-        "updated_at": "2026-12-02T21:07:33+00:00",
+        "updated_at": "2026-12-02T21:20:52+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "A real marina on Canton's waterfront: boating supplies, missing crew and a disputed rescue account that could offer a way onto the water.",
@@ -10414,22 +11162,43 @@
               },
               {
                 "route": "Piers (man_made=pier ways nearby)",
-                "blocked_by": "[invented] Gates; plank rot"
+                "blocked_by": {
+                  "text": "Gates; plank rot",
+                  "invented": true
+                }
               }
             ],
             "sightlines": "Open water on the harbor side; shopfronts of The Can Company (2400 Boston St, OSM w128834397) and Anchorage Tower apartments (w336260201) behind. Sightlines over water are wide; you are visible from the apartments.",
-            "seen_heard_from_outside": "[invented] Rigging taps, a bell buoy, a radio on a boat repeating a hail.",
+            "seen_heard_from_outside": {
+              "text": "Rigging taps, a bell buoy, a radio on a boat repeating a hail.",
+              "invented": true
+            },
             "time_weather": "Morning (DB: Day 14); [invented] breezy, choppy."
           },
           "threats": {
-            "zombies": "[invented] Waterfront: a few Drowned/bloated near the slips (Louis ruling round 4), ~4 dormant on the promenade, 2-3 in a boat. Waking per Handbook d6 table.",
+            "zombies": {
+              "text": "Waterfront: a few Drowned/bloated near the slips (Louis ruling round 4), ~4 dormant on the promenade, 2-3 in a boat. Waking per Handbook d6 table.",
+              "invented": true
+            },
             "hazards": [
-              "[invented] Rotten planks and cold water",
-              "[invented] Fuel smell in the slips"
+              {
+                "text": "Rotten planks and cold water",
+                "invented": true
+              },
+              {
+                "text": "Fuel smell in the slips",
+                "invented": true
+              }
             ],
-            "survivors": "[invented] One live-aboard who watched the rescue.",
+            "survivors": {
+              "text": "One live-aboard who watched the rescue.",
+              "invented": true
+            },
             "complications": [
-              "[invented] Two accounts of the rescue disagree: some say boats left on Day 6, others say none came"
+              {
+                "text": "Two accounts of the rescue disagree: some say boats left on Day 6, others say none came",
+                "invented": true
+              }
             ],
             "book_refs": [
               {
@@ -10441,7 +11210,10 @@
           "people": {
             "npcs": [
               {
-                "name": "[invented] Captain Lucia Fenn, live-aboard sailor, 50s",
+                "name": {
+                  "text": "Captain Lucia Fenn, live-aboard sailor, 50s",
+                  "invented": true
+                },
                 "role": "Witness to the disputed rescue",
                 "want": "To sail out of the harbor",
                 "fear": "The cordon picket on the water",
@@ -10453,7 +11225,10 @@
             "enclave_relationships": "None here. The Port enclave (DB: Locust Point / port, 320 people) is the nearest by name, across the harbor; contact is invented. Census: tract 24510010400 has 1,636 residents, 921 households, 9.2 percent without a vehicle (data/geo/region_demographics.json)."
           },
           "salvage": {
-            "notes": "[invented] Boating supplies: rope, flares, fuel cans, life jackets, canned food on liveaboards. Nearby real shops: Starbucks and other tenants at 2400 and 2500 Boston St (OSM).",
+            "notes": {
+              "text": "Boating supplies: rope, flares, fuel cans, life jackets, canned food on liveaboards. Nearby real shops: Starbucks and other tenants at 2400 and 2500 Boston St (OSM).",
+              "invented": true
+            },
             "search": {
               "time": "One exploration turn per pier",
               "check": "Search",
@@ -10467,11 +11242,17 @@
           "secrets_leads": {
             "clues": [
               {
-                "text": "[invented] A log shows boats leaving for the Key Bridge alignment on Day 6.",
+                "text": {
+                  "text": "A log shows boats leaving for the Key Bridge alignment on Day 6.",
+                  "invented": true
+                },
                 "leads_to_site": null
               },
               {
-                "text": "[invented] A note refers to the Fells Point flats.",
+                "text": {
+                  "text": "A note refers to the Fells Point flats.",
+                  "invented": true
+                },
                 "leads_to_site": "poi_079"
               }
             ],
@@ -10549,6 +11330,28 @@
       "map_notes": [],
       "events": [
         {
+          "id": 250,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_100_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
           "id": 239,
           "day": 14,
           "cmd": "import_site_prep",
@@ -10603,7 +11406,7 @@
           }
         }
       ],
-      "event_count": 3,
+      "event_count": 4,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -10635,8 +11438,9 @@
           "party_record",
           "exits"
         ],
+        "status": "draft",
         "source": "OSM Overpass (way/165785570 and way/1019725918 Kirk Avenue Bus Division, operator Maryland Transit Administration; Midway Park way/512067293; clinic way/336332242, retrieved 2026-12-02); Wikipedia East_Baltimore_Midway,_Baltimore; data/geo/region_demographics.json reg_nbhd_east_baltimore_midway; no usable photo (counted gap); DB; Atlas v8",
-        "updated_at": "2026-12-02T21:09:00+00:00",
+        "updated_at": "2026-12-02T21:20:52+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "The MTA's Kirk Avenue bus garage: maintenance histories, abandoned work rosters and a route toward moving through the city without walking, if any bus can be made to run.",
@@ -10656,7 +11460,10 @@
               },
               {
                 "route": "Kirk Avenue front (OSM way/192311461 tertiary road at 77 m)",
-                "blocked_by": "[invented] Gate chained"
+                "blocked_by": {
+                  "text": "Gate chained",
+                  "invented": true
+                }
               },
               {
                 "route": "Midway Park side [OSM way/512067293]",
@@ -10664,18 +11471,36 @@
               }
             ],
             "sightlines": "Fenced yard with open views along Kirk Ave; Homewood Ave 90 m [OSM way/605652619]; bus stops on Kirk Ave [OSM node/6248419954].",
-            "seen_heard_from_outside": "[invented] A buses' alarm chirp that stops and starts; diesel smell.",
+            "seen_heard_from_outside": {
+              "text": "A buses' alarm chirp that stops and starts; diesel smell.",
+              "invented": true
+            },
             "time_weather": "Morning (DB: Day 14); [invented] overcast."
           },
           "threats": {
-            "zombies": "[invented] ~6 dormant among the buses and depot floor (drivers and mechanics caught at shift change), 1 armored security-vest zombie at the gate (profile armored_security, AC 14). Waking per Handbook d6 table.",
+            "zombies": {
+              "text": "~6 dormant among the buses and depot floor (drivers and mechanics caught at shift change), 1 armored security-vest zombie at the gate (profile armored_security, AC 14). Waking per Handbook d6 table.",
+              "invented": true
+            },
             "hazards": [
-              "[invented] Fuel and oil spills",
-              "[invented] Open maintenance pits"
+              {
+                "text": "Fuel and oil spills",
+                "invented": true
+              },
+              {
+                "text": "Open maintenance pits",
+                "invented": true
+              }
             ],
-            "survivors": "[invented] One mechanic hiding in an office.",
+            "survivors": {
+              "text": "One mechanic hiding in an office.",
+              "invented": true
+            },
             "complications": [
-              "[invented] A bus idling with the key in it, noisy if started"
+              {
+                "text": "A bus idling with the key in it, noisy if started",
+                "invented": true
+              }
             ],
             "book_refs": [
               {
@@ -10691,7 +11516,10 @@
           "people": {
             "npcs": [
               {
-                "name": "[invented] Calvin Rhodes, bus mechanic, 50s",
+                "name": {
+                  "text": "Calvin Rhodes, bus mechanic, 50s",
+                  "invented": true
+                },
                 "role": "Hiding survivor and the only one who knows the garage",
                 "want": "To get a bus running and drive out",
                 "fear": "The cordon",
@@ -10703,7 +11531,10 @@
             "enclave_relationships": "None here. Census: reg_nbhd_east_baltimore_midway 2,229 residents, 830 households, 51.6 percent without a vehicle, 30.0 percent poverty (data/geo/region_demographics.json): many relied on the buses, so the Day 4 flight was largely on foot."
           },
           "salvage": {
-            "notes": "[invented] Diesel, tools, batteries, tires, rosters on clipboards, a vending machine. No security or access details are modelled.",
+            "notes": {
+              "text": "Diesel, tools, batteries, tires, rosters on clipboards, a vending machine. No security or access details are modelled.",
+              "invented": true
+            },
             "search": {
               "time": "One exploration turn per bay",
               "check": "Search",
@@ -10717,12 +11548,18 @@
           "secrets_leads": {
             "clues": [
               {
-                "text": "[invented] Roster pages show drivers leaving for the Key Bridge picket on Day 6.",
+                "text": {
+                  "text": "Roster pages show drivers leaving for the Key Bridge picket on Day 6.",
+                  "invented": true
+                },
                 "leads_to_site": null
               }
             ],
             "gm_secrets": [
-              "[invented] The buses were commandeered for evacuation that was cancelled by the I-695 closure on Day 6 (campaign chronology).",
+              {
+                "text": "The buses were commandeered for evacuation that was cancelled by the I-695 closure on Day 6 (campaign chronology).",
+                "invented": true
+              },
               "No cause hints."
             ]
           },
@@ -10905,6 +11742,7 @@
           "people",
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -10982,6 +11820,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -11047,6 +11886,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -11112,6 +11952,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -11189,6 +12030,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -11266,6 +12108,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -11343,6 +12186,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -11408,6 +12252,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -11485,6 +12330,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -11562,6 +12408,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -11640,6 +12487,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -11717,6 +12565,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -11794,6 +12643,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -11883,6 +12733,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -12032,6 +12883,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -12109,6 +12961,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -12186,6 +13039,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -12263,6 +13117,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {
@@ -12340,6 +13195,7 @@
         "filled": [
           "party_record"
         ],
+        "status": null,
         "source": null,
         "updated_at": null,
         "sections": {

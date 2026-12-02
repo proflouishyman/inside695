@@ -5,7 +5,10 @@
 .fp-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
 .fp-tab { background: #0a1114; color: var(--text, #cfe0dc); border: 1px solid var(--line, #1d2c30); padding: 6px 12px; font: .85rem "SF Mono", Menlo, monospace; cursor: pointer; min-height: 34px; }
 .fp-tab.on { background: var(--accent, #ffb000); color: #1a1200; border-color: var(--accent, #ffb000); font-weight: 700; }
-.fp-tab:focus-visible, .fp-zone:focus-visible, .fp-trans:focus-visible { outline: 2px solid #ffb000; outline-offset: 2px; }
+.fp-tab:focus-visible, .fp-trans:focus-visible { outline: 2px solid #ffb000; outline-offset: 2px; }
+/* SVG groups: the browser's default focus ring is drawn around the whole group box, so mark keyboard focus on the room outline instead. */
+.fp-zone:focus { outline: none; }
+.fp-zone:focus-visible .fp-room { stroke: #ffb000; stroke-width: .7; }
 .fp-body { width: 100%; border: 1px solid #5c4a2c; background: var(--paper); }
 .fp-svg { display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto; }
 .fp-legend { margin: 8px 0 0; font: .78rem/1.4 "SF Mono", Menlo, monospace; color: var(--dim, #6f8681); }
