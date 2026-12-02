@@ -1,0 +1,47 @@
+/* GM hospital module (ward_module.js): lit map on the left, room panel on the right (below on narrow screens). */
+.wm-bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 6px; }
+.wm-totals { color: var(--dim); font: .85rem "SF Mono", Menlo, monospace; }
+.wm-body { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
+.wm-map { flex: 5 1 640px; min-width: 0; }
+.wm-panel { flex: 3 1 360px; min-width: 0; background: #0d0b07; border: 1px solid #3a2c12; padding: 14px 16px; max-height: 90vh; overflow-y: auto; position: sticky; top: 8px; }
+@media (max-width: 1000px) { .wm-panel { position: static; max-height: none; flex-basis: 100%; } }
+.wm-head { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+.wm-panel h2 { margin: 0 0 6px; font-size: 1.15rem; text-transform: none; letter-spacing: .02em; color: var(--text); }
+.wm-panel h2 .zid { color: var(--gm); font: 700 1.15rem "SF Mono", Menlo, monospace; }
+.wm-panel h3 { margin: 16px 0 6px; font: 700 .75rem "SF Mono", Menlo, monospace; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+.wm-panel h4 { margin: 12px 0 4px; font: 700 .72rem "SF Mono", Menlo, monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--gm); }
+.wm-panel ul { padding-left: 18px; margin: 4px 0; }
+.wm-panel li { margin-bottom: 6px; }
+.wm-panel .readaloud { font: 1.25rem/1.6 Georgia, "Iowan Old Style", serif; background: #0a1417; border-left: 5px solid #3dff9a; padding: 14px 18px; margin: 0; color: #e6f2ef; font-style: normal; }
+.wm-panel .gmonly { border-left: 3px solid var(--gm); padding-left: 10px; background: #17120a; margin-top: 16px; }
+.wm-panel .wm-note { color: var(--dim); font-size: .9rem; }
+.wm-meta { display: flex; gap: 8px; align-items: center; margin: 0 0 4px; }
+.wm-meta a, .wm-panel a { color: var(--gm); }
+.wm-tag { display: inline-block; font: 700 .68rem "SF Mono", Menlo, monospace; padding: 1px 6px; border: 1px solid var(--dim); color: var(--dim); margin-left: 4px; vertical-align: middle; }
+.wm-tag.ok { color: #3dff9a; border-color: #3dff9a; } .wm-tag.warn { color: var(--gm); border-color: var(--gm); }
+.wm-tag.lock { color: #ff9a6b; border-color: #ff9a6b; } .wm-tag.bad { color: #ff6b6b; border-color: #ff6b6b; }
+.wm-tag.seen { color: #7fb6ff; border-color: #7fb6ff; } .wm-tag.gm { background: var(--gm); color: #1a1200; border-color: var(--gm); }
+.wm-exits { list-style: none; padding-left: 0 !important; }
+.wm-exit, .wm-close { background: #14100a; color: var(--gm); border: 1px solid var(--gm); font: .8rem "SF Mono", Menlo, monospace; padding: 4px 8px; cursor: pointer; min-height: 30px; }
+.wm-exit:hover, .wm-close:hover { background: var(--gm); color: #1a1200; }
+.wm-table { border-collapse: collapse; width: 100%; font-size: .85rem; }
+.wm-table th, .wm-table td { border-bottom: 1px solid #3a2c12; padding: 3px 6px; text-align: left; vertical-align: top; }
+/* map */
+#gmmap .wm-zone { cursor: pointer; outline: none; }
+#gmmap .room { fill: #17120a; stroke: #8f6200; stroke-width: 2; }
+#gmmap .room.visited { stroke: #3dff9a; stroke-width: 2.5; }
+#gmmap .room.seen { stroke: #7fb6ff; stroke-dasharray: 5 4; }
+#gmmap .wm-zone:hover .room, #gmmap .wm-zone:focus .room { fill: #221a0c; stroke: var(--gm); }
+#gmmap .room.selected { stroke: var(--gm); stroke-width: 5; fill: #2a200c; }
+#gmmap .edge { stroke: #b58a2a; stroke-width: 3; opacity: .75; stroke-linejoin: round; }
+#gmmap .edge.forced { stroke-dasharray: 8 6; stroke: #ff9a6b; }
+#gmmap .zname { font: 17px Georgia, serif; fill: #f0e6d0; }
+#gmmap .zfeat { font: 14px Georgia, serif; fill: #a8a08e; }
+#gmmap .zid { font: 700 18px "SF Mono", Menlo, monospace; }
+#gmmap .zflag { font: 13px "SF Mono", Menlo, monospace; fill: #b5ad9a; }
+#gmmap .zlock { font: 700 12.5px "SF Mono", Menlo, monospace; fill: #ff9a6b; }
+#gmmap .zlock.open { fill: #3dff9a; }
+#gmmap .zbadge { font: 700 12px "SF Mono", Menlo, monospace; }
+#gmmap .zbadge.visited { fill: #3dff9a; } #gmmap .zbadge.seen { fill: #7fb6ff; }
+#gmmap .wm-lock { fill: #ff9a6b; stroke: #ff9a6b; } #gmmap .wm-lock rect { stroke: #17120a; } #gmmap .wm-lock.hard { fill: #ff6b6b; stroke: #ff6b6b; }
+#gmmap .token { fill: #3dff9a; stroke: #06090b; stroke-width: 2; }

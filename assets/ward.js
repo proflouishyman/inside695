@@ -103,9 +103,9 @@
     window.CampusBg.draw(svg, onMap, { x0: x0 - PAD, y0: y0 - PAD, x1: x1 + PAD, y1: y1 + PAD });
 
     function center(z) { return [z.layout.x + z.layout.w / 2, z.layout.y + z.layout.h / 2]; }
-    d.edges.forEach(function (e) { // drawn first so rooms cover the line ends
-      var a = center(by[e[0]]), b = center(by[e[1]]);
-      svg.appendChild(el("line", { x1: a[0], y1: a[1], x2: b[0], y2: b[1], "class": "edge" }));
+    // Connectors come from the shared router (same code as the GM map): box edge to box edge, never through a room.
+    window.WardLayout.route(d.zones, d.edges).forEach(function (r) { // drawn first so rooms sit on top
+      svg.appendChild(el("path", { d: window.WardLayout.pathD(r.pts), "class": "edge", fill: "none" }));
     });
 
     var rects = {};

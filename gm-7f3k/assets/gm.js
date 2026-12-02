@@ -4,7 +4,7 @@
 // All text goes through textContent (never innerHTML).
 (function () {
   "use strict";
-  var SCHEMAS = { characters: "inside695.gm.characters/1", enclaves: "inside695.gm.enclaves/1", log: "inside695.gm.log/1", ward: "inside695.gm.ward/1", news: "inside695.gm.news/1", turns: "inside695.gm.turns/1" };
+  var SCHEMAS = { characters: "inside695.gm.characters/1", enclaves: "inside695.gm.enclaves/1", log: "inside695.gm.log/1", ward: "inside695.gm.ward/1", rooms: "inside695.gm.rooms/1", news: "inside695.gm.news/1", turns: "inside695.gm.turns/1" };
   var UNKNOWN = "—unknown—";
   var ATTRS = ["str", "dex", "con", "int", "wis", "cha"];
   var SAVES = ["physical", "evasion", "mental", "luck"];
@@ -359,99 +359,28 @@
     return n;
   }
 
-  function wardPage(ward) {
+  // The ward page is the interactive hospital module (assets/ward_module.js); deep links are ward.html#<ZONE>.
+  function wardPage(ward, rooms) {
     need(ward.sites.length > 0 && ward.parties.length > 0, "ward.json: no sites or parties");
     setClock(ward);
-    var sel = h("select");
-    sel.setAttribute("aria-label", "Party");
-    ward.parties.forEach(function (p) { var o = h("option", "", p.id); o.value = p.id; sel.appendChild(o); });
-    sel.value = "main";
-    var holder = h("section", "panel");
-    holder.appendChild(h("h2", "", "Party view"));
-    holder.appendChild(sel);
-    holder.appendChild(h("p", "hint", "Solid amber = visited by the party. Dashed green = seen (what the player map shows as unexplored). Grey outline = fogged, unknown to the party."));
-    var svgWrap = h("div");
-    holder.appendChild(svgWrap);
-    main.appendChild(holder);
-    var detail = h("section", "panel");
-    main.appendChild(detail);
-
-    function draw() {
-      var party = ward.parties.filter(function (p) { return p.id === sel.value; })[0];
-      var kn = party.knowledge;
-      var site = ward.sites.filter(function (s) { return s.site_id === kn.site_id; })[0];
-      need(site, "no site " + kn.site_id + " for party " + party.id);
-      svgWrap.textContent = "";
-      // The GM sees every zone, so fit the view to the bounding box of all of them.
-      var bx0 = Infinity, by0 = Infinity, bx1 = 0, by1 = 0;
-      site.zones.forEach(function (z) {
-        bx0 = Math.min(bx0, z.layout.x); by0 = Math.min(by0, z.layout.y);
-        bx1 = Math.max(bx1, z.layout.x + z.layout.w); by1 = Math.max(by1, z.layout.y + z.layout.h);
-      });
-      var svg = se("svg", { id: "gmmap", viewBox: (bx0 - 30) + " " + (by0 - 30) + " " + (bx1 - bx0 + 60) + " " + (by1 - by0 + 60), role: "img", "aria-label": "Hospital map with fog" });
-      var by = {}, allIds = {};
-      site.zones.forEach(function (z) { by[z.id] = z; allIds[z.id] = true; });
-      window.CampusBg.draw(svg, allIds, { x0: bx0 - 30, y0: by0 - 30, x1: bx1 + 30, y1: by1 + 30 });
-      var visited = {}, seen = {};
-      kn.visited.forEach(function (v) { visited[v] = true; });
-      site.edges.forEach(function (e) { if (visited[e[0]]) seen[e[1]] = true; if (visited[e[1]]) seen[e[0]] = true; });
-      function ctr(z) { return [z.layout.x + z.layout.w / 2, z.layout.y + z.layout.h / 2]; }
-      site.edges.forEach(function (e) {
-        var a = ctr(by[e[0]]), b = ctr(by[e[1]]);
-        svg.appendChild(se("line", { x1: a[0], y1: a[1], x2: b[0], y2: b[1], "class": "edge" }));
-      });
-      site.zones.forEach(function (z) {
-        var l = z.layout, state = visited[z.id] ? "visited" : seen[z.id] ? "seen" : "fogged";
-        var g = se("g");
-        g.appendChild(se("rect", { x: l.x, y: l.y, width: l.w, height: l.h, rx: 6, "class": "room " + (state === "visited" ? "" : state) }));
-        g.appendChild(se("text", { x: l.x + 12, y: l.y + 24, "class": "zid" }, z.id));
-        g.appendChild(se("text", { x: l.x + 38, y: l.y + 24 }, z.name));
-        var found = z.discoverables.filter(function (d) { return kn.found.indexOf(d.id) >= 0; }).length;
-        g.appendChild(se("text", { x: l.x + 12, y: l.y + l.h - 12, "class": "zflag" },
-          state + " · " + found + "/" + z.discoverables.length + " found" + (kn.party_location === z.id ? " · PARTY" : "")));
-        svg.appendChild(g);
-      });
-      var pz = by[kn.party_location];
-      need(pz, "party_location " + kn.party_location + " not a zone");
-      svg.appendChild(se("circle", { cx: pz.layout.x + pz.layout.w - 24, cy: pz.layout.y + 24, r: 10, "class": "token" }));
-      svgWrap.appendChild(svg);
-
-      detail.textContent = "";
-      detail.appendChild(h("h2", "", site.title + " · Day " + kn.day + " " + kn.time_of_day));
-      detail.appendChild(h("p", "", "Ward support: " + site.clocks.support_status + "; maintenance due day " + site.clocks.maintenance_due_day));
-      site.zones.forEach(function (z) {
-        var state = visited[z.id] ? "visited" : seen[z.id] ? "seen" : "fogged";
-        detail.appendChild(h("h3", "", z.id + " — " + z.name + " [" + state + "]"));
-        detail.appendChild(h("p", "", z.scene_feature));
-        if (z.gm_notes) gmField(detail, "gm_notes", z.gm_notes);
-        if (z.discoverables.length) detail.appendChild(table(["Discoverable", "State", "Player text", "GM note"], z.discoverables.map(function (d) {
-          var f = kn.found.indexOf(d.id) >= 0;
-          return [d.id, h("span", "disc " + (f ? "found" : "unfound"), f ? "FOUND" : "unfound"), d.player_text, d.gm_note];
-        })));
-        else detail.appendChild(h("p", "hint", "No discoverables."));
-        if (z.inventory.length) detail.appendChild(table(["Inventory", "Qty", "Unit", "Provisional"], z.inventory.map(function (i) {
-          return [i.item, String(i.qty), i.unit, i.provisional ? "yes" : "no"];
-        }), [1]));
-        // Hazards, survivors and exits exist only for expansion zones (optional keys in the GM export).
-        (z.hazards || []).forEach(function (hz) {
-          var counts = Object.keys(hz.counts).map(function (t) { return hz.counts[t] + " " + t; }).join(", ");
-          gmField(detail, "hazard (" + hz.kind + (hz.state !== "none" ? ", " + hz.state : "") + (counts ? ": " + counts : "") + ")",
-            hz.summary + " | noise: " + (hz.noise_trigger || "n/a") + " | avoid: " + hz.avoidance + (hz.stat_ref ? " | stats: " + hz.stat_ref : ""));
-        });
-        (z.npcs || []).forEach(function (n) {
-          gmField(detail, "survivor", n.name + ", " + n.age + ", " + n.job + ". Want: " + n.want + " Fear: " + n.fear +
-            " True: " + n.true_fact + " Mistaken: " + n.mistaken_belief + " Cooperates because: " + n.reason_to_cooperate + " " + n.gm_notes);
-        });
-        (z.exits || []).forEach(function (e) { gmField(detail, "exit to the city", e.destination + ". " + e.gm_note); });
-      });
-    }
-    sel.addEventListener("change", draw);
-    draw();
+    var host = h("section", "panel");
+    host.appendChild(h("h2", "", "Hospital module"));
+    var inner = h("div");
+    host.appendChild(inner);
+    main.appendChild(host);
+    window.WardModule.mount(inner, {
+      ward: ward, rooms: rooms, siteId: rooms.site_id, printBase: "rooms.html",
+      hash: {
+        read: function () { return location.hash.length > 1 ? decodeURIComponent(location.hash.slice(1)) : null; },
+        write: function (z) { history.replaceState(null, "", z ? "#" + encodeURIComponent(z) : location.pathname + location.search); },
+        onChange: function (fn) { window.addEventListener("hashchange", function () { try { fn(); } catch (e) { fail(e.message); } }); }
+      }
+    });
   }
 
   // ---------------- boot ----------------
   var page = document.body.getAttribute("data-page");
-  var jobs = { index: ["enclaves", "log", "ward", "news", "turns"], characters: ["characters", "ward"], ward: ["ward"] }[page];
+  var jobs = { index: ["enclaves", "log", "ward", "news", "turns"], characters: ["characters", "ward"], ward: ["ward", "rooms"] }[page];
   if (!jobs) { fail("unknown page " + page); return; }
   Promise.all(jobs.map(getJSON)).then(function (r) {
     var by = {};
@@ -459,6 +388,6 @@
     need(Array.isArray(by.ward.sites) && Array.isArray(by.ward.parties), "ward.json: sites/parties missing");
     if (page === "index") { validateEnclaves(by.enclaves); need(Array.isArray(by.log.events) && Array.isArray(by.log.rolls), "log.json: events/rolls missing"); need(Array.isArray(by.turns.enclave_months) && Array.isArray(by.turns.outside_weeks) && Array.isArray(by.turns.clock_history), "turns.json: enclave_months/outside_weeks/clock_history missing"); dashboard(by.enclaves, by.log, by.ward, by.news, by.turns); }
     else if (page === "characters") { need(Array.isArray(by.characters.characters), "characters.json: characters missing"); characters(by.characters, by.ward); }
-    else wardPage(by.ward);
+    else wardPage(by.ward, by.rooms);
   }).catch(function (e) { fail(e.message); });
 })();

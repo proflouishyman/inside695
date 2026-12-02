@@ -26,3 +26,5 @@ main#rooms-main, main { display: block; max-width: 920px; margin: 0 auto; paddin
   .zone h2, .zone h2 .zid, .zone h3, .gmonly h3, .tie, .gate { color: #000; }
   .zone li, .zone p { color: #000; }
 }
+.zone h2 .backmap { float: right; font: .75rem "SF Mono", Menlo, monospace; color: var(--gm); letter-spacing: 0; }
+@media print { .zone h2 .backmap { display: none; } }

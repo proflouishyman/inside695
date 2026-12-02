@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.rooms/1",
-  "generated_at": "2026-12-02T19:58:17+00:00",
+  "generated_at": "2026-12-02T20:16:25+00:00",
   "site_id": "poi_001",
   "title": "Johns Hopkins Hospital",
   "zones": [
@@ -30,7 +30,8 @@
             "id": 1,
             "name": "hospital gowns",
             "qty": 13,
-            "unit": "gown"
+            "unit": "gown",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -95,13 +96,15 @@
             "id": 1,
             "name": "hospital gowns",
             "qty": 13,
-            "unit": "gown"
+            "unit": "gown",
+            "taken": 0
           },
           {
             "id": 2,
             "name": "bedding sets",
             "qty": 13,
-            "unit": "set"
+            "unit": "set",
+            "taken": 0
           }
         ]
       }
@@ -132,7 +135,8 @@
             "id": 3,
             "name": "later suspended subjects (autonomous support, not a recoverable stockpile)",
             "qty": 28,
-            "unit": "subject"
+            "unit": "subject",
+            "taken": 0
           },
           "gate": {
             "kind": "check",
@@ -193,7 +197,8 @@
             "id": 3,
             "name": "later suspended subjects (autonomous support, not a recoverable stockpile)",
             "qty": 28,
-            "unit": "subject"
+            "unit": "subject",
+            "taken": 0
           }
         ]
       }
@@ -224,7 +229,8 @@
             "id": 4,
             "name": "shelf-stable snacks",
             "qty": 12,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -237,7 +243,8 @@
             "id": 5,
             "name": "sealed drinks",
             "qty": 8,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -302,13 +309,15 @@
             "id": 4,
             "name": "shelf-stable snacks",
             "qty": 12,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           {
             "id": 5,
             "name": "sealed drinks",
             "qty": 8,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           }
         ]
       }
@@ -339,7 +348,8 @@
             "id": 6,
             "name": "personal bags (clothing, ID, keys, wallet, phone if appropriate)",
             "qty": 13,
-            "unit": "bag"
+            "unit": "bag",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -396,7 +406,8 @@
             "id": 6,
             "name": "personal bags (clothing, ID, keys, wallet, phone if appropriate)",
             "qty": 13,
-            "unit": "bag"
+            "unit": "bag",
+            "taken": 0
           }
         ]
       }
@@ -439,7 +450,8 @@
             "id": 8,
             "name": "shared workstation (nonfunctional on battery until a service check)",
             "qty": 1,
-            "unit": "workstation"
+            "unit": "workstation",
+            "taken": 0
           },
           "gate": {
             "kind": "check",
@@ -504,13 +516,15 @@
             "id": 7,
             "name": "distinct clue records",
             "qty": 3,
-            "unit": "record"
+            "unit": "record",
+            "taken": 0
           },
           {
             "id": 8,
             "name": "shared workstation (nonfunctional on battery until a service check)",
             "qty": 1,
-            "unit": "workstation"
+            "unit": "workstation",
+            "taken": 0
           }
         ]
       }
@@ -573,7 +587,27 @@
             "state": "dormant",
             "phase": "dormant",
             "ac": null,
-            "note": "Hospital employee in scrubs on the Phipps stair; avoidable, no forced fight"
+            "note": "Hospital employee in scrubs on the Phipps stair; avoidable, no forced fight",
+            "wake": [
+              {
+                "from": "F",
+                "level": "noticeable",
+                "d6": 1,
+                "via": "same zone"
+              },
+              {
+                "from": "E",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              },
+              {
+                "from": "G",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              }
+            ]
           }
         ],
         "noise": [
@@ -642,7 +676,8 @@
             "id": 22,
             "name": "fire axe (in a wall case; glass intact; the case key hangs on the security pegboard (P))",
             "qty": 1,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           "gate": {
             "kind": "lock",
@@ -657,7 +692,8 @@
             "id": 23,
             "name": "mop handles (wooden, in a janitor's closet, serviceable improvised clubs)",
             "qty": 3,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -713,7 +749,45 @@
             "state": "dormant",
             "phase": "dormant",
             "ac": null,
-            "note": "migrated from zone_hazards G/0"
+            "note": "migrated from zone_hazards G/0",
+            "wake": [
+              {
+                "from": "G",
+                "level": "noticeable",
+                "d6": 1,
+                "via": "same zone"
+              },
+              {
+                "from": "N",
+                "level": "noticeable",
+                "d6": 1,
+                "via": "earshot"
+              },
+              {
+                "from": "F",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              },
+              {
+                "from": "H",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              },
+              {
+                "from": "K",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              },
+              {
+                "from": "N",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              }
+            ]
           }
         ],
         "noise": [
@@ -725,6 +799,9 @@
           {
             "id": "lock_axe_case",
             "description": "Fire axe in a wall case. The case key ('Axe case') hangs on the pegboard in P; breaking the glass is noisy.",
+            "scope": "item",
+            "open": false,
+            "open_how": null,
             "key": {
               "id": 44,
               "name": "labeled key set (all but the family room key) (complete)"
@@ -761,13 +838,15 @@
             "id": 22,
             "name": "fire axe (in a wall case; glass intact; the case key hangs on the security pegboard (P))",
             "qty": 1,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           {
             "id": 23,
             "name": "mop handles (wooden, in a janitor's closet, serviceable improvised clubs)",
             "qty": 3,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           }
         ]
       }
@@ -802,7 +881,8 @@
             "id": 24,
             "name": "crackers and pudding cups (sealed, in date)",
             "qty": 3,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -815,7 +895,8 @@
             "id": 25,
             "name": "sealed water cups and juice cartons (sealed)",
             "qty": 2,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -885,13 +966,15 @@
             "id": 24,
             "name": "crackers and pudding cups (sealed, in date)",
             "qty": 3,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           {
             "id": 25,
             "name": "sealed water cups and juice cartons (sealed)",
             "qty": 2,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           }
         ]
       }
@@ -926,7 +1009,8 @@
             "id": 26,
             "name": "cookies and fruit from bedside lockers (stale or soft but edible)",
             "qty": 3,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -939,7 +1023,8 @@
             "id": 27,
             "name": "bottled water from bedside lockers (sealed)",
             "qty": 4,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -982,7 +1067,21 @@
             "state": "dormant",
             "phase": "dormant",
             "ac": null,
-            "note": "migrated from zone_hazards I/0"
+            "note": "migrated from zone_hazards I/0",
+            "wake": [
+              {
+                "from": "I",
+                "level": "noticeable",
+                "d6": 1,
+                "via": "same zone"
+              },
+              {
+                "from": "H",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              }
+            ]
           },
           {
             "id": "zg_poi_001_I_2",
@@ -992,7 +1091,21 @@
             "state": "dormant",
             "phase": "dormant",
             "ac": null,
-            "note": "The visitor in the far chair; avoidable (take the near lockers and leave)"
+            "note": "The visitor in the far chair; avoidable (take the near lockers and leave)",
+            "wake": [
+              {
+                "from": "I",
+                "level": "noticeable",
+                "d6": 1,
+                "via": "same zone"
+              },
+              {
+                "from": "H",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              }
+            ]
           }
         ],
         "noise": [
@@ -1025,13 +1138,15 @@
             "id": 26,
             "name": "cookies and fruit from bedside lockers (stale or soft but edible)",
             "qty": 3,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           {
             "id": 27,
             "name": "bottled water from bedside lockers (sealed)",
             "qty": 4,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           }
         ]
       }
@@ -1054,7 +1169,8 @@
             "id": 28,
             "name": "packaged snacks from staff lunch bags (sealed; perishables in the bags are spoiled)",
             "qty": 5,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -1067,7 +1183,8 @@
             "id": 29,
             "name": "bottled water from lockers (sealed)",
             "qty": 2,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -1084,7 +1201,8 @@
             "id": 30,
             "name": "scrubs, assorted sizes (clean)",
             "qty": 14,
-            "unit": "set"
+            "unit": "set",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -1097,7 +1215,8 @@
             "id": 31,
             "name": "USB power banks (about half charged)",
             "qty": 2,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -1150,7 +1269,27 @@
             "state": "dormant",
             "phase": "dormant",
             "ac": null,
-            "note": "migrated from zone_hazards J/0"
+            "note": "migrated from zone_hazards J/0",
+            "wake": [
+              {
+                "from": "J",
+                "level": "noticeable",
+                "d6": 1,
+                "via": "same zone"
+              },
+              {
+                "from": "H",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              },
+              {
+                "from": "Q",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              }
+            ]
           }
         ],
         "noise": [
@@ -1177,25 +1316,29 @@
             "id": 28,
             "name": "packaged snacks from staff lunch bags (sealed; perishables in the bags are spoiled)",
             "qty": 5,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           {
             "id": 29,
             "name": "bottled water from lockers (sealed)",
             "qty": 2,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           },
           {
             "id": 30,
             "name": "scrubs, assorted sizes (clean)",
             "qty": 14,
-            "unit": "set"
+            "unit": "set",
+            "taken": 0
           },
           {
             "id": 31,
             "name": "USB power banks (about half charged)",
             "qty": 2,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           }
         ]
       }
@@ -1242,7 +1385,8 @@
             "id": 33,
             "name": "bottled water and juice cases (sealed)",
             "qty": 8,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -1255,7 +1399,8 @@
             "id": 32,
             "name": "cereal cups and granola bars (sealed, in date)",
             "qty": 4,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -1324,13 +1469,15 @@
             "id": 32,
             "name": "cereal cups and granola bars (sealed, in date)",
             "qty": 4,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           {
             "id": 33,
             "name": "bottled water and juice cases (sealed)",
             "qty": 8,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           }
         ]
       }
@@ -1353,7 +1500,8 @@
             "id": 34,
             "name": "canned vegetables, rice, pasta, dried beans (dry store; cans in date)",
             "qty": 14,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           "gate": {
             "kind": "lock",
@@ -1368,7 +1516,8 @@
             "id": 35,
             "name": "juice boxes and canned broth (dry store; sealed)",
             "qty": 6,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           },
           "gate": {
             "kind": "lock",
@@ -1407,7 +1556,8 @@
             "id": 36,
             "name": "kitchen knives (chef's knives; sharp, serviceable improvised weapons)",
             "qty": 3,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -1448,7 +1598,8 @@
             "state": "active",
             "phase": "active",
             "ac": null,
-            "note": "migrated from zone_hazards L/0"
+            "note": "migrated from zone_hazards L/0",
+            "wake": []
           }
         ],
         "noise": [
@@ -1459,6 +1610,9 @@
           {
             "id": "lock_dry_store",
             "description": "Kitchen dry store: a keyed door. The key ('Dry store') hangs on the security pegboard in P. Forcing it is Loud sustained activity and tests the groups in O and U.",
+            "scope": "zone",
+            "open": false,
+            "open_how": null,
             "key": {
               "id": 44,
               "name": "labeled key set (all but the family room key) (complete)"
@@ -1492,19 +1646,22 @@
             "id": 34,
             "name": "canned vegetables, rice, pasta, dried beans (dry store; cans in date)",
             "qty": 14,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           {
             "id": 35,
             "name": "juice boxes and canned broth (dry store; sealed)",
             "qty": 6,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           },
           {
             "id": 36,
             "name": "kitchen knives (chef's knives; sharp, serviceable improvised weapons)",
             "qty": 3,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           }
         ]
       }
@@ -1527,7 +1684,8 @@
             "id": 44,
             "name": "labeled key set (all but the family room key) (complete)",
             "qty": 1,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -1564,7 +1722,8 @@
             "id": 42,
             "name": "flashlights (working; batteries about half)",
             "qty": 2,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -1577,7 +1736,8 @@
             "id": 41,
             "name": "security baton (in a desk drawer; serviceable)",
             "qty": 1,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -1656,37 +1816,43 @@
             "id": 41,
             "name": "security baton (in a desk drawer; serviceable)",
             "qty": 1,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           {
             "id": 42,
             "name": "flashlights (working; batteries about half)",
             "qty": 2,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           {
             "id": 43,
             "name": "two-way radios (batteries dead; charger dark)",
             "qty": 3,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           {
             "id": 44,
             "name": "labeled key set (all but the family room key) (complete)",
             "qty": 1,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           {
             "id": 45,
             "name": "vending snacks from the staff cupboard (sealed)",
             "qty": 2,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           {
             "id": 46,
             "name": "water from a five-gallon cooler jug (cooler jug about half full)",
             "qty": 4,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           }
         ]
       }
@@ -1737,7 +1903,8 @@
             "id": 47,
             "name": "granola bars, instant coffee and crackers (sealed; the survivor's own stash)",
             "qty": 5,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           "gate": {
             "kind": "lock",
@@ -1752,7 +1919,8 @@
             "id": 48,
             "name": "bottled water (sealed; the survivor's own stash)",
             "qty": 6,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           },
           "gate": {
             "kind": "lock",
@@ -1804,6 +1972,9 @@
           {
             "id": "lock_family_room",
             "description": "Chapel and family room: locked from inside by the survivor. The labeled key set deliberately lacks this key; she opens it only for someone she trusts, or it is forced.",
+            "scope": "zone",
+            "open": false,
+            "open_how": null,
             "key": null
           }
         ],
@@ -1836,13 +2007,15 @@
             "id": 47,
             "name": "granola bars, instant coffee and crackers (sealed; the survivor's own stash)",
             "qty": 5,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           {
             "id": 48,
             "name": "bottled water (sealed; the survivor's own stash)",
             "qty": 6,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           }
         ]
       }
@@ -1915,7 +2088,21 @@
             "state": "dormant",
             "phase": "dormant",
             "ac": null,
-            "note": "migrated from zone_hazards T/0"
+            "note": "migrated from zone_hazards T/0",
+            "wake": [
+              {
+                "from": "T",
+                "level": "noticeable",
+                "d6": 1,
+                "via": "same zone"
+              },
+              {
+                "from": "Q",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              }
+            ]
           }
         ],
         "noise": [
@@ -1973,7 +2160,8 @@
             "id": 39,
             "name": "over-the-counter pain relief bottles (mostly empty; locked cabinet)",
             "qty": 3,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           "gate": {
             "kind": "lock",
@@ -1988,7 +2176,8 @@
             "id": 40,
             "name": "adhesive bandage boxes (locked cabinet; unopened)",
             "qty": 2,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           "gate": {
             "kind": "lock",
@@ -2053,6 +2242,9 @@
           {
             "id": "lock_pharmacy_pain_relief",
             "description": "Pharmacy locked cabinet behind the padlocked grille. The padlock key ('Pharmacy cabinet') is on the pegboard in P; forcing the grille is Loud work (reaches G; quieter work is masked by the generators).",
+            "scope": "item",
+            "open": false,
+            "open_how": null,
             "key": {
               "id": 44,
               "name": "labeled key set (all but the family room key) (complete)"
@@ -2061,6 +2253,9 @@
           {
             "id": "lock_pharmacy_bandages",
             "description": "Pharmacy locked cabinet behind the padlocked grille (same padlock key as the pain relief).",
+            "scope": "item",
+            "open": false,
+            "open_how": null,
             "key": {
               "id": 44,
               "name": "labeled key set (all but the family room key) (complete)"
@@ -2099,13 +2294,15 @@
             "id": 39,
             "name": "over-the-counter pain relief bottles (mostly empty; locked cabinet)",
             "qty": 3,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           {
             "id": 40,
             "name": "adhesive bandage boxes (locked cabinet; unopened)",
             "qty": 2,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           }
         ]
       }
@@ -2152,7 +2349,8 @@
             "id": 49,
             "name": "potable water in the hot-water storage tank (drainable by valve; party has no containers yet)",
             "qty": 10,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -2165,7 +2363,8 @@
             "id": 50,
             "name": "pipe wrench (heavy; serviceable improvised weapon)",
             "qty": 1,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -2178,7 +2377,8 @@
             "id": 51,
             "name": "diesel jerry can (about half full)",
             "qty": 1,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -2237,19 +2437,22 @@
             "id": 49,
             "name": "potable water in the hot-water storage tank (drainable by valve; party has no containers yet)",
             "qty": 10,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           },
           {
             "id": 50,
             "name": "pipe wrench (heavy; serviceable improvised weapon)",
             "qty": 1,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           },
           {
             "id": 51,
             "name": "diesel jerry can (about half full)",
             "qty": 1,
-            "unit": "item"
+            "unit": "item",
+            "taken": 0
           }
         ]
       }
@@ -2272,7 +2475,8 @@
             "id": 52,
             "name": "sealed meal trays and boxed milk (unopened pallet; in date)",
             "qty": 6,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -2285,7 +2489,8 @@
             "id": 53,
             "name": "bottled water cases (sealed)",
             "qty": 6,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -2350,7 +2555,33 @@
             "state": "dormant",
             "phase": "dormant",
             "ac": null,
-            "note": "migrated from zone_hazards S/0"
+            "note": "migrated from zone_hazards S/0",
+            "wake": [
+              {
+                "from": "S",
+                "level": "noticeable",
+                "d6": 1,
+                "via": "same zone"
+              },
+              {
+                "from": "M",
+                "level": "noticeable",
+                "d6": 1,
+                "via": "earshot"
+              },
+              {
+                "from": "M",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              },
+              {
+                "from": "R",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              }
+            ]
           }
         ],
         "noise": [
@@ -2388,13 +2619,15 @@
             "id": 52,
             "name": "sealed meal trays and boxed milk (unopened pallet; in date)",
             "qty": 6,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           {
             "id": 53,
             "name": "bottled water cases (sealed)",
             "qty": 6,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           }
         ]
       }
@@ -2417,7 +2650,8 @@
             "id": 37,
             "name": "wedged vending snacks (sealed; some past best-before)",
             "qty": 4,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -2446,7 +2680,8 @@
             "id": 38,
             "name": "bottled water and sports drinks (sealed)",
             "qty": 8,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           },
           "gate": {
             "kind": "none"
@@ -2497,7 +2732,33 @@
             "state": "dormant",
             "phase": "dormant",
             "ac": 14,
-            "note": "Security guard in a stab vest behind the gift-shop grille; avoidable (route N-R-S reaches the dock without M)"
+            "note": "Security guard in a stab vest behind the gift-shop grille; avoidable (route N-R-S reaches the dock without M)",
+            "wake": [
+              {
+                "from": "M",
+                "level": "noticeable",
+                "d6": 1,
+                "via": "same zone"
+              },
+              {
+                "from": "N",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              },
+              {
+                "from": "S",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              },
+              {
+                "from": "U",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              }
+            ]
           }
         ],
         "noise": [
@@ -2542,13 +2803,15 @@
             "id": 37,
             "name": "wedged vending snacks (sealed; some past best-before)",
             "qty": 4,
-            "unit": "ration-day"
+            "unit": "ration-day",
+            "taken": 0
           },
           {
             "id": 38,
             "name": "bottled water and sports drinks (sealed)",
             "qty": 8,
-            "unit": "potable person-day"
+            "unit": "potable person-day",
+            "taken": 0
           }
         ]
       }
@@ -2621,7 +2884,27 @@
             "state": "dormant",
             "phase": "dormant",
             "ac": null,
-            "note": "migrated from zone_hazards U/0"
+            "note": "migrated from zone_hazards U/0",
+            "wake": [
+              {
+                "from": "U",
+                "level": "noticeable",
+                "d6": 1,
+                "via": "same zone"
+              },
+              {
+                "from": "M",
+                "level": "noticeable",
+                "d6": 1,
+                "via": "earshot"
+              },
+              {
+                "from": "M",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              }
+            ]
           }
         ],
         "noise": [
@@ -2736,7 +3019,33 @@
             "state": "dormant",
             "phase": "dormant",
             "ac": null,
-            "note": "migrated from zone_hazards O/0"
+            "note": "migrated from zone_hazards O/0",
+            "wake": [
+              {
+                "from": "O",
+                "level": "noticeable",
+                "d6": 1,
+                "via": "same zone"
+              },
+              {
+                "from": "L",
+                "level": "loud",
+                "d6": 3,
+                "via": "earshot"
+              },
+              {
+                "from": "L",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              },
+              {
+                "from": "P",
+                "level": "extreme",
+                "d6": 5,
+                "via": "adjacent (extreme only)"
+              }
+            ]
           }
         ],
         "noise": [

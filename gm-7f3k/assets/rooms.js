@@ -42,8 +42,9 @@
   }
 
   function card(z) {
-    var s = h("section", "zone"); s.id = "zone-" + z.id;
-    var t = h("h2"); t.appendChild(h("span", "zid", z.id)); t.appendChild(document.createTextNode(z.name)); s.appendChild(t);
+    var s = h("section", "zone"); s.id = z.id;
+    var t = h("h2"); t.appendChild(h("span", "zid", z.id)); t.appendChild(document.createTextNode(z.name));
+    var back = h("a", "backmap", "show on map"); back.href = "ward.html#" + z.id; t.appendChild(back); s.appendChild(t);
     s.appendChild(h("h3", "", "Read aloud"));
     s.appendChild(h("p", "readaloud", z.read_aloud));
 
@@ -93,8 +94,11 @@
       document.title = "GM - Rooms";
       document.getElementById("clock").textContent = zs.length + " rooms in walking order · " + d.title;
       var jump = document.getElementById("jump");
-      zs.forEach(function (z) { var a = h("a", "", z.id); a.href = "#zone-" + z.id; a.title = z.name; jump.appendChild(a); });
+      zs.forEach(function (z) { var a = h("a", "", z.id); a.href = "#" + z.id; a.title = z.name; jump.appendChild(a); });
       zs.forEach(function (z) { main.appendChild(card(z)); });
+      // Deep links: rooms.html#O (and the older #zone-O). The cards are built after load, so scroll once they exist.
+      var want = decodeURIComponent(location.hash.slice(1)).replace(/^zone-/, "");
+      if (want) { var tgt = document.getElementById(want); need(tgt && tgt.classList.contains("zone"), "no room card for #" + want); tgt.scrollIntoView(); }
     })
     .catch(function (e) { fail(e.message); });
 })();

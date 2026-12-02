@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.log/1",
-  "generated_at": "2026-12-02T19:58:17+00:00",
+  "generated_at": "2026-12-02T20:16:25+00:00",
   "events": [
     {
       "id": 1,
@@ -5740,6 +5740,54 @@
       },
       "party": null,
       "site_id": "poi_115",
+      "legacy_line": null
+    },
+    {
+      "id": 213,
+      "ts": "2026-12-02T20:11:07+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_001_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 214,
+      "ts": "2026-12-02T20:16:24+00:00",
+      "day": 14,
+      "cmd": "site_edit",
+      "args": {
+        "site": "poi_001",
+        "source": "manager 2026-12-02: real name, matches hospital_real job"
+      },
+      "before": {
+        "name": "JHU medical campus",
+        "brief": "Opening ward / Group B aftermath; logs, missing staff, sleepers",
+        "category": "Core / legacy"
+      },
+      "after": {
+        "name": "Johns Hopkins Hospital",
+        "brief": "Opening ward / Group B aftermath; logs, missing staff, sleepers",
+        "category": "Core / legacy"
+      },
+      "party": null,
+      "site_id": "poi_001",
       "legacy_line": null
     }
   ],

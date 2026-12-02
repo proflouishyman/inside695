@@ -1,0 +1,41 @@
+/* GM Locations: current-location card, filterable index, run-sheet sections. Reuses gm.css and ward_module.css. */
+main { display: block; max-width: 1500px; margin: 0 auto; padding: 16px; }
+.panel { margin: 0 0 16px; }
+.curcard { border-left: 5px solid var(--gm); background: #17120a; }
+.curcard .eyebrow { margin: 0; color: var(--gm); font: 700 .75rem "SF Mono", Menlo, monospace; letter-spacing: .12em; text-transform: uppercase; }
+.curcard h2.big { font-size: 2rem; text-transform: none; letter-spacing: 0; margin: 4px 0 8px; }
+.curcard h2.big a { color: var(--text); text-decoration: none; }
+.curcard h2.big a:hover { color: var(--gm); }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+a.btn { display: inline-block; background: var(--gm); color: #1a1200; font: 700 .9rem "SF Mono", Menlo, monospace; padding: 8px 14px; text-decoration: none; }
+a.btn:hover { filter: brightness(1.15); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+.filters input[type=search] { background: #0a1114; color: var(--text); border: 1px solid var(--line); font: .9rem "SF Mono", Menlo, monospace; padding: 6px 8px; min-width: 260px; min-height: 32px; }
+table.idx { border-collapse: collapse; width: 100%; font-size: .88rem; }
+table.idx th { text-align: left; color: var(--dim); font: 700 .72rem "SF Mono", Menlo, monospace; letter-spacing: .08em; text-transform: uppercase; border-bottom: 1px solid #3a2c12; padding: 4px 8px; }
+table.idx td { padding: 4px 8px; border-bottom: 1px solid #241c0c; vertical-align: top; }
+table.idx tr.here td { background: #221a0a; }
+table.idx a, .toc a, .crumbs a, .runsec a { color: var(--gm); }
+td.prepped { color: #3dff9a; font-weight: 700; }
+.crumbs { margin: 0 0 4px; }
+h2.locname { font-size: 1.8rem; text-transform: none; letter-spacing: 0; color: var(--text); margin: 0 0 8px; }
+.toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; position: sticky; top: 0; background: #0b0905; padding: 8px 0; z-index: 3; border-bottom: 1px solid #3a2c12; }
+.toc a { font: .78rem "SF Mono", Menlo, monospace; border: 1px solid #3a2c12; padding: 3px 8px; text-decoration: none; }
+.toc a:hover { background: var(--gm); color: #1a1200; }
+.runsec h2 { display: flex; align-items: center; gap: 6px; }
+.runsec h2 .num { display: inline-block; background: var(--gm); color: #1a1200; font: 700 .8rem "SF Mono", Menlo, monospace; padding: 1px 8px; }
+.runsec h3 { margin: 14px 0 4px; font: 700 .75rem "SF Mono", Menlo, monospace; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+.runsec .readaloud { font: 1.2rem/1.6 Georgia, serif; background: #0a1417; border-left: 5px solid #3dff9a; padding: 12px 18px; margin: 0; color: #e6f2ef; }
+.hook { font: 1.15rem/1.5 Georgia, serif; color: #f0e6d0; border-left: 4px solid var(--gm); padding-left: 12px; margin: 0 0 10px; }
+.notprepped { border: 1px dashed #ff9a6b; color: #ff9a6b; padding: 10px 14px; margin: 6px 0; font: .9rem "SF Mono", Menlo, monospace; }
+dl.kv { display: grid; grid-template-columns: 190px 1fr; gap: 4px 14px; margin: 6px 0; }
+dl.kv dt { color: var(--dim); font: .8rem "SF Mono", Menlo, monospace; }
+dl.kv dd { margin: 0; }
+.glance { display: flex; flex-wrap: wrap; gap: 16px; }
+.glance > div:first-child { flex: 3 1 480px; min-width: 0; }
+.locmap { flex: 2 1 360px; min-width: 0; }
+#locmap { height: 380px; background: #05080a; border: 1px solid var(--line); }
+.dia { width: 12px; height: 12px; background: #ffb000; transform: rotate(45deg); border: 1px solid #1a1200; }
+.npc { border-left: 3px solid #3a2c12; padding-left: 12px; margin: 10px 0; }
+.interior { margin-top: 8px; }
+@media (max-width: 700px) { dl.kv { grid-template-columns: 1fr; } .curcard h2.big { font-size: 1.5rem; } }
