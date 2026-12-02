@@ -164,10 +164,21 @@
     });
   }
 
+  // "Woman · Black · she/her" from the optional identity fields; empty when none are recorded.
+  function identityLine(c) {
+    var parts = [];
+    if (typeof c.gender === "string" && c.gender) parts.push(c.gender.charAt(0).toUpperCase() + c.gender.slice(1));
+    if (typeof c.race_ethnicity === "string" && c.race_ethnicity) parts.push(c.race_ethnicity);
+    if (typeof c.pronouns === "string" && c.pronouns) parts.push(c.pronouns);
+    return parts.join(" \u00b7 ");
+  }
+
   function showSheet(c, ward, day) {
     var s = document.getElementById("sheet");
     s.textContent = "";
     s.appendChild(h("h2", "", c.name));
+    var ident = identityLine(c);
+    if (ident) s.appendChild(h("p", "lead identity", ident));
     s.appendChild(h("p", "lead", "Level " + c.level + " " + c.background + " / " + c.occupation_text + ", age " + c.age +
       (c.player ? " (played by " + c.player + ")" : " (available to choose)") + " - XP " + c.xp));
     s.appendChild(h("p", "lead", "Day " + day + " - " + locationText(c.location, ward)));
