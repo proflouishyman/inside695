@@ -13,9 +13,14 @@
   var STANDARD_SKILLS = ["Administer", "Connect", "Drive", "Exert", "Fix", "Heal", "Know", "Lead", "Notice",
     "Perform", "Program", "Punch", "Shoot", "Sneak", "Stab", "Survive", "Talk", "Trade", "Work"];
   var DIFFICULTIES = [6, 8, 10, 12, 14];
+  // bk 79 (weapon table "^"): damage always non-lethal unless the attacker wants otherwise; non-lethal hits roll no
+  // Trauma Die (bk 45). Same name list as campaign.py NONLETHAL_WEAPONS.
+  var NONLETHAL_WEAPONS = ["unarmed attack", "club", "big club", "tl4 club", "tl 4 club", "grenade, gas"];
+  var SKILL_MOD_CAP = 2; // bk 39: no combination of modifiers adds more than +2 or -2 to a skill check
 
   function req(cond, msg) { if (!cond) throw new Error(msg); }
   function isInt(v) { return typeof v === "number" && Math.floor(v) === v; }
+  function isNonLethalWeapon(name) { return NONLETHAL_WEAPONS.indexOf(String(name).trim().toLowerCase()) >= 0; }
   function signed(n) { return n >= 0 ? "+" + n : String(n); }
 
   // Uniform integer in [lo, hi] from crypto.getRandomValues, with rejection sampling to avoid modulo bias.
@@ -88,11 +93,18 @@
 
   // Skill check (bk 39): 2d6 + skill level + attribute mod (+ misc) >= difficulty. Untrained = level -1.
   // No natural-20/1 rule applies to 2d6 checks (campaign.py cmd_check). opts: {skillLevel: int|null (null =
-  // untrained), attrMod, attr, skill, difficulty, mod}.
+  // untrained), attrMod, attr, skill, difficulty, mod, overrideMod}. |mod| above SKILL_MOD_CAP (bk 39) throws
+  // unless overrideMod is a non-empty reason string (campaign.py cmd_check --override-mod).
   function skillCheck(o, rng) {
     req(ATTRS.indexOf(o.attr) >= 0, "unknown attribute '" + o.attr + "'");
     req(isInt(o.attrMod) && isInt(o.difficulty), "attrMod and difficulty must be integers");
-    var mod = o.mod || 0, untrained = o.skillLevel === null || o.skillLevel === undefined;
+    var mod = o.mod || 0;
+    req(isInt(mod), "mod must be an integer");
+    req(o.overrideMod === undefined || o.overrideMod === null || (typeof o.overrideMod === "string" && o.overrideMod.trim() !== ""),
+      "overrideMod needs a non-empty reason");
+    req(Math.abs(mod) <= SKILL_MOD_CAP || (o.overrideMod !== undefined && o.overrideMod !== null),
+      "mod " + signed(mod) + " exceeds the +/-" + SKILL_MOD_CAP + " cap on skill-check modifiers (bk 39); give an overrideMod reason");
+    var untrained = o.skillLevel === null || o.skillLevel === undefined;
     var lvl = untrained ? -1 : o.skillLevel;
     var expr = "2d6" + signed(lvl) + signed(o.attrMod) + (mod ? signed(mod) : "");
     var r = rollExpr(expr, rng), ok = r.total >= o.difficulty, A = o.attr.toUpperCase();
@@ -121,21 +133,32 @@
   // Attack (bk 44-45; Traumatic Hits ON): d20 + attack bonus >= target AC; nat 1 misses, nat 20 hits.
   // Hit: damage dice, never below Shock X when target AC <= Y; Trauma Die >= target's Trauma Target
   // multiplies total damage by the Trauma Rating. Miss: Shock X applies if target AC <= Y. Damage >= 0.
-  // Dice are consumed in the same order as campaign.py: d20, damage, trauma die (hit only).
-  // o: {attackBonus, mod, targetAC, damage, shock, traumaDie, traumaMult, traumaTarget}. A missing
-  // (null/undefined) damage, traumaDie or traumaMult is "not on sheet": that part is skipped, never defaulted.
+  // No-AC targets (targetAC null/undefined or autoHit true; zombies, bk 222): no d20, automatic hit, Shock
+  // irrelevant, straight to damage. Weapons non-lethal by default (bk 79 "^", isNonLethalWeapon(weaponName))
+  // roll no Trauma Die (bk 45) unless lethal is true.
+  // Dice are consumed in the same order as campaign.py: d20 (unless auto-hit), damage, trauma die (hit, lethal only).
+  // o: {attackBonus, mod, targetAC, autoHit, weaponName, lethal, damage, shock, traumaDie, traumaMult, traumaTarget}.
+  // A missing (null/undefined) damage, traumaDie or traumaMult is "not on sheet": that part is skipped, never defaulted.
   function attack(o, rng) {
-    req(isInt(o.attackBonus) && isInt(o.targetAC), "attackBonus and targetAC must be integers");
+    var noAC = o.autoHit === true || o.targetAC === null || o.targetAC === undefined;
+    req(isInt(o.attackBonus) && (noAC || isInt(o.targetAC)), "attackBonus and targetAC must be integers (or no AC for an auto-hit)");
     var mod = o.mod || 0, bonus = o.attackBonus + mod;
-    var r = rollExpr("1d20" + signed(bonus), rng), nat = r.faces[0];
-    var hit = nat === 20 ? true : nat === 1 ? false : r.total >= o.targetAC;
+    var nonlethal = isNonLethalWeapon(o.weaponName || "") && o.lethal !== true;
     var haveShock = o.shock !== null && o.shock !== undefined;
     var shock = haveShock ? parseShock(o.shock) : null;
-    var shockDmg = shock && o.targetAC <= shock.maxAC ? shock.dmg : 0;
-    var out = { kind: "attack", faces: r.faces, total: r.total, natural: nat, hit: hit, damage: 0, trauma: false,
-      success: hit, notOnSheet: [], target: o.targetAC };
-    var line = "ATTACK d20 " + nat + " " + signed(bonus) + " = " + r.total + " vs AC " + o.targetAC;
-    if (!haveShock) out.notOnSheet.push("shock");
+    var nat = null, total = null, hit = true, shockDmg = 0, line;
+    if (noAC) {
+      line = "ATTACK auto-hit (target AC " + (o.targetAC === null || o.targetAC === undefined ? "none" : o.targetAC) + "; no attack roll)";
+    } else {
+      var r = rollExpr("1d20" + signed(bonus), rng);
+      nat = r.faces[0]; total = r.total;
+      hit = nat === 20 ? true : nat === 1 ? false : total >= o.targetAC;
+      shockDmg = shock && o.targetAC <= shock.maxAC ? shock.dmg : 0;
+      line = "ATTACK d20 " + nat + " " + signed(bonus) + " = " + total + " vs AC " + o.targetAC;
+    }
+    var out = { kind: "attack", faces: noAC ? [] : [nat], total: total, natural: nat, hit: hit, damage: 0, trauma: false,
+      success: hit, notOnSheet: [], target: noAC ? null : o.targetAC, nonlethal: nonlethal };
+    if (!haveShock && !noAC) out.notOnSheet.push("shock");
     if (!hit) {
       out.damage = shockDmg;
       out.line = line + " -> MISS" + (shockDmg ? "; Shock " + shockDmg + " damage" : "; no Shock") +
@@ -145,26 +168,28 @@
     var dmgTotal = 0, dmgFaces = [];
     if (o.damage === null || o.damage === undefined) { out.notOnSheet.push("damage"); }
     else { var d = rollExpr(o.damage, rng); dmgTotal = d.total; dmgFaces = d.faces; }
-    var dmg = Math.max(dmgTotal, shockDmg, 0), tFaces = [], trauma = false;
-    if (o.traumaDie === null || o.traumaDie === undefined || o.traumaMult === null || o.traumaMult === undefined) {
+    var dmg = Math.max(dmgTotal, shockDmg, 0), tFaces = [], trauma = false, tText;
+    if (nonlethal) {
+      tText = "trauma die not rolled (non-lethal attack, bk 45)";
+    } else if (o.traumaDie === null || o.traumaDie === undefined || o.traumaMult === null || o.traumaMult === undefined) {
       out.notOnSheet.push("trauma die");
+      tText = "trauma die not on sheet";
     } else {
       req(isInt(o.traumaTarget), "traumaTarget must be an integer");
       var t = rollExpr(o.traumaDie, rng); tFaces = t.faces;
       trauma = t.total >= o.traumaTarget;
       if (trauma) dmg *= o.traumaMult;
+      tText = "trauma die " + o.traumaDie + " [" + tFaces.join(", ") + "] vs " + o.traumaTarget + ": " +
+        (trauma ? "TRAUMATIC HIT x" + o.traumaMult : "no trauma");
     }
     out.damage = dmg; out.trauma = trauma; out.damageFaces = dmgFaces; out.traumaFaces = tFaces;
     out.line = line + " -> HIT; damage " + (o.damage ? o.damage + " [" + dmgFaces.join(", ") + "] = " + dmgTotal : "not on sheet") +
-      (shockDmg > dmgTotal ? " (raised to Shock " + shockDmg + ")" : "") + "; trauma die " +
-      (out.notOnSheet.indexOf("trauma die") >= 0 ? "not on sheet" :
-        o.traumaDie + " [" + tFaces.join(", ") + "] vs " + o.traumaTarget + ": " +
-        (trauma ? "TRAUMATIC HIT x" + o.traumaMult : "no trauma")) + "; TOTAL DAMAGE " + dmg;
+      (shockDmg > dmgTotal ? " (raised to Shock " + shockDmg + ")" : "") + "; " + tText + "; TOTAL DAMAGE " + dmg;
     return stamp(out);
   }
 
   var api = { ATTRS: ATTRS, SAVES: SAVES, STANDARD_SKILLS: STANDARD_SKILLS, DIFFICULTIES: DIFFICULTIES,
-    cryptoRng: cryptoRng, parseDice: parseDice, rollExpr: rollExpr, parseShock: parseShock, freeRoll: freeRoll,
+    cryptoRng: cryptoRng, parseDice: parseDice, rollExpr: rollExpr, parseShock: parseShock, isNonLethalWeapon: isNonLethalWeapon, SKILL_MOD_CAP: SKILL_MOD_CAP, freeRoll: freeRoll,
     skillCheck: skillCheck, save: save, attack: attack, signed: signed };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.Dice = api;
 })(typeof window !== "undefined" ? window : this);

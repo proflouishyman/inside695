@@ -46,6 +46,11 @@
         typeof s.visited === "boolean" && Array.isArray(s.notes), "known site " + s.id);
     });
     d.revealed_regions.forEach(function (r) { need(typeof r.id === "string" && Array.isArray(r.notes), "revealed region"); });
+    // Optional: present only once the party knows about the line; the label texts come from the data, not from this file.
+    if (d.boundary !== undefined) {
+      var m = d.boundary;
+      need(m && typeof m.label === "string" && typeof m.outside_label === "string" && Array.isArray(m.notes), "boundary");
+    }
   }
 
   // Normalised view the renderer works from.
@@ -56,11 +61,13 @@
     d.revealed_regions.forEach(function (r) { revealed[r.id] = r.notes; });
     return { day: d.day, time: d.time_of_day, loc: d.party.site_id, revealed: revealed,
       sites: d.known_sites.map(function (s) { return { id: s.id, name: s.name, lat: s.lat, lon: s.lon, visited: s.visited, known: true, notes: s.notes }; }),
-      trail: d.trail };
+      trail: d.trail, line: d.boundary || null };
   }
   function layerStyleFns() {
+    var motorway = { color: "#5d7f88", weight: 2 };
     return {
-      ring: { fillColor: "#16262d", fillOpacity: 1, color: "#1f8f58", weight: 1.2, dashArray: "4 4" },
+      // The ring's own stroke is never drawn: the marked line (if the party knows of it) is a separate overlay.
+      ring: { fillColor: "#16262d", fillOpacity: 1, stroke: false },
       parks: { fillColor: "#1b4a32", fillOpacity: 0.95, stroke: false },
       water: function (f) {
         var line = /LineString/.test(f.geometry.type);
@@ -69,10 +76,37 @@
       rail: { color: "#3c545a", weight: 1, dashArray: "3 3" },
       roads: function (f) {
         var k = f.properties.kind;
-        return k === "motorway" ? { color: "#5d7f88", weight: 2 } : k === "trunk" ? { color: "#4d6a72", weight: 1.5 } : { color: "#3b5359", weight: 1 };
+        return k === "motorway" ? motorway : k === "trunk" ? { color: "#4d6a72", weight: 1.5 } : { color: "#3b5359", weight: 1 };
       },
-      i695: { color: "#7fb3a8", weight: 3 }
+      i695: motorway   // an ordinary highway, like the other motorways
     };
+  }
+
+  // The marked line: the ring outline dashed amber, closure segments (GM data only) emphasised, and a label on the
+  // mask outside the ring. Everything shown comes from line = {label, outside_label, closures?}.
+  function drawLine(map, ringLayer, ringFC, line) {
+    var coords = ringFC.features[0].geometry.coordinates[0].map(function (c) { return [c[1], c[0]]; });
+    L.polyline(coords, { pane: "line", renderer: L.svg({ pane: "line" }), interactive: false, color: "#ff9a2e", weight: 3,
+      dashArray: "10 6", opacity: 0.95 }).addTo(map);
+    (line.closures || []).forEach(function (c) {
+      L.polyline(c.coordinates.map(function (p) { return [p[1], p[0]]; }), { pane: "line", renderer: L.svg({ pane: "line" }),
+        color: "#ff4d4d", weight: 5, opacity: 0.95 })
+        .bindTooltip(c.name, { permanent: true, direction: "right", className: "lineTip" }).addTo(map);
+    });
+    var b = ringLayer.getBounds(), c = b.getCenter();
+    [[b.getNorth() + 0.01, c.lng], [b.getSouth() - 0.014, c.lng - 0.07], [c.lat, b.getEast() + 0.03], [c.lat, b.getWest() - 0.03]].forEach(function (p) {
+      L.marker(p, { pane: "labels", interactive: false, keyboard: false,
+        icon: L.divIcon({ className: "", html: h("div", line.outside_label, "beyond"), iconSize: [0, 0] }) }).addTo(map);
+    });
+    var lg = $("legend");
+    if (!lg) {
+      lg = h("div", null, "map-legend");
+      lg.id = "legend";
+      document.querySelector(".map-wrap").appendChild(lg);
+    }
+    var sw = h("i", null, "line-swatch");
+    lg.appendChild(sw);
+    lg.appendChild(h("span", line.label));
   }
 
   function build(res) {
@@ -81,7 +115,7 @@
     var ctx = { map: null, view: view, h: h, need: need, $: $ };
     var map = L.map("map", { zoomSnap: 0.25, minZoom: 9, maxZoom: 16 });
     ctx.map = map;
-    [["base", 250], ["fog", 300], ["labels", 460], ["regions", 350], ["trail", 400], ["sites", 450]].forEach(function (p) {
+    [["base", 250], ["fog", 300], ["labels", 460], ["regions", 350], ["trail", 400], ["line", 420], ["sites", 450]].forEach(function (p) {
       map.createPane(p[0]).style.zIndex = p[1];
     });
     map.getPane("labels").style.pointerEvents = "none";
@@ -101,6 +135,7 @@
     var hole = layers.ring.features[0].geometry.coordinates[0].map(function (c) { return [c[1], c[0]]; });
     L.polygon([[[30.0, -90.0], [30.0, -65.0], [50.0, -65.0], [50.0, -90.0]], hole], { pane: "fog", renderer: L.svg({ pane: "fog" }),
       interactive: false, stroke: false, fillColor: "#05080a", fillOpacity: 1 }).addTo(map);
+    if (view.line) drawLine(map, ringLayer, layers.ring, view.line);
     if (!(EXT && EXT.noFog)) {
       // Fog = ring minus the revealed regions, at about 58% so the basemap stays legible underneath.
       L.geoJSON(res.fog, { pane: "fog", renderer: L.svg({ pane: "fog" }), interactive: false,
@@ -201,7 +236,7 @@
       if (EXT && EXT.siteStyle) EXT.siteStyle(s, o);
       var m = L.circleMarker([s.lat, s.lon], o).bindTooltip(s.name, { direction: "top" }).addTo(map);
       m.on("click", function () { showSite(s); });
-      if (s.known) labels.push({ kind: "site", ll: L.latLng(s.lat, s.lon), name: s.name, visited: s.visited, prio: s.visited ? 1 : 2 });
+      if (s.known || s.label) labels.push({ kind: "site", ll: L.latLng(s.lat, s.lon), name: s.name, visited: s.visited, prio: s.visited ? 1 : 2 });
     });
     if (EXT && EXT.afterSites) EXT.afterSites(ctx);
     var loc = byId[view.loc];
