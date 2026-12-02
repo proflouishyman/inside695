@@ -148,7 +148,7 @@
     return t;
   }
 
-  // Attack (bk 44-45). Target AC is required unless "auto-hit (no AC)" is ticked (zombies, bk 222: no d20 is rolled);
+  // Attack (bk 44-45). Target AC is required unless "auto-hit (no AC)" is ticked (GM-declared no-AC target, bk 222: no d20 is rolled);
   // Trauma Target defaults to the field's visible 6 (bk 45). Weapons that are non-lethal by default (unarmed, clubs,
   // bk 79) roll no Trauma Die unless "lethal" is ticked. Sheet fields that are absent are reported as "not on sheet"
   // by dice.js, never defaulted here.
@@ -253,7 +253,7 @@
       opts.appendChild(h("label", "", " Auto-hit (no AC) "));
       autoIn = h("input"); autoIn.type = "checkbox"; autoIn.setAttribute("aria-label", "Auto-hit: target has no AC");
       opts.lastChild.appendChild(autoIn);
-      opts.appendChild(h("span", "hint", "(most zombies have no AC and are always hit, bk 222; armored ones do)"));
+      opts.appendChild(h("span", "hint", "(tick when the GM says the target has no AC: no attack roll)"));
       opts.appendChild(h("label", "", " Lethal "));
       lethalIn = h("input"); lethalIn.type = "checkbox"; lethalIn.setAttribute("aria-label", "Lethal attack: roll the Trauma Die");
       opts.lastChild.appendChild(lethalIn);
