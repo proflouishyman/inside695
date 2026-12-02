@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GM City Map</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<link rel="stylesheet" href="../assets/map.css">
+<link rel="stylesheet" href="assets/map_gm.css">
+</head>
+<body>
+<header>
+  <h1 id="title">Baltimore - GM view</h1>
+  <p class="meta"><span id="clock">&hellip;</span> &middot; <span id="location"></span></p>
+</header>
+<div id="error" role="alert" hidden></div>
+<main>
+  <div class="map-wrap">
+    <div id="tools"></div>
+    <div id="map" role="img" aria-label="GM map of Baltimore: hatched areas are unknown to the party"></div>
+    <div id="legend" class="legend"></div>
+  </div>
+  <aside id="panel"><p class="hint">Hatched areas are hidden from the players. Select a site, enclave or area.</p></aside>
+</main>
+<footer>GM ONLY. Contains secrets; never deploy publicly.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>window.MAP_CONFIG = { geo: "../data/geo/", data: "data/city.json" };</script>
+<script src="assets/map_gm.js"></script>
+<script src="../assets/map.js"></script>
+</body>
+</html>

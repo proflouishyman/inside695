@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dice</title>
+<link rel="stylesheet" href="assets/characters.css">
+<link rel="stylesheet" href="assets/nav.css">
+</head>
+<body>
+<nav class="sitenav" aria-label="Site"><a href="index.html">Home</a><a href="characters.html">Characters</a><a href="map.html">Map</a><a href="ward.html">Ward</a><a href="dice.html" aria-current="page">Dice</a><a href="guide.html">Player Guide</a></nav>
+<header>
+  <h1>Dice</h1>
+  <p class="meta">Rolls happen in your browser and are not recorded by the GM</p>
+</header>
+<noscript><p class="nodice" style="padding:16px">This page needs JavaScript to roll dice.</p></noscript>
+<div id="error" role="alert" hidden></div>
+<main>
+  <section id="sheet" style="flex:1 1 100%">
+    <h3 style="margin-top:0">Quick dice</h3>
+    <div class="quick" id="quick"></div>
+    <h3>Roll any dice</h3>
+    <div id="free"></div>
+    <p class="hint">Examples: 2d6+3, 1d20-2, d8x2 (the x2 multiplies the whole total, as for a Trauma Rating). Up to 100 dice, d2 to d1000.</p>
+    <p class="hint">Have a character sheet? <a href="characters.html" style="color:var(--accent)">Roll saves, skills and attacks from the sheet</a>.</p>
+  </section>
+</main>
+<footer>The GM's own rolls are logged separately. Rolls here stay on this device (last 50).</footer>
+<script src="assets/dice.js"></script>
+<script src="assets/dice_ui.js"></script>
+<script>
+(function () {
+  "use strict";
+  if (!window.Dice || !window.DiceUI) {
+    var e = document.getElementById("error"); e.hidden = false; e.textContent = "FAILED to load the dice scripts."; return;
+  }
+  DiceUI.mountTray();
+  var q = document.getElementById("quick");
+  ["d20", "2d6", "d6", "d8", "d10", "d12"].forEach(function (x) {
+    var b = DiceUI.h("button", "roll-btn", x); b.type = "button";
+    b.addEventListener("click", function () { DiceUI.run("Free roll", "Quick " + x, function () { return Dice.freeRoll(x, Dice.cryptoRng); }); });
+    q.appendChild(b);
+  });
+  document.getElementById("free").appendChild(DiceUI.freeRollBox("Free roll"));
+})();
+</script>
+</body>
+</html>

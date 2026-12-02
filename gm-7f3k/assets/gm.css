@@ -1,0 +1,38 @@
+/* GM view: same dark palette as the player site with an amber accent. Loaded after ../../assets/characters.css and nav.css. */
+:root { --accent: #ffb000; --accent-dim: #8f6200; --gm: #ffb000; }
+body.gm header { border-bottom-color: #3a2c12; }
+.meta::before { background: var(--gm); box-shadow: 0 0 8px var(--gm); }
+.badge { display: inline-block; font: 700 .68rem "SF Mono", Menlo, monospace; background: var(--gm); color: #1a1200; padding: 1px 6px; margin-left: 6px; vertical-align: middle; letter-spacing: .06em; }
+.gmfield { border-left: 3px solid var(--gm); padding-left: 8px; margin: 6px 0; background: #17120a; }
+.panel { background: var(--panel); border: 1px solid var(--line); padding: 16px; flex: 1 1 100%; min-width: 0; }
+.panel.half { flex: 1 1 420px; }
+.panel h2 { margin: 0 0 8px; font-size: 1rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gm); font-weight: normal; }
+.tscroll { overflow-x: auto; }
+.ok { color: #3dff9a; font-family: "SF Mono", Menlo, monospace; }
+.bad { color: var(--err); font-family: "SF Mono", Menlo, monospace; font-weight: 700; }
+.unk { color: var(--dim); font-style: italic; }
+.clock { display: grid; grid-template-columns: 170px 1fr 50px; gap: 8px; align-items: center; margin: 4px 0; font-size: .9rem; }
+.clock .bar { margin: 0; height: 12px; }
+.tag.src-script { color: #3dff9a; } .tag.src-player_reported { color: var(--gm); } .tag.src-web { color: #7fb6ff; }
+select { background: #0a1114; color: var(--text); border: 1px solid var(--line); font: .85rem "SF Mono", Menlo, monospace; padding: 4px 6px; min-height: 32px; }
+/* Ward map */
+#gmmap { width: 100%; height: auto; display: block; background: radial-gradient(circle at 30% 30%, #14100a, #070604); border: 1px solid var(--line); }
+#gmmap .room { fill: #17120a; stroke: var(--gm); stroke-width: 2; }
+#gmmap .room.fogged { fill: none; stroke: #6f8681; stroke-dasharray: 6 5; stroke-width: 1.5; }
+#gmmap .room.seen { fill: #0f1d1f; stroke: #3dff9a; stroke-dasharray: 3 4; }
+#gmmap .edge { stroke: #3a2c12; stroke-width: 2; }
+#gmmap text { fill: var(--text); font: 13px Georgia, serif; }
+#gmmap .zid { fill: var(--gm); font: 700 14px "SF Mono", Menlo, monospace; }
+#gmmap .zflag { fill: var(--dim); font: 11px "SF Mono", Menlo, monospace; }
+#gmmap .token { fill: #3dff9a; }
+.disc.found { color: #3dff9a; } .disc.unfound { color: var(--warn); }
+@media (max-width: 600px) { .clock { grid-template-columns: 120px 1fr 40px; } }
+
+/* demo-party events: greyed with a "demo" tag */
+.demo-row td { opacity: 0.45; }
+.tag.demo { color: var(--dim); border: 1px solid var(--dim); }
+/* Amber accent for the shared top navigation (base rules in ../../assets/nav.css). */
+body.gm .sitenav { background: #14100a; border-bottom-color: #3a2c12; }
+body.gm .sitenav a:hover, body.gm .sitenav a:focus-visible { color: #ffb000; }
+body.gm .sitenav a[aria-current="page"] { color: #ffb000; border-bottom-color: #ffb000; }
+body.gm .sitenav .badge { margin-right: 6px; }

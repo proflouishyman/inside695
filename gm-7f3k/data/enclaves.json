@@ -1,0 +1,695 @@
+{
+  "schema": "inside695.gm.enclaves/1",
+  "generated_at": "2026-12-02T16:38:36+00:00",
+  "day": 14,
+  "population": {
+    "original": 900000,
+    "escaped": 250000,
+    "living_uninfected_plus_bitten": 20000,
+    "bitten_subset": null,
+    "zombies_total": 240000,
+    "zombie_age_buckets": null,
+    "permanently_dead": 390000,
+    "new_arrivals": 0,
+    "organized": 4820,
+    "dispersed": 15180
+  },
+  "enclaves": [
+    {
+      "id": "prison",
+      "name": "Downtown correctional complex",
+      "population": 580,
+      "power": 2,
+      "action_die": 8,
+      "cohesion": 2,
+      "dominion": 0,
+      "trouble": 3,
+      "features": [
+        "Existing institutional enclosure",
+        "Guards and prisoners maintain a ration roster"
+      ],
+      "problems": [
+        {
+          "name": "Legitimacy dispute",
+          "points": 2
+        },
+        {
+          "name": "Food scarcity",
+          "points": 1
+        }
+      ],
+      "interest": {},
+      "goal": "Keep the uneasy truce",
+      "stock": {
+        "food_person_days": null,
+        "potable_water_person_days": null,
+        "fuel": null,
+        "medicine": null
+      },
+      "last_turn": null
+    },
+    {
+      "id": "ravens",
+      "name": "M&T Bank Stadium",
+      "population": 900,
+      "power": 2,
+      "action_die": 8,
+      "cohesion": 2,
+      "dominion": 0,
+      "trouble": 4,
+      "features": [
+        "Stadium staff and emergency volunteers",
+        "Large communal shelter"
+      ],
+      "problems": [
+        {
+          "name": "Rations insufficient",
+          "points": 2
+        },
+        {
+          "name": "Sanitation pressure",
+          "points": 2
+        }
+      ],
+      "interest": {},
+      "goal": "Find enough provisions",
+      "stock": {
+        "food_person_days": null,
+        "potable_water_person_days": null,
+        "fuel": null,
+        "medicine": null
+      },
+      "last_turn": null
+    },
+    {
+      "id": "homewood",
+      "name": "JHU Homewood",
+      "population": 420,
+      "power": 2,
+      "action_die": 8,
+      "cohesion": 2,
+      "dominion": 0,
+      "trouble": 3,
+      "features": [
+        "Engineering and campus security team",
+        "Improvised electronics and workshops"
+      ],
+      "problems": [
+        {
+          "name": "Unreliable power",
+          "points": 2
+        },
+        {
+          "name": "Food shortages",
+          "points": 1
+        }
+      ],
+      "interest": {},
+      "goal": "Keep critical services alive",
+      "stock": {
+        "food_person_days": null,
+        "potable_water_person_days": null,
+        "fuel": null,
+        "medicine": null
+      },
+      "last_turn": null
+    },
+    {
+      "id": "zoo",
+      "name": "Maryland Zoo",
+      "population": 180,
+      "power": 1,
+      "action_die": 6,
+      "cohesion": 1,
+      "dominion": 0,
+      "trouble": 3,
+      "features": [
+        "Keepers and veterinary expertise",
+        "Existing animal-care facilities"
+      ],
+      "problems": [
+        {
+          "name": "Animal feed and welfare",
+          "points": 2
+        },
+        {
+          "name": "Human rations",
+          "points": 1
+        }
+      ],
+      "interest": {},
+      "goal": "Care for people and animals",
+      "stock": {
+        "food_person_days": null,
+        "potable_water_person_days": null,
+        "fuel": null,
+        "medicine": null
+      },
+      "last_turn": null
+    },
+    {
+      "id": "mtwash",
+      "name": "Mount Washington Mill",
+      "population": 160,
+      "power": 1,
+      "action_die": 6,
+      "cohesion": 1,
+      "dominion": 0,
+      "trouble": 3,
+      "features": [
+        "Artisan workshops and shared tools"
+      ],
+      "problems": [
+        {
+          "name": "Food scarcity",
+          "points": 2
+        },
+        {
+          "name": "Uncertain authority",
+          "points": 1
+        }
+      ],
+      "interest": {},
+      "goal": "Keep workshop and refuge functioning",
+      "stock": {
+        "food_person_days": null,
+        "potable_water_person_days": null,
+        "fuel": null,
+        "medicine": null
+      },
+      "last_turn": null
+    },
+    {
+      "id": "hampden",
+      "name": "Hampden / Mill Centre",
+      "population": 280,
+      "power": 1,
+      "action_die": 6,
+      "cohesion": 1,
+      "dominion": 0,
+      "trouble": 3,
+      "features": [
+        "Tradespeople and neighborhood volunteers"
+      ],
+      "problems": [
+        {
+          "name": "Food scarcity",
+          "points": 2
+        },
+        {
+          "name": "Missing residents",
+          "points": 1
+        }
+      ],
+      "interest": {},
+      "goal": "Account for neighbors",
+      "stock": {
+        "food_person_days": null,
+        "potable_water_person_days": null,
+        "fuel": null,
+        "medicine": null
+      },
+      "last_turn": null
+    },
+    {
+      "id": "sandtown",
+      "name": "Sandtown",
+      "population": 350,
+      "power": 2,
+      "action_die": 8,
+      "cohesion": 2,
+      "dominion": 0,
+      "trouble": 3,
+      "features": [
+        "Fictional coalition with neighborhood relationships",
+        "Experienced collective organization"
+      ],
+      "problems": [
+        {
+          "name": "Food scarcity",
+          "points": 2
+        },
+        {
+          "name": "Leadership disputes",
+          "points": 1
+        }
+      ],
+      "interest": {},
+      "goal": "Hold coalition together",
+      "stock": {
+        "food_person_days": null,
+        "potable_water_person_days": null,
+        "fuel": null,
+        "medicine": null
+      },
+      "last_turn": null
+    },
+    {
+      "id": "bolton",
+      "name": "Bolton Hill",
+      "population": 220,
+      "power": 1,
+      "action_die": 6,
+      "cohesion": 1,
+      "dominion": 0,
+      "trouble": 3,
+      "features": [
+        "Residents and fictional Syndicate affiliates"
+      ],
+      "problems": [
+        {
+          "name": "Contested authority",
+          "points": 2
+        },
+        {
+          "name": "Supply shortages",
+          "points": 1
+        }
+      ],
+      "interest": {},
+      "goal": "Negotiate a durable arrangement",
+      "stock": {
+        "food_person_days": null,
+        "potable_water_person_days": null,
+        "fuel": null,
+        "medicine": null
+      },
+      "last_turn": null
+    },
+    {
+      "id": "churches",
+      "name": "West Baltimore churches",
+      "population": 650,
+      "power": 2,
+      "action_die": 8,
+      "cohesion": 2,
+      "dominion": 0,
+      "trouble": 3,
+      "features": [
+        "Congregational mutual aid",
+        "Communal relief volunteers"
+      ],
+      "problems": [
+        {
+          "name": "Too many dependents for stocks",
+          "points": 2
+        },
+        {
+          "name": "Coordination across sites",
+          "points": 1
+        }
+      ],
+      "interest": {},
+      "goal": "Keep congregations supplied",
+      "stock": {
+        "food_person_days": null,
+        "potable_water_person_days": null,
+        "fuel": null,
+        "medicine": null
+      },
+      "last_turn": null
+    },
+    {
+      "id": "police",
+      "name": "Municipal / police remnant",
+      "population": 480,
+      "power": 2,
+      "action_die": 8,
+      "cohesion": 2,
+      "dominion": 0,
+      "trouble": 3,
+      "features": [
+        "Continuing chain of command",
+        "Emergency coordination staff"
+      ],
+      "problems": [
+        {
+          "name": "Contested mandate",
+          "points": 2
+        },
+        {
+          "name": "Supplies short",
+          "points": 1
+        }
+      ],
+      "interest": {},
+      "goal": "Maintain public order and legitimacy",
+      "stock": {
+        "food_person_days": null,
+        "potable_water_person_days": null,
+        "fuel": null,
+        "medicine": null
+      },
+      "last_turn": null
+    },
+    {
+      "id": "woodberry",
+      "name": "Woodberry / Clipper Mill",
+      "population": 130,
+      "power": 1,
+      "action_die": 6,
+      "cohesion": 1,
+      "dominion": 0,
+      "trouble": 3,
+      "features": [
+        "Machinists and repair workshops"
+      ],
+      "problems": [
+        {
+          "name": "Energy shortage",
+          "points": 2
+        },
+        {
+          "name": "Food shortage",
+          "points": 1
+        }
+      ],
+      "interest": {},
+      "goal": "Keep machinery useful",
+      "stock": {
+        "food_person_days": null,
+        "potable_water_person_days": null,
+        "fuel": null,
+        "medicine": null
+      },
+      "last_turn": null
+    },
+    {
+      "id": "port",
+      "name": "Locust Point / port",
+      "population": 320,
+      "power": 2,
+      "action_die": 8,
+      "cohesion": 2,
+      "dominion": 0,
+      "trouble": 3,
+      "features": [
+        "Maritime and industrial skills",
+        "Organized work crews"
+      ],
+      "problems": [
+        {
+          "name": "Supply coordination failure",
+          "points": 2
+        },
+        {
+          "name": "Isolation",
+          "points": 1
+        }
+      ],
+      "interest": {},
+      "goal": "Restore safe civilian commerce",
+      "stock": {
+        "food_person_days": null,
+        "potable_water_person_days": null,
+        "fuel": null,
+        "medicine": null
+      },
+      "last_turn": null
+    },
+    {
+      "id": "reservoir",
+      "name": "Reservoir Hill",
+      "population": 150,
+      "power": 1,
+      "action_die": 6,
+      "cohesion": 1,
+      "dominion": 0,
+      "trouble": 3,
+      "features": [
+        "Mutual-aid organizers and families"
+      ],
+      "problems": [
+        {
+          "name": "Medical needs",
+          "points": 2
+        },
+        {
+          "name": "Food shortages",
+          "points": 1
+        }
+      ],
+      "interest": {},
+      "goal": "Care for vulnerable residents",
+      "stock": {
+        "food_person_days": null,
+        "potable_water_person_days": null,
+        "fuel": null,
+        "medicine": null
+      },
+      "last_turn": null
+    }
+  ],
+  "external": {
+    "id": "outside",
+    "power": 5,
+    "action_die": 20,
+    "cohesion": 5,
+    "dominion": 10,
+    "features": [
+      "National administrative and logistics capacity",
+      "Observation and research apparatus",
+      "Functioning outside communications and public institutions"
+    ],
+    "problems": [
+      {
+        "name": "Competing mandates",
+        "points": 3
+      },
+      {
+        "name": "Secrecy/scandal risk",
+        "points": 2
+      },
+      {
+        "name": "Public and legal opposition",
+        "points": 2
+      },
+      {
+        "name": "Containment uncertainty",
+        "points": 1
+      }
+    ],
+    "trouble": 8,
+    "interest": {},
+    "strands": [
+      {
+        "id": "research",
+        "influence": 2,
+        "goal": "Continue observation"
+      },
+      {
+        "id": "containment",
+        "influence": 2,
+        "goal": "Maintain isolation"
+      },
+      {
+        "id": "sterilization",
+        "influence": 2,
+        "goal": "Terminate zone; GM approval"
+      },
+      {
+        "id": "purification",
+        "influence": 2,
+        "goal": "Oppose rescue"
+      },
+      {
+        "id": "redevelopment",
+        "influence": 2,
+        "goal": "Future property claims"
+      },
+      {
+        "id": "humanitarian",
+        "influence": 2,
+        "goal": "Treatment and relief"
+      },
+      {
+        "id": "accountability",
+        "influence": 2,
+        "goal": "Expose abuses"
+      },
+      {
+        "id": "free_baltimore",
+        "influence": 2,
+        "goal": "Autonomy and aid"
+      },
+      {
+        "id": "families_media",
+        "influence": 2,
+        "goal": "Rescue and testimony"
+      },
+      {
+        "id": "commercial_foreign",
+        "influence": 2,
+        "goal": "Information and commerce"
+      }
+    ],
+    "clocks": {
+      "sterilization": 3,
+      "accountability": 1,
+      "reconstruction": 2,
+      "research_commitment": 6
+    }
+  },
+  "cohorts": {
+    "A1": {
+      "scheduled_day": 14,
+      "pregens": [
+        {
+          "name": "Marcus Reed",
+          "age": 38,
+          "occupation": "Veteran / security",
+          "initial_goal": "Daughter in Towson",
+          "assignment": "unselected"
+        },
+        {
+          "name": "Elena Park",
+          "age": 29,
+          "occupation": "Electrical engineer",
+          "initial_goal": "Colleagues; independent electricity",
+          "assignment": "unselected"
+        },
+        {
+          "name": "Denise Carter",
+          "age": 44,
+          "occupation": "Paramedic",
+          "initial_goal": "Family and emergency personnel",
+          "assignment": "unselected"
+        },
+        {
+          "name": "Isaiah Brooks",
+          "age": 26,
+          "occupation": "Courier / former dealer",
+          "initial_goal": "Younger brother",
+          "assignment": "unselected"
+        },
+        {
+          "name": "Rachel Levin",
+          "age": 35,
+          "occupation": "Lab technician",
+          "initial_goal": "Discover the study’s purpose",
+          "assignment": "unselected"
+        },
+        {
+          "name": "Frank Kowalski",
+          "age": 52,
+          "occupation": "Industrial mechanic",
+          "initial_goal": "Wife and adult children",
+          "assignment": "unselected"
+        },
+        {
+          "name": "Maya Thompson",
+          "age": 24,
+          "occupation": "Athlete / trainer",
+          "initial_goal": "Friends in Charles Village",
+          "assignment": "unselected"
+        },
+        {
+          "name": "Anthony Delgado",
+          "age": 47,
+          "occupation": "Restaurant manager",
+          "initial_goal": "Employees and a viable refuge",
+          "assignment": "unselected"
+        },
+        {
+          "name": "Sarah Whitfield",
+          "age": 32,
+          "occupation": "Journalist",
+          "initial_goal": "Tell the outside world",
+          "assignment": "unselected"
+        },
+        {
+          "name": "Daniel Price",
+          "age": 41,
+          "occupation": "Landscaper",
+          "initial_goal": "Self-sufficient community",
+          "assignment": "unselected"
+        },
+        {
+          "name": "Priya Shah",
+          "age": 28,
+          "occupation": "JHU robotics PhD student",
+          "initial_goal": "Homewood labmates",
+          "assignment": "unselected"
+        },
+        {
+          "name": "James McKenna",
+          "age": 46,
+          "occupation": "Construction foreman",
+          "initial_goal": "Wife and children",
+          "assignment": "unselected"
+        },
+        {
+          "name": "Alex Mercer",
+          "age": 27,
+          "occupation": "Medical student / Mars aspirant",
+          "initial_goal": "Build a self-sustaining community",
+          "assignment": "unselected"
+        }
+      ]
+    },
+    "A2": {
+      "scheduled_day": 30,
+      "population": 8,
+      "status": "proposed",
+      "support": "stable"
+    },
+    "A3": {
+      "scheduled_day": 90,
+      "population": 8,
+      "status": "proposed",
+      "support": "stable"
+    },
+    "A4": {
+      "scheduled_day": 365,
+      "population": 8,
+      "status": "proposed",
+      "support": "stable"
+    },
+    "A5": {
+      "scheduled_day": null,
+      "population": 4,
+      "status": "proposed",
+      "support": "stable"
+    }
+  },
+  "validators": [
+    {
+      "name": "original + arrivals = living + zombies + dead + escaped",
+      "ok": true,
+      "detail": {
+        "lhs": 900000,
+        "rhs": 900000
+      }
+    },
+    {
+      "name": "organized + dispersed = living",
+      "ok": true,
+      "detail": {
+        "split": 20000,
+        "living": 20000
+      }
+    },
+    {
+      "name": "sum of enclave populations = organized",
+      "ok": true,
+      "detail": {
+        "enclave_sum": 4820,
+        "organized": 4820
+      }
+    },
+    {
+      "name": "trouble = sum of problem points (every enclave)",
+      "ok": true,
+      "detail": {
+        "violations": []
+      }
+    },
+    {
+      "name": "no negative stocks",
+      "ok": true,
+      "detail": {
+        "violations": []
+      }
+    }
+  ]
+}

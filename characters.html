@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Characters</title>
+<link rel="stylesheet" href="assets/characters.css">
+<link rel="stylesheet" href="assets/nav.css">
+</head>
+<body>
+<nav class="sitenav" aria-label="Site"><a href="index.html">Home</a><a href="characters.html" aria-current="page">Characters</a><a href="map.html">Map</a><a href="ward.html">Ward</a><a href="dice.html">Dice</a><a href="guide.html">Player Guide</a></nav>
+<header>
+  <h1>Characters</h1>
+  <p class="meta"><span id="clock">&hellip;</span> &nbsp; <a href="dice.html" style="color:var(--accent)">Dice</a></p>
+</header>
+<div id="error" role="alert" hidden></div>
+<main>
+  <section id="roster" aria-label="Roster"></section>
+  <section id="sheet" aria-live="polite"><p class="hint">Select a character to see the full sheet.</p></section>
+</main>
+<footer>Fictional characters. Sheets show the state the table has recorded.</footer>
+<script src="assets/dice.js"></script>
+<script src="assets/dice_ui.js"></script>
+<script src="assets/characters.js"></script>
+</body>
+</html>

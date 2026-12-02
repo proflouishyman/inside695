@@ -1,0 +1,67 @@
+/* Player guide styles. Palette and fonts are copied from ward.css (kept separate because ward.css
+   also styles page-level layout that would conflict with this document layout). */
+:root {
+  --bg: #06090b; --panel: #0d1417; --line: #1d2c30; --text: #cfe0dc; --dim: #6f8681;
+  --accent: #3dff9a; --accent-dim: #1f8f58; --room: #0f1d1f; --err: #ff6b6b;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+html, body { margin: 0; background: #06090b; color: var(--text); }
+body { font: 16px/1.6 Georgia, "Iowan Old Style", "Times New Roman", serif; overflow-x: hidden; }
+header { padding: 16px; border-bottom: 1px solid var(--line); }
+header h1 { margin: 0; font-size: 1.4rem; letter-spacing: .08em; text-transform: uppercase; font-weight: normal; }
+.meta { margin: 4px 0 0; color: var(--accent); font-family: "SF Mono", Menlo, Consolas, monospace; font-size: .85rem; }
+.meta::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%;
+  background: var(--accent); box-shadow: 0 0 8px var(--accent); }
+
+.layout { display: block; max-width: 1100px; margin: 0 auto; }
+/* Mobile: the TOC is a sticky, horizontally scrolling bar. */
+#toc { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line);
+  display: flex; gap: 6px; overflow-x: auto; padding: 8px 12px; white-space: nowrap; -webkit-overflow-scrolling: touch; }
+#toc .toc-title { display: none; }
+#toc a { color: var(--dim); text-decoration: none; font: .8rem "SF Mono", Menlo, Consolas, monospace;
+  padding: 4px 8px; border: 1px solid var(--line); border-radius: 3px; flex: 0 0 auto; }
+#toc a.active, #toc a:hover { color: var(--accent); border-color: var(--accent-dim); }
+#toc a.sub { display: none; }
+main { padding: 8px 16px 48px; min-width: 0; }
+
+h2 { font-weight: normal; font-size: 1.35rem; color: var(--accent); margin: 40px 0 8px; padding-bottom: 6px;
+  border-bottom: 1px solid var(--line); letter-spacing: .04em; }
+h3 { font-weight: normal; font-size: 1.1rem; color: var(--text); margin: 28px 0 6px; letter-spacing: .03em; }
+h3::before { content: "// "; color: var(--accent-dim); font-family: monospace; }
+p, li { max-width: 70ch; }
+ul, ol { padding-left: 22px; }
+li { margin-bottom: 4px; }
+a { color: var(--accent); }
+code, .cite { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: .85em; }
+.cite { color: var(--dim); white-space: nowrap; }
+strong { color: #e6f4f0; font-weight: 600; }
+
+.callout { background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent);
+  padding: 10px 14px; margin: 16px 0; max-width: 70ch; }
+.callout.warn { border-left-color: var(--err); }
+.callout p { margin: 4px 0; }
+
+.tablewrap { overflow-x: auto; margin: 12px 0; max-width: 100%; }
+table { border-collapse: collapse; font-size: .92rem; min-width: 280px; }
+th, td { border: 1px solid var(--line); padding: 5px 10px; text-align: left; vertical-align: top; }
+th { background: var(--panel); color: var(--accent); font-weight: normal; font-family: "SF Mono", Menlo, Consolas, monospace; font-size: .8rem; }
+td.num, th.num { text-align: center; }
+
+.card { background: var(--panel); border: 1px solid var(--accent-dim); padding: 4px 16px 16px; margin: 16px 0; }
+.card h3 { margin-top: 18px; }
+.cols { display: grid; grid-template-columns: 1fr; gap: 0 24px; }
+
+footer { padding: 16px; color: var(--dim); font-size: .8rem; border-top: 1px solid var(--line); }
+
+@media (min-width: 900px) {
+  .layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 8px; }
+  #toc { position: sticky; top: 0; align-self: start; max-height: 100vh; flex-direction: column; overflow-y: auto; overflow-x: hidden;
+    border-bottom: 0; border-right: 1px solid var(--line); padding: 20px 12px; white-space: normal; gap: 4px; }
+  #toc .toc-title { display: block; color: var(--dim); font: .75rem monospace; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 6px; }
+  #toc a { border: 0; padding: 3px 6px; }
+  #toc a.sub { display: block; margin-left: 12px; font-size: .75rem; }
+  .cols { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) { header h1 { font-size: 1.1rem; } }
+@media print { #toc { display: none; } body { background: #fff; color: #000; } .card { break-inside: avoid; } }

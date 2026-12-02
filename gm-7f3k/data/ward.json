@@ -1,0 +1,253 @@
+{
+  "schema": "inside695.gm.ward/1",
+  "generated_at": "2026-12-02T16:38:36+00:00",
+  "sites": [
+    {
+      "schema": "inside695.site.gm/1",
+      "site_id": "poi_001",
+      "title": "Recovery Ward (fictional)",
+      "zones": [
+        {
+          "id": "A",
+          "name": "Recovery room",
+          "scene_feature": "Thirteen awake volunteers; quiet hum; status display.",
+          "layout": {
+            "x": 60,
+            "y": 270,
+            "w": 260,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "recovery_log",
+              "player_text": "A1: scheduled recovery complete; 14 days elapsed.",
+              "gm_note": "Not ordinary sleep; successful suspension."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "hospital gowns",
+              "qty": 13,
+              "unit": "gown",
+              "provisional": true
+            },
+            {
+              "item": "bedding sets",
+              "qty": 13,
+              "unit": "set",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Thirteen A1 volunteers awaken with memory intact; immunity is secret. Ordinary clinical furniture; no useful weapons by default."
+        },
+        {
+          "id": "B",
+          "name": "Suspended subjects",
+          "scene_feature": "Later cohorts; unopened privacy curtains; support dashboard.",
+          "layout": {
+            "x": 60,
+            "y": 50,
+            "w": 260,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "support_dashboard",
+              "player_text": "A support dashboard shows routine status for the sleeping cohorts.",
+              "gm_note": "Support system reads stable, maintenance due in seven days; a narrative clock, not facility information."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "later suspended subjects (autonomous support, not a recoverable stockpile)",
+              "qty": 28,
+              "unit": "subject",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Autonomous fictional support. Counts for later sleepers (A2 8, A3 8, A4 8, A5 4) are a proposal."
+        },
+        {
+          "id": "C",
+          "name": "Staff commons",
+          "scene_feature": "Abandoned staff mugs, ration remnants and an incomplete duty roster.",
+          "layout": {
+            "x": 400,
+            "y": 50,
+            "w": 260,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "duty_roster",
+              "player_text": "An incomplete duty roster.",
+              "gm_note": "Placement and interpretation not given in the Awakening source; staff left mid-schedule."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "shelf-stable snacks",
+              "qty": 12,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "sealed drinks",
+              "qty": 8,
+              "unit": "potable person-day",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Communal stock, not a per-PC reward."
+        },
+        {
+          "id": "D",
+          "name": "Belongings room",
+          "scene_feature": "Labeled personal bags; everyday clothing and phones.",
+          "layout": {
+            "x": 60,
+            "y": 490,
+            "w": 260,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "personal_phones",
+              "player_text": "Personal phones: missed messages, date and time, uneven connection.",
+              "gm_note": "The city suffered a disaster; families may be outside or inside."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "personal bags (clothing, ID, keys, wallet, phone if appropriate)",
+              "qty": 13,
+              "unit": "bag",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Individualized; no profession-specific equipment unless GM approves."
+        },
+        {
+          "id": "E",
+          "name": "Research records",
+          "scene_feature": "A/B schedule and interrupted staff correspondence.",
+          "layout": {
+            "x": 400,
+            "y": 490,
+            "w": 260,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "cohort_schedule",
+              "player_text": "Cohort schedule: A2 30 days; A3 90; A4 365; A5 schedule withheld.",
+              "gm_note": "Other subjects are still suspended; date for A5 genuinely unknown."
+            },
+            {
+              "id": "interrupted_message",
+              "player_text": "Interrupted message: Group B emergency; A subjects not to be disturbed.",
+              "gm_note": "B was related to the outbreak; not evidence of the whole conspiracy."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "distinct clue records",
+              "qty": 3,
+              "unit": "record",
+              "provisional": true
+            },
+            {
+              "item": "shared workstation (nonfunctional on battery until a service check)",
+              "qty": 1,
+              "unit": "workstation",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Three distinct clue records live here or nearby; no single clue is required."
+        },
+        {
+          "id": "F",
+          "name": "Public transition area",
+          "scene_feature": "Signs of hurried departure; first glimpse of broader hospital; choose further fictional exploration.",
+          "layout": {
+            "x": 740,
+            "y": 490,
+            "w": 220,
+            "h": 150
+          },
+          "discoverables": [],
+          "inventory": [],
+          "gm_notes": "Optional first encounter: one motionless zombie, or a frightened hospital employee with incomplete information. Avoid forcing a fight."
+        }
+      ],
+      "edges": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "A",
+          "D"
+        ],
+        [
+          "B",
+          "C"
+        ],
+        [
+          "C",
+          "E"
+        ],
+        [
+          "D",
+          "E"
+        ],
+        [
+          "E",
+          "F"
+        ]
+      ],
+      "clocks": {
+        "support_status": "stable",
+        "maintenance_due_day": 21
+      }
+    }
+  ],
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_001",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": "E",
+        "visited": [
+          "A",
+          "C",
+          "E"
+        ],
+        "found": [
+          "cohort_schedule"
+        ]
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_001",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": "A",
+        "visited": [
+          "A"
+        ],
+        "found": []
+      }
+    }
+  ]
+}
