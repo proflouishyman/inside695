@@ -133,7 +133,7 @@
   // Attack (bk 44-45; Traumatic Hits ON): d20 + attack bonus >= target AC; nat 1 misses, nat 20 hits.
   // Hit: damage dice, never below Shock X when target AC <= Y; Trauma Die >= target's Trauma Target
   // multiplies total damage by the Trauma Rating. Miss: Shock X applies if target AC <= Y. Damage >= 0.
-  // No-AC targets (targetAC null/undefined or autoHit true; zombies, bk 222): no d20, automatic hit, Shock
+  // No-AC targets (targetAC null/undefined or autoHit true; GM-declared no-AC targets, bk 222): no d20, automatic hit, Shock
   // irrelevant, straight to damage. Weapons non-lethal by default (bk 79 "^", isNonLethalWeapon(weaponName))
   // roll no Trauma Die (bk 45) unless lethal is true.
   // Dice are consumed in the same order as campaign.py: d20 (unless auto-hit), damage, trauma die (hit, lethal only).
