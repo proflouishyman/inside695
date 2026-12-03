@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.ward/1",
-  "generated_at": "2026-12-02T23:40:59+00:00",
+  "generated_at": "2026-12-02T23:58:17+00:00",
   "sites": [
     {
       "schema": "inside695.site.gm/1",
@@ -2588,6 +2588,1396 @@
         [
           "U2",
           "U4"
+        ]
+      ],
+      "clocks": {
+        "support_status": "critical",
+        "maintenance_due_day": 0
+      }
+    },
+    {
+      "schema": "inside695.site.gm/1",
+      "site_id": "poi_151",
+      "title": "Butchers Hill Italianate townhouse",
+      "zones": [
+        {
+          "id": "B1",
+          "name": "Basement kitchen and servants' hall",
+          "scene_feature": "A low brick-floored kitchen under the street, with a cast-iron range, a long scrubbed table, a dumbwaiter hatch in the wall and a window well onto the area.",
+          "layout": {
+            "x": 55,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "bh_kitchen_range",
+              "player_text": "The black iron range is warm; a kettle sits on the back and a stack of split pallet wood lies in a coal scuttle.",
+              "gm_note": "The range burns scrap wood and old coal; it is the only hot water in the house. Smoke from the flue is visible from the park."
+            },
+            {
+              "id": "bh_kitchen_dumbwaiter",
+              "player_text": "A small wooden hatch in the wall hides a rope-hung dumbwaiter that rises through the house.",
+              "gm_note": "Carries sound and small objects to the dining room (G4). A thin person could not fit; a child could."
+            },
+            {
+              "id": "bh_kitchen_ledger",
+              "player_text": "A housekeeping ledger lists jars, tins and bottles by shelf, with a running count crossed off each evening.",
+              "gm_note": "The household's total stock, honestly kept. Rationed for a long wait; Dolores will bargain over it."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "canned and jarred pantry stock (on the servants' shelves, counted by Dolores)",
+              "qty": 6,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "boiled water in jugs (covered jugs by the range)",
+              "qty": 4,
+              "unit": "potable person-day",
+              "provisional": true
+            },
+            {
+              "item": "iron skillets and a meat cleaver (on the rack)",
+              "qty": 2,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "The old working floor of the house, still used: with the grid gone the family cooks here on the range and the housekeeper sleeps near the warmth. Dolores Whitcombe is awake and works here.",
+          "hazards": [],
+          "npcs": [
+            {
+              "id": "bh_dolores_whitcombe",
+              "name": "Dolores Whitcombe",
+              "age": 61,
+              "job": "Live-in housekeeper and cook",
+              "want": "To keep the Ashbys fed and calm and to see Constance's medicine restocked.",
+              "fear": "Strangers who see the stock, and Lawrence's temper with the shotgun.",
+              "true_fact": "She has quietly shorted her own meals for two weeks and has counted the household down to about a month of rationed food.",
+              "mistaken_belief": "That the National Guard will clear the neighbourhood soon and she is only to hold the house until then.",
+              "reason_to_cooperate": "Constance's heart pills run out in days; she will open the door to anyone who can find them.",
+              "gm_notes": "Practical, dry, kind. She sets terms: food for a promise. She controls the back door and will not let the party near Constance without Lawrence's word."
+            }
+          ],
+          "exits": []
+        },
+        {
+          "id": "B2",
+          "name": "Coal and wine cellar",
+          "scene_feature": "A vaulted brick cellar with a coal bin, a wine rack of dusty bottles, a sealed hatch to the yard and the cool smell of stone.",
+          "layout": {
+            "x": 310,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "bh_cellar_wine",
+              "player_text": "A rack of old bottles, mostly claret and port, lies behind a lattice with a brass padlock.",
+              "gm_note": "Valuable trade goods and a sedative for the nervous. Not food or water."
+            },
+            {
+              "id": "bh_cellar_carboys",
+              "player_text": "Glass carboys of water sit in the coolest corner, each marked with a date in grease pencil.",
+              "gm_note": "The household's water reserve."
+            },
+            {
+              "id": "bh_cellar_hatch",
+              "player_text": "A slanted iron coal hatch is bolted from inside, with a gap of grey daylight round its rim.",
+              "gm_note": "A quiet way in or out to the yard if the bolt is oiled; otherwise Noticeable to the yard group."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "carboys of stored water (cool corner, sealed)",
+              "qty": 8,
+              "unit": "potable person-day",
+              "provisional": true
+            },
+            {
+              "item": "claret and port, bottles (behind the padlocked lattice)",
+              "qty": 6,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "coal, sacks (in the coal bin)",
+              "qty": 3,
+              "unit": "bag",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "The family's reserve. Water stored in carboys. A coal chute hatch opens to the rear yard Y1.",
+          "hazards": [
+            {
+              "kind": "environment",
+              "summary": "The coal hatch bolt is rusty and shrieks when moved.",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": "Drawing the bolt without oil is a Noticeable disturbance (1 on d6) to the group in the rear yard Y1.",
+              "avoidance": "Oil the bolt with the lamp oil from the range shelf, or work it slowly."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "Y0",
+          "name": "Marble stoop and front steps",
+          "scene_feature": "Tall marble steps climb to a high stoop and a paneled door under a carved hood, facing the park across the street.",
+          "layout": {
+            "x": 595,
+            "y": 380,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "bh_stoop_marble",
+              "player_text": "Seven white marble steps rise to the door, the top one worn to a dish, with an iron boot scraper at the rail.",
+              "gm_note": "Real Baltimore tradition of marble steps; texture."
+            },
+            {
+              "id": "bh_stoop_bell",
+              "player_text": "A brass bell-pull hangs beside the door, tied back with a strip of cloth so that it cannot ring.",
+              "gm_note": "The Ashbys do not want knocking or bells; a knock is Quiet only if soft."
+            },
+            {
+              "id": "bh_stoop_park",
+              "player_text": "Across the street the park's trees and grass roll away to a pale tower and the whole open edge is plain to see.",
+              "gm_note": "From the stoop the park edge is visible; so is the stoop from the park. Anyone on the steps is seen by the whole block."
+            }
+          ],
+          "inventory": [],
+          "gm_notes": "Front of the house. The raised basement means the steps are tall. Two dormant park-goers died on the lower steps and sit against the rail.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "G1",
+          "name": "Entrance hall and stair",
+          "scene_feature": "A narrow side hall with a black-and-white tiled floor, a hat stand, a gas bracket and a curving stair rising under a long window.",
+          "layout": {
+            "x": 850,
+            "y": 380,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "bh_hall_bells",
+              "player_text": "A string of brass sleigh bells hangs across the foot of the stair at ankle height, tied to a nail.",
+              "gm_note": "Lawrence's alarm: crossing without care jingles. It alerts the household, and a loud jangle carries to the stoop."
+            },
+            {
+              "id": "bh_hall_tile",
+              "player_text": "The tiled floor is black and white marble squares, scrubbed, with a ring of dried mud round the bench by the door.",
+              "gm_note": "Texture; the household uses the back door only."
+            },
+            {
+              "id": "bh_hall_stand",
+              "player_text": "A walking-stick stand holds an umbrella, a cane with a brass handle and a heavy blackthorn stick.",
+              "gm_note": "Improvised weapons: blackthorn stick (club)."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "blackthorn walking stick (in the hall stand)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "The hall runs the full length down the right party wall to the dining room. Stairs go up to U1 and down (door under the stair) to B1. The front door is bolted and wedged with a hall bench.",
+          "hazards": [
+            {
+              "kind": "environment",
+              "summary": "A string of brass bells across the stair foot jingles when crossed.",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": "Crossing without noticing is a Noticeable disturbance (1 on d6) to the group on the stoop Y0.",
+              "avoidance": "Step over the string or lift the nail quietly."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "G2",
+          "name": "Front parlor",
+          "scene_feature": "A tall parlor with three floor-length windows over the park, a marble mantel, a gilt pier mirror between the windows and a glass-fronted cabinet of china.",
+          "layout": {
+            "x": 595,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "bh_parlor_windows",
+              "player_text": "The tall windows run nearly to the floor; through a gap in the quilt the park's tree line, a boat lake and the far tower are clear.",
+              "gm_note": "Vantage over Patterson Park: a watcher sees movement on the lawns and the road at the park edge; at night shapes at the water."
+            },
+            {
+              "id": "bh_parlor_mirror",
+              "player_text": "A gilt pier mirror between the windows throws the room back; its lower corner is chipped and a candle stub sits at its foot.",
+              "gm_note": "Texture; a mirror signal could be sent across the street with sunlight."
+            },
+            {
+              "id": "bh_parlor_cabinet",
+              "player_text": "The china cabinet holds Staffordshire figures, a silver tea set and a bundle of letters tied with ribbon.",
+              "gm_note": "Silver is trade/barter value only. Letters speak of Lawrence's son in Annapolis."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "silver tea service (in the china cabinet)",
+              "qty": 1,
+              "unit": "set",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "The room for company, now shuttered with sheets and a quilt. Ceilings are 12 feet. It is the best daytime vantage in the house after the third floor.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "G3",
+          "name": "Library",
+          "scene_feature": "A book-lined back parlor with a green-shaded lamp, a leather chair, a fireplace and a man with a double-barrelled shotgun across his knees.",
+          "layout": {
+            "x": 850,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "bh_library_chart",
+              "player_text": "A harbor chart of the Chesapeake hangs framed above the mantel with a pencilled route marked toward the Bay.",
+              "gm_note": "Lawrence planned to sail the family out; the boat at Canton is a mile away and unreachable by road now."
+            },
+            {
+              "id": "bh_library_log",
+              "player_text": "A tall desk holds an open day-book in two hands, the entries timed and terse, each headed with a number.",
+              "gm_note": "The park log kept by Theo and Lawrence: lights at the boat lake, trucks on Eastern Avenue, a night when figures crossed the lawns in a column."
+            },
+            {
+              "id": "bh_library_shelves",
+              "player_text": "Behind a row of law reports a small steel box hides a flashlight, batteries and a first-aid kit.",
+              "gm_note": "Real salvage: first-aid kit and 4 batteries."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "double-barrelled shotgun shells (in a cigar box in the desk)",
+              "qty": 8,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "first-aid kit (steel box behind the law reports)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "flashlight and spare batteries (steel box behind the law reports)",
+              "qty": 1,
+              "unit": "set",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Lawrence's post. He is awake and armed, in the chair by the pocket doors. A double gun with eight shells; he will not use it on someone who speaks calmly.",
+          "hazards": [],
+          "npcs": [
+            {
+              "id": "bh_lawrence_ashby",
+              "name": "Lawrence Ashby",
+              "age": 72,
+              "job": "Retired marine-insurance broker",
+              "want": "To keep Constance alive and the house held until help arrives.",
+              "fear": "Losing her and being outnumbered; the park at night.",
+              "true_fact": "He has fired the gun once, on Day 5, at a figure on the stoop who did not stop; he has not forgiven himself.",
+              "mistaken_belief": "That the Guard cordon will fall back to the stadium and sweep the neighborhood.",
+              "reason_to_cooperate": "Constance's heart pills are nearly gone; he will pay in food, wine and the park log for them.",
+              "gm_notes": "Courtly, stern, tired. Speaks in full sentences and does not wave the gun. Turns hard if the party threatens Constance, the housekeeper, or Theo."
+            }
+          ],
+          "exits": []
+        },
+        {
+          "id": "G4",
+          "name": "Dining room and pantry",
+          "scene_feature": "A deep dining room with a mahogany table, a pocketed sideboard, a swinging door to a butler's pantry and a rear door onto a brick-walled yard.",
+          "layout": {
+            "x": 595,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "bh_dining_sideboard",
+              "player_text": "The sideboard drawers hold silver flatware, linen napkins, six beeswax candles and a box of kitchen matches.",
+              "gm_note": "6 candles (items)."
+            },
+            {
+              "id": "bh_dining_pantry",
+              "player_text": "The butler's pantry shelves hold flour, oatmeal, tinned fish and a locked tea caddy full of sugar.",
+              "gm_note": "The dry stores: this is the main food stock above ground."
+            },
+            {
+              "id": "bh_dining_pump",
+              "player_text": "A cast-iron hand pump on the pantry sink draws grey water from a cistern.",
+              "gm_note": "Cistern water must be boiled; a finite small supply."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "beeswax candles (in the sideboard)",
+              "qty": 6,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "flour, oats and tinned fish (butler's pantry shelves)",
+              "qty": 6,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "cistern water (hand pump, boil first)",
+              "qty": 2,
+              "unit": "potable person-day",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "The back of the house. The table is laid with a candle and a half-eaten supper. A butler's pantry at the rear holds the household's dry stores and a hand pump.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "Y1",
+          "name": "Rear yard",
+          "scene_feature": "A small walled brick yard with a trellis of dead roses, an iron privy-sink drain, a coal chute and a plank gate onto the service alley.",
+          "layout": {
+            "x": 850,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "bh_yard_roses",
+              "player_text": "A wire trellis holds dead roses and one tomato plant in a bucket, fruiting.",
+              "gm_note": "1 ration-day of produce."
+            },
+            {
+              "id": "bh_yard_gate",
+              "player_text": "A plank gate to the service alley hangs on one hinge with a chain looped round the post.",
+              "gm_note": "The gate can be chained quietly; open it and the alley's two figures may turn."
+            },
+            {
+              "id": "bh_yard_chute",
+              "player_text": "A slanted iron coal-chute hatch sits in the ground against the house wall.",
+              "gm_note": "Leads to the cellar B2; bolted from inside."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "garden tomatoes (ripe, in a bucket)",
+              "qty": 1,
+              "unit": "ration-day",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Back of the house; a dormant neighbour in the corner.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "U1",
+          "name": "Upper landing",
+          "scene_feature": "A long landing along the party wall under a skylight, a runner worn pale and three closed doors with brass knobs.",
+          "layout": {
+            "x": 1135,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "bh_landing_skylight",
+              "player_text": "A skylight in the stair well throws grey light on a runner worn to the weave.",
+              "gm_note": "Texture; sound from the stair carries."
+            },
+            {
+              "id": "bh_landing_clock",
+              "player_text": "A tall case clock stands silent, its weights low, with a handwritten card 'not wound' tied to the pendulum.",
+              "gm_note": "Texture."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "brass oil lamp (on the landing shelf)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Hub of the second floor. The skylight lights the stair. Stairs continue up to T1.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "U2",
+          "name": "Front chamber",
+          "scene_feature": "A big front bedroom with floor-length windows over the park, a four-poster bed, a dressing table and an old woman propped against pillows with a rug over her knees.",
+          "layout": {
+            "x": 1390,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "bh_chamber_windows",
+              "player_text": "The windows are open a hand's width; the park's trees move below and a column of grey smoke stands up in the distance.",
+              "gm_note": "Vantage: a smoke column to the south over Eastern Avenue."
+            },
+            {
+              "id": "bh_chamber_pills",
+              "player_text": "A bedside tray holds a prescription bottle with two tablets left, a glass of water and a hand bell.",
+              "gm_note": "Constance's heart medicine: two doses left. She will not take the last."
+            },
+            {
+              "id": "bh_chamber_jewels",
+              "player_text": "A dressing-table drawer holds a velvet roll of rings, a gold watch and a rosary.",
+              "gm_note": "Valuables, barter only."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "heart medication tablets (bedside prescription bottle)",
+              "qty": 2,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Constance Ashby, 70, in bed, short of breath. The windows give a long view of the park to the Pagoda and the boat lake.",
+          "hazards": [],
+          "npcs": [
+            {
+              "id": "bh_constance_ashby",
+              "name": "Constance Ashby",
+              "age": 70,
+              "job": "Retired piano teacher",
+              "want": "To live to see her grandson safe and her son's voice on the radio.",
+              "fear": "Dying in this room while Lawrence watches.",
+              "true_fact": "She is taking half doses to stretch the tablets and her chest pain is worse than she lets on.",
+              "mistaken_belief": "That her son in Annapolis is on his way.",
+              "reason_to_cooperate": "She trusts anyone who is kind and will give them the park log and her late mother's hidden locket if they help.",
+              "gm_notes": "Warm, formidable, short of breath. She can tell the party about everyone on the block. A medic who stays an hour changes her mood."
+            }
+          ],
+          "exits": []
+        },
+        {
+          "id": "U3",
+          "name": "Dressing room and study",
+          "scene_feature": "A narrow room of wardrobes, a writing desk, a chaise and a washstand with a china basin and a pitcher.",
+          "layout": {
+            "x": 1135,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "bh_dressing_wardrobe",
+              "player_text": "A wardrobe holds wool coats, riding boots and two heavy oilskin slickers.",
+              "gm_note": "Clothing the party may need; boots and coats."
+            },
+            {
+              "id": "bh_dressing_desk",
+              "player_text": "The writing desk has stationery, ink and a half-written letter to a son, begun on Day 8.",
+              "gm_note": "Texture; the letter names the son's address in Annapolis (not a house number)."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "wool coats and oilskins (in the wardrobe)",
+              "qty": 3,
+              "unit": "set",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Lawrence's dressing room and Constance's writing room. Clean and orderly.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "U4",
+          "name": "Rear bedroom",
+          "scene_feature": "A rear bedroom with a high iron bed, a nursery rocking horse in the corner and two windows over a brick yard and the service alley.",
+          "layout": {
+            "x": 1390,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "bh_rear_blankets",
+              "player_text": "Wool blankets and feather quilts lie in a cedar chest at the bed foot.",
+              "gm_note": "Warmth; they also muffle noise."
+            },
+            {
+              "id": "bh_rear_view",
+              "player_text": "From the rear windows the yard, the alley and the backs of the next row are in plain view.",
+              "gm_note": "Vantage over the yard and alley; the dormant in the yard corner is visible."
+            },
+            {
+              "id": "bh_rear_horse",
+              "player_text": "A wooden rocking horse stands by the window with its mane worn bald.",
+              "gm_note": "Texture."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "wool blankets (cedar chest)",
+              "qty": 4,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Guest and grandchildren's room. Windows overlook the yard and alley. Now used as a store of blankets.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "T1",
+          "name": "Third-floor front rooms",
+          "scene_feature": "A pair of high front rooms thrown together under the cornice, with tall windows over the park, a telescope on a brass tripod and a boy at the glass.",
+          "layout": {
+            "x": 55,
+            "y": 590,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "bh_front_telescope",
+              "player_text": "A brass telescope on a tripod is trained on the park, a stub of pencil on a string beside a notebook.",
+              "gm_note": "The log: park observations. A long, clean view of the park, the lake and the roads at its edge."
+            },
+            {
+              "id": "bh_front_windows",
+              "player_text": "The windows are twelve feet tall under the heavy bracketed cornice; blankets pinned across the lower panes leave the top lights open.",
+              "gm_note": "Vantage."
+            },
+            {
+              "id": "bh_front_trunk",
+              "player_text": "A steamer trunk by the window holds a toy sailboat, a kite and a box of signal flags.",
+              "gm_note": "Signal flags: the Ashbys can wave them from the third-floor window."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "signal flags and kite (steamer trunk)",
+              "qty": 1,
+              "unit": "set",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Theo Ashby, 14, the family's lookout. This is the best vantage in the house and the park log's source. Cornice brackets overhead are bracketed Italianate work.",
+          "hazards": [],
+          "npcs": [
+            {
+              "id": "bh_theo_ashby",
+              "name": "Theo Ashby",
+              "age": 14,
+              "job": "Student, visiting his grandparents for the summer",
+              "want": "To signal a boat or a helicopter and to keep the log perfect.",
+              "fear": "The shapes that cross the lawns at night.",
+              "true_fact": "He saw a uniformed group dump bodies near the boat lake on Day 11 and has told no one.",
+              "mistaken_belief": "That someone from the military is looking at the park through binoculars and logging it.",
+              "reason_to_cooperate": "He is tired of being the only child and talks to anyone who listens.",
+              "gm_notes": "Bright, brave, tired. Gives the best intelligence on the park; slips out of his grandfather's sight if the party is friendly."
+            }
+          ],
+          "exits": []
+        },
+        {
+          "id": "T2",
+          "name": "Maids' rooms",
+          "scene_feature": "Low-ceilinged rear rooms with iron cots, a dormer window, a washstand and a trunk of old uniforms.",
+          "layout": {
+            "x": 310,
+            "y": 590,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "bh_maids_cot",
+              "player_text": "Two iron cots stand under the slope, one with a neat quilt and a Bible, one stacked with boxes.",
+              "gm_note": "Dolores sleeps here some nights."
+            },
+            {
+              "id": "bh_maids_dormer",
+              "player_text": "The dormer window opens onto the flat tin roof of the next house; the roofs of the row run on unbroken.",
+              "gm_note": "Roofs of the row are contiguous: an escape across the roofs is possible. Reaches the next houses' roofs."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "camp lantern and fuel (under a cot)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Old servants' quarters used for storage. A rooftop hatch is not present; the dormer opens to the roof of the rear ell.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        }
+      ],
+      "edges": [
+        [
+          "B1",
+          "B2"
+        ],
+        [
+          "B2",
+          "Y1"
+        ],
+        [
+          "B1",
+          "G1"
+        ],
+        [
+          "Y0",
+          "G1"
+        ],
+        [
+          "G1",
+          "G2"
+        ],
+        [
+          "G1",
+          "G3"
+        ],
+        [
+          "G1",
+          "G4"
+        ],
+        [
+          "G2",
+          "G3"
+        ],
+        [
+          "G3",
+          "G4"
+        ],
+        [
+          "G4",
+          "Y1"
+        ],
+        [
+          "G1",
+          "U1"
+        ],
+        [
+          "U1",
+          "U2"
+        ],
+        [
+          "U1",
+          "U3"
+        ],
+        [
+          "U1",
+          "U4"
+        ],
+        [
+          "U3",
+          "U2"
+        ],
+        [
+          "U1",
+          "T1"
+        ],
+        [
+          "T1",
+          "T2"
+        ]
+      ],
+      "clocks": {
+        "support_status": "critical",
+        "maintenance_due_day": 0
+      }
+    },
+    {
+      "schema": "inside695.site.gm/1",
+      "site_id": "poi_152",
+      "title": "Canton rehabbed rowhouse with roof deck",
+      "zones": [
+        {
+          "id": "G1",
+          "name": "Open living room",
+          "scene_feature": "A front room with the plaster stripped to old brick, a low sofa, a record player and a tall front window; the street door has a steel bar across it.",
+          "layout": {
+            "x": 55,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "ca_living_brick",
+              "player_text": "The party wall is bare red brick, sandblasted and sealed, the mortar lines pale; a bundle of electrical conduit runs down it to a dead outlet.",
+              "gm_note": "Texture: the rehab look. A real Canton row is a party-wall brick shell, so the roofs and walls are shared."
+            },
+            {
+              "id": "ca_living_bar",
+              "player_text": "A length of steel pipe is wedged across the front door on two brackets that were once a towel rail.",
+              "gm_note": "The barricade: lifting it quietly is a task, not a roll; breaking the door is Loud."
+            },
+            {
+              "id": "ca_living_street",
+              "player_text": "From the window, the street is empty, with a delivery bike chained to a sign and a dark corner bar two doors down.",
+              "gm_note": "Vantage: Tessa and Jonah use this window to check the block before going up."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "vinyl records (in a crate by the player)",
+              "qty": 1,
+              "unit": "set",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Rehab ground floor: exposed brick and an open plan running back to the kitchen. Jonah and Tessa barred the front door on Day 3. The sofa has been dragged to the window as a lookout seat.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "G2",
+          "name": "Glass-and-steel stair",
+          "scene_feature": "A stair of oak treads on a black steel stringer climbs along the party wall with glass panels, open to the room and the hall.",
+          "layout": {
+            "x": 310,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "ca_stair_glass",
+              "player_text": "The glass panel along the stair is cracked from a corner to the middle and taped across with blue painter's tape.",
+              "gm_note": "Texture and a quiet hazard: a thrown or fallen body could finish it. Jonah cracked it dragging a bike up."
+            },
+            {
+              "id": "ca_stair_hooks",
+              "player_text": "A row of black pegs by the foot of the stair holds helmets, a rain shell and a headlamp on a lanyard.",
+              "gm_note": "A headlamp (batteries in it)."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "headlamp with batteries (on the pegs)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Stairs along the party wall as in every Baltimore row, here rebuilt open: treads and glass instead of a boxed stair. Sound carries up it.",
+          "hazards": [
+            {
+              "kind": "environment",
+              "summary": "The glass-and-steel stair rings like a bell when someone runs on it.",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": "Running up or down the stair is a Noticeable disturbance (1 on d6) heard on the roof by Tessa and in the bedroom by Jonah, who will come to the landing armed.",
+              "avoidance": "Walk on the wall side, one tread at a time."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "G3",
+          "name": "Kitchen and dining",
+          "scene_feature": "A long open kitchen with a concrete counter, a six-burner range gone cold, a farm table with two stools and a back door with a pane of reeded glass.",
+          "layout": {
+            "x": 55,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "ca_kitchen_pantry",
+              "player_text": "A floating shelf over the range holds tins of chickpeas and tomatoes, jars of pickles, bags of rice and a jar of peanut butter scraped to the bottom.",
+              "gm_note": "3 ration-days left."
+            },
+            {
+              "id": "ca_kitchen_water",
+              "player_text": "Four blue water jugs from the office cooler stand under the counter beside a grocery tote of bottled water.",
+              "gm_note": "4 potable person-days."
+            },
+            {
+              "id": "ca_kitchen_knife",
+              "player_text": "A magnetic strip holds a chef's knife, a bread knife and a cleaver, one slot empty.",
+              "gm_note": "Improvised weapons. Jonah is a line cook: the missing slot is his knife, with him upstairs."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "pantry tins and dry goods (on the shelf over the range)",
+              "qty": 3,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "bottled water (jugs under the counter)",
+              "qty": 4,
+              "unit": "potable person-day",
+              "provisional": true
+            },
+            {
+              "item": "kitchen knives (on the strip)",
+              "qty": 2,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "The couple's supplies: Tessa's groceries came from the Boston Street Safeway on Day 2-3 and are now about half gone. No power, no gas pressure since Day 9.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "Y1",
+          "name": "Rear patio and parking pad",
+          "scene_feature": "A paved rear patio behind a steel gate on the alley, with a gas grill under a cover, a pad where a car once parked and a dying row of planters.",
+          "layout": {
+            "x": 310,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "ca_patio_grill",
+              "player_text": "A propane grill sits under a gray cover, its hose coiled; the tank on the bottom rack is nearly full.",
+              "gm_note": "A propane tank (item) lets a party cook outdoors; useless without a light."
+            },
+            {
+              "id": "ca_patio_planters",
+              "player_text": "Raised planters hold basil gone to seed, a pot of cherry tomatoes and a dead lemon tree.",
+              "gm_note": "1 ration-day of tomatoes and herbs."
+            },
+            {
+              "id": "ca_patio_gate",
+              "player_text": "The steel gate has a bike lock through the bars and a drift of trash against it from the alley side.",
+              "gm_note": "Opening the gate quietly takes a minute with the key from the kitchen hook; forcing it is Noticeable."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "cherry tomatoes and herbs (in the planters)",
+              "qty": 1,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "propane tank (under the grill)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "The alley side is exposed: a dormant neighbour has been standing here since Day 4. The patio is a poor way out; the roofs are the way out.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "U1",
+          "name": "Front guest room",
+          "scene_feature": "A narrow front room with a daybed under the window, a stack of moving boxes and a folding drafting table that doubled as a desk.",
+          "layout": {
+            "x": 595,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "ca_guest_boxes",
+              "player_text": "Moving boxes marked 'KITCHEN - MISC' and 'SAIL STUFF' lean in a stack; one is open and holds foul-weather jackets in a plastic sleeve.",
+              "gm_note": "Rain gear: useful in the harbor; two jackets and a coil of rope (a 50-ft dock line)."
+            },
+            {
+              "id": "ca_guest_chart",
+              "player_text": "A harbor chart is tacked over the desk, with the Canton shoreline circled in pencil and a small x off the marina.",
+              "gm_note": "Texture and a lead: the x marks the sailboat Tessa has watched at anchor (see the deck)."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "foul-weather jackets (in an open box)",
+              "qty": 2,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "dock line, 50 ft (coiled in a box)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Guest room and Jonah's pantry for the extras: boxes of gear Tessa ordered for the boat they never bought. The window is the second lookout, higher than the living room's.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "U2",
+          "name": "Stair landing",
+          "scene_feature": "A landing on the open stair, with a long glass rail, a closed door to each side and a pale rectangle on the brick where a mirror hung.",
+          "layout": {
+            "x": 850,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "ca_landing_mirror_mark",
+              "player_text": "A clean rectangle on the brick shows where a large mirror hung until recently; the picture hook is still there.",
+              "gm_note": "The mirror is on the roof at R1 and R2: Tessa flashes it at the anchored boat."
+            },
+            {
+              "id": "ca_landing_rail",
+              "player_text": "A glass rail runs the length of the landing, and on the floor under it are two lifts of the oak boards pried up and put back.",
+              "gm_note": "Nothing hidden: a worn board. Texture."
+            }
+          ],
+          "inventory": [],
+          "gm_notes": "The second-floor hub. The mirror went to the roof hatch: Tessa uses it to flash the boat.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "U3",
+          "name": "Bath and laundry",
+          "scene_feature": "A long bathroom with a walk-in shower tiled in gray subway tile, a double sink, a stacked washer-dryer behind a slatted door and a window onto the yard.",
+          "layout": {
+            "x": 595,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "ca_bath_firstaid",
+              "player_text": "Under the double sink, a red nylon kit is wide open on a towel, with butterfly strips, tape, elastic bandage and an empty bottle of ibuprofen.",
+              "gm_note": "A trauma/first aid kit (item) with a few items left; Jonah's ankle took the bandage."
+            },
+            {
+              "id": "ca_bath_tub",
+              "player_text": "A deep soaking tub in the corner is filled to the overflow and covered with a shower curtain.",
+              "gm_note": "5 potable person-days after boiling."
+            },
+            {
+              "id": "ca_bath_window",
+              "player_text": "The frosted window opens onto the patio; a hand on the frame can see the figure standing among the planters.",
+              "gm_note": "Vantage over Y1."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "first aid kit (under the double sink)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "tub water (stale; boil first)",
+              "qty": 5,
+              "unit": "potable person-day",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "The water store: after the pressure failed the couple filled tub and pots. First-aid supplies are in the vanity.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "T1",
+          "name": "Front study",
+          "scene_feature": "A narrow third-floor study with a standing desk, an Orioles pennant and two tall windows; the glass is clean and the room smells of cold coffee.",
+          "layout": {
+            "x": 1135,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "ca_study_laptop",
+              "player_text": "A laptop lies shut on the standing desk beside a coiled charger and a notepad with 'TUES 8 PM' and 'BOAT - GREEN LIGHT' underlined.",
+              "gm_note": "Tessa's notes: the boat flashes a green light at about 8 pm; she answers with the mirror."
+            },
+            {
+              "id": "ca_study_pennant",
+              "player_text": "An Orioles pennant is pinned over the desk beside a framed rowhouse blueprint with the roof deck circled in blue pencil.",
+              "gm_note": "Texture: they bought the shell and rehabbed it themselves in 2025."
+            },
+            {
+              "id": "ca_study_radio",
+              "player_text": "A hand-crank radio sits on the sill with its dial still on a weather band; it hisses.",
+              "gm_note": "A hand-crank radio (item). Tessa has not found any station."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "hand-crank radio (on the sill)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Jonah and Tessa wfh here until Day 3. The desk holds Tessa's work laptop, dead, and a stack of printed insurance schedules for harbor vessels.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "T2",
+          "name": "Top stair and hatch",
+          "scene_feature": "The stair ends under a square roof hatch with a steel ladder bolted to the brick; cold air and gull noise fall down the shaft.",
+          "layout": {
+            "x": 1390,
+            "y": 235,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "ca_top_hatch",
+              "player_text": "The hatch is a heavy insulated lid on a spring, propped with a length of wood that has a notch cut in it.",
+              "gm_note": "The notch holds the lid half open for air; closing it quietly takes a hand under the spring."
+            },
+            {
+              "id": "ca_top_ladder",
+              "player_text": "The ladder rungs are wrapped in grip tape and the brick beside them is scuffed with boot marks.",
+              "gm_note": "Texture: used often by two people."
+            },
+            {
+              "id": "ca_top_cat",
+              "player_text": "A cat bowl, dry and licked clean, sits on the top step beside a scatter of kibble.",
+              "gm_note": "The couple's cat is on the roof or gone; texture."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "cat food, bag (on the step)",
+              "qty": 1,
+              "unit": "bag",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Top of the stair; a fixed ladder and a hatch lead to the pilot house at R1.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "T3",
+          "name": "Primary bedroom with skylight",
+          "scene_feature": "A long bedroom under a big skylight, a low platform bed with the sheets thrown back and a man lying on it with his ankle propped on a pillow.",
+          "layout": {
+            "x": 1135,
+            "y": 90,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "ca_bedroom_skylight",
+              "player_text": "The skylight is a big pane in a steel frame, with one corner patched from outside by a square of cardboard and tape.",
+              "gm_note": "Cracked by the thing that fell in Day 11: a roof tile. The patch holds."
+            },
+            {
+              "id": "ca_bedroom_closet",
+              "player_text": "A walk-in closet nook has two backpacks half packed on the floor beside a pair of boat shoes.",
+              "gm_note": "Backpacks (2 items, daypack size) and a map case."
+            },
+            {
+              "id": "ca_bedroom_photo",
+              "player_text": "A framed print beside the bed shows two people in life jackets on a rented boat, squinting and laughing, with the Key Bridge faint behind them.",
+              "gm_note": "Texture: it is how they met. Their hope of leaving by water comes from this day."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "daypacks (in the closet nook)",
+              "qty": 2,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Jonah Brandt rests here after hurting his ankle on the neighbour's roof on Day 11. The skylight lets in light all day and the stars at night.",
+          "hazards": [],
+          "npcs": [
+            {
+              "id": "ca_jonah_brandt",
+              "name": "Jonah Brandt",
+              "age": 33,
+              "job": "Line cook at a Canton restaurant",
+              "want": "To be able to walk again, and to see Tessa safe on a boat out of the city.",
+              "fear": "That his bad ankle means Tessa will go to the boat without him.",
+              "true_fact": "On Day 11 he fell on the neighbour's roof running from Mrs. Pell, who had turned, and cracked his ankle; Tessa dragged him back across the parapet.",
+              "mistaken_belief": "That the boat off Canton's shore is a rescue and that the military will not shoot at a lit signal.",
+              "reason_to_cooperate": "He needs a splint, painkillers or a person to carry him, and will share the way over the roofs and the stash next door.",
+              "gm_notes": "Wry, line-cook speech, in pain and hiding it. Will not leave Tessa. He knows the roofs of this row to the corner and can draw them."
+            }
+          ],
+          "exits": []
+        },
+        {
+          "id": "R1",
+          "name": "Roof hatch and pilot house",
+          "scene_feature": "A little steel-framed pilot house caps the stair, with a swing door and a bench seat, a bucket of mirror shards and a rain barrel against the brick.",
+          "layout": {
+            "x": 55,
+            "y": 590,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "ca_pilot_mirror",
+              "player_text": "A big mirror is leaned against the bench, its backing marked with white tape and the letters 'GRN' in marker.",
+              "gm_note": "Tessa's signal mirror; the party can use it to flash the boat. Taking it ends her signalling."
+            },
+            {
+              "id": "ca_pilot_barrel",
+              "player_text": "A plastic rain barrel stands under the pilot house gutter, three-quarters full of clear water with a lid and a ladle.",
+              "gm_note": "3 potable person-days after boiling."
+            },
+            {
+              "id": "ca_pilot_view",
+              "player_text": "Over the low brick parapet you can see the whole row: a flat sea of tar roofs and one cat on a skylight.",
+              "gm_note": "Vantage over the contiguous roofs."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "rain barrel water (boil first)",
+              "qty": 3,
+              "unit": "potable person-day",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "A small enclosure over the stairwell that opens to the deck. Tessa keeps rain water and the mirror here.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "R2",
+          "name": "Roof deck",
+          "scene_feature": "A rooftop deck of gray composite boards with a low brick parapet, two folding chairs, a potted herb garden and, past the other roofs, the harbor shining to the southwest.",
+          "layout": {
+            "x": 55,
+            "y": 445,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "ca_deck_binoculars",
+              "player_text": "A pair of marine binoculars hangs from a chair, the strap rubbed shiny, and beside them a logbook with ruled columns for time, light and weather.",
+              "gm_note": "Tessa's lookout log: nightly 8 pm green light from a boat off the marina since Day 7."
+            },
+            {
+              "id": "ca_deck_planters",
+              "player_text": "Planters of rosemary, mint and cherry peppers line the south parapet.",
+              "gm_note": "1 ration-day of fresh herbs and peppers."
+            },
+            {
+              "id": "ca_deck_parapet",
+              "player_text": "At the north end the parapet drops to knee height, and beyond it the next roof lies flat and level, with a plank laid across the party-wall gap.",
+              "gm_note": "The way across the roofs: low parapet to the next roof (R3). Rowhouse roofs are contiguous down the whole row, so an escape across them is possible for as long as there are roofs."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "peppers and herbs (in the planters)",
+              "qty": 1,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "marine binoculars (on the chair)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "The deck faces the rear of the house (west). Over the flat roofs of the row you see the Canton waterfront, masts at the marina, the Domino sugar sign to the west-southwest and, far to the southeast, the gantry cranes of the Dundalk marine terminal. The harbor is about 600 m off: a long, low view. The parapet at the north side is low and the next roof is level with it.",
+          "hazards": [
+            {
+              "kind": "environment",
+              "summary": "The deck boards and the glass of the stair carry sound down into the house.",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": "Stamping on the deck is Quiet; dropping something heavy is Noticeable to the dormant on the next roof (R3).",
+              "avoidance": "Keep to the deck boards; do not drag the chairs."
+            }
+          ],
+          "npcs": [
+            {
+              "id": "ca_tessa_okafor",
+              "name": "Tessa Okafor",
+              "age": 31,
+              "job": "Claims analyst at a marine insurer in Harbor East",
+              "want": "To get Jonah onto the boat off the marina and out of the city.",
+              "fear": "That the lookout she has kept for a week brings someone with a gun to the deck.",
+              "true_fact": "She has flashed the boat each night and has seen no answer; she suspects the light is a trap or a man in trouble and has told Jonah it is a rescue.",
+              "mistaken_belief": "That the green light is a boat waiting for survivors.",
+              "reason_to_cooperate": "She needs a person to carry Jonah to the marina and will trade a view of the neighbourhood and the route over the roofs.",
+              "gm_notes": "Precise, dry, exhausted; speaks like an insurance adjuster. Will not lie but will not volunteer the neighbour. Armed with a cast-iron pan."
+            }
+          ],
+          "exits": []
+        },
+        {
+          "id": "R3",
+          "name": "Neighbouring roofs",
+          "scene_feature": "A level roof of black tar beside the deck, with a plank bridging the parapet gap, a lounge chair and, in the chair, someone in a sun hat and sunglasses.",
+          "layout": {
+            "x": 310,
+            "y": 590,
+            "w": 240,
+            "h": 130
+          },
+          "discoverables": [
+            {
+              "id": "ca_roof_plank",
+              "player_text": "A scorched plank has been laid across the parapet gap on the tar, its end under a brick; the tar beside it is scuffed from boot soles.",
+              "gm_note": "The couple's bridge. It is quiet to cross if you do not run."
+            },
+            {
+              "id": "ca_roof_chair",
+              "player_text": "A woman in a floral sun hat and cat-eye glasses sits in a lounge chair facing the harbor, a glass on a little table beside her.",
+              "gm_note": "Mrs. Pell, dormant. A dormant is avoidable: the chair is two squares from the hatch; passing behind her is a Noticeable disturbance on a 1."
+            },
+            {
+              "id": "ca_roof_hatch",
+              "player_text": "A tin pilot-house door stands open to a short stair down into the neighbouring house, with a smell of cat and old cooking.",
+              "gm_note": "The hatch to the Pell house: a pantry: three ration-days and a case of water."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "neighbour's pantry food (reachable through the Pell hatch)",
+              "qty": 3,
+              "unit": "ration-day",
+              "provisional": true
+            },
+            {
+              "item": "bottled water, case (reachable through the Pell hatch)",
+              "qty": 3,
+              "unit": "potable person-day",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "The next house's roof: the neighbour Mrs. Pell, 70s, dormant in her lounge chair since Day 11, one of the dormants Jonah fled. Her roof hatch is open on a pantry: a dry, intact stock the couple raided on Day 10. The row's roofs continue north and south, all level, with parapets the party can step over.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        }
+      ],
+      "edges": [
+        [
+          "G1",
+          "G3"
+        ],
+        [
+          "G1",
+          "G2"
+        ],
+        [
+          "G2",
+          "G3"
+        ],
+        [
+          "G3",
+          "Y1"
+        ],
+        [
+          "G2",
+          "U2"
+        ],
+        [
+          "U2",
+          "U1"
+        ],
+        [
+          "U2",
+          "U3"
+        ],
+        [
+          "U2",
+          "T2"
+        ],
+        [
+          "T2",
+          "T1"
+        ],
+        [
+          "T2",
+          "T3"
+        ],
+        [
+          "T2",
+          "R1"
+        ],
+        [
+          "R1",
+          "R2"
+        ],
+        [
+          "R2",
+          "R3"
         ]
       ],
       "clocks": {
