@@ -152,16 +152,15 @@
   // Attack (bk 44-45). Target AC is required unless "auto-hit (no AC)" is ticked (GM-declared no-AC target, bk 222: no d20 is rolled);
   // Trauma Target defaults to the field's visible 6 (bk 45). Weapons that are non-lethal by default (unarmed, clubs,
   // bk 79) roll no Trauma Die unless "lethal" is ticked. Sheet fields that are absent are reported as "not on sheet"
-  // by dice.js, never defaulted here. Light (house rule darkness_and_light): Bright/Dim/Dark; Dark -4 and no headshot unless "target lit"; Dim -2 for ranged beyond 30 ft. Headshot (house rule headshots_kill_zombies): -4 to hit, needs the target type.
-  function rollAttack(c, w, acIn, ttIn, autoIn, lethalIn, hsIn, kindIn, visorIn, lightIn, litIn, farIn) {
+  // by dice.js, never defaulted here. The player rolls with the sheet bonus only: situational modifiers (light, headshot, visor,
+  // target type) are applied by the GM on the GM site and are deliberately absent from this page.
+  function rollAttack(c, w, acIn, ttIn, autoIn, lethalIn) {
     DiceUI.run(c.name, "Attack: " + w.name, function () {
       var auto = autoIn.checked;
       if (!auto && acIn.value === "") throw new Error("enter the target's AC first (or tick auto-hit for a target with no AC)");
       var tt = ttIn.value === "" ? null : parseInt(ttIn.value, 10);
       return Dice.attack({ attackBonus: w.attack_bonus, targetAC: auto ? null : parseInt(acIn.value, 10), autoHit: auto,
         weaponName: w.name, lethal: lethalIn.checked, damage: w.damage,
-        headshot: hsIn.checked, targetKind: hsIn.checked ? kindIn.value || null : null, visor: hsIn.checked && visorIn.checked,
-        light: lightIn.value, targetLit: lightIn.value === "dark" && litIn.checked, far: lightIn.value === "dim" && farIn.checked,
         shock: w.shock, traumaDie: w.trauma_die, traumaMult: w.trauma_mult, traumaTarget: tt }, Dice.cryptoRng);
     });
   }
@@ -252,14 +251,14 @@
     ["Weapon", "Attack", "Damage", "Shock", "Trauma"].forEach(function (x, i) { wh.appendChild(h("th", i ? "n" : "", x)); });
     wt.appendChild(wh);
     if (rollsOn) wh.appendChild(h("th", "n", "Roll"));
-    var acIn, ttIn, autoIn, lethalIn, hsIn, kindIn, visorIn, lightIn, litIn, farIn;
+    var acIn, ttIn, autoIn, lethalIn;
     c.weapons.forEach(function (w) {
       var r = h("tr");
       r.appendChild(h("td", "", w.name + (w.range ? " (" + w.range + ")" : "") + (w.ammo ? " ammo " + w.ammo : "")));
       [signed(w.attack_bonus), w.damage, w.shock, w.trauma_die + " x" + w.trauma_mult].forEach(function (x) { r.appendChild(h("td", "n", x)); });
       if (rollsOn) {
         var td = h("td", "n");
-        td.appendChild(rollButton("Attack", function () { rollAttack(c, w, acIn, ttIn, autoIn, lethalIn, hsIn, kindIn, visorIn, lightIn, litIn, farIn); }));
+        td.appendChild(rollButton("Attack", function () { rollAttack(c, w, acIn, ttIn, autoIn, lethalIn); }));
         r.appendChild(td);
       }
       wt.appendChild(r);
@@ -281,31 +280,6 @@
       lethalIn = h("input"); lethalIn.type = "checkbox"; lethalIn.setAttribute("aria-label", "Lethal attack: roll the Trauma Die");
       opts.lastChild.appendChild(lethalIn);
       opts.appendChild(h("span", "hint", "(unarmed and clubs are non-lethal and roll no Trauma Die unless ticked, bk 45, 79)"));
-      opts.appendChild(h("label", "", " Light "));
-      lightIn = h("select"); lightIn.id = "light-select"; lightIn.setAttribute("aria-label", "Light level at the target");
-      [["bright", "Bright"], ["dim", "Dim"], ["dark", "Dark"]].forEach(function (o) { var op = h("option", "", o[1]); op.value = o[0]; lightIn.appendChild(op); });
-      opts.lastChild.appendChild(lightIn);
-      opts.appendChild(h("label", "", " Target lit "));
-      litIn = h("input"); litIn.type = "checkbox"; litIn.id = "target-lit"; litIn.disabled = true; litIn.setAttribute("aria-label", "Target is lit (needed for a headshot in the Dark)");
-      opts.lastChild.appendChild(litIn);
-      opts.appendChild(h("label", "", " Ranged beyond 30 ft "));
-      farIn = h("input"); farIn.type = "checkbox"; farIn.id = "ranged-far"; farIn.disabled = true; farIn.setAttribute("aria-label", "Ranged attack beyond 30 feet (Dim light, minus 2)");
-      opts.lastChild.appendChild(farIn);
-      lightIn.addEventListener("change", function () {
-        litIn.disabled = lightIn.value !== "dark"; if (litIn.disabled) litIn.checked = false;
-        farIn.disabled = lightIn.value !== "dim"; if (farIn.disabled) farIn.checked = false;
-      });
-      opts.appendChild(h("span", "hint", "(Dark: -4 to hit, no headshot unless the target is lit. Dim: -2 for ranged beyond 30 ft. Light is judged at the target.)"));
-      opts.appendChild(h("label", "hs", " Headshot (\u22124) "));
-      hsIn = h("input"); hsIn.type = "checkbox"; hsIn.id = "headshot-toggle"; hsIn.setAttribute("aria-label", "Headshot: called shot to the head, minus 4 to hit");
-      opts.lastChild.appendChild(hsIn);
-      opts.appendChild(h("label", "", " Target is "));
-      kindIn = select([["zombie", "Zombie"], ["armored", "Armored zombie (helmet)"]], "pick target type...", "Headshot target type");
-      opts.lastChild.appendChild(kindIn);
-      opts.appendChild(h("label", "", " Through the visor "));
-      visorIn = h("input"); visorIn.type = "checkbox"; visorIn.setAttribute("aria-label", "Shot goes through the visor");
-      opts.lastChild.appendChild(visorIn);
-      opts.appendChild(h("span", "hint", "(house rule: a hit kills a zombie; a helmet needs a natural 20 or a visor shot. Declare before rolling.)"));
       s.appendChild(opts);
     }
     s.appendChild(wt);

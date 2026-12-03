@@ -28,9 +28,11 @@ body.tbl { display: flex; flex-direction: column; min-height: 0; height: 100vh; 
 .tk { cursor: grab; }
 .tk .body { stroke: #fff; stroke-width: .08; }
 .tk.pc .body { fill: #1a8f4d; } .tk.npc .body { fill: #2a6fb0; } .tk.zombie .body { fill: #b3261e; } .tk.zombie.dormant .body { fill: #6b3a36; stroke-dasharray: .2 .12; }
-.tk .lab { font: 700 .5px Georgia, serif; fill: #fff; paint-order: stroke; stroke: #000; stroke-width: .12; text-anchor: middle; pointer-events: none; }
+.tl rect { fill: rgba(0,0,0,.78); stroke: #fff; stroke-width: .03; }
+.tl .lab { font: 700 .4px Georgia, serif; fill: #fff; text-anchor: middle; pointer-events: none; }
+.tl { pointer-events: none; }
 .tk .ini { font: 700 .5px Georgia, serif; fill: #fff; text-anchor: middle; pointer-events: none; }
-.tk .sel { fill: none; stroke: #ffb000; stroke-width: .14; display: none; }
+.tk .sel { fill: none; stroke: #ffb000; stroke-width: .1; display: none; }
 .tk.selected .sel { display: block; }
 .tk.dragging { cursor: grabbing; opacity: .85; }
 .rl line { stroke: #ffb000; stroke-width: .14; stroke-dasharray: .4 .25; }
