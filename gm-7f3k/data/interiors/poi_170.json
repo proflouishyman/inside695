@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T04:52:18+00:00",
+  "generated_at": "2026-12-03T06:09:12+00:00",
   "site_id": "poi_170",
   "title": "Homewood Museum (interior)",
   "site": {
@@ -9,239 +9,528 @@
     "title": "Homewood Museum (interior)",
     "zones": [
       {
-        "id": "lobby",
-        "name": "Lobby and ticket desk",
-        "scene_feature": "Ticket desk, a donor wall and the main doors.",
+        "id": "south_lawn",
+        "name": "South lawn and drive",
+        "scene_feature": "The front lawn, gravel drive and old oaks, open and bright.",
         "layout": {
-          "x": 1525,
-          "y": 90,
-          "w": 195,
-          "h": 210
+          "x": 195,
+          "y": 230,
+          "w": 125,
+          "h": 125
         },
         "discoverables": [],
         "inventory": [],
-        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "gm_notes": "Light: outdoors.",
         "hazards": [],
         "npcs": [],
         "exits": []
       },
       {
-        "id": "collections_storage",
-        "name": "Collections storage",
-        "scene_feature": "Rolling racks, crates and acid-free boxes; the real prizes.",
+        "id": "south_porch",
+        "name": "Marble porch (south front)",
+        "scene_feature": "The marble-paved south porch with steps and slim columns, the museum's front door.",
         "layout": {
-          "x": 55,
-          "y": 90,
-          "w": 195,
-          "h": 210
+          "x": 755,
+          "y": 230,
+          "w": 125,
+          "h": 125
         },
         "discoverables": [],
         "inventory": [],
-        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "gm_notes": "Light: outdoors.",
         "hazards": [],
         "npcs": [],
         "exits": []
       },
       {
-        "id": "conservation_lab",
-        "name": "Conservation lab",
-        "scene_feature": "Bench lamps, solvents and half-restored pieces.",
-        "layout": {
-          "x": 265,
-          "y": 90,
-          "w": 195,
-          "h": 210
-        },
-        "discoverables": [],
-        "inventory": [],
-        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
-        "hazards": [],
-        "npcs": [],
-        "exits": []
-      },
-      {
-        "id": "staff_offices",
-        "name": "Staff offices",
-        "scene_feature": "Desks, grant paperwork and a locked safe.",
+        "id": "south_hall",
+        "name": "South Hall",
+        "scene_feature": "The front hall with a fanlight over the door, a painted floor-cloth and the rest of the house opening off it.",
         "layout": {
           "x": 475,
-          "y": 90,
-          "w": 195,
-          "h": 210
+          "y": 230,
+          "w": 125,
+          "h": 125
         },
         "discoverables": [],
         "inventory": [],
-        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "gm_notes": "The front door is barricaded from inside; removing the chairs is Loud. Light: lit by windows.",
         "hazards": [],
         "npcs": [],
         "exits": []
       },
       {
-        "id": "gallery_west",
-        "name": "West gallery",
-        "scene_feature": "Framed works, bench seating and spot lights.",
+        "id": "parlor",
+        "name": "Parlor",
+        "scene_feature": "The east parlor, a formal Federal room with mantel, painted furniture and a card table.",
         "layout": {
-          "x": 685,
-          "y": 90,
-          "w": 195,
-          "h": 210
+          "x": 615,
+          "y": 230,
+          "w": 125,
+          "h": 125
         },
         "discoverables": [],
         "inventory": [],
-        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "gm_notes": "Light: lit by windows.",
         "hazards": [],
         "npcs": [],
         "exits": []
       },
       {
-        "id": "central_hall",
-        "name": "Central hall",
-        "scene_feature": "Tall hall with a sculpture, a skylight and a grand stair.",
+        "id": "living",
+        "name": "Living Room",
+        "scene_feature": "The west south-front room, a family sitting room with a pianoforte and a settee.",
+        "layout": {
+          "x": 335,
+          "y": 230,
+          "w": 125,
+          "h": 125
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Light: lit by windows.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "corridor",
+        "name": "Corridor (cross passage)",
+        "scene_feature": "A long narrow passage running the length of the house, joining both wings to the halls.",
+        "layout": {
+          "x": 55,
+          "y": 230,
+          "w": 125,
+          "h": 125
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "A windowless passage with a hyphen door at each end: a one-square-wide tunnel in a fight. Light: dark interior (no daylight).",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "dining",
+        "name": "Dining Room",
+        "scene_feature": "The dining room, with a long table, sideboard and shutters closed by the staff.",
+        "layout": {
+          "x": 615,
+          "y": 90,
+          "w": 125,
+          "h": 125
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Shutters closed on Day 8: dark in daytime. The Day 8 dinner guests are here. Light: dark interior (no daylight).",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "north_hall",
+        "name": "North Hall (main stair)",
+        "scene_feature": "The north hall, with the main stair rising to the upper floor and the garden door.",
+        "layout": {
+          "x": 755,
+          "y": 90,
+          "w": 125,
+          "h": 125
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "The north door's glass is painted over; this hall is gloomy by day. Light: dark interior (no daylight).",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "bed_e",
+        "name": "Bed Room (east, north row)",
+        "scene_feature": "A ground-floor bedroom with a tester bed and a washstand.",
         "layout": {
           "x": 895,
           "y": 90,
-          "w": 195,
-          "h": 210
+          "w": 125,
+          "h": 125
         },
         "discoverables": [],
         "inventory": [],
-        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "gm_notes": "Light: lit by windows.",
         "hazards": [],
         "npcs": [],
         "exits": []
       },
       {
-        "id": "gallery_east",
-        "name": "East gallery",
-        "scene_feature": "Display cases, a wall of labels and a roped-off installation.",
+        "id": "north_porch",
+        "name": "North porch and garden door",
+        "scene_feature": "A small brick porch and steps to the garden path.",
         "layout": {
-          "x": 1105,
+          "x": 195,
           "y": 90,
-          "w": 195,
-          "h": 210
+          "w": 125,
+          "h": 125
         },
         "discoverables": [],
         "inventory": [],
-        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "gm_notes": "Light: outdoors.",
         "hazards": [],
         "npcs": [],
         "exits": []
       },
       {
-        "id": "gift_shop",
-        "name": "Gift shop",
-        "scene_feature": "Postcards, tote bags, a till and a rack of catalogues.",
+        "id": "north_lawn",
+        "name": "North garden and oaks",
+        "scene_feature": "A back garden of boxwood, oaks and brick paths, leading to the campus paths.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 125,
+          "h": 125
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Light: outdoors.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "w_bedroom",
+        "name": "Bed Room (west hyphen)",
+        "scene_feature": "The west hyphen bedroom between the central block and the kitchen wing.",
+        "layout": {
+          "x": 1035,
+          "y": 90,
+          "w": 125,
+          "h": 125
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Light: lit by windows.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "kitchen",
+        "name": "Kitchen",
+        "scene_feature": "The kitchen wing's big room with a hearth, work table and a back door to the garden.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 125,
+          "h": 125
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Light: lit by windows.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "morning",
+        "name": "Morning Room",
+        "scene_feature": "A small sunny room next to the kitchen, now the staff's pantry.",
+        "layout": {
+          "x": 1595,
+          "y": 90,
+          "w": 125,
+          "h": 125
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Light: lit by windows.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "e_bedroom",
+        "name": "Bed Room (east hyphen)",
+        "scene_feature": "The east hyphen bedroom, with a window onto the garden.",
+        "layout": {
+          "x": 1175,
+          "y": 90,
+          "w": 125,
+          "h": 125
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Blanket over the window: dark. Light: dark interior (no daylight).",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "back_stair",
+        "name": "Back stair",
+        "scene_feature": "A narrow back stair rising in the east hyphen, one person wide.",
         "layout": {
           "x": 1315,
           "y": 90,
-          "w": 195,
-          "h": 210
+          "w": 125,
+          "h": 125
         },
         "discoverables": [],
         "inventory": [],
-        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "gm_notes": "Light: dark interior (no daylight).",
         "hazards": [],
         "npcs": [],
         "exits": []
       },
       {
-        "id": "stairs",
-        "name": "Main stairs",
-        "scene_feature": "Stairwell with a steel handrail and a window on the landing.",
+        "id": "e_small_bed",
+        "name": "Bed Room (State Room wing)",
+        "scene_feature": "A small bed chamber beside the State Room.",
+        "layout": {
+          "x": 1455,
+          "y": 90,
+          "w": 125,
+          "h": 125
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "The registrar's group (Hester Quill) camps here (see run sheet). Light: lit by windows.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "state_room",
+        "name": "State Room",
+        "scene_feature": "The wing's best chamber with a carved bed, a mantel and tall windows.",
+        "layout": {
+          "x": 335,
+          "y": 90,
+          "w": 125,
+          "h": 125
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Light: lit by windows.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "upp",
+        "name": "Upper passage",
+        "scene_feature": "A narrow upper passage along the central block, with doors to all the chambers.",
+        "layout": {
+          "x": 980,
+          "y": 435,
+          "w": 170,
+          "h": 265
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Light: dark interior (no daylight).",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "up_stair",
+        "name": "Upper stair hall",
+        "scene_feature": "The stair landing with a Venetian window and a cabinet.",
+        "layout": {
+          "x": 240,
+          "y": 435,
+          "w": 170,
+          "h": 265
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Light: lit by windows.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "bc_nw",
+        "name": "Northwest chamber",
+        "scene_feature": "A bed chamber with a tester bed and a dressing table.",
         "layout": {
           "x": 55,
-          "y": 315,
-          "w": 195,
-          "h": 210
+          "y": 435,
+          "w": 170,
+          "h": 265
         },
         "discoverables": [],
         "inventory": [],
-        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "gm_notes": "Curtains drawn. Light: dark interior (no daylight).",
         "hazards": [],
         "npcs": [],
         "exits": []
       },
       {
-        "id": "f2_gallery_1",
-        "name": "Gallery 2.1",
-        "scene_feature": "Framed works on pale walls and a bench in the middle.",
+        "id": "bc_ne",
+        "name": "Northeast chamber",
+        "scene_feature": "A nursery-sized chamber with a child's bed.",
+        "layout": {
+          "x": 425,
+          "y": 435,
+          "w": 170,
+          "h": 265
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Light: lit by windows.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "up_south",
+        "name": "Upper south hall",
+        "scene_feature": "A south hall with the Palladian window over the porch.",
+        "layout": {
+          "x": 1350,
+          "y": 435,
+          "w": 170,
+          "h": 265
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Light: lit by windows.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "bc_sw",
+        "name": "Southwest chamber",
+        "scene_feature": "A bed chamber with a great bed and a view of the lawn.",
+        "layout": {
+          "x": 1165,
+          "y": 435,
+          "w": 170,
+          "h": 265
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Light: lit by windows.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "bc_se",
+        "name": "Southeast chamber (exhibit room)",
+        "scene_feature": "A room fitted as an exhibit, with a smashed display case.",
+        "layout": {
+          "x": 1535,
+          "y": 435,
+          "w": 170,
+          "h": 265
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Shutters closed: dark. Light: dark interior (no daylight).",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "up_east",
+        "name": "East hyphen chamber",
+        "scene_feature": "A small upper chamber over the east hyphen bedroom.",
+        "layout": {
+          "x": 610,
+          "y": 435,
+          "w": 170,
+          "h": 265
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Light: lit by windows.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "up_back",
+        "name": "Back stair, upper landing",
+        "scene_feature": "The back stair's narrow upper landing.",
+        "layout": {
+          "x": 795,
+          "y": 435,
+          "w": 170,
+          "h": 265
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Light: dark interior (no daylight).",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "cellar_stair",
+        "name": "Cellar stair",
+        "scene_feature": "A steep brick stair down from the kitchen into the cellar.",
         "layout": {
           "x": 55,
-          "y": 605,
-          "w": 325,
-          "h": 435
+          "y": 780,
+          "w": 410,
+          "h": 265
         },
         "discoverables": [],
         "inventory": [],
-        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "gm_notes": "Light: dark interior (no daylight).",
         "hazards": [],
         "npcs": [],
         "exits": []
       },
       {
-        "id": "f2_gallery_2",
-        "name": "Gallery 2.2",
-        "scene_feature": "Framed works on pale walls and a bench in the middle.",
+        "id": "cellar_hall",
+        "name": "Cellar passage",
+        "scene_feature": "A low brick passage with a vaulted ceiling and shelves of preserves.",
         "layout": {
-          "x": 395,
-          "y": 605,
-          "w": 325,
-          "h": 435
+          "x": 480,
+          "y": 780,
+          "w": 410,
+          "h": 265
         },
         "discoverables": [],
         "inventory": [],
-        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "gm_notes": "Light: dark interior (no daylight).",
         "hazards": [],
         "npcs": [],
         "exits": []
       },
       {
-        "id": "f2_corridor",
-        "name": "Corridor, floor 2",
-        "scene_feature": "Upper corridor with a stair at one end.",
+        "id": "cellar_store",
+        "name": "Cellar store (locked case)",
+        "scene_feature": "A brick store with the locked case that once held the museum's silver.",
         "layout": {
-          "x": 735,
-          "y": 605,
-          "w": 325,
-          "h": 435
+          "x": 905,
+          "y": 780,
+          "w": 410,
+          "h": 265
         },
         "discoverables": [],
         "inventory": [],
-        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "gm_notes": "The case of silver is empty (Hester traded it away). The cellar key is held by Hester. Lock placeholder: key and bypass to be decided. Light: dark interior (no daylight).",
         "hazards": [],
         "npcs": [],
         "exits": []
       },
       {
-        "id": "f2_stairs",
-        "name": "Stairwell, floor 2",
-        "scene_feature": "Stairwell with a steel handrail; the landing smells of damp concrete.",
+        "id": "cellar_wine",
+        "name": "Wine cellar",
+        "scene_feature": "A small wine cellar of bins and a hogshead.",
         "layout": {
-          "x": 1075,
-          "y": 605,
-          "w": 325,
-          "h": 435
+          "x": 1330,
+          "y": 780,
+          "w": 410,
+          "h": 265
         },
         "discoverables": [],
         "inventory": [],
-        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
-        "hazards": [],
-        "npcs": [],
-        "exits": []
-      },
-      {
-        "id": "f2_exhibit_room_3",
-        "name": "Exhibit room 2.3",
-        "scene_feature": "Display cases and a wall of labels.",
-        "layout": {
-          "x": 1415,
-          "y": 605,
-          "w": 325,
-          "h": 435
-        },
-        "discoverables": [],
-        "inventory": [],
-        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "gm_notes": "Light: dark interior (no daylight).",
         "hazards": [],
         "npcs": [],
         "exits": []
@@ -249,64 +538,208 @@
     ],
     "edges": [
       [
-        "lobby",
-        "central_hall"
+        "south_lawn",
+        "south_porch"
       ],
       [
-        "lobby",
-        "gift_shop"
+        "south_lawn",
+        "living"
       ],
       [
-        "lobby",
-        "stairs"
+        "south_lawn",
+        "parlor"
       ],
       [
-        "central_hall",
-        "gallery_west"
+        "south_lawn",
+        "corridor"
       ],
       [
-        "central_hall",
-        "gallery_east"
+        "south_lawn",
+        "e_small_bed"
       ],
       [
-        "central_hall",
-        "conservation_lab"
+        "south_porch",
+        "south_hall"
       ],
       [
-        "gallery_west",
-        "collections_storage"
+        "south_hall",
+        "parlor"
       ],
       [
-        "gallery_east",
-        "staff_offices"
+        "south_hall",
+        "living"
       ],
       [
-        "conservation_lab",
-        "collections_storage"
+        "south_hall",
+        "corridor"
       ],
       [
-        "conservation_lab",
-        "staff_offices"
+        "parlor",
+        "corridor"
       ],
       [
-        "f2_gallery_1",
-        "f2_corridor"
+        "living",
+        "corridor"
       ],
       [
-        "f2_gallery_2",
-        "f2_corridor"
+        "corridor",
+        "dining"
       ],
       [
-        "f2_stairs",
-        "f2_corridor"
+        "corridor",
+        "north_hall"
       ],
       [
-        "f2_exhibit_room_3",
-        "f2_corridor"
+        "corridor",
+        "bed_e"
       ],
       [
-        "stairs",
-        "f2_stairs"
+        "corridor",
+        "w_bedroom"
+      ],
+      [
+        "corridor",
+        "morning"
+      ],
+      [
+        "corridor",
+        "e_bedroom"
+      ],
+      [
+        "corridor",
+        "back_stair"
+      ],
+      [
+        "corridor",
+        "e_small_bed"
+      ],
+      [
+        "dining",
+        "north_hall"
+      ],
+      [
+        "north_hall",
+        "bed_e"
+      ],
+      [
+        "north_hall",
+        "north_porch"
+      ],
+      [
+        "north_porch",
+        "north_lawn"
+      ],
+      [
+        "dining",
+        "w_bedroom"
+      ],
+      [
+        "bed_e",
+        "e_bedroom"
+      ],
+      [
+        "w_bedroom",
+        "kitchen"
+      ],
+      [
+        "kitchen",
+        "morning"
+      ],
+      [
+        "kitchen",
+        "north_lawn"
+      ],
+      [
+        "e_bedroom",
+        "back_stair"
+      ],
+      [
+        "back_stair",
+        "state_room"
+      ],
+      [
+        "back_stair",
+        "e_small_bed"
+      ],
+      [
+        "e_small_bed",
+        "state_room"
+      ],
+      [
+        "upp",
+        "up_stair"
+      ],
+      [
+        "upp",
+        "bc_nw"
+      ],
+      [
+        "upp",
+        "bc_ne"
+      ],
+      [
+        "upp",
+        "up_south"
+      ],
+      [
+        "upp",
+        "bc_sw"
+      ],
+      [
+        "upp",
+        "bc_se"
+      ],
+      [
+        "upp",
+        "up_east"
+      ],
+      [
+        "upp",
+        "up_back"
+      ],
+      [
+        "up_stair",
+        "bc_nw"
+      ],
+      [
+        "up_stair",
+        "bc_ne"
+      ],
+      [
+        "up_south",
+        "bc_sw"
+      ],
+      [
+        "up_south",
+        "bc_se"
+      ],
+      [
+        "up_east",
+        "up_back"
+      ],
+      [
+        "north_hall",
+        "up_stair"
+      ],
+      [
+        "back_stair",
+        "up_back"
+      ],
+      [
+        "kitchen",
+        "cellar_stair"
+      ],
+      [
+        "cellar_stair",
+        "cellar_hall"
+      ],
+      [
+        "cellar_hall",
+        "cellar_store"
+      ],
+      [
+        "cellar_store",
+        "cellar_wine"
       ]
     ],
     "clocks": {
@@ -342,19 +775,19 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T04:52:18+00:00",
+    "generated_at": "2026-12-03T06:09:12+00:00",
     "site_id": "poi_170",
     "title": "Homewood Museum (interior)",
     "zones": [
       {
-        "id": "lobby",
-        "name": "Lobby and ticket desk",
+        "id": "south_lawn",
+        "name": "South lawn and drive",
         "walk_order": 1,
-        "scene_feature": "Ticket desk, a donor wall and the main doors.",
-        "read_aloud": "The front door has been wedged shut from inside with a dining chair, and daylight comes only through the fanlight above it, thin and dusty. The entrance hall of the old brick house is narrow and cool, floored in worn boards with a faded painted-cloth rug. A visitor sign-in book lies open on a side table, its last line a child's name in green crayon. Coats still hang on the pegs. The air smells of beeswax, old plaster and something sour beneath it. Somebody dragged a trail of wet footprints across the boards toward the stair, long since dried to brown. The house is utterly silent apart from a clock that has stopped.",
+        "scene_feature": "The front lawn, gravel drive and old oaks, open and bright.",
+        "read_aloud": "Open sky hangs overhead, flat and grey, and a cold wind moves along the ground. The front lawn falls away south under old oaks, the gravel drive scored with tyre tracks and a cast-iron bench on its side. Litter drifts across the ground, and far off something metal knocks twice and goes quiet. The street feels very wide. From here you can make out the way to Marble porch, Parlor, Living Room, Corridor.",
         "look_closer": [
           {
-            "text": "The sign-in book's last visitors came the morning the power failed.",
+            "text": "The front lawn, gravel drive and old oaks, open and bright.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -362,7 +795,7 @@
             }
           },
           {
-            "text": "The chair under the door handle is a museum piece with its tag still tied on.",
+            "text": "Fresh scuffs and drag marks run across the floor toward Marble porch.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -372,40 +805,51 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
-            "zone": "Central hall",
-            "text": "A faint shuffle on bare boards from deeper in the house."
+            "zone_id": "south_porch",
+            "zone": "Marble porch (south front)",
+            "text": "Faint movement and the scrape of something on the floor from Marble porch."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
-            "zone": "Central hall",
-            "text": "To the central hall"
+            "zone_id": "south_porch",
+            "zone": "Marble porch (south front)",
+            "text": "To Marble porch"
           },
           {
-            "zone_id": "gift_shop",
-            "zone": "Gift shop",
-            "text": "To the gift shop"
+            "zone_id": "parlor",
+            "zone": "Parlor",
+            "text": "On to Parlor"
           },
           {
-            "zone_id": "stairs",
-            "zone": "Main stairs",
-            "text": "To the main stairs"
+            "zone_id": "living",
+            "zone": "Living Room",
+            "text": "To Living Room"
+          },
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "On to Corridor"
+          },
+          {
+            "zone_id": "e_small_bed",
+            "zone": "Bed Room (State Room wing)",
+            "text": "To Bed Room"
           }
         ],
         "gm_only": {
           "groups": [],
           "noise": [
-            "Front door barricaded from inside; the noise of removing the chair carries through the house."
+            "Outdoor noise carries a long way down the street but is easy to lose among buildings."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "Front door barricaded from inside; the noise of removing the chair carries through the house."
+            "The front lawn, gravel drive and old oaks, open and bright.",
+            "Light: outdoors."
           ],
-          "complication": "Front door barricaded from inside; the noise of removing the chair carries through the house.",
+          "complication": "A door somewhere nearby settles on its hinges with a long creak, and everything holds its breath.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
@@ -414,14 +858,14 @@
         }
       },
       {
-        "id": "collections_storage",
-        "name": "Collections storage",
+        "id": "south_porch",
+        "name": "Marble porch (south front)",
         "walk_order": 2,
-        "scene_feature": "Rolling racks, crates and acid-free boxes; the real prizes.",
-        "read_aloud": "A narrow basement room under the old house, with a low brick vault overhead and a floor that sweats in summer. Steel shelving lines the walls, packed with archival boxes, wrapped teacups, folded textiles and flat trays of paper. A flashlight beam shows white cotton gloves left in a neat pair on a table, as if their owner stepped out for a moment. Dust cloths cover the larger shapes. The air is damp and chill, and smells of cedar and mildew. One tray has been pulled out and tipped, its contents scattered across the floor by someone looking for something small and worth carrying. Water has pooled in one corner.",
+        "scene_feature": "The marble-paved south porch with steps and slim columns, the museum's front door.",
+        "read_aloud": "Open sky hangs overhead, flat and grey, and a cold wind moves along the ground. A marble-paved porch with slim columns and three shallow steps fronts the south door; a wedge of rubbish is jammed under the fan-lit door. Litter drifts across the ground, and far off something metal knocks twice and goes quiet. The street feels very wide. From here you can make out the way to South lawn and drive, South Hall.",
         "look_closer": [
           {
-            "text": "Boxes of table silver and a trunk of period clothing: cloth for bandages, if nothing else.",
+            "text": "The marble-paved south porch with steps and slim columns, the museum's front door.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -429,7 +873,7 @@
             }
           },
           {
-            "text": "A scribbled floor plan on the wall shows which crates hold the 'good pieces'.",
+            "text": "Fresh scuffs and drag marks run across the floor toward South lawn and drive.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -439,35 +883,36 @@
         ],
         "sounds": [
           {
-            "zone_id": "conservation_lab",
-            "zone": "Conservation lab",
-            "text": "Dripping from the vault above."
+            "zone_id": "south_lawn",
+            "zone": "South lawn and drive",
+            "text": "Faint movement and the scrape of something on the floor from South lawn and drive."
           }
         ],
         "exits": [
           {
-            "zone_id": "conservation_lab",
-            "zone": "Conservation lab",
-            "text": "To the conservation lab"
+            "zone_id": "south_lawn",
+            "zone": "South lawn and drive",
+            "text": "To South lawn and drive"
           },
           {
-            "zone_id": "gallery_west",
-            "zone": "West gallery",
-            "text": "To the west gallery"
+            "zone_id": "south_hall",
+            "zone": "South Hall",
+            "text": "To South Hall"
           }
         ],
         "gm_only": {
           "groups": [],
           "noise": [
-            "Cramped; a dormant could be wedged between shelves."
+            "Outdoor noise carries a long way down the street but is easy to lose among buildings."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "Cramped; a dormant could be wedged between shelves."
+            "The marble-paved south porch with steps and slim columns, the museum's front door.",
+            "Light: outdoors."
           ],
-          "complication": "Cramped; a dormant could be wedged between shelves.",
+          "complication": "A distant crash of glass answers from elsewhere in the building.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
@@ -476,14 +921,14 @@
         }
       },
       {
-        "id": "conservation_lab",
-        "name": "Conservation lab",
+        "id": "south_hall",
+        "name": "South Hall",
         "walk_order": 3,
-        "scene_feature": "Bench lamps, solvents and half-restored pieces.",
-        "read_aloud": "A bright room that is now merely grey. A long steel table sits under a bank of dead work lamps, with a magnifier on a swing arm, trays of tiny tools and bottles of solvent in a rack. A fume hood stands open. The sink is full of stained water, and a lab coat hangs from a hook with one sleeve torn off at the shoulder. The window looks out on the garden, its sash pushed up a few inches, letting in a draft that smells of cut grass and rot. Someone has smashed a cabinet door, though only a few glass jars are missing. A chair lies on its side beside a dark stain.",
+        "scene_feature": "The front hall with a fanlight over the door, a painted floor-cloth and the rest of the house opening off it.",
+        "read_aloud": "Thin grey daylight comes through the glass and lies in pale patches across the floor. A tall front hall of pale plaster and painted floor-cloth, a fanlight throwing a half-moon of daylight over a sign-in book and a barricade of chairs. The air is cold and stale and smells of dust, spilled food and old rain. Nothing here has been touched for days. From here you can make out the way to Marble porch, Parlor, Living Room, Corridor.",
         "look_closer": [
           {
-            "text": "Solvent and scalpels: a few useful bottles and blades if you know what you are looking at.",
+            "text": "The front hall with a fanlight over the door, a painted floor-cloth and the rest of the house opening off it.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -491,7 +936,7 @@
             }
           },
           {
-            "text": "A hand-lettered note taped to the window: 'Gone to the Gym - H.'",
+            "text": "Fresh scuffs and drag marks run across the floor toward Marble porch.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -501,56 +946,69 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
-            "zone": "Central hall",
-            "text": "Wind through the open sash."
+            "zone_id": "south_porch",
+            "zone": "Marble porch (south front)",
+            "text": "Faint movement and the scrape of something on the floor from Marble porch."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
-            "zone": "Central hall",
-            "text": "To the central hall"
+            "zone_id": "south_porch",
+            "zone": "Marble porch (south front)",
+            "text": "To Marble porch"
           },
           {
-            "zone_id": "collections_storage",
-            "zone": "Collections storage",
-            "text": "To the collections storage"
+            "zone_id": "parlor",
+            "zone": "Parlor",
+            "text": "On to Parlor"
           },
           {
-            "zone_id": "staff_offices",
-            "zone": "Staff offices",
-            "text": "To the staff offices"
+            "zone_id": "living",
+            "zone": "Living Room",
+            "text": "To Living Room"
+          },
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "On to Corridor"
           }
         ],
         "gm_only": {
           "groups": [],
           "noise": [
-            "The sash is the party's quiet exit to the garden."
+            "Glass and hard floors carry sound outward; windows let the noise reach the street."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "The sash is the party's quiet exit to the garden."
+            "The front door is barricaded from inside; removing the chairs is Loud.",
+            "Light: daylit through windows, so zombies avoid it by day."
           ],
-          "complication": "The sash is the party's quiet exit to the garden.",
+          "complication": "A strip of loose ceiling or awning sags and drips on to the floor, loud in the quiet.",
           "sources": [],
-          "earshot_out": [],
+          "earshot_out": [
+            {
+              "zone_id": "dining",
+              "zone": "Dining Room",
+              "min_level": "loud",
+              "note": "Noise in the front hall carries through the double doors"
+            }
+          ],
           "earshot_in": [],
           "mask": null,
           "inventory": []
         }
       },
       {
-        "id": "staff_offices",
-        "name": "Staff offices",
+        "id": "parlor",
+        "name": "Parlor",
         "walk_order": 4,
-        "scene_feature": "Desks, grant paperwork and a locked safe.",
-        "read_aloud": "A cramped office tucked behind the house's service passage. Two desks face each other under a window with a cracked pane, buried under grant folders, a dead desktop and a mug of grey-green coffee. A wall calendar is stuck on the first week of the outbreak, with a tour and a school group circled in red. Somebody has been living here: a sleeping bag lies half-unrolled behind the desk, with a bag of crackers and a plastic jug of water. A phone is propped on the sill, face down, battery dead. The door has a dead bolt, and it is thrown from the inside.",
+        "scene_feature": "The east parlor, a formal Federal room with mantel, painted furniture and a card table.",
+        "read_aloud": "Thin grey daylight comes through the glass and lies in pale patches across the floor. The parlor is a formal room of pale walls, a marble mantel and a card table still laid with a game; window light falls across a sofa of faded stripes. The air is cold and stale and smells of dust, spilled food and old rain. Nothing here has been touched for days. From here you can make out the way to South lawn and drive, South Hall, Corridor.",
         "look_closer": [
           {
-            "text": "A key ring on a nail in the wall: a brass house key and a tag reading 'Cellar'.",
+            "text": "The east parlor, a formal Federal room with mantel, painted furniture and a card table.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -558,7 +1016,7 @@
             }
           },
           {
-            "text": "The sleeping bag still smells of the person who used it.",
+            "text": "Fresh scuffs and drag marks run across the floor toward South lawn and drive.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -568,35 +1026,41 @@
         ],
         "sounds": [
           {
-            "zone_id": "conservation_lab",
-            "zone": "Conservation lab",
-            "text": "Mice in the desk drawer."
+            "zone_id": "south_lawn",
+            "zone": "South lawn and drive",
+            "text": "Faint movement and the scrape of something on the floor from South lawn and drive."
           }
         ],
         "exits": [
           {
-            "zone_id": "conservation_lab",
-            "zone": "Conservation lab",
-            "text": "To the conservation lab"
+            "zone_id": "south_lawn",
+            "zone": "South lawn and drive",
+            "text": "To South lawn and drive"
           },
           {
-            "zone_id": "gallery_east",
-            "zone": "East gallery",
-            "text": "To the east gallery"
+            "zone_id": "south_hall",
+            "zone": "South Hall",
+            "text": "To South Hall"
+          },
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "On to Corridor"
           }
         ],
         "gm_only": {
           "groups": [],
           "noise": [
-            "Someone sheltered here; see the run sheet for who."
+            "Glass and hard floors carry sound outward; windows let the noise reach the street."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "Someone sheltered here; see the run sheet for who."
+            "The east parlor, a formal Federal room with mantel, painted furniture and a card table.",
+            "Light: daylit through windows, so zombies avoid it by day."
           ],
-          "complication": "Someone sheltered here; see the run sheet for who.",
+          "complication": "Something small skitters out of sight behind a fixture, and the echo carries.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
@@ -605,14 +1069,14 @@
         }
       },
       {
-        "id": "gallery_west",
-        "name": "West gallery",
+        "id": "living",
+        "name": "Living Room",
         "walk_order": 5,
-        "scene_feature": "Framed works, bench seating and spot lights.",
-        "read_aloud": "The west parlor, kept as a room of 1809: pale green walls, tall windows with their shutters closed, a sofa upholstered in striped silk and a pianoforte under a throw. The furniture has been pushed hard against one wall to make a barrier, and the carpet curls up in front of it. A tea service is set out on a table as if for guests, now filmed with dust. Rope stanchions lie scattered. One window shutter hangs open on a single hinge, and a beam of light falls across a cracked portrait frame. Scratches mark the floor where heavy things were dragged. The room is utterly still.",
+        "scene_feature": "The west south-front room, a family sitting room with a pianoforte and a settee.",
+        "read_aloud": "Thin grey daylight comes through the glass and lies in pale patches across the floor. A family sitting room with a pianoforte, a worn settee and a fire-screen worked in wool; the windows face the lawn, shuttered half-way. The air is cold and stale and smells of dust, spilled food and old rain. Nothing here has been touched for days. From here you can make out the way to South lawn and drive, South Hall, Corridor.",
         "look_closer": [
           {
-            "text": "The pianoforte's lid is closed over a stash of canned goods someone hid inside.",
+            "text": "The west south-front room, a family sitting room with a pianoforte and a settee.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -620,7 +1084,7 @@
             }
           },
           {
-            "text": "A portrait of a long-dead family stares from a cracked frame.",
+            "text": "Fresh scuffs and drag marks run across the floor toward South lawn and drive.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -630,35 +1094,41 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
-            "zone": "Central hall",
-            "text": "A floorboard creaks above."
+            "zone_id": "south_lawn",
+            "zone": "South lawn and drive",
+            "text": "Faint movement and the scrape of something on the floor from South lawn and drive."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
-            "zone": "Central hall",
-            "text": "To the central hall"
+            "zone_id": "south_lawn",
+            "zone": "South lawn and drive",
+            "text": "To South lawn and drive"
           },
           {
-            "zone_id": "collections_storage",
-            "zone": "Collections storage",
-            "text": "To the collections storage"
+            "zone_id": "south_hall",
+            "zone": "South Hall",
+            "text": "To South Hall"
+          },
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "On to Corridor"
           }
         ],
         "gm_only": {
           "groups": [],
           "noise": [
-            "A piano full of food is a good reward for the curious."
+            "Glass and hard floors carry sound outward; windows let the noise reach the street."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "A piano full of food is a good reward for the curious."
+            "The west south-front room, a family sitting room with a pianoforte and a settee.",
+            "Light: daylit through windows, so zombies avoid it by day."
           ],
-          "complication": "A piano full of food is a good reward for the curious.",
+          "complication": "A strip of loose ceiling or awning sags and drips on to the floor, loud in the quiet.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
@@ -667,14 +1137,14 @@
         }
       },
       {
-        "id": "central_hall",
-        "name": "Central hall",
+        "id": "corridor",
+        "name": "Corridor (cross passage)",
         "walk_order": 6,
-        "scene_feature": "Tall hall with a sculpture, a skylight and a grand stair.",
-        "read_aloud": "The broad central passage of the house, running from the front door to the garden door at the far end. A wide staircase rises on one side, its banister smooth and gleaming. The floor is chequered with light from the fanlights, and the walls hold framed prints of a Baltimore that no longer exists. The big pendant lamp hangs dead overhead. Near the stair, the boards are smeared with old dark drag marks leading toward the back. Everything is perfectly tidy except for those marks, and a single child's shoe sitting on the third step. A cold draught moves through from the garden door, carrying a smell of grass and rot.",
+        "scene_feature": "A long narrow passage running the length of the house, joining both wings to the halls.",
+        "read_aloud": "No daylight reaches this far in, and the dark here is close and still. A narrow passage of scrubbed boards runs the whole length of the house between the wings, its doors shut and its far ends lost in dimness. Somewhere close a loose thing ticks as it cools, and the air smells of damp, old dust and stale cooking. The quiet presses on the ears. From here you can make out the way to South lawn and drive, South Hall, Parlor, Living Room.",
         "look_closer": [
           {
-            "text": "The marks on the floor lead toward the conservation lab and then stop.",
+            "text": "A long narrow passage running the length of the house, joining both wings to the halls.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -682,7 +1152,7 @@
             }
           },
           {
-            "text": "The child's shoe has a name written inside the tongue.",
+            "text": "Fresh scuffs and drag marks run across the floor toward South lawn and drive.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -692,61 +1162,206 @@
         ],
         "sounds": [
           {
-            "zone_id": "conservation_lab",
-            "zone": "Conservation lab",
-            "text": "A draught whistling under the garden door."
+            "zone_id": "south_lawn",
+            "zone": "South lawn and drive",
+            "text": "Faint movement and the scrape of something on the floor from South lawn and drive."
           }
         ],
         "exits": [
           {
-            "zone_id": "conservation_lab",
-            "zone": "Conservation lab",
-            "text": "To the conservation lab"
+            "zone_id": "south_lawn",
+            "zone": "South lawn and drive",
+            "text": "To South lawn and drive"
           },
           {
-            "zone_id": "gallery_east",
-            "zone": "East gallery",
-            "text": "To the east gallery"
+            "zone_id": "south_hall",
+            "zone": "South Hall",
+            "text": "To South Hall"
           },
           {
-            "zone_id": "gallery_west",
-            "zone": "West gallery",
-            "text": "To the west gallery"
+            "zone_id": "parlor",
+            "zone": "Parlor",
+            "text": "On to Parlor"
           },
           {
-            "zone_id": "lobby",
-            "zone": "Lobby and ticket desk",
-            "text": "To the lobby and ticket desk"
+            "zone_id": "living",
+            "zone": "Living Room",
+            "text": "To Living Room"
+          },
+          {
+            "zone_id": "dining",
+            "zone": "Dining Room",
+            "text": "To Dining Room"
+          },
+          {
+            "zone_id": "north_hall",
+            "zone": "North Hall (main stair)",
+            "text": "To North Hall"
+          },
+          {
+            "zone_id": "bed_e",
+            "zone": "Bed Room (east, north row)",
+            "text": "To Bed Room"
+          },
+          {
+            "zone_id": "w_bedroom",
+            "zone": "Bed Room (west hyphen)",
+            "text": "To Bed Room"
+          },
+          {
+            "zone_id": "morning",
+            "zone": "Morning Room",
+            "text": "To Morning Room"
+          },
+          {
+            "zone_id": "e_bedroom",
+            "zone": "Bed Room (east hyphen)",
+            "text": "To Bed Room"
+          },
+          {
+            "zone_id": "back_stair",
+            "zone": "Back stair",
+            "text": "To Back stair"
+          },
+          {
+            "zone_id": "e_small_bed",
+            "zone": "Bed Room (State Room wing)",
+            "text": "To Bed Room"
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_170_corridor_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "One in the windowless passage",
+              "wake": [
+                {
+                  "from": "corridor",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "back_stair",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "bed_e",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "dining",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "e_bedroom",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "e_small_bed",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "living",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "morning",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "north_hall",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "parlor",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "south_hall",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "south_lawn",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "w_bedroom",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
-            "Hub of the house: every group passes through here."
+            "Dark, enclosed rooms carry sound: noise here is heard by anything resting in the neighbouring rooms."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "Hub of the house: every group passes through here."
+            "A windowless passage with a hyphen door at each end: a one-square-wide tunnel in a fight.",
+            "Light: dark interior, so this is where daytime groups shelter."
           ],
-          "complication": "Hub of the house: every group passes through here.",
+          "complication": "A distant crash of glass answers from elsewhere in the building.",
           "sources": [],
-          "earshot_out": [],
+          "earshot_out": [
+            {
+              "zone_id": "back_stair",
+              "zone": "Back stair",
+              "min_level": "noticeable",
+              "note": "The back stair door opens off the passage"
+            },
+            {
+              "zone_id": "dining",
+              "zone": "Dining Room",
+              "min_level": "noticeable",
+              "note": "The cross passage runs alongside the dining room door"
+            }
+          ],
           "earshot_in": [],
           "mask": null,
           "inventory": []
         }
       },
       {
-        "id": "gallery_east",
-        "name": "East gallery",
+        "id": "dining",
+        "name": "Dining Room",
         "walk_order": 7,
-        "scene_feature": "Display cases, a wall of labels and a roped-off installation.",
-        "read_aloud": "The east room, the old dining room, laid for a dinner that never ended: a long mahogany table set with a dozen plates, glasses and a silver epergne. Chairs have been pulled out at angles, as if everyone stood up at once. Candles in their holders have burned down and guttered, leaving puddles of wax on the cloth. A sideboard holds decanters with a quarter inch of amber left. Folded napkins have been used and dropped. Tall windows give onto the garden, where the grass has been trampled flat in a path toward the street. Under the table, something has been eating. The smell is thick.",
+        "scene_feature": "The dining room, with a long table, sideboard and shutters closed by the staff.",
+        "read_aloud": "No daylight reaches this far in, and the dark here is close and still. A long mahogany table is laid for a dinner that never ended; the shutters are closed, the candles burned to puddles and a sideboard pushed across the door. Somewhere close a loose thing ticks as it cools, and the air smells of damp, old dust and stale cooking. The quiet presses on the ears. From here you can make out the way to Corridor, North Hall, Bed Room.",
         "look_closer": [
           {
-            "text": "Decanters: strong drink, useful as an antiseptic or a bribe.",
+            "text": "The dining room, with a long table, sideboard and shutters closed by the staff.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -754,7 +1369,7 @@
             }
           },
           {
-            "text": "Plates and dinner knives set out for a staged dinner; blunt, but better than nothing.",
+            "text": "Fresh scuffs and drag marks run across the floor toward Corridor.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -764,51 +1379,119 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
-            "zone": "Central hall",
-            "text": "Something breathing slowly under the table."
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "Faint movement and the scrape of something on the floor from Corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
-            "zone": "Central hall",
-            "text": "To the central hall"
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "On to Corridor"
           },
           {
-            "zone_id": "staff_offices",
-            "zone": "Staff offices",
-            "text": "To the staff offices"
+            "zone_id": "north_hall",
+            "zone": "North Hall (main stair)",
+            "text": "To North Hall"
+          },
+          {
+            "zone_id": "w_bedroom",
+            "zone": "Bed Room (west hyphen)",
+            "text": "To Bed Room"
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_170_dining_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 3,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Staff and guests of the Day 8 dinner, in the shuttered dining room",
+              "wake": [
+                {
+                  "from": "dining",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "corridor",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "earshot"
+                },
+                {
+                  "from": "south_hall",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "corridor",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "north_hall",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "w_bedroom",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
-            "A dormant feeder under the table; a loud step wakes it."
+            "Dark, enclosed rooms carry sound: noise here is heard by anything resting in the neighbouring rooms."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "A dormant feeder under the table; a loud step wakes it."
+            "Shutters closed on Day 8: dark in daytime. The Day 8 dinner guests are here.",
+            "Light: dark interior, so this is where daytime groups shelter."
           ],
-          "complication": "A dormant feeder under the table; a loud step wakes it.",
+          "complication": "A draught lifts paper along the floor toward the next room, rustling as it goes.",
           "sources": [],
           "earshot_out": [],
-          "earshot_in": [],
+          "earshot_in": [
+            {
+              "zone_id": "corridor",
+              "zone": "Corridor (cross passage)",
+              "min_level": "noticeable",
+              "note": "The cross passage runs alongside the dining room door"
+            },
+            {
+              "zone_id": "south_hall",
+              "zone": "South Hall",
+              "min_level": "loud",
+              "note": "Noise in the front hall carries through the double doors"
+            }
+          ],
           "mask": null,
           "inventory": []
         }
       },
       {
-        "id": "gift_shop",
-        "name": "Gift shop",
+        "id": "north_hall",
+        "name": "North Hall (main stair)",
         "walk_order": 8,
-        "scene_feature": "Postcards, tote bags, a till and a rack of catalogues.",
-        "read_aloud": "The museum shop was once a pantry off the entrance hall. Its shelves hold tote bags, postcards, small boxes of tea and a row of pewter candlesticks. The till drawer stands open and empty, its tray pulled out and thrown on the floor. A display of children's books has been knocked over. In the corner a rack of sweatshirts printed with the college crest has been picked half bare, hangers swinging. A paper sign on the counter says 'BACK IN 5 MIN' in careful handwriting. Behind the counter the stool is pushed back, and a dark smear runs up the wall at hip height.",
+        "scene_feature": "The north hall, with the main stair rising to the upper floor and the garden door.",
+        "read_aloud": "No daylight reaches this far in, and the dark here is close and still. A hall of plaster and boards with a narrow stair rising along one wall, a garden door glazed in small panes and a bare patch where a tall clock stood. Somewhere close a loose thing ticks as it cools, and the air smells of damp, old dust and stale cooking. The quiet presses on the ears. From here you can make out the way to Corridor, Dining Room, Bed Room, North porch and garden door.",
         "look_closer": [
           {
-            "text": "Sweatshirts and tote bags: something warm and something to carry things in.",
+            "text": "The north hall, with the main stair rising to the upper floor and the garden door.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -816,7 +1499,7 @@
             }
           },
           {
-            "text": "Candlesticks and a box of matches: a little light for a night inside.",
+            "text": "Fresh scuffs and drag marks run across the floor toward Corridor.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -826,30 +1509,51 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
-            "zone": "Lobby and ticket desk",
-            "text": "Hangers swinging softly in a draft."
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "Faint movement and the scrape of something on the floor from Corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
-            "zone": "Lobby and ticket desk",
-            "text": "To the lobby and ticket desk"
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "On to Corridor"
+          },
+          {
+            "zone_id": "dining",
+            "zone": "Dining Room",
+            "text": "To Dining Room"
+          },
+          {
+            "zone_id": "bed_e",
+            "zone": "Bed Room (east, north row)",
+            "text": "To Bed Room"
+          },
+          {
+            "zone_id": "north_porch",
+            "zone": "North porch and garden door",
+            "text": "To North porch and garden door"
+          },
+          {
+            "zone_id": "up_stair",
+            "zone": "Upper stair hall",
+            "text": "Stairs to Upper stair hall"
           }
         ],
         "gm_only": {
           "groups": [],
           "noise": [
-            "Easy loot; a good place to hear the street through the shuttered window."
+            "Dark, enclosed rooms carry sound: noise here is heard by anything resting in the neighbouring rooms."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "Easy loot; a good place to hear the street through the shuttered window."
+            "The north door's glass is painted over; this hall is gloomy by day.",
+            "Light: dark interior, so this is where daytime groups shelter."
           ],
-          "complication": "Easy loot; a good place to hear the street through the shuttered window.",
+          "complication": "The smell turns suddenly sour, and a low scrape comes from a space the party cannot see.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
@@ -858,14 +1562,14 @@
         }
       },
       {
-        "id": "stairs",
-        "name": "Main stairs",
+        "id": "bed_e",
+        "name": "Bed Room (east, north row)",
         "walk_order": 9,
-        "scene_feature": "Stairwell with a steel handrail and a window on the landing.",
-        "read_aloud": "The main staircase climbs in a graceful curve to a landing lit by a tall arched window. The treads are worn in the middle and gleam where hands have polished the banister. Halfway up, someone has dragged a sideboard onto the landing and wedged it against the rail to block the way; the top is hidden behind it. Dark smears mark the wall at hand height and a single pale glove lies on the third step. From above, you can hear a faint, uneven scrape, like a heavy foot being dragged along a floor and stopping. The air is warmer here, and sweeter. The window glass is cracked and holds the grey light.",
+        "scene_feature": "A ground-floor bedroom with a tester bed and a washstand.",
+        "read_aloud": "Thin grey daylight comes through the glass and lies in pale patches across the floor. A ground-floor bedroom with a tester bed hung in faded chintz, a washstand with a cracked jug and a window onto the garden. The air is cold and stale and smells of dust, spilled food and old rain. Nothing here has been touched for days. From here you can make out the way to Corridor, North Hall, Bed Room.",
         "look_closer": [
           {
-            "text": "The sideboard barricade can be climbed over, quietly, or shoved aside, loudly.",
+            "text": "A ground-floor bedroom with a tester bed and a washstand.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -873,7 +1577,7 @@
             }
           },
           {
-            "text": "A pale glove, then another further up: a trail of someone climbing in a hurry.",
+            "text": "Fresh scuffs and drag marks run across the floor toward Corridor.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -883,35 +1587,41 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
-            "zone": "Lobby and ticket desk",
-            "text": "Dragging steps overhead."
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "Faint movement and the scrape of something on the floor from Corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
-            "zone": "Lobby and ticket desk",
-            "text": "To the lobby and ticket desk"
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "On to Corridor"
           },
           {
-            "zone_id": "f2_stairs",
-            "zone": "Stairwell, floor 2",
-            "text": "To the stairwell, floor 2"
+            "zone_id": "north_hall",
+            "zone": "North Hall (main stair)",
+            "text": "To North Hall"
+          },
+          {
+            "zone_id": "e_bedroom",
+            "zone": "Bed Room (east hyphen)",
+            "text": "To Bed Room"
           }
         ],
         "gm_only": {
           "groups": [],
           "noise": [
-            "Barricade half way up; noise carries to the second floor."
+            "Glass and hard floors carry sound outward; windows let the noise reach the street."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "Barricade half way up; noise carries to the second floor."
+            "A ground-floor bedroom with a tester bed and a washstand.",
+            "Light: daylit through windows, so zombies avoid it by day."
           ],
-          "complication": "Barricade half way up; noise carries to the second floor.",
+          "complication": "A draught lifts paper along the floor toward the next room, rustling as it goes.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
@@ -920,14 +1630,14 @@
         }
       },
       {
-        "id": "f2_gallery_1",
-        "name": "Gallery 2.1",
+        "id": "north_porch",
+        "name": "North porch and garden door",
         "walk_order": 10,
-        "scene_feature": "Framed works on pale walls and a bench in the middle.",
-        "read_aloud": "The front bedchamber of the house. A tall bed hung with faded blue curtains dominates the room, its coverlet torn off and flung into a corner. A washstand holds a basin of green water. Sunlight bleeds through the closed shutters in thin lines across the wallpaper. Someone has scrawled on the plaster with a pencil stub in the lower corner: a tally of days, fourteen marks, then a message too small to read. A trunk at the foot of the bed has been forced open. The air is close and stale, thick with the smell of old fabric and a body left too long. The door to the corridor is open a hand's breadth.",
+        "scene_feature": "A small brick porch and steps to the garden path.",
+        "read_aloud": "Open sky hangs overhead, flat and grey, and a cold wind moves along the ground. A small brick porch with two iron boot-scrapers and a worn step opens on the garden path, a rusty trowel lying where it was dropped. Litter drifts across the ground, and far off something metal knocks twice and goes quiet. The street feels very wide. From here you can make out the way to North Hall, North garden and oaks.",
         "look_closer": [
           {
-            "text": "The pencil tally on the wall ends at day nine.",
+            "text": "A small brick porch and steps to the garden path.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -935,7 +1645,7 @@
             }
           },
           {
-            "text": "A forced trunk still holds a few folded linens and a corked flask.",
+            "text": "Fresh scuffs and drag marks run across the floor toward North Hall.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -945,30 +1655,36 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
-            "zone": "Corridor, floor 2",
-            "text": "A soft scraping from the next room."
+            "zone_id": "north_hall",
+            "zone": "North Hall (main stair)",
+            "text": "Faint movement and the scrape of something on the floor from North Hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
-            "zone": "Corridor, floor 2",
-            "text": "To the corridor, floor 2"
+            "zone_id": "north_hall",
+            "zone": "North Hall (main stair)",
+            "text": "To North Hall"
+          },
+          {
+            "zone_id": "north_lawn",
+            "zone": "North garden and oaks",
+            "text": "To North garden and oaks"
           }
         ],
         "gm_only": {
           "groups": [],
           "noise": [
-            "The writer of the tally hid here; see the run sheet."
+            "Outdoor noise carries a long way down the street but is easy to lose among buildings."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "The writer of the tally hid here; see the run sheet."
+            "A small brick porch and steps to the garden path.",
+            "Light: outdoors."
           ],
-          "complication": "The writer of the tally hid here; see the run sheet.",
+          "complication": "Something small skitters out of sight behind a fixture, and the echo carries.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
@@ -977,14 +1693,14 @@
         }
       },
       {
-        "id": "f2_gallery_2",
-        "name": "Gallery 2.2",
+        "id": "north_lawn",
+        "name": "North garden and oaks",
         "walk_order": 11,
-        "scene_feature": "Framed works on pale walls and a bench in the middle.",
-        "read_aloud": "The second bedchamber looks out over the garden through a pair of tall windows with the shutters open. The room is the lightest in the house: pale yellow walls, a plain bed, a writing desk and a child's cradle in the corner, left rocking by the draft. A wardrobe stands open, empty save for a row of empty hangers. A heavy cut-glass paperweight sits on the desk beside a letter that begins 'My dearest' and stops. The floor has been scrubbed, badly, and a damp pink halo remains. From the window you can see the garden, the brick wall beyond and the line of the street.",
+        "scene_feature": "A back garden of boxwood, oaks and brick paths, leading to the campus paths.",
+        "read_aloud": "Open sky hangs overhead, flat and grey, and a cold wind moves along the ground. A back garden of clipped boxwood and gravel paths lies under tall oaks, with a campus lamp-post beyond the hedge and a wheelbarrow tipped on its side. Litter drifts across the ground, and far off something metal knocks twice and goes quiet. The street feels very wide. From here you can make out the way to North porch and garden door, Kitchen.",
         "look_closer": [
           {
-            "text": "The window offers the best view of the street, and a way down by the porch roof.",
+            "text": "A back garden of boxwood, oaks and brick paths, leading to the campus paths.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -992,7 +1708,7 @@
             }
           },
           {
-            "text": "The unfinished letter names a church and a meeting place.",
+            "text": "Fresh scuffs and drag marks run across the floor toward North porch and garden door.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -1002,30 +1718,36 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
-            "zone": "Corridor, floor 2",
-            "text": "The cradle creaking in the draft."
+            "zone_id": "north_porch",
+            "zone": "North porch and garden door",
+            "text": "Faint movement and the scrape of something on the floor from North porch and garden door."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
-            "zone": "Corridor, floor 2",
-            "text": "To the corridor, floor 2"
+            "zone_id": "north_porch",
+            "zone": "North porch and garden door",
+            "text": "To North porch and garden door"
+          },
+          {
+            "zone_id": "kitchen",
+            "zone": "Kitchen",
+            "text": "On to Kitchen"
           }
         ],
         "gm_only": {
           "groups": [],
           "noise": [
-            "Good lookout post over the garden and street."
+            "Outdoor noise carries a long way down the street but is easy to lose among buildings."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "Good lookout post over the garden and street."
+            "A back garden of boxwood, oaks and brick paths, leading to the campus paths.",
+            "Light: outdoors."
           ],
-          "complication": "Good lookout post over the garden and street.",
+          "complication": "A distant crash of glass answers from elsewhere in the building.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
@@ -1034,14 +1756,14 @@
         }
       },
       {
-        "id": "f2_corridor",
-        "name": "Corridor, floor 2",
+        "id": "w_bedroom",
+        "name": "Bed Room (west hyphen)",
         "walk_order": 12,
-        "scene_feature": "Upper corridor with a stair at one end.",
-        "read_aloud": "A narrow upper passage lit by a single fanlight at the end. The floorboards complain at every step. Doors stand open on both sides, and a runner has been rucked up as if someone fled across it. At the far end the window is shuttered, leaving the passage dim and grey. The plaster walls are bare except for a framed map of the estate, hung crooked, and a scrawl in pencil along the baseboard that might be a name. A smell hangs in the air, damp and meaty. Somewhere in the walls you can hear a faint, regular tapping, then silence, then tapping again. It does not seem to be coming from any particular room.",
+        "scene_feature": "The west hyphen bedroom between the central block and the kitchen wing.",
+        "read_aloud": "Thin grey daylight comes through the glass and lies in pale patches across the floor. A small bedroom in the west hyphen with a narrow bed, a chest and a window onto the garden; the sheets have been slept in, recently. The air is cold and stale and smells of dust, spilled food and old rain. Nothing here has been touched for days. From here you can make out the way to Corridor, Dining Room, Kitchen.",
         "look_closer": [
           {
-            "text": "The tapping is a loose shutter in the attic, not a person; it unsettles anyone who forgets.",
+            "text": "The west hyphen bedroom between the central block and the kitchen wing.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -1049,7 +1771,7 @@
             }
           },
           {
-            "text": "The framed map shows an attic stair behind a panel at the corridor's end.",
+            "text": "Fresh scuffs and drag marks run across the floor toward Corridor.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -1059,45 +1781,41 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_exhibit_room_3",
-            "zone": "Exhibit room 2.3",
-            "text": "Tapping in the walls."
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "Faint movement and the scrape of something on the floor from Corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_exhibit_room_3",
-            "zone": "Exhibit room 2.3",
-            "text": "To the exhibit room 2.3"
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "On to Corridor"
           },
           {
-            "zone_id": "f2_gallery_1",
-            "zone": "Gallery 2.1",
-            "text": "To the gallery 2.1"
+            "zone_id": "dining",
+            "zone": "Dining Room",
+            "text": "To Dining Room"
           },
           {
-            "zone_id": "f2_gallery_2",
-            "zone": "Gallery 2.2",
-            "text": "To the gallery 2.2"
-          },
-          {
-            "zone_id": "f2_stairs",
-            "zone": "Stairwell, floor 2",
-            "text": "To the stairwell, floor 2"
+            "zone_id": "kitchen",
+            "zone": "Kitchen",
+            "text": "On to Kitchen"
           }
         ],
         "gm_only": {
           "groups": [],
           "noise": [
-            "A loose shutter taps; useful as a false alarm."
+            "Glass and hard floors carry sound outward; windows let the noise reach the street."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "A loose shutter taps; useful as a false alarm."
+            "The west hyphen bedroom between the central block and the kitchen wing.",
+            "Light: daylit through windows, so zombies avoid it by day."
           ],
-          "complication": "A loose shutter taps; useful as a false alarm.",
+          "complication": "A distant crash of glass answers from elsewhere in the building.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
@@ -1106,14 +1824,14 @@
         }
       },
       {
-        "id": "f2_stairs",
-        "name": "Stairwell, floor 2",
+        "id": "kitchen",
+        "name": "Kitchen",
         "walk_order": 13,
-        "scene_feature": "Stairwell with a steel handrail; the landing smells of damp concrete.",
-        "read_aloud": "The back stair is a plain boxed passage with steep treads and a rope handrail, once the servants' way. It smells of dust and old cooking. The door at the top is ajar, and below, a line of pale light shows under the door to the kitchen. Someone has hung a sheet across the foot of the stair, tacked to the frame. Pinned to it is a note, rain-smudged: 'DO NOT COME DOWN. WE ARE NOT SICK.' Beneath the note, the sheet has been torn and stained dark, with long gouges in the plaster where fingers scrabbled. The stair is cold, and every step down is loud.",
+        "scene_feature": "The kitchen wing's big room with a hearth, work table and a back door to the garden.",
+        "read_aloud": "Thin grey daylight comes through the glass and lies in pale patches across the floor. A big brick-floored kitchen with a wide hearth, hooks of iron pans and a scrubbed work table, a fire axe hung beside the garden door. The air is cold and stale and smells of dust, spilled food and old rain. Nothing here has been touched for days. From here you can make out the way to North garden and oaks, Bed Room, Morning Room, Cellar stair.",
         "look_closer": [
           {
-            "text": "The note is in two different handwritings; someone answered underneath.",
+            "text": "The kitchen wing's big room with a hearth, work table and a back door to the garden.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -1121,7 +1839,7 @@
             }
           },
           {
-            "text": "The treads are narrow; only one person can pass at a time, and a fight here is cramped.",
+            "text": "Fresh scuffs and drag marks run across the floor toward North garden and oaks.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -1131,35 +1849,116 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
-            "zone": "Corridor, floor 2",
-            "text": "Rope handrail creaking."
+            "zone_id": "north_lawn",
+            "zone": "North garden and oaks",
+            "text": "Faint movement and the scrape of something on the floor from North garden and oaks."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
-            "zone": "Corridor, floor 2",
-            "text": "To the corridor, floor 2"
+            "zone_id": "north_lawn",
+            "zone": "North garden and oaks",
+            "text": "To North garden and oaks"
           },
           {
-            "zone_id": "stairs",
-            "zone": "Main stairs",
-            "text": "To the main stairs"
+            "zone_id": "w_bedroom",
+            "zone": "Bed Room (west hyphen)",
+            "text": "To Bed Room"
+          },
+          {
+            "zone_id": "morning",
+            "zone": "Morning Room",
+            "text": "To Morning Room"
+          },
+          {
+            "zone_id": "cellar_stair",
+            "zone": "Cellar stair",
+            "text": "Stairs to Cellar stair"
           }
         ],
         "gm_only": {
           "groups": [],
           "noise": [
-            "A choke point: one-at-a-time."
+            "Glass and hard floors carry sound outward; windows let the noise reach the street."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "A choke point: one-at-a-time."
+            "The kitchen wing's big room with a hearth, work table and a back door to the garden.",
+            "Light: daylit through windows, so zombies avoid it by day."
           ],
-          "complication": "A choke point: one-at-a-time.",
+          "complication": "A distant crash of glass answers from elsewhere in the building.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "cellar_stair",
+              "zone": "Cellar stair",
+              "min_level": "noticeable",
+              "note": "The cellar stair opens off the kitchen floor"
+            }
+          ],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "morning",
+        "name": "Morning Room",
+        "walk_order": 14,
+        "scene_feature": "A small sunny room next to the kitchen, now the staff's pantry.",
+        "read_aloud": "Thin grey daylight comes through the glass and lies in pale patches across the floor. A small bright room of china dressers and a breakfast table, shelves of jars with hand-written labels and a crate of tinned fish on the floor. The air is cold and stale and smells of dust, spilled food and old rain. Nothing here has been touched for days. From here you can make out the way to Corridor, Kitchen.",
+        "look_closer": [
+          {
+            "text": "A small sunny room next to the kitchen, now the staff's pantry.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward Corridor.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "Faint movement and the scrape of something on the floor from Corridor."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "On to Corridor"
+          },
+          {
+            "zone_id": "kitchen",
+            "zone": "Kitchen",
+            "text": "On to Kitchen"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Glass and hard floors carry sound outward; windows let the noise reach the street."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A small sunny room next to the kitchen, now the staff's pantry.",
+            "Light: daylit through windows, so zombies avoid it by day."
+          ],
+          "complication": "A door somewhere nearby settles on its hinges with a long creak, and everything holds its breath.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
@@ -1168,14 +1967,14 @@
         }
       },
       {
-        "id": "f2_exhibit_room_3",
-        "name": "Exhibit room 2.3",
-        "walk_order": 14,
-        "scene_feature": "Display cases and a wall of labels.",
-        "read_aloud": "A small room at the end of the upper passage, once a dressing room, now a mini-exhibit on the families who lived here. Glass cases hold a set of ivory-handled brushes, a christening gown, a fan and a pair of kid gloves. Wall panels describe the house's builders and the people who worked here. One case has been smashed from within, the glass pushed out onto the floor. A narrow window lets in a sliver of grey light. The room is silent, but the floor is dark with old stains beneath the broken case, and the air has the thick sweet smell of something that stopped moving days ago.",
+        "id": "e_bedroom",
+        "name": "Bed Room (east hyphen)",
+        "walk_order": 15,
+        "scene_feature": "The east hyphen bedroom, with a window onto the garden.",
+        "read_aloud": "No daylight reaches this far in, and the dark here is close and still. A small bedroom in the east hyphen with a chest, an iron bedstead and a window onto the garden; a blanket is nailed over the glass. Somewhere close a loose thing ticks as it cools, and the air smells of damp, old dust and stale cooking. The quiet presses on the ears. From here you can make out the way to Corridor, Bed Room, Back stair.",
         "look_closer": [
           {
-            "text": "The ivory brushes and the christening gown are valuable to someone, but not to a survivor.",
+            "text": "The east hyphen bedroom, with a window onto the garden.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -1183,7 +1982,7 @@
             }
           },
           {
-            "text": "The wall panel names the family's servants, and their quarters in the attic.",
+            "text": "Fresh scuffs and drag marks run across the floor toward Corridor.",
             "discoverable": null,
             "item": null,
             "gate": {
@@ -1193,30 +1992,1304 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
-            "zone": "Corridor, floor 2",
-            "text": "Nothing; a thick, held silence."
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "Faint movement and the scrape of something on the floor from Corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
-            "zone": "Corridor, floor 2",
-            "text": "To the corridor, floor 2"
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "On to Corridor"
+          },
+          {
+            "zone_id": "bed_e",
+            "zone": "Bed Room (east, north row)",
+            "text": "To Bed Room"
+          },
+          {
+            "zone_id": "back_stair",
+            "zone": "Back stair",
+            "text": "To Back stair"
           }
         ],
         "gm_only": {
           "groups": [],
           "noise": [
-            "A dead body in the smashed case: the museum's guard, who locked himself in."
+            "Dark, enclosed rooms carry sound: noise here is heard by anything resting in the neighbouring rooms."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "A dead body in the smashed case: the museum's guard, who locked himself in."
+            "Blanket over the window: dark.",
+            "Light: dark interior, so this is where daytime groups shelter."
           ],
-          "complication": "A dead body in the smashed case: the museum's guard, who locked himself in.",
+          "complication": "A distant crash of glass answers from elsewhere in the building.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "back_stair",
+        "name": "Back stair",
+        "walk_order": 16,
+        "scene_feature": "A narrow back stair rising in the east hyphen, one person wide.",
+        "read_aloud": "No daylight reaches this far in, and the dark here is close and still. A narrow enclosed stair of worn treads climbs between plaster walls, one person wide, with a rope for a handrail and a candle stub in a niche. Somewhere close a loose thing ticks as it cools, and the air smells of damp, old dust and stale cooking. The quiet presses on the ears. From here you can make out the way to Corridor, Bed Room, Bed Room, State Room.",
+        "look_closer": [
+          {
+            "text": "A narrow back stair rising in the east hyphen, one person wide.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward Corridor.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "Faint movement and the scrape of something on the floor from Corridor."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "On to Corridor"
+          },
+          {
+            "zone_id": "e_bedroom",
+            "zone": "Bed Room (east hyphen)",
+            "text": "To Bed Room"
+          },
+          {
+            "zone_id": "e_small_bed",
+            "zone": "Bed Room (State Room wing)",
+            "text": "To Bed Room"
+          },
+          {
+            "zone_id": "state_room",
+            "zone": "State Room",
+            "text": "To State Room"
+          },
+          {
+            "zone_id": "up_back",
+            "zone": "Back stair, upper landing",
+            "text": "Stairs to Back stair"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_170_back_stair_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "One on the back stair in the dark",
+              "wake": [
+                {
+                  "from": "back_stair",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "corridor",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "earshot"
+                },
+                {
+                  "from": "corridor",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "e_bedroom",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "e_small_bed",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "state_room",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "up_back",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Dark, enclosed rooms carry sound: noise here is heard by anything resting in the neighbouring rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A narrow back stair rising in the east hyphen, one person wide.",
+            "Light: dark interior, so this is where daytime groups shelter."
+          ],
+          "complication": "The smell turns suddenly sour, and a low scrape comes from a space the party cannot see.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "corridor",
+              "zone": "Corridor (cross passage)",
+              "min_level": "noticeable",
+              "note": "The back stair door opens off the passage"
+            }
+          ],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "e_small_bed",
+        "name": "Bed Room (State Room wing)",
+        "walk_order": 17,
+        "scene_feature": "A small bed chamber beside the State Room.",
+        "read_aloud": "Thin grey daylight comes through the glass and lies in pale patches across the floor. A small chamber of plain boards with a camp bed, a shelf of binders and the smell of a kerosene lamp; the registrar's office is a table in the corner. The air is cold and stale and smells of dust, spilled food and old rain. Nothing here has been touched for days. From here you can make out the way to South lawn and drive, Corridor, Back stair, State Room.",
+        "look_closer": [
+          {
+            "text": "A small bed chamber beside the State Room.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward South lawn and drive.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "south_lawn",
+            "zone": "South lawn and drive",
+            "text": "Faint movement and the scrape of something on the floor from South lawn and drive."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "south_lawn",
+            "zone": "South lawn and drive",
+            "text": "To South lawn and drive"
+          },
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor (cross passage)",
+            "text": "On to Corridor"
+          },
+          {
+            "zone_id": "back_stair",
+            "zone": "Back stair",
+            "text": "To Back stair"
+          },
+          {
+            "zone_id": "state_room",
+            "zone": "State Room",
+            "text": "To State Room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Glass and hard floors carry sound outward; windows let the noise reach the street."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The registrar's group (Hester Quill) camps here (see run sheet).",
+            "Light: daylit through windows, so zombies avoid it by day."
+          ],
+          "complication": "The smell turns suddenly sour, and a low scrape comes from a space the party cannot see.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "state_room",
+        "name": "State Room",
+        "walk_order": 18,
+        "scene_feature": "The wing's best chamber with a carved bed, a mantel and tall windows.",
+        "read_aloud": "Thin grey daylight comes through the glass and lies in pale patches across the floor. The State Room is a tall chamber of pale walls with a carved bed, a mantel set with a pair of vases and tall windows on the garden. The air is cold and stale and smells of dust, spilled food and old rain. Nothing here has been touched for days. From here you can make out the way to Back stair, Bed Room.",
+        "look_closer": [
+          {
+            "text": "The wing's best chamber with a carved bed, a mantel and tall windows.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward Back stair.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "back_stair",
+            "zone": "Back stair",
+            "text": "Faint movement and the scrape of something on the floor from Back stair."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "back_stair",
+            "zone": "Back stair",
+            "text": "To Back stair"
+          },
+          {
+            "zone_id": "e_small_bed",
+            "zone": "Bed Room (State Room wing)",
+            "text": "To Bed Room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Glass and hard floors carry sound outward; windows let the noise reach the street."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The wing's best chamber with a carved bed, a mantel and tall windows.",
+            "Light: daylit through windows, so zombies avoid it by day."
+          ],
+          "complication": "The smell turns suddenly sour, and a low scrape comes from a space the party cannot see.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "upp",
+        "name": "Upper passage",
+        "walk_order": 19,
+        "scene_feature": "A narrow upper passage along the central block, with doors to all the chambers.",
+        "read_aloud": "No daylight reaches this far in, and the dark here is close and still. A narrow upper passage of boards and plaster runs between shut chamber doors, with a carpet runner worn in the middle and a mirror turned to the wall. Somewhere close a loose thing ticks as it cools, and the air smells of damp, old dust and stale cooking. The quiet presses on the ears. From here you can make out the way to Upper stair hall, Northwest chamber, Northeast chamber, Upper south hall.",
+        "look_closer": [
+          {
+            "text": "A narrow upper passage along the central block, with doors to all the chambers.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward Upper stair hall.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "up_stair",
+            "zone": "Upper stair hall",
+            "text": "Faint movement and the scrape of something on the floor from Upper stair hall."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "up_stair",
+            "zone": "Upper stair hall",
+            "text": "To Upper stair hall"
+          },
+          {
+            "zone_id": "bc_nw",
+            "zone": "Northwest chamber",
+            "text": "To Northwest chamber"
+          },
+          {
+            "zone_id": "bc_ne",
+            "zone": "Northeast chamber",
+            "text": "To Northeast chamber"
+          },
+          {
+            "zone_id": "up_south",
+            "zone": "Upper south hall",
+            "text": "To Upper south hall"
+          },
+          {
+            "zone_id": "bc_sw",
+            "zone": "Southwest chamber",
+            "text": "To Southwest chamber"
+          },
+          {
+            "zone_id": "bc_se",
+            "zone": "Southeast chamber (exhibit room)",
+            "text": "To Southeast chamber"
+          },
+          {
+            "zone_id": "up_east",
+            "zone": "East hyphen chamber",
+            "text": "To East hyphen chamber"
+          },
+          {
+            "zone_id": "up_back",
+            "zone": "Back stair, upper landing",
+            "text": "To Back stair"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Dark, enclosed rooms carry sound: noise here is heard by anything resting in the neighbouring rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A narrow upper passage along the central block, with doors to all the chambers.",
+            "Light: dark interior, so this is where daytime groups shelter."
+          ],
+          "complication": "The smell turns suddenly sour, and a low scrape comes from a space the party cannot see.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "bc_se",
+              "zone": "Southeast chamber (exhibit room)",
+              "min_level": "loud",
+              "note": "Noise on the upper passage reaches the exhibit room"
+            }
+          ],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "up_stair",
+        "name": "Upper stair hall",
+        "walk_order": 20,
+        "scene_feature": "The stair landing with a Venetian window and a cabinet.",
+        "read_aloud": "Thin grey daylight comes through the glass and lies in pale patches across the floor. The stair lands in a bright hall with a Venetian window and a glazed cabinet of teacups; the floor is dusty and scuffed by a trail of feet. The air is cold and stale and smells of dust, spilled food and old rain. Nothing here has been touched for days. From here you can make out the way to North Hall, Upper passage, Northwest chamber, Northeast chamber.",
+        "look_closer": [
+          {
+            "text": "The stair landing with a Venetian window and a cabinet.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward North Hall.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "north_hall",
+            "zone": "North Hall (main stair)",
+            "text": "Faint movement and the scrape of something on the floor from North Hall."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "north_hall",
+            "zone": "North Hall (main stair)",
+            "text": "Stairs to North Hall"
+          },
+          {
+            "zone_id": "upp",
+            "zone": "Upper passage",
+            "text": "To Upper passage"
+          },
+          {
+            "zone_id": "bc_nw",
+            "zone": "Northwest chamber",
+            "text": "To Northwest chamber"
+          },
+          {
+            "zone_id": "bc_ne",
+            "zone": "Northeast chamber",
+            "text": "To Northeast chamber"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Glass and hard floors carry sound outward; windows let the noise reach the street."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The stair landing with a Venetian window and a cabinet.",
+            "Light: daylit through windows, so zombies avoid it by day."
+          ],
+          "complication": "A strip of loose ceiling or awning sags and drips on to the floor, loud in the quiet.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "bc_nw",
+        "name": "Northwest chamber",
+        "walk_order": 21,
+        "scene_feature": "A bed chamber with a tester bed and a dressing table.",
+        "read_aloud": "No daylight reaches this far in, and the dark here is close and still. A bed chamber with a tester bed, a dressing table and a wash-stand, the curtains drawn, and a trunk standing open beside the bed. Somewhere close a loose thing ticks as it cools, and the air smells of damp, old dust and stale cooking. The quiet presses on the ears. From here you can make out the way to Upper passage, Upper stair hall.",
+        "look_closer": [
+          {
+            "text": "A bed chamber with a tester bed and a dressing table.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward Upper passage.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "upp",
+            "zone": "Upper passage",
+            "text": "Faint movement and the scrape of something on the floor from Upper passage."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "upp",
+            "zone": "Upper passage",
+            "text": "To Upper passage"
+          },
+          {
+            "zone_id": "up_stair",
+            "zone": "Upper stair hall",
+            "text": "To Upper stair hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Dark, enclosed rooms carry sound: noise here is heard by anything resting in the neighbouring rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Curtains drawn.",
+            "Light: dark interior, so this is where daytime groups shelter."
+          ],
+          "complication": "The smell turns suddenly sour, and a low scrape comes from a space the party cannot see.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "bc_ne",
+        "name": "Northeast chamber",
+        "walk_order": 22,
+        "scene_feature": "A nursery-sized chamber with a child's bed.",
+        "read_aloud": "Thin grey daylight comes through the glass and lies in pale patches across the floor. A smaller chamber with a child's bed, a rocking horse and a row of dolls along the sill, a window shuttered on the garden side. The air is cold and stale and smells of dust, spilled food and old rain. Nothing here has been touched for days. From here you can make out the way to Upper passage, Upper stair hall.",
+        "look_closer": [
+          {
+            "text": "A nursery-sized chamber with a child's bed.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward Upper passage.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "upp",
+            "zone": "Upper passage",
+            "text": "Faint movement and the scrape of something on the floor from Upper passage."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "upp",
+            "zone": "Upper passage",
+            "text": "To Upper passage"
+          },
+          {
+            "zone_id": "up_stair",
+            "zone": "Upper stair hall",
+            "text": "To Upper stair hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Glass and hard floors carry sound outward; windows let the noise reach the street."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A nursery-sized chamber with a child's bed.",
+            "Light: daylit through windows, so zombies avoid it by day."
+          ],
+          "complication": "The smell turns suddenly sour, and a low scrape comes from a space the party cannot see.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "up_south",
+        "name": "Upper south hall",
+        "walk_order": 23,
+        "scene_feature": "A south hall with the Palladian window over the porch.",
+        "read_aloud": "Thin grey daylight comes through the glass and lies in pale patches across the floor. A bright south hall with a tall Palladian window over the porch, a card table and chairs, and the lawn spread out below the glass. The air is cold and stale and smells of dust, spilled food and old rain. Nothing here has been touched for days. From here you can make out the way to Upper passage, Southwest chamber, Southeast chamber.",
+        "look_closer": [
+          {
+            "text": "A south hall with the Palladian window over the porch.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward Upper passage.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "upp",
+            "zone": "Upper passage",
+            "text": "Faint movement and the scrape of something on the floor from Upper passage."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "upp",
+            "zone": "Upper passage",
+            "text": "To Upper passage"
+          },
+          {
+            "zone_id": "bc_sw",
+            "zone": "Southwest chamber",
+            "text": "To Southwest chamber"
+          },
+          {
+            "zone_id": "bc_se",
+            "zone": "Southeast chamber (exhibit room)",
+            "text": "To Southeast chamber"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Glass and hard floors carry sound outward; windows let the noise reach the street."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A south hall with the Palladian window over the porch.",
+            "Light: daylit through windows, so zombies avoid it by day."
+          ],
+          "complication": "The smell turns suddenly sour, and a low scrape comes from a space the party cannot see.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "bc_sw",
+        "name": "Southwest chamber",
+        "walk_order": 24,
+        "scene_feature": "A bed chamber with a great bed and a view of the lawn.",
+        "read_aloud": "Thin grey daylight comes through the glass and lies in pale patches across the floor. A big south-facing chamber with a great bed, a view of the lawn through the glass and a chair set watchfully at the window. The air is cold and stale and smells of dust, spilled food and old rain. Nothing here has been touched for days. From here you can make out the way to Upper passage, Upper south hall.",
+        "look_closer": [
+          {
+            "text": "A bed chamber with a great bed and a view of the lawn.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward Upper passage.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "upp",
+            "zone": "Upper passage",
+            "text": "Faint movement and the scrape of something on the floor from Upper passage."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "upp",
+            "zone": "Upper passage",
+            "text": "To Upper passage"
+          },
+          {
+            "zone_id": "up_south",
+            "zone": "Upper south hall",
+            "text": "To Upper south hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Glass and hard floors carry sound outward; windows let the noise reach the street."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A bed chamber with a great bed and a view of the lawn.",
+            "Light: daylit through windows, so zombies avoid it by day."
+          ],
+          "complication": "A distant crash of glass answers from elsewhere in the building.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "bc_se",
+        "name": "Southeast chamber (exhibit room)",
+        "walk_order": 25,
+        "scene_feature": "A room fitted as an exhibit, with a smashed display case.",
+        "read_aloud": "No daylight reaches this far in, and the dark here is close and still. A museum exhibit room of shuttered windows and glass cases, one smashed and its labelled cards scattered across the boards. Somewhere close a loose thing ticks as it cools, and the air smells of damp, old dust and stale cooking. The quiet presses on the ears. From here you can make out the way to Upper passage, Upper south hall.",
+        "look_closer": [
+          {
+            "text": "A room fitted as an exhibit, with a smashed display case.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward Upper passage.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "upp",
+            "zone": "Upper passage",
+            "text": "Faint movement and the scrape of something on the floor from Upper passage."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "upp",
+            "zone": "Upper passage",
+            "text": "To Upper passage"
+          },
+          {
+            "zone_id": "up_south",
+            "zone": "Upper south hall",
+            "text": "To Upper south hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_170_bc_se_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "One by the smashed exhibit case, in the shuttered room",
+              "wake": [
+                {
+                  "from": "bc_se",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "upp",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "up_south",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "upp",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Dark, enclosed rooms carry sound: noise here is heard by anything resting in the neighbouring rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Shutters closed: dark.",
+            "Light: dark interior, so this is where daytime groups shelter."
+          ],
+          "complication": "A distant crash of glass answers from elsewhere in the building.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "upp",
+              "zone": "Upper passage",
+              "min_level": "loud",
+              "note": "Noise on the upper passage reaches the exhibit room"
+            }
+          ],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "up_east",
+        "name": "East hyphen chamber",
+        "walk_order": 26,
+        "scene_feature": "A small upper chamber over the east hyphen bedroom.",
+        "read_aloud": "Thin grey daylight comes through the glass and lies in pale patches across the floor. A small low-ceilinged chamber over the hyphen with a truckle bed, a wash-stand, a peg rail of old coats and a small window onto the garden. The air is cold and stale and smells of dust, spilled food and old rain. Nothing here has been touched for days. From here you can make out the way to Upper passage, Back stair.",
+        "look_closer": [
+          {
+            "text": "A small upper chamber over the east hyphen bedroom.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward Upper passage.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "upp",
+            "zone": "Upper passage",
+            "text": "Faint movement and the scrape of something on the floor from Upper passage."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "upp",
+            "zone": "Upper passage",
+            "text": "To Upper passage"
+          },
+          {
+            "zone_id": "up_back",
+            "zone": "Back stair, upper landing",
+            "text": "To Back stair"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Glass and hard floors carry sound outward; windows let the noise reach the street."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A small upper chamber over the east hyphen bedroom.",
+            "Light: daylit through windows, so zombies avoid it by day."
+          ],
+          "complication": "A draught lifts paper along the floor toward the next room, rustling as it goes.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "up_back",
+        "name": "Back stair, upper landing",
+        "walk_order": 27,
+        "scene_feature": "The back stair's narrow upper landing.",
+        "read_aloud": "No daylight reaches this far in, and the dark here is close and still. A narrow landing at the head of the back stair with a plain door onto the passage and a heavy chest wedged against the wall. Somewhere close a loose thing ticks as it cools, and the air smells of damp, old dust and stale cooking. The quiet presses on the ears. From here you can make out the way to Back stair, Upper passage, East hyphen chamber.",
+        "look_closer": [
+          {
+            "text": "The back stair's narrow upper landing.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward Back stair.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "back_stair",
+            "zone": "Back stair",
+            "text": "Faint movement and the scrape of something on the floor from Back stair."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "back_stair",
+            "zone": "Back stair",
+            "text": "Stairs to Back stair"
+          },
+          {
+            "zone_id": "upp",
+            "zone": "Upper passage",
+            "text": "To Upper passage"
+          },
+          {
+            "zone_id": "up_east",
+            "zone": "East hyphen chamber",
+            "text": "To East hyphen chamber"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Dark, enclosed rooms carry sound: noise here is heard by anything resting in the neighbouring rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The back stair's narrow upper landing.",
+            "Light: dark interior, so this is where daytime groups shelter."
+          ],
+          "complication": "The smell turns suddenly sour, and a low scrape comes from a space the party cannot see.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "cellar_stair",
+        "name": "Cellar stair",
+        "walk_order": 28,
+        "scene_feature": "A steep brick stair down from the kitchen into the cellar.",
+        "read_aloud": "No daylight reaches this far in, and the dark here is close and still. A steep brick stair drops from the kitchen into the cellar, damp and cold, with a rope handrail and the smell of wet brick and old wine. Somewhere close a loose thing ticks as it cools, and the air smells of damp, old dust and stale cooking. The quiet presses on the ears. From here you can make out the way to Kitchen, Cellar passage.",
+        "look_closer": [
+          {
+            "text": "A steep brick stair down from the kitchen into the cellar.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward Kitchen.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "kitchen",
+            "zone": "Kitchen",
+            "text": "Faint movement and the scrape of something on the floor from Kitchen."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "kitchen",
+            "zone": "Kitchen",
+            "text": "Stairs to Kitchen"
+          },
+          {
+            "zone_id": "cellar_hall",
+            "zone": "Cellar passage",
+            "text": "To Cellar passage"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Dark, enclosed rooms carry sound: noise here is heard by anything resting in the neighbouring rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A steep brick stair down from the kitchen into the cellar.",
+            "Light: dark interior, so this is where daytime groups shelter."
+          ],
+          "complication": "A draught lifts paper along the floor toward the next room, rustling as it goes.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "kitchen",
+              "zone": "Kitchen",
+              "min_level": "noticeable",
+              "note": "The cellar stair opens off the kitchen floor"
+            }
+          ],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "cellar_hall",
+        "name": "Cellar passage",
+        "walk_order": 29,
+        "scene_feature": "A low brick passage with a vaulted ceiling and shelves of preserves.",
+        "read_aloud": "No daylight reaches this far in, and the dark here is close and still. A low brick vault of arched ceilings runs under the house, its shelves heaped with preserve jars and a lantern hung on a hook. Somewhere close a loose thing ticks as it cools, and the air smells of damp, old dust and stale cooking. The quiet presses on the ears. From here you can make out the way to Cellar stair, Cellar store.",
+        "look_closer": [
+          {
+            "text": "A low brick passage with a vaulted ceiling and shelves of preserves.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward Cellar stair.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "cellar_stair",
+            "zone": "Cellar stair",
+            "text": "Faint movement and the scrape of something on the floor from Cellar stair."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "cellar_stair",
+            "zone": "Cellar stair",
+            "text": "To Cellar stair"
+          },
+          {
+            "zone_id": "cellar_store",
+            "zone": "Cellar store (locked case)",
+            "text": "To Cellar store"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Dark, enclosed rooms carry sound: noise here is heard by anything resting in the neighbouring rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A low brick passage with a vaulted ceiling and shelves of preserves.",
+            "Light: dark interior, so this is where daytime groups shelter."
+          ],
+          "complication": "The smell turns suddenly sour, and a low scrape comes from a space the party cannot see.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "cellar_store",
+        "name": "Cellar store (locked case)",
+        "walk_order": 30,
+        "scene_feature": "A brick store with the locked case that once held the museum's silver.",
+        "read_aloud": "No daylight reaches this far in, and the dark here is close and still. A brick store with a heavy locked case against one wall, its glass front dusty, and crates of tinned food stacked along the opposite one. Somewhere close a loose thing ticks as it cools, and the air smells of damp, old dust and stale cooking. The quiet presses on the ears. From here you can make out the way to Cellar passage, Wine cellar.",
+        "look_closer": [
+          {
+            "text": "A brick store with the locked case that once held the museum's silver.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward Cellar passage.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "cellar_hall",
+            "zone": "Cellar passage",
+            "text": "Faint movement and the scrape of something on the floor from Cellar passage."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "cellar_hall",
+            "zone": "Cellar passage",
+            "text": "To Cellar passage"
+          },
+          {
+            "zone_id": "cellar_wine",
+            "zone": "Wine cellar",
+            "text": "To Wine cellar"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_170_cellar_store_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 2,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Two among the crates in the brick store",
+              "wake": [
+                {
+                  "from": "cellar_store",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "cellar_hall",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "cellar_wine",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Dark, enclosed rooms carry sound: noise here is heard by anything resting in the neighbouring rooms."
+          ],
+          "locks": [
+            {
+              "id": "poi_170_lock_cellar_store",
+              "description": "The locked case in the cellar store: key held by Hester Quill; the case is empty. Other ways in to be decided.",
+              "scope": "zone",
+              "open": false,
+              "open_how": null,
+              "key": null
+            }
+          ],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The case of silver is empty (Hester traded it away). The cellar key is held by Hester.",
+            "Light: dark interior, so this is where daytime groups shelter."
+          ],
+          "complication": "A strip of loose ceiling or awning sags and drips on to the floor, loud in the quiet.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "cellar_wine",
+        "name": "Wine cellar",
+        "walk_order": 31,
+        "scene_feature": "A small wine cellar of bins and a hogshead.",
+        "read_aloud": "No daylight reaches this far in, and the dark here is close and still. A small wine cellar of brick bins, half-empty, a hogshead on a trestle and a flask of brandy on a ledge by the lamp. Somewhere close a loose thing ticks as it cools, and the air smells of damp, old dust and stale cooking. The quiet presses on the ears. From here you can make out the way to Cellar store.",
+        "look_closer": [
+          {
+            "text": "A small wine cellar of bins and a hogshead.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scuffs and drag marks run across the floor toward Cellar store.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "cellar_store",
+            "zone": "Cellar store (locked case)",
+            "text": "Faint movement and the scrape of something on the floor from Cellar store."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "cellar_store",
+            "zone": "Cellar store (locked case)",
+            "text": "To Cellar store"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_170_cellar_wine_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "One in the wine cellar",
+              "wake": [
+                {
+                  "from": "cellar_wine",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "cellar_store",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Dark, enclosed rooms carry sound: noise here is heard by anything resting in the neighbouring rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A small wine cellar of bins and a hogshead.",
+            "Light: dark interior, so this is where daytime groups shelter."
+          ],
+          "complication": "The smell turns suddenly sour, and a low scrape comes from a space the party cannot see.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
@@ -1231,36 +3304,63 @@
     "blocks": [
       {
         "id": "s1",
-        "label": "Ground floor",
+        "label": "First floor",
         "x": 40,
         "y": 40,
         "w": 1720,
-        "h": 500,
+        "h": 330,
         "zones": [
-          "collections_storage",
-          "conservation_lab",
-          "staff_offices",
-          "gallery_west",
-          "central_hall",
-          "gallery_east",
-          "gift_shop",
-          "lobby",
-          "stairs"
+          "north_lawn",
+          "north_porch",
+          "state_room",
+          "kitchen",
+          "dining",
+          "north_hall",
+          "bed_e",
+          "w_bedroom",
+          "e_bedroom",
+          "back_stair",
+          "e_small_bed",
+          "morning",
+          "corridor",
+          "south_lawn",
+          "living",
+          "south_hall",
+          "parlor",
+          "south_porch"
         ]
       },
       {
         "id": "f2",
-        "label": "Floor 2",
+        "label": "Second floor",
         "x": 40,
-        "y": 555,
+        "y": 385,
         "w": 1720,
-        "h": 500,
+        "h": 330,
         "zones": [
-          "f2_gallery_1",
-          "f2_gallery_2",
-          "f2_corridor",
-          "f2_stairs",
-          "f2_exhibit_room_3"
+          "bc_nw",
+          "up_stair",
+          "bc_ne",
+          "up_east",
+          "up_back",
+          "upp",
+          "bc_sw",
+          "up_south",
+          "bc_se"
+        ]
+      },
+      {
+        "id": "s0",
+        "label": "Cellar",
+        "x": 40,
+        "y": 730,
+        "w": 1720,
+        "h": 330,
+        "zones": [
+          "cellar_stair",
+          "cellar_hall",
+          "cellar_store",
+          "cellar_wine"
         ]
       }
     ],

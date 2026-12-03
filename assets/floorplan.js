@@ -379,10 +379,11 @@
       }
     }
     function arrow(x, y) {
-      var na = el('g', { class: 'fp-north', transform: 'translate(' + x + ',' + y + ') scale(.5)' }, svg);
+      var na = el('g', { class: 'fp-north', 'data-rot': sheet.plan_rotation_deg || 0, transform: 'translate(' + x + ',' + y + ') scale(.5)' }, svg);
+      var ng = el('g', { transform: 'rotate(' + (sheet.plan_rotation_deg || 0) + ')' }, na);   // plan_rotation_deg: the building is off the north grid, so the arrow turns, not the walls
       el('circle', { r: 2.4, class: 'fp-ncircle' }, na);
-      el('path', { d: 'M0,-2 L1,.8 L0,.2 L-1,.8 Z', class: 'fp-narrow' }, na);
-      el('text', { y: -2.9, class: 'fp-nt', 'text-anchor': 'middle' }, na, 'N');
+      el('path', { d: 'M0,-2 L1,.8 L0,.2 L-1,.8 Z', class: 'fp-narrow' }, ng);
+      el('text', { y: -2.9, class: 'fp-nt', 'text-anchor': 'middle' }, ng, 'N');
     }
     function scalebar(x, y) {                 // 4 squares = 20 ft, drawn at true length
       var sb = el('g', { class: 'fp-scale', transform: 'translate(' + x + ',' + y + ')' }, svg);
@@ -547,8 +548,10 @@
     el('text', { x: 0, y: 1.9, class: 'fp-sbt' }, sb, 'one square = 5 ft');
     var na = el('g', { class: 'fp-north', transform: 'translate(' + (V.x + V.w - 4 * K) + ',' + (V.y + 5 * K) + ')' + (K < 1 ? ' scale(' + K + ')' : '') }, svg);
     el('circle', { r: 2.4, class: 'fp-ncircle' }, na);
-    el('path', { d: 'M0,-2 L1,.8 L0,.2 L-1,.8 Z', class: 'fp-narrow' }, na);
-    el('text', { y: -2.9, class: 'fp-nt', 'text-anchor': 'middle' }, na, 'N');
+    var ng2 = el('g', { transform: 'rotate(' + (sheet.plan_rotation_deg || 0) + ')' }, na);   // see plan_rotation_deg in docs
+    na.setAttribute('data-rot', sheet.plan_rotation_deg || 0);
+    el('path', { d: 'M0,-2 L1,.8 L0,.2 L-1,.8 Z', class: 'fp-narrow' }, ng2);
+    el('text', { y: -2.9, class: 'fp-nt', 'text-anchor': 'middle' }, ng2, 'N');
     return svg;
   }
 
