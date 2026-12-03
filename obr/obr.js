@@ -2,7 +2,7 @@
 // Config comes from <script type="application/json" id="cfg"> in the page: {"lists":[{"label","url","gmOnly"}]}; each url is a map
 // index (schema inside695.obr_maps/1, docs/tools/owlbear.md) and the PNG names in it are relative to the index's own folder.
 // Loud failure: every failure shows a visible FAILED line naming what failed and is also logged to the console; nothing falls back.
-import OBR, { buildImage, buildImageUpload, buildSceneUpload, buildText } from "https://cdn.jsdelivr.net/npm/@owlbear-rodeo/sdk@3.1.0/+esm";
+import OBR, { buildImage, buildImageUpload, buildLine, buildSceneUpload, buildShape, buildText } from "https://cdn.jsdelivr.net/npm/@owlbear-rodeo/sdk@3.1.0/+esm";
 
 const SCHEMA = "inside695.obr_maps/1";
 const $ = (id) => document.getElementById(id);
@@ -29,6 +29,12 @@ function validateIndex(idx, where) {
       if (!(m.px_per_square > 0) || !(m.ft_per_square > 0)) bad(`${m.file}: px_per_square and ft_per_square must be positive`);
       // Optional, GM index only (docs/tools/owlbear.md): the player-view image and the zombie groups of the sheet.
       if (m.player_file !== undefined && !/^player\/[\w.-]+\.png$/.test(m.player_file)) bad(`${m.file}: bad player_file ${m.player_file}`);
+      if ((m.walls === undefined) !== (m.doors === undefined)) bad(`${m.file}: walls and doors must come together`);
+      if (m.walls !== undefined) {
+        if (!Array.isArray(m.walls) || !Array.isArray(m.doors)) bad(`${m.file}: walls and doors must be lists`);
+        for (const w of m.walls) if (!Array.isArray(w) || w.length !== 4 || !w.every(Number.isFinite)) bad(`${m.file}: bad wall ${JSON.stringify(w)}`);
+        for (const d of m.doors) if (!d.id || !["x1", "y1", "x2", "y2"].every((k) => Number.isFinite(d[k]))) bad(`${m.file}: bad door ${JSON.stringify(d)}`);
+      }
       if (m.zombies !== undefined && !Array.isArray(m.zombies)) bad(`${m.file}: zombies is not a list`);
       for (const z of m.zombies || []) {
         if (!z.zone || !Number.isInteger(z.count) || z.count < 1 || typeof z.x !== "number" || typeof z.y !== "number") bad(`${m.file}: bad zombie group ${JSON.stringify(z)}`);
@@ -57,17 +63,50 @@ async function pngFile(url, name) {
   return new File([await res.arrayBuffer()], name, { type: "image/png" });
 }
 
-// Items placed over the base map, all hidden from players: the GM map (same size, dpi, offset and position as the base map, so it overlays
-// exactly; locked, MAP layer, above the base) and one "Z xN" text per zombie group at its zone, for the GM to unhide or drag.
+// Dynamic Fog (Owlbear's own extension, v1.1.0) stores a wall as a LINE item on the FOG layer and a door as an entry in that line's metadata
+// (found live by drawing both by hand, 2026-12-03; docs/tools/owlbear.md). Positions are scene units: SCENE_DPI per square, from the sheet's top-left.
+export const DF_DOORS_KEY = "rodeo.owlbear.dynamic-fog/doors";
+const DF_STROKE = { strokeColor: "#222222", strokeWidth: 5 };   // what the extension's own line tool writes
+
+function fogLine(x1, y1, x2, y2, name, metadata) {
+  const b = buildLine().name(name).layer("FOG").startPosition({ x: 0, y: 0 }).endPosition({ x: (x2 - x1) * SCENE_DPI, y: (y2 - y1) * SCENE_DPI })
+    .position({ x: x1 * SCENE_DPI, y: y1 * SCENE_DPI }).strokeColor(DF_STROKE.strokeColor).strokeWidth(DF_STROKE.strokeWidth);
+  return (metadata ? b.metadata(metadata) : b).build();
+}
+
+// Walls (zone edges with door/archway gaps already cut) and doors (a short line carrying one closed door that spans the whole line).
+// A locked door is only named so (Dynamic Fog has no lock): the name carries the lock id for the GM.
+export function fogItems(m) {
+  const items = (m.walls || []).map(([x1, y1, x2, y2], i) => fogLine(x1, y1, x2, y2, `Wall ${i + 1}`));
+  for (const d of m.doors || []) {
+    const len = Math.hypot(d.x2 - d.x1, d.y2 - d.y1) * SCENE_DPI;
+    items.push(fogLine(d.x1, d.y1, d.x2, d.y2, `Door ${d.id} (${d.kind}${d.lock ? ", LOCKED: " + d.lock : ""})`,
+      { [DF_DOORS_KEY]: [{ open: false, start: { distance: 0, index: 0 }, end: { distance: len, index: 0 } }] }));
+  }
+  return items;
+}
+
+// Zombie marker: a dark disc (2 squares across, red rim) with a bold red "Z xN" on it, attached so dragging the disc moves the text.
+// Hidden from players, TEXT layer, centred on the zone's label point.
+export const MARKER_SIZE = 2 * SCENE_DPI;
+function zombieMarker(z) {
+  const disc = buildShape().shapeType("CIRCLE").width(MARKER_SIZE).height(MARKER_SIZE).fillColor("#1a1a1a").fillOpacity(0.9)
+    .strokeColor("#e11d1d").strokeWidth(10).name(`Zombies x${z.count} marker – zone ${z.zone}`).layer("TEXT")
+    .position({ x: z.x * SCENE_DPI - MARKER_SIZE / 2, y: z.y * SCENE_DPI - MARKER_SIZE / 2 }).visible(false).build();
+  const text = buildText().textType("PLAIN").plainText(`Z x${z.count}`).name(`Zombies x${z.count} – zone ${z.zone}`).width(MARKER_SIZE).height(MARKER_SIZE)
+    .fontSize(96).fontWeight(900).fillColor("#ff2a2a").strokeColor("#000000").strokeWidth(6).textAlign("CENTER").textAlignVertical("MIDDLE")
+    .layer("TEXT").position({ x: z.x * SCENE_DPI - MARKER_SIZE / 2, y: z.y * SCENE_DPI - MARKER_SIZE / 2 }).attachedTo(disc.id).visible(false).build();
+  return [disc, text];
+}
+
+// Items placed over the base map, all hidden from players except the fog: the GM map (same size, dpi, offset and position as the base map, so it
+// overlays exactly; locked, MAP layer, above the base), the zombie markers, and the Dynamic Fog walls and doors.
 export function gmItems(list, m, label) {
   const grid = { dpi: m.px_per_square, offset: { x: 0, y: 0 } };
   const items = [buildImage({ width: m.width_px, height: m.height_px, url: new URL(m.file, list.base).href, mime: "image/png" }, grid)
     .name(`GM map – ${label}`).position({ x: 0, y: 0 }).layer("MAP").zIndex(GM_Z).visible(false).locked(true).build()];
-  for (const z of m.zombies || []) {
-    items.push(buildText().textType("PLAIN").plainText(`Z x${z.count}`).name(`Zombies x${z.count} – zone ${z.zone}`).width(300).height(100).fontSize(56)
-      .fillColor("#c0392b").strokeColor("#ffffff").strokeWidth(4).textAlign("CENTER").textAlignVertical("MIDDLE").layer("TEXT")
-      .position({ x: z.x * SCENE_DPI - 150, y: z.y * SCENE_DPI - 50 }).visible(false).build());
-  }
+  for (const z of m.zombies || []) items.push(...zombieMarker(z));
+  items.push(...fogItems(m));
   return items;
 }
 
@@ -78,7 +117,8 @@ export async function uploadSheet(list, site, m) {
   const file = await pngFile(new URL(m.player_file || m.file, list.base), `${label}.png`);
   const image = buildImageUpload(file).name(label).dpi(m.px_per_square).offset({ x: 0, y: 0 }).build();
   const sb = buildSceneUpload().name(label).baseMap(image).gridType("SQUARE").gridScale(`${m.ft_per_square}ft`);
-  if (m.player_file) sb.items(gmItems(list, m, label));
+  // GM sheet: fog on (fogFilled) so Dynamic Fog hides what the players' tokens cannot see.
+  if (m.player_file) sb.items(gmItems(list, m, label)).fogFilled(true);
   await OBR.assets.uploadScenes([sb.build()]);
   return label;
 }
