@@ -386,6 +386,7 @@
     s.appendChild(table(["Weapon", "Attack", "Damage", "Shock", "Trauma"], c.weapons.map(function (w) {
       return [w.name + (w.range ? " (" + w.range + ")" : "") + (w.ammo ? " ammo " + w.ammo : ""), signed(w.attack_bonus), w.damage, w.shock, w.trauma_die + " x" + w.trauma_mult];
     }), [1, 2, 3, 4]));
+    GMAttack.mount(s, c);   // GM-only roller with the situational modifiers (gm_attack.js); rolls go to the roll tray
     sect(s, "Readied");
     s.appendChild(items(c.readied));
     sect(s, "Stowed");
@@ -400,6 +401,7 @@
 
   function characters(cs, ward) {
     setClock(ward, cs.characters.length + " characters (PCs, NPCs and unclaimed)");
+    DiceUI.mountTray();   // GM roll tray (dice.js + dice_ui.js); a missing script throws into the FAILED banner
     main.textContent = "";
     var roster = h("section"), sheet = h("section");
     roster.id = "roster"; sheet.id = "sheet";

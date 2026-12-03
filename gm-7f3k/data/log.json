@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.log/1",
-  "generated_at": "2026-12-03T03:52:32+00:00",
+  "generated_at": "2026-12-03T04:52:18+00:00",
   "events": [
     {
       "id": 1,
@@ -43389,6 +43389,299 @@
       "party": null,
       "site_id": null,
       "legacy_line": null
+    },
+    {
+      "id": 1490,
+      "ts": "2026-12-03T04:07:33+00:00",
+      "day": 14,
+      "cmd": "add_pregens",
+      "args": {
+        "file": "gm/pregens_detective.json",
+        "ids": [
+          "marcellus_weatherly"
+        ]
+      },
+      "before": null,
+      "after": {
+        "marcellus_weatherly": 2
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1491,
+      "ts": "2026-12-03T04:07:33+00:00",
+      "day": 14,
+      "cmd": "set_identities",
+      "args": {
+        "count": 1,
+        "source": "manager default, changeable by Louis or the player"
+      },
+      "before": {
+        "marcellus_weatherly": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        }
+      },
+      "after": {
+        "marcellus_weatherly": {
+          "gender": "man",
+          "pronouns": "he/him",
+          "race_ethnicity": "Black",
+          "appearance": null
+        }
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1492,
+      "ts": "2026-12-03T04:09:13+00:00",
+      "day": 14,
+      "cmd": "set_art",
+      "args": {
+        "kind": "character",
+        "ref_id": "marcellus_weatherly",
+        "image_size": [
+          1024,
+          1024
+        ]
+      },
+      "before": null,
+      "after": {
+        "path": "site/assets/img/portraits/marcellus_weatherly.jpg",
+        "meta": {
+          "model": "black-forest-labs/FLUX.1-schnell",
+          "revision": "741f7c3ce8b383c54771c7003378a50191e9efe9",
+          "seed": 222,
+          "steps": 4,
+          "quantize": 8,
+          "mflux_version": "0.24.0",
+          "prompt_sha256": "ef95ef2e1d5174213790ff8dd30efcb71d617e3ef44e8bb8d2614d146270594c",
+          "label": "AI-generated illustration",
+          "source_png": "previews/art/marcellus_s2.png"
+        }
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1493,
+      "ts": "2026-12-03T04:09:22+00:00",
+      "day": 14,
+      "cmd": "fix_pregen",
+      "args": {
+        "id": "marcellus_weatherly",
+        "why": "publish leak check forbids the word clock in player text; reworded"
+      },
+      "before": {
+        "age": 61,
+        "skills": {
+          "Drive": 0,
+          "Fix": 0,
+          "Know": 0,
+          "Notice": 1,
+          "Talk": 0
+        },
+        "race_ethnicity": "Black"
+      },
+      "after": {
+        "age": 61,
+        "skills": {
+          "Drive": 0,
+          "Fix": 0,
+          "Know": 0,
+          "Notice": 1,
+          "Talk": 0
+        },
+        "race_ethnicity": "Black"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1494,
+      "ts": "2026-12-03T04:09:59+00:00",
+      "day": 14,
+      "cmd": "fix_pregen",
+      "args": {
+        "id": "marcellus_weatherly",
+        "why": "publish leak check forbids the word clock in player text; reworded"
+      },
+      "before": {
+        "age": 61,
+        "skills": {
+          "Drive": 0,
+          "Fix": 0,
+          "Know": 0,
+          "Notice": 1,
+          "Talk": 0
+        },
+        "race_ethnicity": "Black"
+      },
+      "after": {
+        "age": 61,
+        "skills": {
+          "Drive": 0,
+          "Fix": 0,
+          "Know": 0,
+          "Notice": 1,
+          "Talk": 0
+        },
+        "race_ethnicity": "Black"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1495,
+      "ts": "2026-12-03T04:11:48+00:00",
+      "day": 14,
+      "cmd": "fix_pregen",
+      "args": {
+        "id": "priya_shah",
+        "why": "Louis: Connect odd for her; Administer (Scholar table) substituted"
+      },
+      "before": {
+        "skills": {
+          "Connect": 0,
+          "Fix": 0,
+          "Know": 0,
+          "Notice": 0,
+          "Program": 1
+        }
+      },
+      "after": {
+        "skills": {
+          "Administer": 0,
+          "Fix": 0,
+          "Know": 0,
+          "Notice": 0,
+          "Program": 1
+        }
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1496,
+      "ts": "2026-12-03T04:12:46+00:00",
+      "day": 14,
+      "cmd": "fix_pregen",
+      "args": {
+        "id": "nico_petrakis",
+        "why": "manager ruling: Fix is his best skill (Fix 1, Perform 0); magic is a passion he can't live on"
+      },
+      "before": {
+        "skills": {
+          "Fix": 0,
+          "Notice": 0,
+          "Perform": 1,
+          "Sneak": 0,
+          "Talk": 0
+        }
+      },
+      "after": {
+        "skills": {
+          "Fix": 1,
+          "Notice": 0,
+          "Perform": 0,
+          "Sneak": 0,
+          "Talk": 0
+        }
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1497,
+      "ts": "2026-12-03T04:12:46+00:00",
+      "day": 14,
+      "cmd": "fix_pregen",
+      "args": {
+        "id": "josie_calloway",
+        "why": "skills review: Sneak odd for a church musician; Connect (Entertainer learning list)"
+      },
+      "before": {
+        "skills": {
+          "Perform": 1,
+          "Sneak": 0,
+          "Talk": 1
+        }
+      },
+      "after": {
+        "skills": {
+          "Connect": 0,
+          "Perform": 1,
+          "Talk": 1
+        }
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1498,
+      "ts": "2026-12-03T04:13:39+00:00",
+      "day": 14,
+      "cmd": "fix_pregen",
+      "args": {
+        "id": "marisol_vega",
+        "why": "Louis: rename display name only; id unchanged"
+      },
+      "before": {
+        "name": "Marisol Vega"
+      },
+      "after": {
+        "name": "Daniela Vega"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1499,
+      "ts": "2026-12-03T04:14:24+00:00",
+      "day": 14,
+      "cmd": "fix_pregen",
+      "args": {
+        "id": "nico_petrakis",
+        "why": "gm_notes reworded to clear the publish leak check (same skills)"
+      },
+      "before": {
+        "age": 30,
+        "skills": {
+          "Fix": 1,
+          "Notice": 0,
+          "Perform": 0,
+          "Sneak": 0,
+          "Talk": 0
+        },
+        "race_ethnicity": "white"
+      },
+      "after": {
+        "age": 30,
+        "skills": {
+          "Fix": 1,
+          "Notice": 0,
+          "Perform": 0,
+          "Sneak": 0,
+          "Talk": 0
+        },
+        "race_ethnicity": "white"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
     }
   ],
   "rolls": [
@@ -43704,6 +43997,21 @@
       "label": "HP level 1: Nico Petrakis",
       "character_id": "nico_petrakis",
       "seed": 14006,
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
+    },
+    {
+      "id": 22,
+      "ts": "2026-12-03T04:07:33+00:00",
+      "expr": "1d6",
+      "dice": [
+        2
+      ],
+      "total": 2,
+      "label": "HP level 1: Marcellus Weatherly",
+      "character_id": "marcellus_weatherly",
+      "seed": 20061,
       "source": "script",
       "tag": null,
       "tag_reason": null

@@ -71,13 +71,24 @@
   }
 
   /* ---------- tokens ---------- */
-  function occupied(sheet, cx, cy, skip) { return S.st.tokens.some(function (t) { return t !== skip && t.sheet === sheet && t.cx === cx && t.cy === cy; }); }
+  /* Footprint in grid squares: every token fills exactly one 5 ft square, except a group token ("xN", zombie) which fills 2x2.
+     Derived from the label, so the saved-state schema is unchanged. cx, cy is the top-left square of the footprint. */
+  function tokSize(t) { return t.kind === 'zombie' && /^x\d+$/.test(t.label) ? 2 : 1; }
+  /* True when a size x size footprint with top-left (cx, cy) overlaps another token's footprint on the sheet. */
+  function occupied(sheet, cx, cy, skip, size) {
+    size = size || 1;
+    return S.st.tokens.some(function (t) {
+      if (t === skip || t.sheet !== sheet) return false;
+      var ts = tokSize(t);
+      return cx < t.cx + ts && t.cx < cx + size && cy < t.cy + ts && t.cy < cy + size;
+    });
+  }
   /* Nearest free cell to (cx, cy) by growing square rings; `ok(cx, cy)` may further restrict (e.g. inside a room). Null when none within 14 rings. */
-  function freeCell(sheet, cx, cy, skip, ok) {
+  function freeCell(sheet, cx, cy, skip, ok, size) {
     for (var r = 0; r <= 14; r++) for (var dx = -r; dx <= r; dx++) for (var dy = -r; dy <= r; dy++) {
       if (Math.max(Math.abs(dx), Math.abs(dy)) !== r) continue;
       var x = cx + dx, y = cy + dy;
-      if (!occupied(sheet, x, y, skip) && (!ok || ok(x, y))) return [x, y];
+      if (!occupied(sheet, x, y, skip, size) && (!ok || ok(x, y))) return [x, y];
     }
     return null;
   }
@@ -86,7 +97,7 @@
   function firstName(c) { return (c.player || c.name || c.id).split(' ')[0]; }
   function portrait(c) { var p = S.portraits[c.id]; return p ? ROOT + p.path : null; }
   function addToken(t, near, zone) {
-    var cell = freeCell(t.sheet, near[0], near[1], null, zone ? zoneCellTest(zone) : null) || freeCell(t.sheet, near[0], near[1], null, null);
+    var sz = tokSize(t), cell = freeCell(t.sheet, near[0], near[1], null, zone ? zoneCellTest(zone) : null, sz) || freeCell(t.sheet, near[0], near[1], null, null, sz);
     if (!cell) fail('no free square near (' + near + ') on sheet ' + t.sheet);
     t.id = 't' + (S.st.next++); t.cx = cell[0]; t.cy = cell[1];
     S.st.tokens.push(t);
@@ -134,21 +145,40 @@
     var svg = planSvg(), p = svg.createSVGPoint(); p.x = ev.clientX; p.y = ev.clientY;
     return p.matrixTransform(svg.getScreenCTM().inverse());
   }
+  /* True when another token on the sheet has a footprint in grid row y within one square either side of token t (where its label would sit). */
+  function rowTaken(t, y) {
+    return S.st.tokens.some(function (o) {
+      var os = tokSize(o);
+      return o !== t && o.sheet === t.sheet && y >= o.cy && y < o.cy + os && o.cx < t.cx + tokSize(t) + 1 && t.cx - 1 < o.cx + os;
+    });
+  }
   function drawTokens() {
     var svg = planSvg(); if (!svg) return;
     var old = svg.querySelector('#tokens'); if (old) old.remove();
     var g = el('g', { id: 'tokens' }, svg), defs = el('defs', {}, g);
-    S.st.tokens.filter(function (t) { return t.sheet === S.sheet; }).forEach(function (t) {
-      var tg = el('g', { class: 'tk ' + t.kind + (t.dormant ? ' dormant' : '') + (S.sel === t.id ? ' selected' : ''), 'data-id': t.id, transform: 'translate(' + (t.cx + .5) + ',' + (t.cy + .5) + ')' }, g);
+    var here = S.st.tokens.filter(function (t) { return t.sheet === S.sheet; }), labels = [];
+    here.forEach(function (t) {
+      var sz = tokSize(t), r = sz / 2;       // circle diameter = the footprint: exactly one square (2 for a group) at every zoom
+      var tg = el('g', { class: 'tk ' + t.kind + (t.dormant ? ' dormant' : '') + (S.sel === t.id ? ' selected' : ''), 'data-id': t.id, transform: 'translate(' + (t.cx + r) + ',' + (t.cy + r) + ')' }, g);
       el('title', {}, tg, t.title || t.label);
-      el('circle', { class: 'body', r: .46 }, tg);
+      el('circle', { class: 'body', r: r }, tg);
       if (t.img) {
-        var cp = el('clipPath', { id: 'cp-' + t.id }, defs); el('circle', { r: .42 }, cp);
-        el('image', { href: t.img, x: -.5, y: -.5, width: 1, height: 1, 'clip-path': 'url(#cp-' + t.id + ')', preserveAspectRatio: 'xMidYMid slice' }, tg);
-      } else el('text', { class: 'ini', y: .17 }, tg, t.label.length > 3 ? t.label.slice(0, 3) : t.label);
-      el('circle', { class: 'sel', r: .56 }, tg);
-      el('text', { class: 'lab', y: .98 }, tg, t.label);
+        var cp = el('clipPath', { id: 'cp-' + t.id }, defs); el('circle', { r: r - .04 }, cp);
+        el('image', { href: t.img, x: -r, y: -r, width: sz, height: sz, 'clip-path': 'url(#cp-' + t.id + ')', preserveAspectRatio: 'xMidYMid slice' }, tg);
+      } else el('text', { class: 'ini', y: .17 * sz, style: 'font-size:' + (.5 * sz) + 'px' }, tg, t.label.length > 3 ? t.label.slice(0, 3) : t.label);
+      el('circle', { class: 'sel', r: r + .1 }, tg);
       tg.addEventListener('pointerdown', function (ev) { startDrag(ev, t, tg); });
+      // Name label sits under the token; if that row is taken by another token it goes above instead, so labels never cover a neighbour.
+      var below = !rowTaken(t, t.cy + sz) || rowTaken(t, t.cy - 1);
+      labels.push({ t: t, sz: sz, y: below ? sz / 2 + .3 : -sz / 2 - .3 });
+    });
+    // Labels are a separate layer on top so a neighbouring portrait never hides a name.
+    var lg = el('g', { id: 'toklabels' }, svg);
+    labels.forEach(function (l) {
+      var w = l.t.label.length * .27 + .24, c = l.sz / 2;
+      var lb = el('g', { class: 'tl', 'data-id': l.t.id, transform: 'translate(' + (l.t.cx + c) + ',' + (l.t.cy + c) + ')' }, lg);
+      el('rect', { x: -w / 2, y: l.y - .25, width: w, height: .5, rx: .12 }, lb);
+      el('text', { class: 'lab', y: l.y + .14 }, lb, l.t.label);
     });
     var rl = el('g', { class: 'rl', id: 'rl' }, svg); S.rlEl = rl; drawRuler();
   }
@@ -170,10 +200,11 @@
     Array.prototype.forEach.call(planSvg().querySelectorAll('.tk'), function (n) { n.classList.toggle('selected', n === tg); });
     tg.classList.add('dragging');
     var svg = planSvg(); svg.setPointerCapture(ev.pointerId);
-    function move(e) { var p = toSvg(e); tg.setAttribute('transform', 'translate(' + p.x + ',' + p.y + ')'); }
+    var tl = svg.querySelector('.tl[data-id="' + t.id + '"]');
+    function move(e) { var p = toSvg(e), tr = 'translate(' + p.x + ',' + p.y + ')'; tg.setAttribute('transform', tr); if (tl) tl.setAttribute('transform', tr); }
     function up(e) {
       svg.removeEventListener('pointermove', move); svg.removeEventListener('pointerup', up); svg.removeEventListener('pointercancel', up);
-      var p = toSvg(e), cell = freeCell(t.sheet, Math.floor(p.x), Math.floor(p.y), t, null);
+      var p = toSvg(e), sz = tokSize(t), cell = freeCell(t.sheet, Math.floor(p.x - sz / 2 + .5), Math.floor(p.y - sz / 2 + .5), t, null, sz);
       if (cell) { t.cx = cell[0]; t.cy = cell[1]; save(); }
       drawTokens();
     }
@@ -213,10 +244,12 @@
   function fitSheet() { S.vb = { x: S.fit.x, y: S.fit.y, w: S.fit.w, h: S.fit.h }; setVB(); }
   function focusTokens() {
     var ts = S.st.tokens.filter(function (t) { return t.sheet === S.sheet; });
+    var pcs = ts.filter(function (t) { return t.kind === 'pc'; });
+    if (pcs.length) ts = pcs;      // frame the party: framing every token (a far-off zombie) makes each 5 ft square a few pixels wide
     if (!ts.length) return fitSheet();
-    var x0 = Math.min.apply(null, ts.map(function (t) { return t.cx; })) - 6, x1 = Math.max.apply(null, ts.map(function (t) { return t.cx; })) + 7;
-    var y0 = Math.min.apply(null, ts.map(function (t) { return t.cy; })) - 6, y1 = Math.max.apply(null, ts.map(function (t) { return t.cy; })) + 7;
-    var w = Math.max(x1 - x0, 22), hh = Math.max(y1 - y0, 22 * S.fit.h / S.fit.w), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+    var x0 = Math.min.apply(null, ts.map(function (t) { return t.cx; })) - 4, x1 = Math.max.apply(null, ts.map(function (t) { return t.cx; })) + 5;
+    var y0 = Math.min.apply(null, ts.map(function (t) { return t.cy; })) - 4, y1 = Math.max.apply(null, ts.map(function (t) { return t.cy; })) + 5;
+    var w = Math.max(x1 - x0, 12), hh = Math.max(y1 - y0, 12 * S.fit.h / S.fit.w), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
     var asp = S.fit.w / S.fit.h; if (w / hh < asp) w = hh * asp; else hh = w / asp;
     S.vb = { x: cx - w / 2, y: cy - hh / 2, w: w, h: hh }; setVB();
   }
@@ -271,7 +304,7 @@
     $('btn-here').onclick = function () {
       var t = S.st.tokens.filter(function (x) { return x.id === S.sel; })[0];
       if (!t) { warn('Click a token first, then "Move to this sheet".'); return; }
-      t.sheet = S.sheet; var c = freeCell(S.sheet, viewCenter()[0], viewCenter()[1], t, null); t.cx = c[0]; t.cy = c[1]; save(); drawTokens();
+      t.sheet = S.sheet; var c = freeCell(S.sheet, viewCenter()[0], viewCenter()[1], t, null, tokSize(t)); t.cx = c[0]; t.cy = c[1]; save(); drawTokens();
     };
     $('btn-ruler').onclick = function () { S.ruler = !S.ruler; $('btn-ruler').classList.toggle('on', S.ruler); planSvg().classList.toggle('ruler', S.ruler); if (!S.ruler) { S.rl = null; drawRuler(); } };
     $('z-in').onclick = function () { var v = S.vb; zoomAt(1 / 1.3, { x: v.x + v.w / 2, y: v.y + v.h / 2 }); };
