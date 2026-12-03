@@ -145,6 +145,7 @@
       el('polygon', { points: pts(f.polygon), class: 'fp-foot ' + (i === own ? 'own' : 'ctx'), fill: 'url(#' + (i === own ? 'fp-hatcho-' : 'fp-hatchc-') + sheet.id + ')' }, world);
     });
     function zoneKind(z) {
+      if (sheet.solid_walls) return 'in';   // real-plan interiors have no OSM footprint: every room is indoor, so solid walls (not dashed open ground)
       var fi = -1; feet.forEach(function (f, i) { if (f.role === 'building' && inPoly(z.label_at, f.polygon)) fi = i; });
       return fi === own ? 'in' : fi >= 0 ? 'neigh' : 'outdoor';
     }
