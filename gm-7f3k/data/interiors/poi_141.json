@@ -1,0 +1,668 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_141",
+  "title": "Chick Webb Recreation Center (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_141",
+    "title": "Chick Webb Recreation Center (interior)",
+    "zones": [
+      {
+        "id": "lobby",
+        "name": "Lobby and front desk",
+        "scene_feature": "Front desk, bulletin boards and the main doors.",
+        "layout": {
+          "x": 1255,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "locker_rooms",
+        "name": "Locker rooms",
+        "scene_feature": "Benches, steel lockers and a damp tile floor.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "equipment_storage",
+        "name": "Equipment storage",
+        "scene_feature": "Cages of balls, mats, folding tables and a trophy case.",
+        "layout": {
+          "x": 295,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "rec_offices",
+        "name": "Offices",
+        "scene_feature": "Program schedules, a first-aid kit and a petty-cash box.",
+        "layout": {
+          "x": 535,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "main_gym",
+        "name": "Main gym",
+        "scene_feature": "Basketball court, folding bleachers and a scoreboard stuck at 0-0.",
+        "layout": {
+          "x": 775,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "multipurpose_room",
+        "name": "Pool hall",
+        "scene_feature": "Memorial pool: still cloudy water, folding cots on the deck, tiled walls, a lifeguard chair.",
+        "layout": {
+          "x": 1015,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "snack_bar",
+        "name": "Snack bar and kitchen",
+        "scene_feature": "Counter, a dead fridge and a soda machine.",
+        "layout": {
+          "x": 1495,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "lobby",
+        "main_gym"
+      ],
+      [
+        "lobby",
+        "multipurpose_room"
+      ],
+      [
+        "lobby",
+        "snack_bar"
+      ],
+      [
+        "main_gym",
+        "locker_rooms"
+      ],
+      [
+        "main_gym",
+        "equipment_storage"
+      ],
+      [
+        "main_gym",
+        "rec_offices"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_141",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_141",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_141",
+    "title": "Chick Webb Recreation Center (interior)",
+    "zones": [
+      {
+        "id": "lobby",
+        "name": "Lobby and front desk",
+        "walk_order": 1,
+        "scene_feature": "Front desk, bulletin boards and the main doors.",
+        "read_aloud": "Behind the brown double doors the lobby is dim and cold, lit only by thin slits of window. A front desk stands to one side, its sign-in binder still open, a pen on a string. Bulletin boards are layered with flyers for summer camp, swim lessons and a Saturday dance, one pinned over another. The floor is scuffed grey tile, sticky in places. A trail of mud tracks goes in from the doors and does not come out again. The air smells of chlorine, floor wax and a faint sweetness you try not to name. Past a half-open door you can hear the cavernous hush of the gym.",
+        "look_closer": [
+          {
+            "text": "The sign-in binder lists names and times in a dozen hands; the last entries are Day 5.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A bulletin board has a hand-drawn map of the neighbourhood with arrows toward the hospital, crossed out.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A cash box under the desk holds nothing but a roll of tickets.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "A slow thump from the gym, like a ball bouncing once."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "Through to main gym"
+          },
+          {
+            "zone_id": "multipurpose_room",
+            "zone": "Pool hall",
+            "text": "Through to pool hall"
+          },
+          {
+            "zone_id": "snack_bar",
+            "zone": "Snack bar and kitchen",
+            "text": "Through to snack bar"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing the doors is Noticeable; shouting is Loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Entrance. Photos show the real facade; interior invented."
+          ],
+          "complication": "A sudden gust sets something loose nearby; everyone must decide whether to look.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "main_gym",
+        "name": "Main gym",
+        "walk_order": 2,
+        "scene_feature": "Basketball court, folding bleachers and a scoreboard stuck at 0-0.",
+        "read_aloud": "The gym is a hall of tall shadows, with a varnished court that has gone grey with dust. A basketball hoop stands at either end and the scoreboard is stuck at zero. Folding cots stand in rows across the free-throw lanes, grey blankets still tucked in at the corners, and on many of them something lies still beneath a sheet. Hand-lettered signs hang from the bleachers: HOUSE 14-22, KIDS ONLY, QUIET. A single basketball sits in the centre circle. High windows throw cold bars of light across the floor, and the smell of dust and old sweat is almost overwhelmed by something sweeter.",
+        "look_closer": [
+          {
+            "text": "The sheeted shapes on the cots are many; some of the sheets are pulled back from the inside.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A volunteer's clipboard lists families by cot number, with a column headed WATER.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The wall padding behind one hoop has been clawed through.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "The pool hall's door lets out a damp, hollow echo."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "Through to lobby"
+          },
+          {
+            "zone_id": "equipment_storage",
+            "zone": "Equipment storage",
+            "text": "Through to equipment storage"
+          },
+          {
+            "zone_id": "locker_rooms",
+            "zone": "Locker rooms",
+            "text": "Through to locker rooms"
+          },
+          {
+            "zone_id": "rec_offices",
+            "zone": "Offices",
+            "text": "Through to offices"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "A bouncing ball or dropped bleacher is Loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The main shelter room; most of the gym's dormants lie here."
+          ],
+          "complication": "A sudden gust sets something loose nearby; everyone must decide whether to look.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "locker_rooms",
+        "name": "Locker rooms",
+        "walk_order": 3,
+        "scene_feature": "Benches, steel lockers and a damp tile floor.",
+        "read_aloud": "Steel lockers line the tiled room in dented rows, their doors hanging at odd angles. The benches are bolted down, and the tile floor is slick with a film of green damp where the showers dripped for days. A mirror above the sinks is cracked into a spiderweb. Someone has drawn a crude line of tally marks in the steam on the glass, long since dried to ghost streaks. Damp towels are heaped in a corner like a nest. The smell of old chlorine and wet stone is heavy enough to taste, and the drain gurgles faintly every few seconds.",
+        "look_closer": [
+          {
+            "text": "A locker holds a child's swim bag with goggles, a towel and a granola bar.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A maintenance closet in the corner has pool test strips and a few drums of chemicals.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "Dripping water and a slow gurgle."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "Through to main gym"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Running water or clanging lockers is Noticeable."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Pool chemicals are a hazard if mixed; see the run sheet."
+          ],
+          "complication": "A sudden gust sets something loose nearby; everyone must decide whether to look.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "equipment_storage",
+        "name": "Equipment storage",
+        "walk_order": 4,
+        "scene_feature": "Cages of balls, mats, folding tables and a trophy case.",
+        "read_aloud": "A steel cage door stands ajar on a long room of metal shelves. Balls of every size sit in mesh bins, mats are stacked in towers and folding tables lean in a row against the wall. A trophy case stands against the back wall, its glass starred but whole, rows of small gold figures catching a trace of light. On the floor lies a half-unrolled sleeping bag and a scatter of empty cans. The shelves have been picked over by someone in a hurry: a bin of whistles is tipped out and a coach's clipboard lies across a bat bag. It smells of rubber and dust.",
+        "look_closer": [
+          {
+            "text": "Under the mats a few bats, a hockey stick and a set of dumbbells make useful weapons.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The trophy case has real engraved plates naming past neighbourhood champions.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "A mouse-like skittering in the shelves."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "Through to main gym"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Moving the cage door is Noticeable."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Source of melee-weapon improvisations and rope."
+          ],
+          "complication": "A sudden gust sets something loose nearby; everyone must decide whether to look.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "rec_offices",
+        "name": "Offices",
+        "walk_order": 5,
+        "scene_feature": "Program schedules, a first-aid kit and a petty-cash box.",
+        "read_aloud": "A small office with a glass door, and a desk covered in schedules: swim lessons, summer camp, senior aerobics. A red first-aid cabinet hangs open on the wall, emptied except for a roll of tape. A calendar over the desk is turned to the month before and has a big red circle around a date. Coffee still stands in a mug with a skin of mould. Behind the desk a window looks out on the fenced court, and in the wired glass the faint reflection of your own faces. A radio sits on a shelf, its antenna bent and its dial dark.",
+        "look_closer": [
+          {
+            "text": "The petty-cash box is empty but a ring of keys hangs on the wall hook.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A wall phone has no tone; on the desk, a hand-crank radio sits beside a fresh note: WE WENT TO THE HOSPITAL.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "Quiet. A clock is stopped on the wall."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "Through to main gym"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "A broken window carries outside: Loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A key ring opens the equipment cage."
+          ],
+          "complication": "A sudden gust sets something loose nearby; everyone must decide whether to look.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "multipurpose_room",
+        "name": "Pool hall",
+        "walk_order": 6,
+        "scene_feature": "Memorial pool: still cloudy water, folding cots on the deck, tiled walls, a lifeguard chair.",
+        "read_aloud": "The pool hall opens up in a hush of tiled walls and green-tinted light. The long pool has turned cloudy and dark, its surface skinned with a film of dust, and the tiled deck is slick with algae. Folding cots stand in rows along the walls, wrapped in towels and blankets, and a lifeguard chair stands empty. A sign reads MEMORIAL POOL: NO DIVING. Shapes lie on the cots and in the shallow end, perfectly still. The air is thick and humid with a sour chlorine smell, and every drip echoes around the high ceiling like a clock counting.",
+        "look_closer": [
+          {
+            "text": "A lifeguard's whistle and a first-aid pouch hang on the chair, untouched.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Something heavy lies at the bottom of the deep end, visible as a pale shape through the murk.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The cots here were set apart: the sick were laid in this room.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "Water lapping softly against the tile."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "Through to lobby"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Splashing in the pool is Loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Worst room: 9-12 dormants among the cots; see the run sheet."
+          ],
+          "complication": "A sudden gust sets something loose nearby; everyone must decide whether to look.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "snack_bar",
+        "name": "Snack bar and kitchen",
+        "walk_order": 7,
+        "scene_feature": "Counter, a dead fridge and a soda machine.",
+        "read_aloud": "A snack bar and kitchen sit behind a pass-through window, their steel counters stained and dull. A soda machine hums not at all, its lit panel dead, and a dead fridge leaks a dark pool across the tile. Hot dog rollers are crusted brown, and a rack of chips stands half empty. A hand-written menu on the wall lists prices from a happy summer. Behind the counter a pair of old people's shoes lies neatly beside a stool. The smell of rotting food is heavy enough to make your eyes water, and something has gnawed through the bottom of a bread bag.",
+        "look_closer": [
+          {
+            "text": "A pantry shelf holds a few sealed cans and a sack of rice that survived the rats.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The cooler's lock was forced; a half-case of bottled water remains inside.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "Flies buzzing at the fridge."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "Through to lobby"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Moving metal pans is Noticeable."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Some food and water remain here."
+          ],
+          "complication": "A sudden gust sets something loose nearby; everyone must decide whether to look.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "locker_rooms",
+          "equipment_storage",
+          "rec_offices",
+          "main_gym",
+          "multipurpose_room",
+          "lobby",
+          "snack_bar"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

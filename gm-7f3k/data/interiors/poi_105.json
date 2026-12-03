@@ -1,0 +1,796 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_105",
+  "title": "Baltimore County Detention Center (Towson) (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_105",
+    "title": "Baltimore County Detention Center (Towson) (interior)",
+    "zones": [
+      {
+        "id": "intake_lobby",
+        "name": "Intake lobby",
+        "scene_feature": "Public counter behind scratched glass, a row of bolted chairs, a visitor locker bank and the main doors onto Bosley Avenue.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "cell_block",
+        "name": "Housing pods",
+        "scene_feature": "Two-tier pods around a dayroom: steel doors, narrow windows, tables bolted to the floor.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "locker_room",
+        "name": "Officers' locker room",
+        "scene_feature": "Rows of lockers, benches and a shower stall; uniforms still hanging.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "control_room",
+        "name": "Central control room",
+        "scene_feature": "Glass-walled console room with dead monitors, door-release panels and a dead radio set.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "booking",
+        "name": "Booking and processing",
+        "scene_feature": "Fingerprint station, property cages, a holding bench and the duty roster on the wall.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "property_store",
+        "name": "Property and laundry store",
+        "scene_feature": "Bagged civilian clothes, orange jumpsuits, bedding and cleaning chemicals.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "admin_office",
+        "name": "Administration office",
+        "scene_feature": "Desks, a wall map, filing cabinets and a locked key cabinet.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "sally_port",
+        "name": "Sally port and transport bay",
+        "scene_feature": "Two-gate vehicle lock with a transport van, a prisoner bus and a roll-up door.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "intake_lobby",
+        "admin_office"
+      ],
+      [
+        "intake_lobby",
+        "sally_port"
+      ],
+      [
+        "sally_port",
+        "booking"
+      ],
+      [
+        "booking",
+        "cell_block"
+      ],
+      [
+        "booking",
+        "locker_room"
+      ],
+      [
+        "booking",
+        "property_store"
+      ],
+      [
+        "admin_office",
+        "property_store"
+      ],
+      [
+        "admin_office",
+        "control_room"
+      ],
+      [
+        "control_room",
+        "locker_room"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_105",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_105",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_105",
+    "title": "Baltimore County Detention Center (Towson) (interior)",
+    "zones": [
+      {
+        "id": "intake_lobby",
+        "name": "Intake lobby",
+        "walk_order": 1,
+        "scene_feature": "Public counter behind scratched glass, a row of bolted chairs, a visitor locker bank and the main doors onto Bosley Avenue.",
+        "read_aloud": "The glass doors on Bosley Avenue are shut and nobody has touched them in days. Inside, the lobby is grey and still: a row of bolted chairs, a visitor locker bank with its little doors hanging open, a counter behind scratched glass. The air is stale and sour, with a mineral smell of old cleaning fluid under it. A clipboard sign-in sheet lies on the floor beside a woman's single shoe. Beyond the counter a steel door stands propped by a fire extinguisher, and from somewhere deep in the building comes a slow, hollow knock, once, then nothing for a long while.",
+        "look_closer": [
+          {
+            "text": "A visitor sheet is signed through Day 5, then stops mid-line.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The visitor lockers each hold a phone, dead, with a numbered tag.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A bulletin board lists visiting hours and, over them, a handwritten 'CLOSED - NO ONE COMING'.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "admin_office",
+            "zone": "Administration office",
+            "text": "A faint scrape."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "admin_office",
+            "zone": "Administration office",
+            "text": "Door to Administration office"
+          },
+          {
+            "zone_id": "sally_port",
+            "zone": "Sally port and transport bay",
+            "text": "Door to Sally port and transport"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Dust and the faint knock carry; slamming doors is loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "booking",
+        "name": "Booking and processing",
+        "walk_order": 2,
+        "scene_feature": "Fingerprint station, property cages, a holding bench and the duty roster on the wall.",
+        "read_aloud": "A long room of benches and steel counters, lit only by the grey from a high wire-glass window. A fingerprint scanner sits dark. Property cages stand open, paper bags torn and emptied across the floor: wallets, belts, a child's rosary. Handcuffs hang from a bench rail, and one cuff is still locked around a bone-thin wrist that ends in a sleeve and nothing more. The air is thick with the smell of old sweat and spoiled food. On the wall, a duty roster has been crossed out in red marker and replaced with one word, over and over: GO HOME.",
+        "look_closer": [
+          {
+            "text": "Cut zip-ties and one forced property cage; someone searched this room on Day 6.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The fingerprint scanner's cable has been cut and carried off.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A thermos of cold coffee sits on a counter beside a pistol-cleaning rag.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "sally_port",
+            "zone": "Sally port and transport bay",
+            "text": "A slow, hollow knock."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "sally_port",
+            "zone": "Sally port and transport bay",
+            "text": "Door to Sally port and transport"
+          },
+          {
+            "zone_id": "cell_block",
+            "zone": "Housing pods",
+            "text": "Door to Housing pods"
+          },
+          {
+            "zone_id": "locker_room",
+            "zone": "Officers' locker room",
+            "text": "Door to Officers' locker room"
+          },
+          {
+            "zone_id": "property_store",
+            "zone": "Property and laundry store",
+            "text": "Door to Property and laundry store"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing cages is loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "cell_block",
+        "name": "Housing pods",
+        "walk_order": 3,
+        "scene_feature": "Two-tier pods around a dayroom: steel doors, narrow windows, tables bolted to the floor.",
+        "read_aloud": "The door opens onto a dayroom two storeys tall, ringed by steel doors and a catwalk. Bolted tables, a television dead behind a plexiglass shield, a stack of trays gone green. Light falls in thin bars from slit windows. The smell is almost solid. Many cell doors are shut; some are open, and the shapes inside do not move. A blanket hangs from the upper rail like a flag. Scratched into a table: DAY 9 THEY STOPPED THE FOOD. DAY 11 THEY STOPPED COMING. Somewhere on the upper tier, a shoe scrapes once on the grating.",
+        "look_closer": [
+          {
+            "text": "A mattress barricade has been dragged across the stair to the upper tier, from the inside.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A chalk tally of days is scratched inside one cell door: fourteen marks, the last four crossed through.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Under the stair, a cart holds a few unopened milk cartons, long gone sour.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "booking",
+            "zone": "Booking and processing",
+            "text": "Something shifts, then stills."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "booking",
+            "zone": "Booking and processing",
+            "text": "Door to Booking and processing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "A shout here is an extreme disturbance for the whole pod."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "control_room",
+        "name": "Central control room",
+        "walk_order": 4,
+        "scene_feature": "Glass-walled console room with dead monitors, door-release panels and a dead radio set.",
+        "read_aloud": "A glass-walled booth raised above the corridor, its door heavy and pitted at the handle. Inside, a wall of dead monitors reflects your own shapes back at you. Switch panels, a map of the complex under plastic, a coffee mug with a tidemark. A thermos, an open can of beans scraped clean, a folded blanket on the floor under the consoles: someone lived here for days. The air is warm and close, human. A paper taped to the glass in neat capitals reads: IF YOU ARE READING THIS I DID NOT OPEN THE PODS. I OPENED THE FRONT.",
+        "look_closer": [
+          {
+            "text": "The door release panels are dead; every secure door now works only by hand-turned override keys.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A key ring is tucked under a folded blanket beneath the consoles.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A hand-drawn layout of the pods is taped inside the cabinet door, with the word 'C' circled.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "admin_office",
+            "zone": "Administration office",
+            "text": "A drip, steady and patient."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "admin_office",
+            "zone": "Administration office",
+            "text": "Door to Administration office"
+          },
+          {
+            "zone_id": "locker_room",
+            "zone": "Officers' locker room",
+            "text": "Door to Officers' locker room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Ordinary movement here is quiet; dropped or forced things are loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "sally_port",
+        "name": "Sally port and transport bay",
+        "walk_order": 5,
+        "scene_feature": "Two-gate vehicle lock with a transport van, a prisoner bus and a roll-up door.",
+        "read_aloud": "A concrete cavern with a roll-up door at either end, both down. Cold air smells of diesel, rust and old rain. A white transport van sits nose-in with its doors open, seats ripped to the springs; beside it a barred prisoner bus tilts on a flat tyre. Along the wall hang chains and a rack of orange vests. Between the outer door and the van lies a dark long stain gone brown, and a cluster of crumpled shapes that have not moved since the last of the light. The inner gate has been dragged half open on its dead track.",
+        "look_closer": [
+          {
+            "text": "The van's keys are in the ignition; the tank is a quarter full.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The van's ignition holds a key on a county tag.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A fuel can stands behind the bus wheel, a quarter full.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "intake_lobby",
+            "zone": "Intake lobby",
+            "text": "A faint scrape."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "intake_lobby",
+            "zone": "Intake lobby",
+            "text": "Door to Intake lobby"
+          },
+          {
+            "zone_id": "booking",
+            "zone": "Booking and processing",
+            "text": "Door to Booking and processing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The roll-up door is very loud if raised."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "locker_room",
+        "name": "Officers' locker room",
+        "walk_order": 6,
+        "scene_feature": "Rows of lockers, benches and a shower stall; uniforms still hanging.",
+        "read_aloud": "Rows of grey lockers, doors sprung open, uniforms still on their hangers. The shower stall drips once, then not again. A boot lies on its side in a pool of dried water, and the room smells of old sweat and rubber. Someone has scrawled a phone number on a bench in marker, then crossed it out. The dark is complete away from the doorway, and your light shows only a few feet of floor at a time. Everything here is dusty, undisturbed and utterly silent, and the air has the stale chill of a room no one has opened in days.",
+        "look_closer": [
+          {
+            "text": "A locker holds a spare uniform and a half-eaten granola bar.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A photograph of children is taped inside a locker door.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "booking",
+            "zone": "Booking and processing",
+            "text": "A slow, hollow knock."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "booking",
+            "zone": "Booking and processing",
+            "text": "Door to Booking and processing"
+          },
+          {
+            "zone_id": "control_room",
+            "zone": "Central control room",
+            "text": "Door to Central control room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Ordinary movement here is quiet; dropped or forced things are loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "property_store",
+        "name": "Property and laundry store",
+        "walk_order": 7,
+        "scene_feature": "Bagged civilian clothes, orange jumpsuits, bedding and cleaning chemicals.",
+        "read_aloud": "A cramped room of steel shelving: bagged civilian clothes, orange jumpsuits in folded stacks, bedding rolled in plastic, jugs of bleach. It is warmer here than the rest of the building and smells faintly of cooked beans. A blanket nest sits behind the shelves, still shaped to a sleeper, and a folded paper under a jug reads, 'I will be back.' The dark is complete away from the doorway, and your light shows only a few feet of floor at a time. Everything here is dusty, undisturbed and utterly silent, and the air has the stale chill of a room no one has opened in days.",
+        "look_closer": [
+          {
+            "text": "A bin of unclaimed boots by the door.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A cache of shelf-stable meals is stacked behind the bleach jugs.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "booking",
+            "zone": "Booking and processing",
+            "text": "Something shifts, then stills."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "booking",
+            "zone": "Booking and processing",
+            "text": "Door to Booking and processing"
+          },
+          {
+            "zone_id": "admin_office",
+            "zone": "Administration office",
+            "text": "Door to Administration office"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Ordinary movement here is quiet; dropped or forced things are loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "admin_office",
+        "name": "Administration office",
+        "walk_order": 8,
+        "scene_feature": "Desks, a wall map, filing cabinets and a locked key cabinet.",
+        "read_aloud": "Desks pushed together, filing cabinets with their drawers hanging out, a county map on the wall with pins in it. A flag stands in the corner. A wall clock has stopped at ten past three. In a glass-fronted cabinet, a row of key hooks hangs mostly empty, each labelled in neat type. The dark is complete away from the doorway, and your light shows only a few feet of floor at a time. Everything here is dusty, undisturbed and utterly silent, and the air has the stale chill of a room no one has opened in days.",
+        "look_closer": [
+          {
+            "text": "A county map pinned with the locations of the other county sites.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A filing cabinet is crammed with incident reports, the last dated Day 6.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "intake_lobby",
+            "zone": "Intake lobby",
+            "text": "A drip, steady and patient."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "intake_lobby",
+            "zone": "Intake lobby",
+            "text": "Door to Intake lobby"
+          },
+          {
+            "zone_id": "property_store",
+            "zone": "Property and laundry store",
+            "text": "Door to Property and laundry store"
+          },
+          {
+            "zone_id": "control_room",
+            "zone": "Central control room",
+            "text": "Door to Central control room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Ordinary movement here is quiet; dropped or forced things are loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "cell_block",
+          "locker_room",
+          "control_room",
+          "booking",
+          "property_store",
+          "admin_office",
+          "sally_port",
+          "intake_lobby"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

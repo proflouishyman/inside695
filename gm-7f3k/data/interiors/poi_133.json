@@ -1,0 +1,756 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_133",
+  "title": "Baltimore Police Southeastern District (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_133",
+    "title": "Baltimore Police Southeastern District (interior)",
+    "zones": [
+      {
+        "id": "front_lobby",
+        "name": "Front lobby and desk",
+        "scene_feature": "Public counter behind glass, a bench and the main doors.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "holding_cells",
+        "name": "Holding cells",
+        "scene_feature": "Three steel cells, a bench and a drain in the floor.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "locker_room",
+        "name": "Locker room",
+        "scene_feature": "Rows of lockers, benches and a shower stall.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "radio_room",
+        "name": "Radio room",
+        "scene_feature": "Dispatch consoles, a map wall and a dead radio set.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "squad_room",
+        "name": "Squad room",
+        "scene_feature": "Desks, whiteboards, a coffee machine and a duty roster.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "supply_closet",
+        "name": "Supply closet",
+        "scene_feature": "Forms, flares and spare uniforms.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "captains_office",
+        "name": "Captain's office",
+        "scene_feature": "Desk, a flag and a locked gun cabinet.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "apparatus_bays",
+        "name": "Apparatus bays",
+        "scene_feature": "Big bay doors, a hose tower, turnout gear and parked vehicles.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "front_lobby",
+        "captains_office"
+      ],
+      [
+        "front_lobby",
+        "apparatus_bays"
+      ],
+      [
+        "apparatus_bays",
+        "squad_room"
+      ],
+      [
+        "squad_room",
+        "holding_cells"
+      ],
+      [
+        "squad_room",
+        "locker_room"
+      ],
+      [
+        "squad_room",
+        "supply_closet"
+      ],
+      [
+        "captains_office",
+        "supply_closet"
+      ],
+      [
+        "captains_office",
+        "radio_room"
+      ],
+      [
+        "radio_room",
+        "locker_room"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_133",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_133",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_133",
+    "title": "Baltimore Police Southeastern District (interior)",
+    "zones": [
+      {
+        "id": "front_lobby",
+        "name": "Front lobby and desk",
+        "walk_order": 1,
+        "scene_feature": "Public counter behind glass, a bench and the main doors.",
+        "read_aloud": "The glass doors are propped open with a folded chair. Inside, the public counter sits behind scratched plexiglass, a bell on it, a clipboard of sign-in sheets abandoned mid-line. Daylight from the street reaches only as far as the bench, where a child's shoe lies on its side. The air smells of floor wax gone stale and of something sour underneath. Taped to the glass, a handwritten page: AID POST BACK. KNOCK. DO NOT RUN. Past the counter the corridor is a dark mouth, and nothing in it moves.",
+        "look_closer": [
+          {
+            "text": "A sheet of paper lists names and dates, the last entry from Day 9.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Scuffs and dried drag marks run from the doors toward the back.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "apparatus_bays",
+            "zone": "Apparatus bays",
+            "text": "A faint, dry sound carries from Apparatus bays."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "apparatus_bays",
+            "zone": "Apparatus bays",
+            "text": "Through to Apparatus bays"
+          },
+          {
+            "zone_id": "captains_office",
+            "zone": "Captain's office",
+            "text": "Through to Captain's office"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "squad_room",
+        "name": "Squad room",
+        "walk_order": 2,
+        "scene_feature": "Desks, whiteboards, a coffee machine and a duty roster.",
+        "read_aloud": "Desks are pushed into a barricade across the middle of the room, chairs stacked on top. Whiteboards still carry a duty roster in marker, names crossed out one by one until the last column is blank. Mugs sit furred with mould beside dead monitors. The window blinds are down and someone has nailed boards behind them, so the light is a grey slit at the edges. A cot stands in the corner with a blanket folded square, a habit that has outlived the person who kept it. The floor crunches with spent brass.",
+        "look_closer": [
+          {
+            "text": "The roster's last note reads: HOLD UNTIL RELIEF. Underneath, in another hand: NO ONE IS COMING.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A thermos on a desk is still faintly warm to the touch.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "apparatus_bays",
+            "zone": "Apparatus bays",
+            "text": "A faint, dry sound carries from Apparatus bays."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "apparatus_bays",
+            "zone": "Apparatus bays",
+            "text": "Through to Apparatus bays"
+          },
+          {
+            "zone_id": "holding_cells",
+            "zone": "Holding cells",
+            "text": "Through to Holding cells"
+          },
+          {
+            "zone_id": "locker_room",
+            "zone": "Locker room",
+            "text": "Through to Locker room"
+          },
+          {
+            "zone_id": "supply_closet",
+            "zone": "Supply closet",
+            "text": "Through to Supply closet"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "radio_room",
+        "name": "Radio room",
+        "walk_order": 3,
+        "scene_feature": "Dispatch consoles, a map wall and a dead radio set.",
+        "read_aloud": "A bank of dispatch consoles faces a wall map of the district, pins still stuck in it where calls came in, the pins thickest along Eastern Avenue. Every screen is black and the headsets hang on their hooks. A handheld radio lies on its side, battery cover missing, and a taped note says CHANNEL 4 DEAD SINCE DAY 8. Someone has written tallies along the edge of the desk in groups of five, many groups, then stopped. The room is cold, close and very quiet, as though the silence were something piled in here.",
+        "look_closer": [
+          {
+            "text": "A map pin cluster marks the schools and the clinic, all with a red X.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The desk drawer holds a log, the pages torn out in a hurry.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "captains_office",
+            "zone": "Captain's office",
+            "text": "A faint, dry sound carries from Captain's office."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "captains_office",
+            "zone": "Captain's office",
+            "text": "Through to Captain's office"
+          },
+          {
+            "zone_id": "locker_room",
+            "zone": "Locker room",
+            "text": "Through to Locker room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "holding_cells",
+        "name": "Holding cells",
+        "walk_order": 4,
+        "scene_feature": "Three steel cells, a bench and a drain in the floor.",
+        "read_aloud": "Three steel cells line the back wall, doors wide open in two and shut in the third. The drain in the floor is crusted brown. A bench is bolted to the wall of each, scratched with names and dates and a few crude drawings. The shut cell smells strongly of rot, and a dark stain runs under its door. Something shifts inside, a slow dragging sound, then stillness. A ring of keys hangs on a nail by the corridor, well out of reach of anyone inside, put there by someone who meant to come back for it.",
+        "look_closer": [
+          {
+            "text": "Scratched high on the wall: DAY 6 ALL OF US. Day 9 below it, then nothing.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The key ring has a tag reading 3 and a tag reading ARMORY.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "squad_room",
+            "zone": "Squad room",
+            "text": "A faint, dry sound carries from Squad room."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "squad_room",
+            "zone": "Squad room",
+            "text": "Through to Squad room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "captains_office",
+        "name": "Captain's office",
+        "walk_order": 5,
+        "scene_feature": "Desk, a flag and a locked gun cabinet.",
+        "read_aloud": "A glass-panelled office with the blinds snapped half shut. The desk is bare apart from a framed photograph turned face down and a flag folded into a triangle, unopened. Behind it a steel gun cabinet stands with its door ajar and its racks empty except for a cleaning rod. A coat still hangs on the back of the door. The carpet is worn in a path from desk to window, where someone paced and watched the avenue. Pencilled on the glass in tall letters: WE STAY. The room smells of cold coffee and gun oil.",
+        "look_closer": [
+          {
+            "text": "The photograph, face down, shows a lineup of uniformed people in front of this building.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A drawer holds a rota of who slept where, and a hand-drawn map of the block.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "radio_room",
+            "zone": "Radio room",
+            "text": "A faint, dry sound carries from Radio room."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "radio_room",
+            "zone": "Radio room",
+            "text": "Through to Radio room"
+          },
+          {
+            "zone_id": "supply_closet",
+            "zone": "Supply closet",
+            "text": "Through to Supply closet"
+          },
+          {
+            "zone_id": "front_lobby",
+            "zone": "Front lobby and desk",
+            "text": "Through to Front lobby and desk"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "locker_room",
+        "name": "Locker room",
+        "walk_order": 6,
+        "scene_feature": "Rows of lockers, benches and a shower stall.",
+        "read_aloud": "Rows of grey lockers run in two aisles, doors hanging open like the mouths of fish. Boots, belts and folded shirts spill onto benches; some lockers are padlocked and some have been pried with a pry bar, the metal peeled. The shower stall drips once, then not again. On the floor lie a pair of handcuffs, a left glove and a toothbrush. The mirror is cracked across its middle. It smells of old sweat and mildew, and underneath that, faintly, of bleach, as if someone tried to clean something here and gave up.",
+        "look_closer": [
+          {
+            "text": "One locker is neat, a photograph of a family taped inside the door.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Under the bench: a duffel with a dead radio, a flashlight and a first aid roll.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "radio_room",
+            "zone": "Radio room",
+            "text": "A faint, dry sound carries from Radio room."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "radio_room",
+            "zone": "Radio room",
+            "text": "Through to Radio room"
+          },
+          {
+            "zone_id": "squad_room",
+            "zone": "Squad room",
+            "text": "Through to Squad room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "supply_closet",
+        "name": "Supply closet",
+        "walk_order": 7,
+        "scene_feature": "Forms, flares and spare uniforms.",
+        "read_aloud": "A narrow room with metal shelves to the ceiling, most of them stripped. Forms in boxes, a crate of road flares, a stack of folded uniforms still in plastic and a drum of cleaning fluid. The door sticks and scrapes, and the sound carries. On the floor a footprint in spilled powder leads in and out again, small and quick. A single reflective vest hangs from a hook. The dust here lies thick, and the air has the dry smell of paper and rubber and old cardboard. Whoever came through knew exactly what they wanted.",
+        "look_closer": [
+          {
+            "text": "The flares are the only thing nobody has touched.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A shelf label says ARMORY KEY ISSUED TO LT. MADDOX, then a date.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "captains_office",
+            "zone": "Captain's office",
+            "text": "A faint, dry sound carries from Captain's office."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "captains_office",
+            "zone": "Captain's office",
+            "text": "Through to Captain's office"
+          },
+          {
+            "zone_id": "squad_room",
+            "zone": "Squad room",
+            "text": "Through to Squad room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "apparatus_bays",
+        "name": "Apparatus bays",
+        "walk_order": 8,
+        "scene_feature": "Big bay doors, a hose tower, turnout gear and parked vehicles.",
+        "read_aloud": "A wide concrete bay opens behind a roll-up door that has been dragged halfway down and wedged with a pipe. Two cruisers stand nose to tail, one with its doors open and the dome light long dead, the other with its windscreen starred. Tyre tracks and old oil stains cross the floor. Hung on the wall are traffic cones, a tow chain and a rack of road signs. Something lies under a tarp beside the second car, longer than a person is wide. The cold in here smells of petrol, rubber and the faint sweetness of the dead.",
+        "look_closer": [
+          {
+            "text": "The tarp covers a stretcher with a strapped body; the straps are cut from inside.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A spray-painted arrow on the wall points to the back door: SAFE ROUTE.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "squad_room",
+            "zone": "Squad room",
+            "text": "A faint, dry sound carries from Squad room."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "squad_room",
+            "zone": "Squad room",
+            "text": "Through to Squad room"
+          },
+          {
+            "zone_id": "front_lobby",
+            "zone": "Front lobby and desk",
+            "text": "Through to Front lobby and desk"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "holding_cells",
+          "locker_room",
+          "radio_room",
+          "squad_room",
+          "supply_closet",
+          "captains_office",
+          "apparatus_bays",
+          "front_lobby"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

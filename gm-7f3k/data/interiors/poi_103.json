@@ -1,0 +1,756 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_103",
+  "title": "Fort Carroll (Patapsco River island fort) (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_103",
+    "title": "Fort Carroll (Patapsco River island fort) (interior)",
+    "zones": [
+      {
+        "id": "landing",
+        "name": "Landing and boat ramp",
+        "scene_feature": "Crumbling granite landing and a boat ramp; the only way on or off the island.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "sea_wall",
+        "name": "Granite sea wall",
+        "scene_feature": "Riprap and sea wall ringing the hexagon, gulls and rusted mooring rings.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "casemates_north",
+        "name": "North casemates",
+        "scene_feature": "Brick-vaulted gun rooms, dripping, with rusted gun mounts and graffiti.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "parade_ground",
+        "name": "Parade ground",
+        "scene_feature": "Overgrown hexagonal yard, trees pushing through the paving, a collapsed cistern.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "casemates_south",
+        "name": "South casemates",
+        "scene_feature": "More vaulted rooms with bird nests, old fishing gear and a dry corner.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "lighthouse",
+        "name": "Lighthouse",
+        "scene_feature": "Short iron lighthouse tower on the parapet; stair up to a dead lamp room and a wide view.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "upper_terrace",
+        "name": "Upper terrace",
+        "scene_feature": "Grassy upper tier with gun pits, brambles and a view toward the dead Key Bridge.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "sally_port",
+        "name": "Sally port",
+        "scene_feature": "Heavy arched passage from the landing into the fort, a rotted door and a watchman's niche.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "landing",
+        "sally_port"
+      ],
+      [
+        "landing",
+        "upper_terrace"
+      ],
+      [
+        "upper_terrace",
+        "parade_ground"
+      ],
+      [
+        "upper_terrace",
+        "casemates_north"
+      ],
+      [
+        "upper_terrace",
+        "casemates_south"
+      ],
+      [
+        "upper_terrace",
+        "lighthouse"
+      ],
+      [
+        "parade_ground",
+        "sea_wall"
+      ],
+      [
+        "parade_ground",
+        "casemates_north"
+      ],
+      [
+        "parade_ground",
+        "casemates_south"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_103",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_103",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_103",
+    "title": "Fort Carroll (Patapsco River island fort) (interior)",
+    "zones": [
+      {
+        "id": "landing",
+        "name": "Landing and boat ramp",
+        "walk_order": 1,
+        "scene_feature": "Crumbling granite landing and a boat ramp; the only way on or off the island.",
+        "read_aloud": "A broken stone pier and a concrete boat ramp are all that remain of the landing. Black water sloshes against the steps, bright with an oily sheen. Gulls watch you from the wall. Ahead is the grey granite flank of the fort, five stories of weather-stained blocks streaked rust-orange. A rusted ring and a few frayed mooring ropes still hang from the wall. The air is damp and cold and smells of tar, fish and bird droppings. Your boat's hull knocks against the pier, a hollow wooden sound. Nobody has been here in a long time.",
+        "look_closer": [
+          {
+            "text": "Fresh scrapes on the ramp: someone dragged a small boat up and put it somewhere.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A hand-painted board reads NO LANDING in letters rubbed faint.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "sally_port",
+            "zone": "Sally port",
+            "text": "The drip of water in a tunnel and a faint metallic tick."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "sally_port",
+            "zone": "Sally port",
+            "text": "Toward the sally port"
+          },
+          {
+            "zone_id": "upper_terrace",
+            "zone": "Upper terrace",
+            "text": "Toward the upper terrace"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Only one way on or off: a boat. Whoever controls the boats controls the island."
+          ],
+          "complication": "A boat left at the landing can be set adrift by a rising tide or by someone who wants the party stranded.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "sally_port",
+        "name": "Sally port",
+        "walk_order": 2,
+        "scene_feature": "Heavy arched passage from the landing into the fort, a rotted door and a watchman's niche.",
+        "read_aloud": "A deep arched passage leads from the landing through the thick granite wall. The air inside is much colder than outside and smells of wet stone and old iron. Hinges cling to the walls where a heavy door once hung; now a plank barricade has been wedged across it, with a gap just wide enough to squeeze through. Graffiti covers the walls in layers: names, dates, hearts and a skull. Water trickles down the curved ceiling and pools in a gutter. Daylight comes only from behind you, and ahead is a ring of grey. Something small skitters away.",
+        "look_closer": [
+          {
+            "text": "Dozens of initials are carved in the stone, one set dated this year in careful letters.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The plank barricade has been nailed from the inside, and a rope hangs from the gap.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "landing",
+            "zone": "Landing and boat ramp",
+            "text": "Waves knocking the pier and a gull's cry bouncing off stone."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "landing",
+            "zone": "Landing and boat ramp",
+            "text": "Toward landing and boat ramp"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A choke point; one person with a club or a rifle holds it."
+          ],
+          "complication": "The barricade's pull rope rings a bell in the casemates if it is tugged.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "parade_ground",
+        "name": "Parade ground",
+        "walk_order": 3,
+        "scene_feature": "Overgrown hexagonal yard, trees pushing through the paving, a collapsed cistern.",
+        "read_aloud": "You step into a huge hexagonal yard open to the sky. Trees have grown through the paving, and brambles and tall grass choke the corners. Rusted gun mounts rise from the rim like black teeth. A square cistern in the middle is half-collapsed and full of dark water, bobbing with bottles. Around you the granite walls climb in tiers of arched windows, each one a dark mouth. Wind spins a lazy swirl of leaves. Birds clatter up out of an arch and settle again. Beyond the yard's rim, the grey river and the dead bridge sit under a lowering sky.",
+        "look_closer": [
+          {
+            "text": "The cistern's water is clear under the film, and a bucket on a rope hangs at its edge.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A trampled path through the grass leads between two casemate doorways, the grass bent in a line.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "casemates_north",
+            "zone": "North casemates",
+            "text": "A hollow thump, like a heavy door settling."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "upper_terrace",
+            "zone": "Upper terrace",
+            "text": "Toward the upper terrace"
+          },
+          {
+            "zone_id": "sea_wall",
+            "zone": "Granite sea wall",
+            "text": "Toward the granite sea wall"
+          },
+          {
+            "zone_id": "casemates_north",
+            "zone": "North casemates",
+            "text": "Toward the north casemates"
+          },
+          {
+            "zone_id": "casemates_south",
+            "zone": "South casemates",
+            "text": "Toward the south casemates"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Rain water gathers here; it is the island's only safe drink if boiled."
+          ],
+          "complication": "Anyone on the yard is visible from every window; the island's hosts hold the arches.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "casemates_north",
+        "name": "North casemates",
+        "walk_order": 4,
+        "scene_feature": "Brick-vaulted gun rooms, dripping, with rusted gun mounts and graffiti.",
+        "read_aloud": "A row of vaulted brick rooms opens off the yard, each with an arched window slit and a rusted gun mount bolted to the floor. The ceilings drip and the walls are streaked white. Graffiti and pigeon nests cover everything. In the third room someone has spread blankets over a bed of old pallets and left a camp stove and a few cans. A cold draft hisses along the line of arches, and the smell is wet brick, pigeon droppings and smoke. There are bones at the back of one room, small and pale, not human.",
+        "look_closer": [
+          {
+            "text": "A camp stove still has fuel and a kettle that has not cooled all the way.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A boat-hook and a coil of line are stacked by the door, new and clean.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "parade_ground",
+            "zone": "Parade ground",
+            "text": "Water dripping and a bird shuffling in the rafters."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "upper_terrace",
+            "zone": "Upper terrace",
+            "text": "Toward the upper terrace"
+          },
+          {
+            "zone_id": "parade_ground",
+            "zone": "Parade ground",
+            "text": "Toward the parade ground"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The squatters' camp, held by someone who got here early."
+          ],
+          "complication": "The camp's owners left in a hurry; if they come back, they will not be friendly.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "casemates_south",
+        "name": "South casemates",
+        "walk_order": 5,
+        "scene_feature": "More vaulted rooms with bird nests, old fishing gear and a dry corner.",
+        "read_aloud": "More vaulted rooms line this side of the fort. The first is cleaner and drier, with swept stone and a ring of old fishing gear stacked against the wall: rods, crab pots, tackle, a net. In the next room an iron stair rises to the upper terrace. Mold climbs the walls in grey-green bloom. A door is wedged shut with a spar of driftwood. Behind it, something scuffs and is still. The room smells of bait and old brine. A pair of rubber boots sits neatly by the stair, as though someone stepped out of them.",
+        "look_closer": [
+          {
+            "text": "The fishing gear is serviceable, with a few good hooks and a coil of line.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Scratches at the bottom of the wedged door, deep and many.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "upper_terrace",
+            "zone": "Upper terrace",
+            "text": "Wind howling across the open terrace above."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "upper_terrace",
+            "zone": "Upper terrace",
+            "text": "Toward the upper terrace"
+          },
+          {
+            "zone_id": "parade_ground",
+            "zone": "Parade ground",
+            "text": "Toward the parade ground"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A good cache of fishing gear for a party that wants to eat."
+          ],
+          "complication": "The wedged door holds something that wants out and has been trying for days.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "upper_terrace",
+        "name": "Upper terrace",
+        "walk_order": 6,
+        "scene_feature": "Grassy upper tier with gun pits, brambles and a view toward the dead Key Bridge.",
+        "read_aloud": "You emerge onto the broad upper tier of the fort. Wind rushes over the grassy ramparts and flaps in your clothes. Round pits where great guns once stood are overgrown with bramble and hold puddles of rainwater. A rusted rail bends along the edge. To the north the long dark span of a collapsed bridge hangs in the haze, one tower leaning toward the water. Smoke smudges the far shore. Birds screech. There is the sour smell of guano and wet metal. Below, the hexagon of the yard looks small, and something white moves among the trees.",
+        "look_closer": [
+          {
+            "text": "From here the dead Key Bridge is clearly visible, and the water below it glints with debris.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A plank shelter lashed to a gun pit holds a pair of binoculars and a flare pistol.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lighthouse",
+            "zone": "Lighthouse",
+            "text": "The iron stairs creaking in the wind."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "landing",
+            "zone": "Landing and boat ramp",
+            "text": "Toward landing and boat ramp"
+          },
+          {
+            "zone_id": "parade_ground",
+            "zone": "Parade ground",
+            "text": "Toward the parade ground"
+          },
+          {
+            "zone_id": "casemates_north",
+            "zone": "North casemates",
+            "text": "Toward the north casemates"
+          },
+          {
+            "zone_id": "casemates_south",
+            "zone": "South casemates",
+            "text": "Toward the south casemates"
+          },
+          {
+            "zone_id": "lighthouse",
+            "zone": "Lighthouse",
+            "text": "Toward the lighthouse"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The island's lookout; whoever holds it sees every boat coming."
+          ],
+          "complication": "The terrace has no cover; it is the place for a sniper, and for a fall.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "lighthouse",
+        "name": "Lighthouse",
+        "walk_order": 7,
+        "scene_feature": "Short iron lighthouse tower on the parapet; stair up to a dead lamp room and a wide view.",
+        "read_aloud": "A short iron tower stands at the edge of the terrace, its paint blistered and its glass cracked. You climb a spiral stair that rings with every step. The lamp room at the top is a cage of salt-crusted panes, and the great lens sits dark in its mount. From here the whole harbor spreads out grey and silent: the broken bridge, the far shore, a skeleton of cranes. The wind whistles through a crack and the whole tower hums. A folding chair and a notebook sit on the floor, with a thermos and a jacket. A pair of eyes stares out from the corner, then it is only a coat on a nail.",
+        "look_closer": [
+          {
+            "text": "The notebook logs boats seen, two weeks of them, day by day, with ever shorter entries.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A signal lamp on a tripod has been rigged with a car battery and aimed at the far shore.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "upper_terrace",
+            "zone": "Upper terrace",
+            "text": "Wind and the clang of the stair."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "upper_terrace",
+            "zone": "Upper terrace",
+            "text": "Toward the upper terrace"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The lamp is how the island talks to the shore, if anyone answers."
+          ],
+          "complication": "The lamp's flash is seen from the shore; anyone who answers learns the island is occupied.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "sea_wall",
+        "name": "Granite sea wall",
+        "walk_order": 8,
+        "scene_feature": "Riprap and sea wall ringing the hexagon, gulls and rusted mooring rings.",
+        "read_aloud": "A massive granite wall rings the base of the fort, stained with rust and white guano. Rubble and rip-rap spill into the water at its foot, and green weed sways in the swell. The tide has left a line of plastic, driftwood and dead fish along the stones. Gulls sit in rows. A ladder of iron rungs climbs the wall, sunk deep in rust. Beyond is the open river, grey and wide. The wind smells of tar and diesel. Something bobs against the wall, soft and dark, and the gulls do not go near it.",
+        "look_closer": [
+          {
+            "text": "Rusted mooring rings along the wall still hold frayed ropes; one has a fresh knot.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A body in a life vest floats face-down in the shallows, tangled in line.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "parade_ground",
+            "zone": "Parade ground",
+            "text": "Wind against stone and the slow knock of floating debris."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "parade_ground",
+            "zone": "Parade ground",
+            "text": "Toward the parade ground"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The wall is the one place a boat can come in out of sight of the lighthouse."
+          ],
+          "complication": "Floating things come into the island's lee; the drowned wash up here.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Yard and sheds",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "sea_wall",
+          "casemates_north",
+          "parade_ground",
+          "casemates_south",
+          "lighthouse",
+          "upper_terrace",
+          "sally_port",
+          "landing"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

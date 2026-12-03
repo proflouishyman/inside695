@@ -1,0 +1,308 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_072",
+  "title": "York Road bicycle shop, Govans (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_072",
+    "title": "York Road bicycle shop, Govans (interior)",
+    "zones": [
+      {
+        "id": "shop_floor",
+        "name": "Shop floor",
+        "scene_feature": "Counter, display cases and a window full of dust.",
+        "layout": {
+          "x": 1185,
+          "y": 90,
+          "w": 550,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "small_shop template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "stockroom",
+        "name": "Workshop and stockroom",
+        "scene_feature": "Repair stand, wall of parts, stacked bike boxes and a back door.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 550,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "small_shop template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "toilet",
+        "name": "Toilet",
+        "scene_feature": "A cramped toilet and sink.",
+        "layout": {
+          "x": 620,
+          "y": 90,
+          "w": 550,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "small_shop template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "shop_floor",
+        "stockroom"
+      ],
+      [
+        "stockroom",
+        "toilet"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_072",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_072",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_072",
+    "title": "York Road bicycle shop, Govans (interior)",
+    "zones": [
+      {
+        "id": "shop_floor",
+        "name": "Shop floor",
+        "walk_order": 1,
+        "scene_feature": "Counter, display cases and a window full of dust.",
+        "read_aloud": "The door sticks, then gives with a dry scrape. Daylight comes only through the front window, where a row of bicycles leans in the dust like sleeping horses, one with a flat tire and a child's streamer gone grey. Handlebars, helmets and a rack of tubes hang on the wall in careful rows nobody has touched. The glass counter holds a cash drawer hanging open and empty. Chain oil and old rubber smell warm and sweet, and under it, faintly, something else that has been shut in a long time. A bell on the door swings once, and stills.",
+        "look_closer": [
+          {
+            "text": "Under the counter, a spiral notebook of repair tickets, each with a name and a phone number and a pickup date that never came.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A cable lock threaded through two bikes and the radiator, as if someone meant to come back for them.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "stockroom",
+            "zone": "Workshop and stockroom",
+            "text": "A tick of metal cooling or settling from the back room."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "stockroom",
+            "zone": "Workshop and stockroom",
+            "text": "Door to the Workshop and stockroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing or dropping things here is Loud and carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "stockroom",
+        "name": "Workshop and stockroom",
+        "walk_order": 2,
+        "scene_feature": "Repair stand, wall of parts, stacked bike boxes and a back door.",
+        "read_aloud": "A workshop crammed into a narrow room. A repair stand holds a bike with its front wheel off, as if the mechanic stepped away mid-job. Tubes, cables and chains hang on a pegboard wall, and the floor is a drift of stacked bike boxes, cardboard flattened and torn open. A grimy radio sits on a shelf beside a coffee mug with a skin of mould. Handprints, dark and dry, cross the workbench and the back door's push bar. It smells of grease, cold coffee and the bitter edge of old blood. The back door is shut, and something behind it leans against it.",
+        "look_closer": [
+          {
+            "text": "The mechanic's logbook is pinned to the wall: notes on who left bikes for repair and a scribbled line, 'taking the Trek to find Dana, back by dark'.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A box of spare wheels and a tool roll with a good set of hex keys and a tyre lever, still clean.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "shop_floor",
+            "zone": "Shop floor",
+            "text": "From the shop floor, the soft rattle of the front bell."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "shop_floor",
+            "zone": "Shop floor",
+            "text": "Door to the Shop floor"
+          },
+          {
+            "zone_id": "toilet",
+            "zone": "Toilet",
+            "text": "Door to the Toilet"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing or dropping things here is Loud and carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "toilet",
+        "name": "Toilet",
+        "walk_order": 3,
+        "scene_feature": "A cramped toilet and sink.",
+        "read_aloud": "A cramped toilet no bigger than a closet. The window is painted shut and the light is a grey smear. A sink drips once, then not again; the tap has been left open and the tank is dry. A mop leans in the corner, its water long gone to a brown crust. Someone has written on the wall in marker, in a steady hand, 'DAY 6 - 3 OF US, WATER OUT, WAITING FOR THE ARMY'. Below it, three sets of initials. The door has been wedged shut from inside with a folded shim, and the air is close and sour.",
+        "look_closer": [
+          {
+            "text": "Beneath the sink, two bottles of drain cleaner, a plunger and a half-empty tin of lamp oil.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Scratched into the door frame, tally marks, a lot of them, then a sudden stop.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "stockroom",
+            "zone": "Workshop and stockroom",
+            "text": "A faint scrape on the other side of the wall."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "stockroom",
+            "zone": "Workshop and stockroom",
+            "text": "Door to the Workshop and stockroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing or dropping things here is Loud and carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Shop",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "stockroom",
+          "toilet",
+          "shop_floor"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

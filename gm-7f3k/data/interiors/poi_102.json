@@ -1,0 +1,728 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_102",
+  "title": "Fort McHenry (Locust Point) (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_102",
+    "title": "Fort McHenry (Locust Point) (interior)",
+    "zones": [
+      {
+        "id": "park_entrance",
+        "name": "Park entrance and lot",
+        "scene_feature": "Fort Avenue gate, a bus stop, a shuttered booth and cars left in the lot.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "sea_wall",
+        "name": "Sea wall and wetlands",
+        "scene_feature": "Stone sea wall, reeds, brackish pools and the Patapsco beyond.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "star_fort",
+        "name": "Star Fort",
+        "scene_feature": "Five-pointed brick fort: sally port, parade ground, barracks rooms, powder magazine and ramparts.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "east_lawn",
+        "name": "East Lawn",
+        "scene_feature": "Open grass running to the water, ravelin earthworks and the Armistead statue.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "powder_magazine",
+        "name": "Civil War powder magazine",
+        "scene_feature": "Squat brick magazine near the west wall, iron door, cool and dry inside.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "west_lawn",
+        "name": "West Lawn",
+        "scene_feature": "Open grass under the star fort walls, the Orpheus statue and paths in each direction.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "visitor_center",
+        "name": "Sarbanes Visitor Center",
+        "scene_feature": "Glass lobby, exhibit hall, bookstore, restrooms and a film theatre; rangers' offices behind.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "water_battery",
+        "name": "Water battery and cherry grove",
+        "scene_feature": "Low gun platform by the river with picnic tables and a cherry grove.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "west_lawn",
+        "star_fort"
+      ],
+      [
+        "west_lawn",
+        "east_lawn"
+      ],
+      [
+        "west_lawn",
+        "powder_magazine"
+      ],
+      [
+        "west_lawn",
+        "park_entrance"
+      ],
+      [
+        "west_lawn",
+        "water_battery"
+      ],
+      [
+        "west_lawn",
+        "visitor_center"
+      ],
+      [
+        "sea_wall",
+        "east_lawn"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_102",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_102",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_102",
+    "title": "Fort McHenry (Locust Point) (interior)",
+    "zones": [
+      {
+        "id": "park_entrance",
+        "name": "Park entrance and lot",
+        "walk_order": 1,
+        "scene_feature": "Fort Avenue gate, a bus stop, a shuttered booth and cars left in the lot.",
+        "read_aloud": "A brick-and-iron gate stands open at the end of Fort Avenue, with the park sign knocked crooked by a bus-stop shelter that has been rammed. The lot beyond holds a dozen cars with dust on the windshields, one with its door flung wide and a suitcase spilled. A ranger booth is empty, its window starred. Beyond a screen of trees the low brown wall of the fort rises. Gulls cry over the water. The wind carries harbor salt, rot and smoke from somewhere across the river. Nothing moves on the broad drive but papers.",
+        "look_closer": [
+          {
+            "text": "A ranger's hat and a parking ticket book lie on the floor of the booth.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Scrawled in marker on the booth glass: FORT FULL. TRY THE SHIPS. 3 DAYS AGO.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "west_lawn",
+            "zone": "West Lawn",
+            "text": "Wind in the trees and a flag rope tapping on a pole."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "west_lawn",
+            "zone": "West Lawn",
+            "text": "Toward the west lawn"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The one landward gate; everything inside the park is funnelled through here."
+          ],
+          "complication": "Dead cars are loud when moved; the lot is also where the fort's hunters leave scouts watching the road.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "west_lawn",
+        "name": "West Lawn",
+        "walk_order": 2,
+        "scene_feature": "Open grass under the star fort walls, the Orpheus statue and paths in each direction.",
+        "read_aloud": "A wide field of unmown grass runs up to the long green slope of the fort's wall. Paved paths cross it, and a bronze statue of a muse stands on a stone base with bird droppings streaked down her face. Benches face the water. Wind combs the grass in long bright waves. To the south the water glitters; to the north, beyond a wall, are the grey roofs of industrial buildings. There are flies over a patch of grass by the path, and a smell you recognize and do not want to. Far off a gull screams like a person.",
+        "look_closer": [
+          {
+            "text": "Along the path a trail of flattened grass leads toward the fort; boots, and something dragged.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The statue's base carries a chalk arrow pointing at the fort and a date, a week old.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "star_fort",
+            "zone": "Star Fort",
+            "text": "A hollow boom as something knocks against an old iron door."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "star_fort",
+            "zone": "Star Fort",
+            "text": "Toward the star fort"
+          },
+          {
+            "zone_id": "east_lawn",
+            "zone": "East Lawn",
+            "text": "Toward the east lawn"
+          },
+          {
+            "zone_id": "powder_magazine",
+            "zone": "Civil War powder magazine",
+            "text": "Toward civil war powder magazine"
+          },
+          {
+            "zone_id": "park_entrance",
+            "zone": "Park entrance and lot",
+            "text": "Toward park entrance and lot"
+          },
+          {
+            "zone_id": "water_battery",
+            "zone": "Water battery and cherry grove",
+            "text": "Toward water battery and cherry grove"
+          },
+          {
+            "zone_id": "visitor_center",
+            "zone": "Sarbanes Visitor Center",
+            "text": "Toward the sarbanes visitor center"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The big open ground is the killing field; nothing on it is in cover."
+          ],
+          "complication": "Anyone crossing at day is seen from the ramparts, by friend or foe.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "star_fort",
+        "name": "Star Fort",
+        "walk_order": 3,
+        "scene_feature": "Five-pointed brick fort: sally port, parade ground, barracks rooms, powder magazine and ramparts.",
+        "read_aloud": "You pass through a long brick tunnel into the heart of the fort. The parade ground opens inside the five-pointed walls, a bowl of grass and gravel under a hard white sky. Brick barracks rooms line the edges, their doors dark. A flagpole stands in the centre with a tattered flag lying on the ground, its halyard cut. Sounds are strange here: wind tumbles over the ramparts and the gulls seem inside the walls with you. Cannon sit on their carriages along the walls, black and silent. Fresh barricades of furniture block a doorway. Something shuffles in the dark of a barracks.",
+        "look_closer": [
+          {
+            "text": "The flagpole's rope is cut cleanly and the flag lies folded in a barracks doorway, as if someone cared.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Cannon carriages along the wall have been dragged to cover the sally port, with old iron chain across them.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "west_lawn",
+            "zone": "West Lawn",
+            "text": "Wind and wings from the lawn outside the wall."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "west_lawn",
+            "zone": "West Lawn",
+            "text": "Toward the west lawn"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The fort is the strongest ground in the city for one sealed-door refuge: five bastions, thick brick, a single gate."
+          ],
+          "complication": "The refuge's sally port can be shut from within; whoever holds the key controls everything.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "visitor_center",
+        "name": "Sarbanes Visitor Center",
+        "walk_order": 4,
+        "scene_feature": "Glass lobby, exhibit hall, bookstore, restrooms and a film theatre; rangers' offices behind.",
+        "read_aloud": "The glass front of the visitor center is shattered and the lobby inside is a drifted mess of brochures, banners and plastic stanchions. The bookstore shelves have been stripped of anything useful, but flags, postcards and tricorn hats still litter the floor. A wall map of the 1814 battle is lit by a wedge of pale daylight. The exhibit hall beyond is dark. Restroom doors hang open. The place smells of stale carpet, spilled juice and something sweetish. A faded flag-print banner has been drawn over the broken glass as a curtain.",
+        "look_closer": [
+          {
+            "text": "A ranger's locker behind the desk holds a first-aid kit, a mylar blanket and a handwritten note: GONE TO THE FORT.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The theatre doors are chained from inside; a faint tapping answers any knock.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "west_lawn",
+            "zone": "West Lawn",
+            "text": "The faint tick of something against the broken glass."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "west_lawn",
+            "zone": "West Lawn",
+            "text": "Toward the west lawn"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Rangers' offices behind the desk contain keys to the fort's powder magazine and gates."
+          ],
+          "complication": "The film theatre is sealed from inside; someone or something is in there.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "east_lawn",
+        "name": "East Lawn",
+        "walk_order": 5,
+        "scene_feature": "Open grass running to the water, ravelin earthworks and the Armistead statue.",
+        "read_aloud": "Open grass slopes down toward a stone-edged shore, with a long earthwork rising on your right, green and shapeless in the wind. A statue of a soldier stands on a pedestal near the path, and cherry trees dot the lawn, bare now in the cold. Picnic tables stand in a row, some overturned. Water laps at the stones, and a gray pier juts out beyond the trees. Something heavy lies half in the grass beside the picnic tables, covered by a coat. The air smells of wet mud and old smoke.",
+        "look_closer": [
+          {
+            "text": "A cooler lies open by one table, ants working at what is left of someone's lunch.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The ravelin earthwork hides a low dip where a dozen people could crouch out of sight of the fort.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "west_lawn",
+            "zone": "West Lawn",
+            "text": "Waves slapping stone and a rope knocking on a post."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "west_lawn",
+            "zone": "West Lawn",
+            "text": "Toward the west lawn"
+          },
+          {
+            "zone_id": "sea_wall",
+            "zone": "Sea wall and wetlands",
+            "text": "Toward sea wall and wetlands"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The East Lawn is a place to hide a boat landing, or an ambush."
+          ],
+          "complication": "From here the fort's gunners can fire along the shore; anyone landing here under the water battery is blind to them.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "water_battery",
+        "name": "Water battery and cherry grove",
+        "walk_order": 6,
+        "scene_feature": "Low gun platform by the river with picnic tables and a cherry grove.",
+        "read_aloud": "A low semicircle of stone and earth faces the river, with ranks of old iron cannon pointed at the water. Cherry trees overhang the picnic tables beside it. The gun platform is dry, but the stone is slick with lichen and bird lime. The river beyond is a slate-gray sheet, empty of ships. A burned-out water taxi tilts against the pier, half under. Something floats against its hull. The wind is cold and smells of oil and algae. Behind you, the fort's wall is a green hill with a gap of dark.",
+        "look_closer": [
+          {
+            "text": "A rusted gun carriage here has been turned to face the shore and wired with a trip line to cans.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Under the platform edge, a skiff is hidden beneath a tarp, oars shipped.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "west_lawn",
+            "zone": "West Lawn",
+            "text": "Wind in the bare cherry branches and the rattle of the tin-can line."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "west_lawn",
+            "zone": "West Lawn",
+            "text": "Toward the west lawn"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A skiff hidden here is one of the few ways to cross the harbor without being seen from the ring."
+          ],
+          "complication": "The tin-can alarm line wakes the shore's sleepers if you trip it.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "powder_magazine",
+        "name": "Civil War powder magazine",
+        "walk_order": 7,
+        "scene_feature": "Squat brick magazine near the west wall, iron door, cool and dry inside.",
+        "read_aloud": "A squat brick building crouches near the western wall with its iron door half open and a thick, earthy chill coming out. The roof is turf-covered. Inside is one long low room, cool and dry, with deep shelves and a smell of lime, brick and mouse. Your steps echo. There is a faint draft from somewhere and the room hums with silence. Along the wall someone has stacked cases of bottled water and tins under a canvas sheet, a small hoard hidden from whoever else shelters here. A cot with a folded blanket sits in the dark.",
+        "look_closer": [
+          {
+            "text": "Bottled water and canned goods are stacked behind a sheet, and a pistol lies on the cot.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A tally of names is chalked on the brick, nine names with a tenth crossed out.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "west_lawn",
+            "zone": "West Lawn",
+            "text": "Wind whistling across the open grass outside the door."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "west_lawn",
+            "zone": "West Lawn",
+            "text": "Toward the west lawn"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A good hidden cache, owned by someone who will come back for it."
+          ],
+          "complication": "The hoard's owner is the fort's quartermaster; she shoots first and keeps the key.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "sea_wall",
+        "name": "Sea wall and wetlands",
+        "walk_order": 8,
+        "scene_feature": "Stone sea wall, reeds, brackish pools and the Patapsco beyond.",
+        "read_aloud": "A low stone sea wall runs along the shore, and beyond it a green marsh of reeds and brackish pools stretches toward the dark mass of a rail bridge. Water laps against the stones, and a rope of black weed has washed up in the angle of the wall. Terns wheel overhead. The reeds are tall and still, then not. A plank causeway goes out into the marsh, half-sunk. The smell is salt and low tide, mud and a rotten note. Something breathes, wet and slow, near a pool at the end of the path.",
+        "look_closer": [
+          {
+            "text": "The causeway planks are slick, and a second set of tracks, bare feet, goes out and does not come back.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A crab pot in the shallows has been pulled up and its catch left on the stones: a rotting arm.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "east_lawn",
+            "zone": "East Lawn",
+            "text": "Wind in the tall reeds and the slap of water."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "east_lawn",
+            "zone": "East Lawn",
+            "text": "Toward the east lawn"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The wetlands hide a few of the drowned, bloated and slow; they come out at dusk."
+          ],
+          "complication": "Wading here is loud and slow; anything in the water knows you are coming.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Park grounds",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "sea_wall",
+          "star_fort",
+          "east_lawn",
+          "powder_magazine",
+          "west_lawn",
+          "visitor_center",
+          "park_entrance",
+          "water_battery"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

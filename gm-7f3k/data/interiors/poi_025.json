@@ -1,0 +1,574 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_025",
+  "title": "Warner Street warehouses, Sowebo (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_025",
+    "title": "Warner Street warehouses, Sowebo (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "Yard",
+        "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
+        "layout": {
+          "x": 1455,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "loading_dock",
+        "name": "Loading dock",
+        "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "records_room",
+        "name": "Records room",
+        "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
+        "layout": {
+          "x": 335,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "office_closet",
+        "name": "Supply closet",
+        "scene_feature": "Cleaning gear and spare pallet wrap.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "front_office",
+        "name": "Front office",
+        "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
+        "layout": {
+          "x": 1175,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Warehouse floor",
+        "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
+        "layout": {
+          "x": 615,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "yard",
+        "front_office"
+      ],
+      [
+        "yard",
+        "warehouse_floor"
+      ],
+      [
+        "front_office",
+        "office_closet"
+      ],
+      [
+        "office_closet",
+        "records_room"
+      ],
+      [
+        "loading_dock",
+        "warehouse_floor"
+      ],
+      [
+        "loading_dock",
+        "records_room"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_025",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_025",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_025",
+    "title": "Warner Street warehouses, Sowebo (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "Yard",
+        "walk_order": 1,
+        "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
+        "read_aloud": "A gravel yard behind a chain-link gate sags with weeds and oily puddles. Pallets lie stacked along the fence, and a pickup with a flat tire sits nose down against a dumpster. The brick warehouse wall rises two stories, its freight door rolled half shut. In the distance, over the rooftops, the stadium lights hang dark. The air smells of diesel and hot tar. A crow lifts off a fence post as you step in.",
+        "look_closer": [
+          {
+            "text": "A pickup truck with keys in the ignition and a dead battery.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A scrawled sign on the gate: 'EMPLOYEES ONLY, NO ENTRY AFTER DAY 5'.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "front_office",
+            "zone": "Front office",
+            "text": "A crow's harsh call."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Front office",
+            "text": "Through to the front office"
+          },
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Warehouse floor",
+            "text": "Through to the warehouse floor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Careful movement is quiet; breaking, shoving or shouting carries to adjoining zones."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Gate is open; crows mark the yard."
+          ],
+          "complication": "Something underfoot shifts and clatters at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "loading_dock",
+        "name": "Loading dock",
+        "walk_order": 2,
+        "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
+        "read_aloud": "A raised concrete dock runs the back of the building, with two roll-up doors and a ramp. A forklift sits with its forks lowered through a pallet of paint cans. Light spills through a gap under one door in a hard white bar. The air smells of oil and rubber, cool and damp. Dock plates clank in the draft, a hollow metallic rhythm, and a faint trail of drag marks crosses the floor toward the dark warehouse.",
+        "look_closer": [
+          {
+            "text": "A forklift with a half tank of propane and a tool chest on the dock.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Drag marks leading from the dock into the warehouse.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Warehouse floor",
+            "text": "A dock plate clanking in the wind."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Warehouse floor",
+            "text": "Through to the warehouse floor"
+          },
+          {
+            "zone_id": "records_room",
+            "zone": "Records room",
+            "text": "Through to the records room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Careful movement is quiet; breaking, shoving or shouting carries to adjoining zones."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Drag marks lead to a dormant stack in the warehouse."
+          ],
+          "complication": "Something underfoot shifts and clatters at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "records_room",
+        "name": "Records room",
+        "walk_order": 3,
+        "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
+        "read_aloud": "Metal filing cabinets line the walls of a windowless records room, drawers half open and folders strewn over the floor. A heavy fireproof safe stands in the corner with its door ajar. The air is stale and cool and smells of paper dust. Shipping logs, invoices and manifests sprawl across a table beside a fat ledger. A single pair of reading glasses lies folded on top of it, as neat as if their owner had just stepped away.",
+        "look_closer": [
+          {
+            "text": "A manifest lists crates for 'Camden Yards Annex': strange, heavy items.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The safe holds only payroll envelopes and a flashlight.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply closet",
+            "text": "Papers shifting in a draft."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply closet",
+            "text": "Through to the supply closet"
+          },
+          {
+            "zone_id": "loading_dock",
+            "zone": "Loading dock",
+            "text": "Through to the loading dock"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Careful movement is quiet; breaking, shoving or shouting carries to adjoining zones."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The ledger names a shipment to the Armory; a lead to poi_018."
+          ],
+          "complication": "Something underfoot shifts and clatters at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "office_closet",
+        "name": "Supply closet",
+        "walk_order": 4,
+        "scene_feature": "Cleaning gear and spare pallet wrap.",
+        "read_aloud": "A narrow supply closet is crammed with toner boxes, paper reams and a pallet of bottled water. Cleaning supplies line the lowest shelf: bleach, a jug of floor wax, rubber gloves. The door has a deadbolt, hanging open. On the wall, a first-aid cabinet has been emptied except for adhesive bandages and a single tube of burn cream. The air smells of chemicals and paper, sharp enough to sting your eyes, and the dark between the shelves is deep.",
+        "look_closer": [
+          {
+            "text": "A case of bottled water and a half-case of canned chili someone hid.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A bleach jug and rubber gloves: useful for disinfecting.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "front_office",
+            "zone": "Front office",
+            "text": "A faint rattle of loose bottles."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Front office",
+            "text": "Through to the front office"
+          },
+          {
+            "zone_id": "records_room",
+            "zone": "Records room",
+            "text": "Through to the records room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Careful movement is quiet; breaking, shoving or shouting carries to adjoining zones."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Hidden food; the deadbolt was open when the party found it."
+          ],
+          "complication": "Something underfoot shifts and clatters at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "front_office",
+        "name": "Front office",
+        "walk_order": 5,
+        "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
+        "read_aloud": "A small front office sits behind a glass door with peeling gold letters. A reception desk faces two plastic chairs and a coffee table of faded magazines. A calendar on the wall is stuck on the week the power failed. Papers have been swept from the desk and scattered across the carpet, as if someone searched in a hurry. A phone cord dangles. The room smells of old coffee, dust and cold air.",
+        "look_closer": [
+          {
+            "text": "The desk drawers are pried; a ring of keys hangs on a hook behind the door.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A calendar with deliveries circled and a handwritten 'CALL HOME'.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard",
+            "zone": "Yard",
+            "text": "The glass door ticking in its frame."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "yard",
+            "zone": "Yard",
+            "text": "Through to the yard"
+          },
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply closet",
+            "text": "Through to the supply closet"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Careful movement is quiet; breaking, shoving or shouting carries to adjoining zones."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Key ring opens the office closet and records room."
+          ],
+          "complication": "Something underfoot shifts and clatters at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Warehouse floor",
+        "walk_order": 6,
+        "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
+        "read_aloud": "A cavernous floor of steel racks rises into the dark, their pallets heavy with shrink-wrapped goods. High clerestory windows cast pale rectangles across the concrete. Forklifts sit parked in the aisles, and the air is cool and thick with dust, cardboard and engine oil. Your footsteps echo against the far wall and return slightly changed. Somewhere between the racks a pallet jack's wheel ticks, as if disturbed, and then stops.",
+        "look_closer": [
+          {
+            "text": "Racks hold cases of auto parts, paint thinner and tools.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A makeshift nest of blankets between pallets: someone lived here.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard",
+            "zone": "Yard",
+            "text": "A wheel ticking, then silence."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "yard",
+            "zone": "Yard",
+            "text": "Through to the yard"
+          },
+          {
+            "zone_id": "loading_dock",
+            "zone": "Loading dock",
+            "text": "Through to the loading dock"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Careful movement is quiet; breaking, shoving or shouting carries to adjoining zones."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Large floor; dormant group of 6-8 among the racks. Echoes carry far."
+          ],
+          "complication": "Something underfoot shifts and clatters at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "loading_dock",
+          "records_room",
+          "warehouse_floor",
+          "office_closet",
+          "front_office",
+          "yard"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

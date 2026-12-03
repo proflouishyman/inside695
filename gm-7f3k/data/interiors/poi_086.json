@@ -1,0 +1,728 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_086",
+  "title": "Herring Run Park (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_086",
+    "title": "Herring Run Park (interior)",
+    "zones": [
+      {
+        "id": "main_gate",
+        "name": "Harford Road trailhead",
+        "scene_feature": "A trailhead sign, a gravel lot and a bus stop on Harford Road.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "woods_edge",
+        "name": "Herring Run stream bank",
+        "scene_feature": "A muddy, trash-strewn stream bank under sycamores; the water is high and brown.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "playground",
+        "name": "Playground and rec field",
+        "scene_feature": "Swings, a slide and sand with a lost shoe.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "ball_field",
+        "name": "Baseball diamonds",
+        "scene_feature": "Open grass with backstops and long weeds.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "picnic_grove",
+        "name": "Picnic grove",
+        "scene_feature": "Tables, grills and tall shade trees.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "park_path",
+        "name": "Stream valley trail",
+        "scene_feature": "Paved trail following the run, benches and mile markers.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "maintenance_building",
+        "name": "Parks maintenance shed",
+        "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "pavilion",
+        "name": "Picnic pavilion",
+        "scene_feature": "Open roof on posts, picnic tables and a grill.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "park_path",
+        "playground"
+      ],
+      [
+        "park_path",
+        "ball_field"
+      ],
+      [
+        "park_path",
+        "picnic_grove"
+      ],
+      [
+        "park_path",
+        "main_gate"
+      ],
+      [
+        "park_path",
+        "pavilion"
+      ],
+      [
+        "park_path",
+        "maintenance_building"
+      ],
+      [
+        "woods_edge",
+        "ball_field"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_086",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_086",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_086",
+    "title": "Herring Run Park (interior)",
+    "zones": [
+      {
+        "id": "main_gate",
+        "name": "Harford Road trailhead",
+        "walk_order": 1,
+        "scene_feature": "A trailhead sign, a gravel lot and a bus stop on Harford Road.",
+        "read_aloud": "A gravel lot fronts the trailhead on Harford Road, a bent sign naming the stream valley and the city's parks department. Two cars sit with doors open, and a bus stop shelter stands with a gutted newspaper box. The traffic light at the corner is dark and still, and a delivery van has plowed into the pole. No traffic, no people. The air from the wooded valley is cool and smells of wet leaves and creek mud.",
+        "look_closer": [
+          {
+            "text": "A car's back seat holds a dog leash, a water jug and a bag of treats.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Dark smears on the pavement show where people ran toward the street.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Stream valley trail",
+            "text": "A dog barking far off, once."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Stream valley trail",
+            "text": "Go to the trail"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Car horns blare if a battery is somehow hot."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A good place to plan: open lot, clear lines both ways."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "woods_edge",
+        "name": "Herring Run stream bank",
+        "walk_order": 2,
+        "scene_feature": "A muddy, trash-strewn stream bank under sycamores; the water is high and brown.",
+        "read_aloud": "Herring Run runs brown and fast between steep banks of sycamores and tangled honeysuckle. Trash clings to roots: bottles, a tire, a toppled shopping cart. A fallen tree makes a bridge across, and wet footprints cross it. The bank is churned to mud where something heavy went down to drink. Downstream, a rusted culvert lets out a trickle with a sour reek. Mosquitoes rise in clouds. The water roars after recent rain and hides all other sound.",
+        "look_closer": [
+          {
+            "text": "Wet bootprints cross the log; one is a child's.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Torn clothing snagged on the brush, and a trail of broken stems.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "ball_field",
+            "zone": "Baseball diamonds",
+            "text": "Rushing water that masks other noise."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "ball_field",
+            "zone": "Baseball diamonds",
+            "text": "Go to the diamonds"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The roar covers your own noise too."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Water is dirty: needs boiling."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "playground",
+        "name": "Playground and rec field",
+        "walk_order": 3,
+        "scene_feature": "Swings, a slide and sand with a lost shoe.",
+        "read_aloud": "A small playground sits in a clearing, its slides faded and its rubber matting scattered with leaves. A swing set hangs with one swing wound up over the bar, and a plastic car lies on its side. A diaper bag and a bottle sit on the bench. Near the sandbox a trail of small dark footprints leads away toward the woods. The air smells faintly sweet. An abandoned stroller rests against a tree.",
+        "look_closer": [
+          {
+            "text": "The diaper bag holds formula, wipes and some crackers.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Small sneakers, a dropped juice box and a trampled sun hat.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Stream valley trail",
+            "text": "A swing chain ticking in the wind."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Stream valley trail",
+            "text": "Go to the trail"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Metal playground gear rings if struck."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The dead may drift here."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "ball_field",
+        "name": "Baseball diamonds",
+        "walk_order": 4,
+        "scene_feature": "Open grass with backstops and long weeds.",
+        "read_aloud": "Two baseball diamonds lie side by side, the outfield thick with weeds. The backstops sag with litter, and an overturned cooler spills oranges onto the infield. A scoreboard reads a final score that no one will ever dispute. The dugout benches are full of gear bags. At the far fence a gap opens to the stream valley, its chain-link folded outward. A single ball lies in the dirt by home plate, and the grass smells of rain and something older.",
+        "look_closer": [
+          {
+            "text": "The dugout holds bats, helmets and a case of sports drinks.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Cleats and a dropped glove lie in a long line, as if shed while running.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "woods_edge",
+            "zone": "Herring Run stream bank",
+            "text": "A flag halyard clinking."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "woods_edge",
+            "zone": "Herring Run stream bank",
+            "text": "Go to the stream"
+          },
+          {
+            "zone_id": "park_path",
+            "zone": "Stream valley trail",
+            "text": "Go to the trail"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Bats clang on the fence."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A gap in the fence shortcuts to the stream."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "picnic_grove",
+        "name": "Picnic grove",
+        "walk_order": 5,
+        "scene_feature": "Tables, grills and tall shade trees.",
+        "read_aloud": "Picnic tables stand under tall tulip poplars, scattered with the remains of an event: a trash can heaped with paper plates, a folding table with a church banner, a slow cooker with a dead cord. Someone has chalked a long list of names on a table, many crossed out. A pot of beans is crusted over. The grass beneath is trodden flat in a ring around a single point, trampled bare as a threshing floor.",
+        "look_closer": [
+          {
+            "text": "The chalk list names forty people, and a number beside most of them.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Spilled drinks, dropped plates and an overturned chair.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Stream valley trail",
+            "text": "Flies."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Stream valley trail",
+            "text": "Go to the trail"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Metal pots ring."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The ring in the grass marks where a group went down."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "park_path",
+        "name": "Stream valley trail",
+        "walk_order": 6,
+        "scene_feature": "Paved trail following the run, benches and mile markers.",
+        "read_aloud": "A paved trail follows the stream under a canopy of leaves, with benches at intervals and mile markers on posts. A runner's watch lies on the asphalt, still ticking. Bikes lie abandoned, one with a trailer. Ahead the path vanishes under a stand of trees. Behind, the sound of the stream. The air is thick and green and still. A scatter of old shell casings lies in the leaf litter, neat and bright.",
+        "look_closer": [
+          {
+            "text": "An abandoned bike trailer holds a blanket, water and a toy.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Scuff marks and a long dark smear lead off the path.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gate",
+            "zone": "Harford Road trailhead",
+            "text": "The stream and nothing else."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gate",
+            "zone": "Harford Road trailhead",
+            "text": "Go to the trailhead"
+          },
+          {
+            "zone_id": "playground",
+            "zone": "Playground and rec field",
+            "text": "Go to the playground"
+          },
+          {
+            "zone_id": "ball_field",
+            "zone": "Baseball diamonds",
+            "text": "Go to the diamonds"
+          },
+          {
+            "zone_id": "picnic_grove",
+            "zone": "Picnic grove",
+            "text": "Go to the grove"
+          },
+          {
+            "zone_id": "maintenance_building",
+            "zone": "Parks maintenance shed",
+            "text": "Go to the shed"
+          },
+          {
+            "zone_id": "pavilion",
+            "zone": "Picnic pavilion",
+            "text": "Go to the pavilion"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Shots would carry for miles."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Trails run out to other parks and the bridge."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "maintenance_building",
+        "name": "Parks maintenance shed",
+        "walk_order": 7,
+        "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
+        "read_aloud": "A cinder-block shed stands in the trees, its door chained and its window barred. The chain is cut. Inside it is dark and smells of gasoline and mildew: mowers, string trimmers, a pile of shovels and a tangle of hoses. A shelf holds oil, paint and a first-aid kit. A radio is switched on, dead. On the floor, a sleeping bag and cans of beans show someone has been living here, and recently: the beans are still wet in the tin and a candle stub is warm.",
+        "look_closer": [
+          {
+            "text": "The sleeping bag hides a knife, a flashlight and a notebook.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A work log on a clipboard stops mid-line on the last Thursday.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Stream valley trail",
+            "text": "A drip somewhere."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Stream valley trail",
+            "text": "Go to the trail"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Metal tools clatter."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Someone has used the shed as a hide; they may return."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "pavilion",
+        "name": "Picnic pavilion",
+        "walk_order": 8,
+        "scene_feature": "Open roof on posts, picnic tables and a grill.",
+        "read_aloud": "A long open pavilion on posts shelters rows of picnic tables and a stone grill. Bunting hangs from the rafters. A reunion banner reads WELCOME HOME and a card table holds a guest book, open, with a pen on a string. The last name is smeared. A cooler sits full of melted ice. Beyond the posts the lawn runs to the trees. The roof drips and the pavilion smells of old smoke.",
+        "look_closer": [
+          {
+            "text": "The guest book has addresses and phone numbers for forty families.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Initials and tally marks scratched into the rail, newer than the old graffiti.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Stream valley trail",
+            "text": "Rain dripping from the roof."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Stream valley trail",
+            "text": "Go to the trail"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Voices echo under the roof."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Open sides: no cover, but a long view."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Park grounds",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "woods_edge",
+          "playground",
+          "ball_field",
+          "picnic_grove",
+          "park_path",
+          "maintenance_building",
+          "main_gate",
+          "pavilion"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

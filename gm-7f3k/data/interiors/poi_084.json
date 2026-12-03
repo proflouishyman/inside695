@@ -1,0 +1,728 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_084",
+  "title": "Patterson Park (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_084",
+    "title": "Patterson Park (interior)",
+    "zones": [
+      {
+        "id": "main_gate",
+        "name": "Eastern Avenue entrance",
+        "scene_feature": "Stone piers, a map board and a bus shelter on the Eastern Avenue side.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "woods_edge",
+        "name": "Boat Lake shore",
+        "scene_feature": "Reedy edge of the boat lake, green water and an overturned paddle boat.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "playground",
+        "name": "Playground",
+        "scene_feature": "Swings, a slide and sand with a lost shoe.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "ball_field",
+        "name": "Athletic fields",
+        "scene_feature": "Open grass with backstops, goalposts and long weeds.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "picnic_grove",
+        "name": "Picnic grove",
+        "scene_feature": "Tables, grills and tall shade trees.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "park_path",
+        "name": "Pulaski Monument promenade",
+        "scene_feature": "Paved walk to the old monument, benches and lamp posts.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "maintenance_building",
+        "name": "Park maintenance yard",
+        "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "pavilion",
+        "name": "The Pagoda",
+        "scene_feature": "A tall Victorian pagoda tower on the hill, stair inside, view over the rowhouse roofs.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "park_path",
+        "playground"
+      ],
+      [
+        "park_path",
+        "ball_field"
+      ],
+      [
+        "park_path",
+        "picnic_grove"
+      ],
+      [
+        "park_path",
+        "main_gate"
+      ],
+      [
+        "park_path",
+        "pavilion"
+      ],
+      [
+        "park_path",
+        "maintenance_building"
+      ],
+      [
+        "woods_edge",
+        "ball_field"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_084",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_084",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_084",
+    "title": "Patterson Park (interior)",
+    "zones": [
+      {
+        "id": "main_gate",
+        "name": "Eastern Avenue entrance",
+        "walk_order": 1,
+        "scene_feature": "Stone piers, a map board and a bus shelter on the Eastern Avenue side.",
+        "read_aloud": "Stone piers and a bent iron gate mark the Eastern Avenue edge of the park. A bus shelter's glass lies in pebbles on the sidewalk, and a city bus sits askew across the curb with its doors folded open and nobody inside. Past it the lawn rolls away under big old trees, dotted with blankets and bags left mid-picnic. A map board still shows a red 'You are here' dot. No engines, no radios, no voices. Somewhere a swing chain creaks, and the air smells of cut grass going to hay and, faintly, something sweet and wrong.",
+        "look_closer": [
+          {
+            "text": "A picnic blanket still holds a cooler, a phone with a dead battery and a child's sandal.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Dark smears on the pavement show where people ran toward the street.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Pulaski Monument promenade",
+            "text": "A swing chain creaking in the playground."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Pulaski Monument promenade",
+            "text": "Go to the promenade"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Bus doors are open; a dropped phone buzzes nothing."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Open lawn: anything stirring here is seen from a long way off."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "woods_edge",
+        "name": "Boat Lake shore",
+        "walk_order": 2,
+        "scene_feature": "Reedy edge of the boat lake, green water and an overturned paddle boat.",
+        "read_aloud": "Green water laps at a concrete lip, and reeds crowd the shallows. A fiberglass paddle boat floats upside down twenty feet out, one pedal still turning in the breeze. Ducks and a heron stand on the island of weeds as if nothing has happened. Sunlight stripes the surface and a thin rainbow of oil drifts toward the shore. Fast food wrappers pile against the railing. The water smells of algae and warm mud, and under that, faintly, of meat. Nothing walks the shoreline, but the mud is heavily trampled.",
+        "look_closer": [
+          {
+            "text": "Footprints churn the mud near the rail, some dragging, all heading toward the water.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Torn clothing snagged on the brush, and a trail of broken stems.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "ball_field",
+            "zone": "Athletic fields",
+            "text": "Ducks muttering; water slapping concrete."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "ball_field",
+            "zone": "Athletic fields",
+            "text": "Go to the fields"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Splashing carries across the lake."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The boat lake is stagnant: not safe to drink untreated."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "playground",
+        "name": "Playground",
+        "walk_order": 3,
+        "scene_feature": "Swings, a slide and sand with a lost shoe.",
+        "read_aloud": "Rubber matting has blistered in the sun around a plastic climbing castle. A swing sways, empty, and the sandbox holds a half-built castle with a toy truck beside it. Someone's stroller is jammed on its side against the slide, a diaper bag still hooked on the handle. Dark handprints streak the slide's yellow plastic, long dry. The benches along the fence are full of scattered juice boxes and crushed cups. A lone shoe lies in the wood chips, laces still tied. It is quiet in the way a place is quiet when it has been loud.",
+        "look_closer": [
+          {
+            "text": "The diaper bag holds a bottle of formula, wipes and a small first-aid pouch.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Small sneakers, a dropped juice box and a trampled sun hat.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Pulaski Monument promenade",
+            "text": "A slow, rhythmic creaking from the swings."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Pulaski Monument promenade",
+            "text": "Go to the promenade"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Metal slides ring if struck."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A cluster of the dead lingers among the benches (see run sheet); they are slow to rise."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "ball_field",
+        "name": "Athletic fields",
+        "walk_order": 4,
+        "scene_feature": "Open grass with backstops, goalposts and long weeds.",
+        "read_aloud": "Weeds are already knee high in the infield, and the chalk lines are scuffed by hundreds of running feet. A backstop leans a little, hung with a torn banner for a youth league fundraiser. Bleachers hold forgotten gear bags, cleats and an overturned cooler. A folding table by the dugout carries a stack of waivers and a cashbox, open and empty. Beyond the outfield fence the rowhouse roofs of the neighborhood stand against the sky, windows dark. The grass is wet, and where it has been flattened in lanes, something has been dragged.",
+        "look_closer": [
+          {
+            "text": "The gear bags hold water bottles, snacks and a few aluminum bats.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Cleats and a dropped glove lie in a long line, as if shed while running.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "woods_edge",
+            "zone": "Boat Lake shore",
+            "text": "Wind in the banner."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "woods_edge",
+            "zone": "Boat Lake shore",
+            "text": "Go to the lake"
+          },
+          {
+            "zone_id": "park_path",
+            "zone": "Pulaski Monument promenade",
+            "text": "Go to the promenade"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Metal bleachers boom under any weight."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Maybe a pack of the dead drifting out in the open (see run sheet)."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "picnic_grove",
+        "name": "Picnic grove",
+        "walk_order": 5,
+        "scene_feature": "Tables, grills and tall shade trees.",
+        "read_aloud": "Tall sycamores shade a ring of picnic tables, and the light comes down in coins. A grill still holds charcoal gone to ash, with a rack of blackened hot dogs. Tablecloths flutter, weighted with plates of potato salad now crawling with flies. A banner reading HAPPY BIRTHDAY MAYA hangs across two trees, half torn. Balloons have drifted into the branches and burst. Chairs lie where people stood suddenly. The air is thick with the smell of rot and charcoal. It is an ordinary Sunday that stopped in the middle of itself.",
+        "look_closer": [
+          {
+            "text": "A cooler under a table still has cold water bottles and sealed sodas at the bottom.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Spilled drinks, dropped plates and an overturned chair.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Pulaski Monument promenade",
+            "text": "Flies, thick as a motor."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Pulaski Monument promenade",
+            "text": "Go to the promenade"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Plates and cans clatter."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A birthday party gone wrong: a small group of the dead among the chairs."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "park_path",
+        "name": "Pulaski Monument promenade",
+        "walk_order": 6,
+        "scene_feature": "Paved walk to the old monument, benches and lamp posts.",
+        "read_aloud": "A wide paved walk runs between rows of lamp posts to a tall granite monument on a round plaza. Benches line the path, a few holding bags, one an unfinished crossword. A jogger's earbuds lie on the pavement beside a dropped water bottle, and further on a bicycle lies in a rut of its own tracks. Pigeons fill the monument's steps and rise in a clatter at any step you take. At the base a man's overcoat lies folded neatly, and nothing else.",
+        "look_closer": [
+          {
+            "text": "A folded coat at the monument base holds a wallet, a house key and a bus pass.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Scuff marks and a long dark smear lead off the path.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gate",
+            "zone": "Eastern Avenue entrance",
+            "text": "Pigeons rising in a rush."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gate",
+            "zone": "Eastern Avenue entrance",
+            "text": "Go to the entrance"
+          },
+          {
+            "zone_id": "playground",
+            "zone": "Playground",
+            "text": "Go to the playground"
+          },
+          {
+            "zone_id": "ball_field",
+            "zone": "Athletic fields",
+            "text": "Go to the fields"
+          },
+          {
+            "zone_id": "picnic_grove",
+            "zone": "Picnic grove",
+            "text": "Go to the grove"
+          },
+          {
+            "zone_id": "maintenance_building",
+            "zone": "Park maintenance yard",
+            "text": "Go to the yard"
+          },
+          {
+            "zone_id": "pavilion",
+            "zone": "The Pagoda",
+            "text": "Go to the Pagoda"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Footsteps echo off the monument plaza."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The plaza is the best lookout and the worst place to be seen."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "maintenance_building",
+        "name": "Park maintenance yard",
+        "walk_order": 7,
+        "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
+        "read_aloud": "A concrete block shed sits behind a chain-link fence, its gate chained but the fence flattened at one corner. Inside it smells of two-stroke oil and cut grass: mowers, trimmers, rakes, and a utility cart with a flat tire. A break table holds a thermos, a radio and a half-eaten sandwich, long dry. A key cabinet hangs open, its hooks mostly empty. In the back a steel cage holds fertilizer and chemical jugs behind a padlock. A worker's jacket hangs on the door with a name tag pinned to it.",
+        "look_closer": [
+          {
+            "text": "The tool racks hold hatchets, a pry bar, rope and a gas can.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A work log on a clipboard stops mid-line on the last Thursday.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Pulaski Monument promenade",
+            "text": "A radio hisses faintly if turned on."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Pulaski Monument promenade",
+            "text": "Go to the promenade"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Power tools are loud; a mower pull-cord pops."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The padlocked cage holds chemicals and tools worth taking."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "pavilion",
+        "name": "The Pagoda",
+        "walk_order": 8,
+        "scene_feature": "A tall Victorian pagoda tower on the hill, stair inside, view over the rowhouse roofs.",
+        "read_aloud": "A five-story pagoda of red and iron stands on the hill, its green roofs peeling and its windows dark. The door hangs open on a spiral stair that climbs into shadow. Pigeon droppings crust the steps. On the first landing sit an overturned folding chair and a sleeping bag with a cooler. From the top the whole park and the rowhouse sea beyond would lie open. The stair rings underfoot with every step, and from above comes the soft, patient sound of wings.",
+        "look_closer": [
+          {
+            "text": "On the first landing, a sleeping bag, a cooler and a notebook of tally marks.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Initials and tally marks scratched into the rail, newer than the old graffiti.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Pulaski Monument promenade",
+            "text": "Wings above; a loose shutter slapping."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Pulaski Monument promenade",
+            "text": "Go to the promenade"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The stair rings like a bell."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Climbing gives a view over the whole neighborhood and a long sightline; a survivor may have used it as a lookout."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Park grounds",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "woods_edge",
+          "playground",
+          "ball_field",
+          "picnic_grove",
+          "park_path",
+          "maintenance_building",
+          "main_gate",
+          "pavilion"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

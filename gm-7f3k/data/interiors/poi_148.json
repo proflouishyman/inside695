@@ -1,0 +1,506 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_148",
+  "title": "Colgate elevated water tank (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_148",
+    "title": "Colgate elevated water tank (interior)",
+    "zones": [
+      {
+        "id": "fenced_yard",
+        "name": "Fenced tank apron",
+        "scene_feature": "Chain-link fence, a gate, a pump shed and weeds.",
+        "layout": {
+          "x": 905,
+          "y": 90,
+          "w": 835,
+          "h": 175
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "tower_or_tank template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "tower_base",
+        "name": "Pedestal base",
+        "scene_feature": "Concrete footing, a steel door, pipes and a stair or ladder cage going up.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 835,
+          "h": 175
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "tower_or_tank template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "landing_1",
+        "name": "Lower landing",
+        "scene_feature": "Narrow steel landing; the wind hums in the rails.",
+        "layout": {
+          "x": 55,
+          "y": 345,
+          "w": 1690,
+          "h": 175
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "tower_or_tank template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "landing_2",
+        "name": "Upper landing",
+        "scene_feature": "Narrow steel landing; the wind hums in the rails.",
+        "layout": {
+          "x": 55,
+          "y": 600,
+          "w": 1690,
+          "h": 175
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "tower_or_tank template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "platform",
+        "name": "Summit platform",
+        "scene_feature": "Open steel platform with a rail, a hatch and a view for miles.",
+        "layout": {
+          "x": 55,
+          "y": 855,
+          "w": 1690,
+          "h": 175
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "tower_or_tank template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "fenced_yard",
+        "tower_base"
+      ],
+      [
+        "tower_base",
+        "landing_1"
+      ],
+      [
+        "landing_1",
+        "landing_2"
+      ],
+      [
+        "landing_2",
+        "platform"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_148",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_148",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_148",
+    "title": "Colgate elevated water tank (interior)",
+    "zones": [
+      {
+        "id": "fenced_yard",
+        "name": "Fenced tank apron",
+        "walk_order": 1,
+        "scene_feature": "Chain-link fence, a gate, a pump shed and weeds.",
+        "read_aloud": "A chain-link gate with a faded warning sign closes a gravel apron at the foot of a thick concrete pedestal. Above you, the white tank bulges against the sky like an enormous egg, streaked with rain and bird droppings. A small park with a red-and-blue playground sits beside the fence, swings stirring in the wind. Rows of brick houses press close on every side. Someone has strung cans on wire along the fence, and a camp of tarps and plastic drums fills a corner of the gravel. Smoke from a tiny fire rises thin. A hand-painted sign says WATER WATCH, STOP AND CALL OUT.",
+        "look_closer": [
+          {
+            "text": "Rows of plastic drums by the fence, full, some labelled with house numbers and names.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A tally board of names and times: a rota for the watch, set out by someone careful.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "tower_base",
+            "zone": "Pedestal base",
+            "text": "A slow drip and a faint metallic ring."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "tower_base",
+            "zone": "Pedestal base",
+            "text": "Head to Pedestal base"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Visible from the surrounding rows; the watch sees visitors long before they arrive."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Interior invented to fit the real place; see the run sheet."
+          ],
+          "complication": "The can-and-wire alarm jangles as you push the gate; someone in the camp calls out.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "tower_base",
+        "name": "Pedestal base",
+        "walk_order": 2,
+        "scene_feature": "Concrete footing, a steel door, pipes and a stair or ladder cage going up.",
+        "read_aloud": "The pedestal is a wide concrete drum, cold and damp, stained green and rust. A steel door in its side stands ajar, dented. Inside you see pipework wrapped in grey insulation, a valve wheel the size of a table, a puddle that never dries and a smell of wet iron and stale air. A ladder cage climbs the wall into the dark. The sound in here is strange: a slow, hollow gurgle, the great weight of water shifting overhead, and the faint knock of a loose rung. Someone has marked the wall in chalk with arrows and the word CLOSED, then crossed it out.",
+        "look_closer": [
+          {
+            "text": "The valve wheel is chained and padlocked; a hand-written tag reads DO NOT TOUCH. THEY MEAN IT.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Pipework drips into a bucket someone left; the water is clear, cold and tastes of iron.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "fenced_yard",
+            "zone": "Fenced tank apron",
+            "text": "Voices from the camp, low, then quiet."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "fenced_yard",
+            "zone": "Fenced tank apron",
+            "text": "Head to Fenced tank apron"
+          },
+          {
+            "zone_id": "landing_1",
+            "zone": "Lower landing",
+            "text": "Head to Lower landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The base is a chimney for sound: anything dropped rings up the whole column."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Interior invented to fit the real place; see the run sheet."
+          ],
+          "complication": "A rung in the ladder cage gives way under your weight with a clang that travels up the dark.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "landing_1",
+        "name": "Lower landing",
+        "walk_order": 3,
+        "scene_feature": "Narrow steel landing; the wind hums in the rails.",
+        "read_aloud": "A narrow steel landing bolted to the wall of the pedestal, wind humming in the rails. The ladder cage is a dizzy tube of rusty hoops. The ground looks very small: roofs of the rows below, a thin line of smoke from the camp, the playground colours dim. A bird's nest sits wedged in the grating. Someone has hung a rag from the rail, once white, now grey, a signal flag nobody answered. There is a smear of dried dark on a rung, and a dropped glove, and a bundle of rope pulled up and left. Every step rings, and the whole structure sways just slightly.",
+        "look_closer": [
+          {
+            "text": "The rope bundle is long enough to lower a bucket or a person to the ground.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "From here you can see far to the east: a haze of smoke on the horizon and the glint of a road.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "tower_base",
+            "zone": "Pedestal base",
+            "text": "The camp's voices rise up the pedestal like a pipe."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "landing_2",
+            "zone": "Upper landing",
+            "text": "Head to Upper landing"
+          },
+          {
+            "zone_id": "tower_base",
+            "zone": "Pedestal base",
+            "text": "Head to Pedestal base"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Landing is exposed: anyone on the ground can see it."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Interior invented to fit the real place; see the run sheet."
+          ],
+          "complication": "A gust catches the rag and the rail, and the whole landing hums like a struck bell.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "landing_2",
+        "name": "Upper landing",
+        "walk_order": 4,
+        "scene_feature": "Narrow steel landing; the wind hums in the rails.",
+        "read_aloud": "A higher landing, narrower still, where the pedestal flares into the tank belly. The wind is stronger here and colder, and it moans through the grating. Welded seams of the tank curve above you, streaked with rust, a huge white wall. A small hatch is bolted in the steel with a handle. The ladder cage continues up. You can see the whole district laid out below: the rows, the park, a long grey road, the glint of roofs. Someone has scratched initials into the paint and drawn a small heart. On the grating a dead pigeon, a coil of wire, and a flask.",
+        "look_closer": [
+          {
+            "text": "The flask holds water, stale and warm, with a name scratched on the cap.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The hatch handle is rusted solid; knocking on it gives a deep hollow boom.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "landing_1",
+            "zone": "Lower landing",
+            "text": "A rung ticks as the wind moves it."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "landing_1",
+            "zone": "Lower landing",
+            "text": "Head to Lower landing"
+          },
+          {
+            "zone_id": "platform",
+            "zone": "Summit platform",
+            "text": "Head to Summit platform"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Exposed: the wind covers small noises but anyone looking up sees movement."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Interior invented to fit the real place; see the run sheet."
+          ],
+          "complication": "The rusted handle gives suddenly; the hatch swings and a hollow boom rolls down the tank.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "platform",
+        "name": "Summit platform",
+        "walk_order": 5,
+        "scene_feature": "Open steel platform with a rail, a hatch and a view for miles.",
+        "read_aloud": "You climb through a hatch and come out on a narrow steel platform around the crown of the tank. The world opens like a lid. There is sky above you and a vast spread of rooftops below, red brick and grey slate, parks, roads, a shining thread of the harbour far off. The wind tugs at your clothes. A guard rail circles the platform, a small vent in the middle, and a light with a smashed lens. To the east a haze of smoke and stopped vehicles hangs over the horizon. Nothing moves in the streets. Someone left a camp chair here and a pair of binoculars.",
+        "look_closer": [
+          {
+            "text": "The binoculars show the line to the east: vehicles, lights, a slow smoke.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A scratch of messages in the paint: names, dates, WE WERE HERE, and a phone number.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "landing_2",
+            "zone": "Upper landing",
+            "text": "The wind drops, then rises again."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "landing_2",
+            "zone": "Upper landing",
+            "text": "Head to Upper landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The best lookout for miles; anyone up here is visible from every street."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Interior invented to fit the real place; see the run sheet."
+          ],
+          "complication": "A glint of the lens in the sun, and something on the far road turns its head.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Base and compound",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 240,
+        "zones": [
+          "tower_base",
+          "fenced_yard"
+        ]
+      },
+      {
+        "id": "s2",
+        "label": "Landing 1",
+        "x": 40,
+        "y": 295,
+        "w": 1720,
+        "h": 240,
+        "zones": [
+          "landing_1"
+        ]
+      },
+      {
+        "id": "s3",
+        "label": "Landing 2",
+        "x": 40,
+        "y": 550,
+        "w": 1720,
+        "h": 240,
+        "zones": [
+          "landing_2"
+        ]
+      },
+      {
+        "id": "s4",
+        "label": "Platform",
+        "x": 40,
+        "y": 805,
+        "w": 1720,
+        "h": 240,
+        "zones": [
+          "platform"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

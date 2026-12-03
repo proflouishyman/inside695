@@ -16,6 +16,7 @@
   // bk 79 (weapon table "^"): damage always non-lethal unless the attacker wants otherwise; non-lethal hits roll no
   // Trauma Die (bk 45). Same name list as campaign.py NONLETHAL_WEAPONS.
   var NONLETHAL_WEAPONS = ["unarmed attack", "club", "big club", "tl4 club", "tl 4 club", "grenade, gas"];
+  var HEADSHOT_PENALTY = 4; // house rule headshots_kill_zombies: called head shot, -4 to hit
   var SKILL_MOD_CAP = 2; // bk 39: no combination of modifiers adds more than +2 or -2 to a skill check
 
   function req(cond, msg) { if (!cond) throw new Error(msg); }
@@ -139,25 +140,35 @@
   // Dice are consumed in the same order as campaign.py: d20 (unless auto-hit), damage, trauma die (hit, lethal only).
   // o: {attackBonus, mod, targetAC, autoHit, weaponName, lethal, damage, shock, traumaDie, traumaMult, traumaTarget}.
   // A missing (null/undefined) damage, traumaDie or traumaMult is "not on sheet": that part is skipped, never defaulted.
+  // House rule "headshots kill zombies" (gm/rules_config.json; mirrors campaign.py cmd_attack): o.headshot = called head shot,
+  // -4 to hit, needs o.targetKind "zombie" or "armored" (helmeted). A hit on a zombie kills it (result kill:true, no damage or
+  // Trauma Die rolled); an armored zombie's helmet stops it unless the d20 is a natural 20 or o.visor (shot through the visor).
+  // A no-AC zombie is auto-hit, so the -4 changes nothing and the hit kills.
   function attack(o, rng) {
+    req(o.targetKind === undefined || o.targetKind === null || o.targetKind === "zombie" || o.targetKind === "armored",
+      "targetKind must be zombie or armored");
+    req(!o.headshot || o.targetKind, "a headshot needs a zombie target (pick Zombie or Armored zombie)");
+    req(!o.visor || (o.headshot && o.targetKind === "armored"), "visor only applies to a headshot at an armored zombie");
+    var hs = o.headshot ? " HEADSHOT (-" + HEADSHOT_PENALTY + (o.visor ? ", through the visor" : "") + ")" : "";
     var noAC = o.autoHit === true || o.targetAC === null || o.targetAC === undefined;
     req(isInt(o.attackBonus) && (noAC || isInt(o.targetAC)), "attackBonus and targetAC must be integers (or no AC for an auto-hit)");
-    var mod = o.mod || 0, bonus = o.attackBonus + mod;
+    var mod = (o.mod || 0) - (o.headshot ? HEADSHOT_PENALTY : 0), bonus = o.attackBonus + mod;
     var nonlethal = isNonLethalWeapon(o.weaponName || "") && o.lethal !== true;
     var haveShock = o.shock !== null && o.shock !== undefined;
     var shock = haveShock ? parseShock(o.shock) : null;
     var nat = null, total = null, hit = true, shockDmg = 0, line;
     if (noAC) {
-      line = "ATTACK auto-hit (target AC " + (o.targetAC === null || o.targetAC === undefined ? "none" : o.targetAC) + "; no attack roll)";
+      line = "ATTACK" + hs + " auto-hit (target AC " + (o.targetAC === null || o.targetAC === undefined ? "none" : o.targetAC) +
+        "; no attack roll" + (o.headshot ? "; the -4 has no effect" : "") + ")";
     } else {
       var r = rollExpr("1d20" + signed(bonus), rng);
       nat = r.faces[0]; total = r.total;
       hit = nat === 20 ? true : nat === 1 ? false : total >= o.targetAC;
       shockDmg = shock && o.targetAC <= shock.maxAC ? shock.dmg : 0;
-      line = "ATTACK d20 " + nat + " " + signed(bonus) + " = " + total + " vs AC " + o.targetAC;
+      line = "ATTACK" + hs + " d20 " + nat + " " + signed(bonus) + " = " + total + " vs AC " + o.targetAC;
     }
     var out = { kind: "attack", faces: noAC ? [] : [nat], total: total, natural: nat, hit: hit, damage: 0, trauma: false,
-      success: hit, notOnSheet: [], target: noAC ? null : o.targetAC, nonlethal: nonlethal };
+      success: hit, notOnSheet: [], target: noAC ? null : o.targetAC, nonlethal: nonlethal, kill: false, headshot: !!o.headshot };
     if (!haveShock && !noAC) out.notOnSheet.push("shock");
     if (!hit) {
       out.damage = shockDmg;
@@ -165,6 +176,12 @@
         (haveShock ? "" : " (shock: not on sheet)");
       return stamp(out);
     }
+    if (o.headshot && (o.targetKind === "zombie" || nat === 20 || o.visor)) {
+      out.kill = true;
+      out.line = line + " -> HIT; HEADSHOT \u2014 kill" + (o.targetKind === "zombie" ? "" : nat === 20 ? " (natural 20 beats the helmet)" : " (through the visor)");
+      return stamp(out);
+    }
+    var helmet = o.headshot ? "; helmet: no kill (needs a natural 20 or a shot through the visor), ordinary damage" : "";
     var dmgTotal = 0, dmgFaces = [];
     if (o.damage === null || o.damage === undefined) { out.notOnSheet.push("damage"); }
     else { var d = rollExpr(o.damage, rng); dmgTotal = d.total; dmgFaces = d.faces; }
@@ -183,7 +200,7 @@
         (trauma ? "TRAUMATIC HIT x" + o.traumaMult : "no trauma");
     }
     out.damage = dmg; out.trauma = trauma; out.damageFaces = dmgFaces; out.traumaFaces = tFaces;
-    out.line = line + " -> HIT; damage " + (o.damage ? o.damage + " [" + dmgFaces.join(", ") + "] = " + dmgTotal : "not on sheet") +
+    out.line = line + " -> HIT" + helmet + "; damage " + (o.damage ? o.damage + " [" + dmgFaces.join(", ") + "] = " + dmgTotal : "not on sheet") +
       (shockDmg > dmgTotal ? " (raised to Shock " + shockDmg + ")" : "") + "; " + tText + "; TOTAL DAMAGE " + dmg;
     return stamp(out);
   }

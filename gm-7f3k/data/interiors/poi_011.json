@@ -1,0 +1,756 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_011",
+  "title": "Locust Point (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_011",
+    "title": "Locust Point (interior)",
+    "zones": [
+      {
+        "id": "yard_lot",
+        "name": "Gate and lot",
+        "scene_feature": "Fenced lot with a sliding gate, a few cars and floodlights.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "waterside",
+        "name": "Waterside edge",
+        "scene_feature": "Bulkhead, mooring bollards and black water; a drifting crate.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "shed_a",
+        "name": "Shed A",
+        "scene_feature": "Corrugated shed: pallets, hand trucks and a rusted forklift.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "loading_apron",
+        "name": "Loading apron",
+        "scene_feature": "Concrete apron with a gantry crane rail, containers and bollards.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "shed_b",
+        "name": "Shed B",
+        "scene_feature": "Long shed with stacked crates and a rotting tarp.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "signal_cabin",
+        "name": "Signal cabin",
+        "scene_feature": "Tiny cabin with a lever frame, a stove and a log book.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "yard_tracks",
+        "name": "Track lanes",
+        "scene_feature": "Parallel tracks, switches, parked wagons and cinders.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "gatehouse",
+        "name": "Gatehouse",
+        "scene_feature": "Guard desk, a gate controller, a kettle and a time clock.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "yard_lot",
+        "gatehouse"
+      ],
+      [
+        "yard_lot",
+        "yard_tracks"
+      ],
+      [
+        "yard_tracks",
+        "loading_apron"
+      ],
+      [
+        "yard_tracks",
+        "shed_a"
+      ],
+      [
+        "yard_tracks",
+        "shed_b"
+      ],
+      [
+        "yard_tracks",
+        "signal_cabin"
+      ],
+      [
+        "loading_apron",
+        "waterside"
+      ],
+      [
+        "loading_apron",
+        "shed_a"
+      ],
+      [
+        "loading_apron",
+        "shed_b"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_011",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_011",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_011",
+    "title": "Locust Point (interior)",
+    "zones": [
+      {
+        "id": "yard_lot",
+        "name": "Gate and lot",
+        "walk_order": 1,
+        "scene_feature": "Fenced lot with a sliding gate, a few cars and floodlights.",
+        "read_aloud": "A chain-link gate hangs half-drawn across a wide, cracked lot, and the harbor wind drives grit along the asphalt. Floodlight poles lean over a few abandoned cars and a pickup with its door left open. Someone has welded a steel plate across the lower half of the gate and painted a white anchor on it. Beyond the fence a container crane stands against the sky, motionless. The air smells of diesel, brine and old rope. Nothing moves except a gull working at a split bag of rice. Along the fence, scratched tally marks run in rows, and each row ends at the same bent post.",
+        "look_closer": [
+          {
+            "text": "The tally marks are days, counted in fives; the last row stops on a Tuesday and a different hand continues it.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Tyre tracks and boot prints cross the lot to the gatehouse, many more going in than coming out.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "gatehouse",
+            "zone": "Gatehouse",
+            "text": "Gulls and the creak of the swinging gate."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "gatehouse",
+            "zone": "Gatehouse",
+            "text": "Through to Gatehouse"
+          },
+          {
+            "zone_id": "yard_tracks",
+            "zone": "Track lanes",
+            "text": "Through to Track lanes"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable disturbance level here; see the run sheet for who hears it."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The anchor plate marks this as a held place; anyone who rattles the gate brings a watcher to the gatehouse window."
+          ],
+          "complication": "A watcher on the shed roof has the lot in view and says nothing until a stranger is in the open.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "gatehouse",
+        "name": "Gatehouse",
+        "walk_order": 2,
+        "scene_feature": "Guard desk, a gate controller, a kettle and a time clock.",
+        "read_aloud": "The guard hut is cramped and stale. A desk faces a window of cracked glass, and a kettle sits cold on a hot plate that will never glow again. A punch machine hangs on the wall with its cards still racked, each one stamped at ends of shifts that stopped on the same morning. A paper map of the terminal is pinned over the desk, marked in grease pencil. A ship's bell on a bracket by the door has a lanyard looped through its clapper to keep it quiet. A cot has been shoved into the corner, and the blanket is still warm-smelling.",
+        "look_closer": [
+          {
+            "text": "The map shows the yard divided into watches, with the signal cabin ringed twice and the waterside marked with a small boat.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A shift log on the desk records names, a head count that falls day by day, and the word 'boat' underlined.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard_lot",
+            "zone": "Gate and lot",
+            "text": "Wind in the gate chain, and now and then a boot on gravel outside."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "yard_lot",
+            "zone": "Gate and lot",
+            "text": "Through to Gate and lot"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet disturbance level here; see the run sheet for who hears it."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The gatehouse is the crews' day post: a lookout sleeps here in turns. The bell is wrapped; if freed it carries across the whole yard."
+          ],
+          "complication": "Whoever is on watch is asleep and will wake shouting if startled.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "yard_tracks",
+        "name": "Track lanes",
+        "walk_order": 3,
+        "scene_feature": "Parallel tracks, switches, parked wagons and cinders.",
+        "read_aloud": "Rail lanes fan out across a field of cinder and stone, each one holding a few freight wagons left where they stopped. Weeds push up through the sleepers. A switch lever is chained open, and a lantern dangles from it, unlit. Some of the wagons have their doors slid wide and their floors scattered with torn sacking. Between two of them a tarp has been rigged as a lean-to, and under it lie a spent fire, a pot and a child's shoe. The tracks hum faintly in the wind. Farther down the line, something in a boiler suit lies face-down against a wheel.",
+        "look_closer": [
+          {
+            "text": "The lean-to's pot holds a scum of grey water and the bones of a gull; whoever camped here left in a hurry.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "One wagon door has been scratched deep: 'NOT HERE - BOAT AT THE EDGE', with an arrow toward the water.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard_lot",
+            "zone": "Gate and lot",
+            "text": "Loose gravel shifting under the wind, and a slow knock from a wagon door."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "yard_lot",
+            "zone": "Gate and lot",
+            "text": "Through to Gate and lot"
+          },
+          {
+            "zone_id": "loading_apron",
+            "zone": "Loading apron",
+            "text": "Through to Loading apron"
+          },
+          {
+            "zone_id": "shed_a",
+            "zone": "Shed A",
+            "text": "Through to Shed A"
+          },
+          {
+            "zone_id": "shed_b",
+            "zone": "Shed B",
+            "text": "Through to Shed B"
+          },
+          {
+            "zone_id": "signal_cabin",
+            "zone": "Signal cabin",
+            "text": "Through to Signal cabin"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable disturbance level here; see the run sheet for who hears it."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Wagons give cover and a poor place to be found. Anything that stumbles or knocks a coupling rings along the whole line."
+          ],
+          "complication": "A wagon door slams in the wind and every sleeper in earshot stirs.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "signal_cabin",
+        "name": "Signal cabin",
+        "walk_order": 4,
+        "scene_feature": "Tiny cabin with a lever frame, a stove and a log book.",
+        "read_aloud": "The signal cabin is a small timber box on stilts above the tracks, its steps worn hollow. Inside, a row of iron levers stands in a frame, each one tagged with a faded brass plate. A stove squats in the corner, and a thermos still sits on its lid. A log book lies open on a high desk, and the pencil beside it has been chewed flat. Through the dusty windows you can see the whole yard and the line of the harbor beyond. The air smells of coal smoke, oil and a day-old sweat. Somebody has been sleeping here between shifts.",
+        "look_closer": [
+          {
+            "text": "The log's last entries are weather and a count of lights seen on the water at night, one more each evening.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A pair of binoculars hangs from a nail, the strap taped; the lens has been cleaned recently.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard_tracks",
+            "zone": "Track lanes",
+            "text": "Creaking timbers and the whistle of wind through a loose pane."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "yard_tracks",
+            "zone": "Track lanes",
+            "text": "Through to Track lanes"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet disturbance level here; see the run sheet for who hears it."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The cabin is the crews' best lookout and a trap for anyone caught on the stair."
+          ],
+          "complication": "The stair is loose; a heavy tread makes the whole cabin ring.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "loading_apron",
+        "name": "Loading apron",
+        "walk_order": 5,
+        "scene_feature": "Concrete apron with a gantry crane rail, containers and bollards.",
+        "read_aloud": "A long concrete apron runs along the water, stained with oil and rust. A gantry rail disappears into the dark of the sheds, and a stack of steel containers rises like a wall at the far end. Heavy bollards stand in a line, each one with a rope end still knotted to it. The deck is covered with dropped cargo straps, a pallet of bottled water split open, and a forklift tipped on its side. The smell of harbor water is strong. Footprints cross everywhere, and a patch of dried dark brown trails from the container stack to the shed doors.",
+        "look_closer": [
+          {
+            "text": "Several container doors have been forced and then closed again, with fresh chalk scratches on them.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The forklift's tipped fork has been used as a prop under a tarp: the underside holds a stash of canned goods.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "shed_a",
+            "zone": "Shed A",
+            "text": "Water slapping on pilings; the occasional scrape of a rope."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "shed_a",
+            "zone": "Shed A",
+            "text": "Through to Shed A"
+          },
+          {
+            "zone_id": "shed_b",
+            "zone": "Shed B",
+            "text": "Through to Shed B"
+          },
+          {
+            "zone_id": "waterside",
+            "zone": "Waterside edge",
+            "text": "Through to Waterside edge"
+          },
+          {
+            "zone_id": "yard_tracks",
+            "zone": "Track lanes",
+            "text": "Through to Track lanes"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable disturbance level here; see the run sheet for who hears it."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "This open space is where trade with the crews happens; it is also where the exposed party can be watched from three sides."
+          ],
+          "complication": "A container door swings open on its own as the wind drops, and something inside is awake.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "shed_a",
+        "name": "Shed A",
+        "walk_order": 6,
+        "scene_feature": "Corrugated shed: pallets, hand trucks and a rusted forklift.",
+        "read_aloud": "Shed A is a long corrugated barn, darker than it should be at midday. Pallets are stacked to the girders, and hand trucks stand abandoned in the aisles. A rusted forklift sits where its driver left it, the seat dark with age. Light comes in as stripes through the roof's rusty seams. Dust hangs in the air and every step crunches on spilled grain. The sound of dripping comes from somewhere deep in the stacks. At the far end a tarp has been pegged across an aisle to make a room, with a camp stove inside it and a bucket for washing.",
+        "look_closer": [
+          {
+            "text": "Pallet labels name cargo sent from half the world; most is cocoa, bagged flour and flat-packed furniture.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Behind the tarp, someone has lined up cans by size and written the count on the wall in marker.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loading_apron",
+            "zone": "Loading apron",
+            "text": "Dripping, and rats in the grain."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_apron",
+            "zone": "Loading apron",
+            "text": "Through to Loading apron"
+          },
+          {
+            "zone_id": "yard_tracks",
+            "zone": "Track lanes",
+            "text": "Through to Track lanes"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet disturbance level here; see the run sheet for who hears it."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The crews keep a small pantry back here; stock and watches are theirs."
+          ],
+          "complication": "A stack of pallets is held up by one strap, and a sneeze would bring it down.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "shed_b",
+        "name": "Shed B",
+        "walk_order": 7,
+        "scene_feature": "Long shed with stacked crates and a rotting tarp.",
+        "read_aloud": "Shed B is longer and colder, filled with stacked crates and rolls of rotting tarpaulin. The doors at the water end stand open, and the harbor wind moves the hanging chains in a thin, steady clatter. Boxes have been pulled open and their packing straw spread across the floor. A row of canvas stretchers lies in a line along one wall, most of them empty, a few still occupied by shapes under blankets. A bucket of dark water stands at the end. The smell is damp wood, bleach and something under both.",
+        "look_closer": [
+          {
+            "text": "The blankets are tucked carefully around the sleepers, and nobody has covered the faces; they are breathing.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A chalkboard by the water doors lists the names of the sick with a cross beside those who died.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loading_apron",
+            "zone": "Loading apron",
+            "text": "Clattering chains and a faint, steady cough."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_apron",
+            "zone": "Loading apron",
+            "text": "Through to Loading apron"
+          },
+          {
+            "zone_id": "yard_tracks",
+            "zone": "Track lanes",
+            "text": "Through to Track lanes"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable disturbance level here; see the run sheet for who hears it."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "This is the crews' sick bay. They defend it hard and fear contagion more than strangers."
+          ],
+          "complication": "A cough from the dark becomes a hacking fit; every blanket stirs.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "waterside",
+        "name": "Waterside edge",
+        "walk_order": 8,
+        "scene_feature": "Bulkhead, mooring bollards and black water; a drifting crate.",
+        "read_aloud": "The bulkhead ends at black water that laps and sucks at the pilings. Moored bollards stand in a line, and the stern of a small workboat bumps gently against fenders, its engine cover raised. The harbor beyond is calm and grey, and the far shore shows a few small fires. A rope ladder drops into the water at the edge, and a lantern is hung beside it for a signal. Wind smells of salt and rot. Somewhere beyond the next pier something knocks against a hull, slowly and regularly, as if it wanted to come aboard.",
+        "look_closer": [
+          {
+            "text": "The workboat's name has been painted over, and fuel cans stand empty in the cockpit.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Rope marks on the bollards and a bundle of bright flags show the crews signal other boats from here.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loading_apron",
+            "zone": "Loading apron",
+            "text": "Water slapping on the hull and a distant slow knock."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_apron",
+            "zone": "Loading apron",
+            "text": "Through to Loading apron"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable disturbance level here; see the run sheet for who hears it."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The only way out by water is the crews' boat; the knocking is a drifting body against a hull."
+          ],
+          "complication": "A figure surfaces by the ladder and climbs; whether it is a swimmer or a drowned thing is the GM's call.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Yard and sheds",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "waterside",
+          "shed_a",
+          "loading_apron",
+          "shed_b",
+          "signal_cabin",
+          "yard_tracks",
+          "gatehouse",
+          "yard_lot"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

@@ -1,0 +1,574 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_109",
+  "title": "Montebello Filtration Plant (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_109",
+    "title": "Montebello Filtration Plant (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "Yard",
+        "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
+        "layout": {
+          "x": 1455,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "loading_dock",
+        "name": "Loading dock",
+        "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "records_room",
+        "name": "Records room",
+        "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
+        "layout": {
+          "x": 335,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "office_closet",
+        "name": "Supply closet",
+        "scene_feature": "Cleaning gear and spare pallet wrap.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "front_office",
+        "name": "Front office",
+        "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
+        "layout": {
+          "x": 1175,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Warehouse floor",
+        "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
+        "layout": {
+          "x": 615,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "yard",
+        "front_office"
+      ],
+      [
+        "yard",
+        "warehouse_floor"
+      ],
+      [
+        "front_office",
+        "office_closet"
+      ],
+      [
+        "office_closet",
+        "records_room"
+      ],
+      [
+        "loading_dock",
+        "warehouse_floor"
+      ],
+      [
+        "loading_dock",
+        "records_room"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_109",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_109",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_109",
+    "title": "Montebello Filtration Plant (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "Yard",
+        "walk_order": 1,
+        "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
+        "read_aloud": "The gate stands open a hand's width, chained but not locked, and the hinges have rusted the chain into a hard brown knot. Gravel crunches under every step, so loud in the dead quiet. Beyond the fence the old stone filter buildings squat on the hillside, their arched windows black, and a line of dark pickup trucks with the Department of Public Works door seal sits nose to tail where somebody tried to leave at once. Wind brings the green smell of standing water from somewhere you cannot see. A guard hut window is starred with a single bullet hole. One truck door hangs open and a radio inside gives only static hiss.",
+        "look_closer": [
+          {
+            "text": "The pickup nearest the gate has a clipboard on the dash; the last log entry is Day 5, in a shaking hand: 'chlorine at 40, nobody relieving us'.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Boot prints in the dried mud go in through the gate and, as far as you can tell, only a few come back out.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "front_office",
+            "zone": "Front office",
+            "text": "Drip, creak and echo from Front office."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Front office",
+            "text": "Door through to Front office"
+          },
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Warehouse floor",
+            "text": "Door through to Warehouse floor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: careful searching. Loud: forcing doors or dropping metal; sound carries far in the open halls."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented layout; the site is a real place, the interior is a game plan."
+          ],
+          "complication": "A faint sound from elsewhere in the site interrupts the search.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "loading_dock",
+        "name": "Loading dock",
+        "walk_order": 2,
+        "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
+        "read_aloud": "A concrete bay under a steel canopy, where chemical deliveries once backed in. Yellow bollards are scarred with paint from trucks. Stacked pallets of white bagged chemicals have been torn open and spilled, the powder gone to hard grey crust, and the whole place carries a sharp, clean-swimming-pool smell that makes your eyes water. Hazard diamonds are painted on the roll door. One of the drums has fallen and leaked a dark stain across the floor toward the drain. A pair of hand trucks lie where they were dropped, and the roll door is stuck a yard off the ground, black beneath.",
+        "look_closer": [
+          {
+            "text": "The hazard diamonds are plain enough: do not mix the contents of these drums with each other.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The roll door can be forced up a yard; anything under it will have heard the noise.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "records_room",
+            "zone": "Records room",
+            "text": "Drip, creak and echo from Records room."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "records_room",
+            "zone": "Records room",
+            "text": "Door through to Records room"
+          },
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Warehouse floor",
+            "text": "Door through to Warehouse floor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: careful searching. Loud: forcing doors or dropping metal; sound carries far in the open halls."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented layout; the site is a real place, the interior is a game plan."
+          ],
+          "complication": "A faint sound from elsewhere in the site interrupts the search.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "records_room",
+        "name": "Records room",
+        "walk_order": 3,
+        "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
+        "read_aloud": "This is the old control room, the nerve centre of the plant, and it is dead. Tall grey cabinets and a wall of mimic diagrams stand dark, the little glass lamps showing nothing. A chair has fallen back on its wheels. Printouts curl across the floor in long ribbons and the carpet is stiff and brown near the desk. Pinned over the main panel is a map of the city's water mains, a dozen red thumbtacks marking where the pressure first dropped. Somewhere in the walls water ticks, slowly, through a pipe that will never be pressurised again.",
+        "look_closer": [
+          {
+            "text": "The hand log by the panel records the day the grid failed and the last pressure reading in the mains, then stops mid-line.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The wall map of the mains marks hydrant lines and the reservoir valves; it would let someone route water by gravity if they knew how.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Loading dock",
+            "text": "Drip, creak and echo from Loading dock."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Loading dock",
+            "text": "Door through to Loading dock"
+          },
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply closet",
+            "text": "Door through to Supply closet"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: careful searching. Loud: forcing doors or dropping metal; sound carries far in the open halls."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented layout; the site is a real place, the interior is a game plan."
+          ],
+          "complication": "A faint sound from elsewhere in the site interrupts the search.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "office_closet",
+        "name": "Supply closet",
+        "walk_order": 4,
+        "scene_feature": "Cleaning gear and spare pallet wrap.",
+        "read_aloud": "It is a lab sample closet, narrow and chill, lined with steel shelves of brown glass bottles and sample jars labelled in grease pencil with dates and tap locations across the city. The air has a thin chemical bite that catches the back of your throat. A test kit lies open on the floor, tubes spilled and dried to rings. A small fridge hums nothing, its door bulging slightly, and the whiteboard beside it holds a list of numbers someone gave up on halfway down the column. Beneath the bottom shelf a dusty water jug rolls an inch when you brush it.",
+        "look_closer": [
+          {
+            "text": "The sample jars still hold the last water from the city; the labels show where the first bad readings came from.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A case of chlorine test strips and a few hand-held meters are sealed in plastic and worth taking.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "front_office",
+            "zone": "Front office",
+            "text": "Drip, creak and echo from Front office."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Front office",
+            "text": "Door through to Front office"
+          },
+          {
+            "zone_id": "records_room",
+            "zone": "Records room",
+            "text": "Door through to Records room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: careful searching. Loud: forcing doors or dropping metal; sound carries far in the open halls."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented layout; the site is a real place, the interior is a game plan."
+          ],
+          "complication": "A faint sound from elsewhere in the site interrupts the search.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "front_office",
+        "name": "Front office",
+        "walk_order": 5,
+        "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
+        "read_aloud": "The admin office smells of burnt coffee and cold carpet. Rain has come through a cracked window and swollen the ceiling tiles into grey bellies. Every chair is pushed back at a different angle, as if the room emptied in one rush, and a county calendar still shows a Tuesday in the first week. Shift schedules are pinned in neat columns, and under them somebody has written in marker, WATER IS SAFE, DO NOT PANIC, and under that, in a different pen, it is not. A mug of black mould sits by a dead phone whose cord hangs to the floor.",
+        "look_closer": [
+          {
+            "text": "The shift board shows who was due on nights; four names are circled, and two have a small cross beside them.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A desk drawer holds a ring of tagged keys; the tags read PUMP HALL, CHEM, CONTROL, ROOF.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply closet",
+            "text": "Drip, creak and echo from Supply closet."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply closet",
+            "text": "Door through to Supply closet"
+          },
+          {
+            "zone_id": "yard",
+            "zone": "Yard",
+            "text": "Door through to Yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: careful searching. Loud: forcing doors or dropping metal; sound carries far in the open halls."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented layout; the site is a real place, the interior is a game plan."
+          ],
+          "complication": "A faint sound from elsewhere in the site interrupts the search.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Warehouse floor",
+        "walk_order": 6,
+        "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
+        "read_aloud": "The great hall opens in front of you, a cathedral of tanks and pipes, ceilings lost in the dark. The long filter beds run away under a catwalk, each a black square of still water that gives back your torchlight like a mirror. Brass valve wheels as big as tabletops stand along the walls, green with age. The air is cold, wet and mineral, and every sound travels. Water drips somewhere with a patient clock beat. Down the nearest gallery the catwalk planks are slick, and at the far end the dark has a shape in it that might be a person standing in the water, or only a pillar.",
+        "look_closer": [
+          {
+            "text": "The filter beds still hold clean water: hundreds of gallons for anyone willing to carry it out.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The big valve wheels still turn, and each is tagged with the neighbourhood it once fed.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Loading dock",
+            "text": "Drip, creak and echo from Loading dock."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Loading dock",
+            "text": "Door through to Loading dock"
+          },
+          {
+            "zone_id": "yard",
+            "zone": "Yard",
+            "text": "Door through to Yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: careful searching. Loud: forcing doors or dropping metal; sound carries far in the open halls."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented layout; the site is a real place, the interior is a game plan."
+          ],
+          "complication": "A faint sound from elsewhere in the site interrupts the search.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "loading_dock",
+          "records_room",
+          "warehouse_floor",
+          "office_closet",
+          "front_office",
+          "yard"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

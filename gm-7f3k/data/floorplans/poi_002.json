@@ -1,0 +1,1148 @@
+{
+  "schema": "inside695.gm.floorplan/1",
+  "site_id": "poi_002",
+  "generated_at": "2026-12-03T01:47:20Z",
+  "provenance": {
+    "source": "JHU Homewood campus map (jhu.edu Digital-and-Kiosk-Campus-Map-Update-Rev.pdf, local reference only), arranged schematically; generated via tools/make_building.py with a one-off campus archetype",
+    "authored_on": "2026-12-02",
+    "note": "Real building and quad names and rough relative positions from the official campus map; interiors and contents invented. Not a survey."
+  },
+  "grid": {
+    "ft_per_square": 5,
+    "m_per_square": 1.524,
+    "x_axis": "east",
+    "y_axis": "south",
+    "projection": {
+      "lat0": 39.3302023,
+      "lon0": -76.6218536,
+      "m_per_deg_lat": 110574.0,
+      "m_per_deg_lon": 86106.713,
+      "x0_m": 0.0,
+      "y0_m": 0.0,
+      "formula": "x_sq=((lon-lon0)*m_per_deg_lon-x0_m)/m_per_square; y_sq=(y0_m-(lat-lat0)*m_per_deg_lat)/m_per_square (invented footprint: no OSM geometry)"
+    }
+  },
+  "osm": {
+    "retrieved_on": "2026-12-02",
+    "user_agent": "inside695-campaign-tools",
+    "endpoint_used": "none (invented footprint)",
+    "primary_endpoint": "none",
+    "query_bbox": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "osm_base_timestamp": "none",
+    "ways": []
+  },
+  "sheets": [
+    {
+      "id": "s1",
+      "order": 1,
+      "title": "Homewood campus",
+      "building": "JHU Homewood",
+      "level_note": "campus (invented homewood campus layout)",
+      "invented_interior": true,
+      "north": "up",
+      "view": {
+        "x": 18,
+        "y": 18,
+        "w": 124,
+        "h": 84
+      },
+      "footprints": [
+        {
+          "id": "fp_s1",
+          "osm_id": null,
+          "role": "bridge",
+          "clipped": false,
+          "polygon": [
+            [
+              20.0,
+              20.0
+            ],
+            [
+              140.0,
+              20.0
+            ],
+            [
+              140.0,
+              100.0
+            ],
+            [
+              20.0,
+              100.0
+            ]
+          ]
+        }
+      ],
+      "streets": [],
+      "_bridge": [
+        [
+          [
+            20.0,
+            20.0
+          ],
+          [
+            140.0,
+            20.0
+          ],
+          [
+            140.0,
+            100.0
+          ],
+          [
+            20.0,
+            100.0
+          ]
+        ]
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "charles_street_gate",
+      "sheet": "s1",
+      "level": "campus",
+      "polygons": [
+        [
+          [
+            80.0,
+            82.0
+          ],
+          [
+            110.0,
+            82.0
+          ],
+          [
+            110.0,
+            100.0
+          ],
+          [
+            80.0,
+            100.0
+          ]
+        ]
+      ],
+      "label_at": [
+        95.0,
+        91.0
+      ],
+      "name": "N Charles Street gate",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "wyman_park",
+      "sheet": "s1",
+      "level": "campus",
+      "polygons": [
+        [
+          [
+            20.0,
+            20.0
+          ],
+          [
+            50.0,
+            20.0
+          ],
+          [
+            50.0,
+            38.0
+          ],
+          [
+            20.0,
+            38.0
+          ]
+        ]
+      ],
+      "label_at": [
+        35.0,
+        29.0
+      ],
+      "name": "Stony Run and Wyman Park",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "engineering",
+      "sheet": "s1",
+      "level": "campus",
+      "polygons": [
+        [
+          [
+            50.0,
+            20.0
+          ],
+          [
+            80.0,
+            20.0
+          ],
+          [
+            80.0,
+            38.0
+          ],
+          [
+            50.0,
+            38.0
+          ]
+        ]
+      ],
+      "label_at": [
+        65.0,
+        29.0
+      ],
+      "name": "Whiting labs: Hackerman, Malone and Latrobe",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "machine_shops",
+      "sheet": "s1",
+      "level": "campus",
+      "polygons": [
+        [
+          [
+            80.0,
+            20.0
+          ],
+          [
+            110.0,
+            20.0
+          ],
+          [
+            110.0,
+            38.0
+          ],
+          [
+            80.0,
+            38.0
+          ]
+        ]
+      ],
+      "label_at": [
+        95.0,
+        29.0
+      ],
+      "name": "Olin Hall and the machine shops",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "athletics",
+      "sheet": "s1",
+      "level": "campus",
+      "polygons": [
+        [
+          [
+            110.0,
+            20.0
+          ],
+          [
+            140.0,
+            20.0
+          ],
+          [
+            140.0,
+            38.0
+          ],
+          [
+            110.0,
+            38.0
+          ]
+        ]
+      ],
+      "label_at": [
+        125.0,
+        29.0
+      ],
+      "name": "Homewood Field and Newton White Athletic Center",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "decker_wyman_quads",
+      "sheet": "s1",
+      "level": "campus",
+      "polygons": [
+        [
+          [
+            20.0,
+            38.0
+          ],
+          [
+            50.0,
+            38.0
+          ],
+          [
+            50.0,
+            60.0
+          ],
+          [
+            20.0,
+            60.0
+          ]
+        ]
+      ],
+      "label_at": [
+        35.0,
+        49.0
+      ],
+      "name": "Decker and Wyman Quads",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "gilman_hall",
+      "sheet": "s1",
+      "level": "campus",
+      "polygons": [
+        [
+          [
+            50.0,
+            38.0
+          ],
+          [
+            80.0,
+            38.0
+          ],
+          [
+            80.0,
+            60.0
+          ],
+          [
+            50.0,
+            60.0
+          ]
+        ]
+      ],
+      "label_at": [
+        65.0,
+        49.0
+      ],
+      "name": "Gilman Hall",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "keyser_quad",
+      "sheet": "s1",
+      "level": "campus",
+      "polygons": [
+        [
+          [
+            80.0,
+            38.0
+          ],
+          [
+            110.0,
+            38.0
+          ],
+          [
+            110.0,
+            60.0
+          ],
+          [
+            80.0,
+            60.0
+          ]
+        ]
+      ],
+      "label_at": [
+        95.0,
+        49.0
+      ],
+      "name": "Keyser Quad",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "levering_dining",
+      "sheet": "s1",
+      "level": "campus",
+      "polygons": [
+        [
+          [
+            110.0,
+            38.0
+          ],
+          [
+            140.0,
+            38.0
+          ],
+          [
+            140.0,
+            60.0
+          ],
+          [
+            110.0,
+            60.0
+          ]
+        ]
+      ],
+      "label_at": [
+        125.0,
+        49.0
+      ],
+      "name": "Levering Hall and dining",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "power_plant",
+      "sheet": "s1",
+      "level": "campus",
+      "polygons": [
+        [
+          [
+            20.0,
+            60.0
+          ],
+          [
+            58.0,
+            60.0
+          ],
+          [
+            58.0,
+            82.0
+          ],
+          [
+            20.0,
+            82.0
+          ]
+        ]
+      ],
+      "label_at": [
+        39.0,
+        71.0
+      ],
+      "name": "Power Plant and Muller Garage",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "eisenhower_library",
+      "sheet": "s1",
+      "level": "campus",
+      "polygons": [
+        [
+          [
+            58.0,
+            60.0
+          ],
+          [
+            103.0,
+            60.0
+          ],
+          [
+            103.0,
+            82.0
+          ],
+          [
+            58.0,
+            82.0
+          ]
+        ]
+      ],
+      "label_at": [
+        80.5,
+        71.0
+      ],
+      "name": "Eisenhower Library and Brody Learning Commons",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "homewood_museum",
+      "sheet": "s1",
+      "level": "campus",
+      "polygons": [
+        [
+          [
+            103.0,
+            60.0
+          ],
+          [
+            140.0,
+            60.0
+          ],
+          [
+            140.0,
+            82.0
+          ],
+          [
+            103.0,
+            82.0
+          ]
+        ]
+      ],
+      "label_at": [
+        121.5,
+        71.0
+      ],
+      "name": "Homewood Museum and lawn",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "bloomberg_center",
+      "sheet": "s1",
+      "level": "campus",
+      "polygons": [
+        [
+          [
+            20.0,
+            82.0
+          ],
+          [
+            50.0,
+            82.0
+          ],
+          [
+            50.0,
+            100.0
+          ],
+          [
+            20.0,
+            100.0
+          ]
+        ]
+      ],
+      "label_at": [
+        35.0,
+        91.0
+      ],
+      "name": "Bloomberg Student Center",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "the_beach",
+      "sheet": "s1",
+      "level": "campus",
+      "polygons": [
+        [
+          [
+            50.0,
+            82.0
+          ],
+          [
+            80.0,
+            82.0
+          ],
+          [
+            80.0,
+            100.0
+          ],
+          [
+            50.0,
+            100.0
+          ]
+        ]
+      ],
+      "label_at": [
+        65.0,
+        91.0
+      ],
+      "name": "The Beach and Freshman Quad",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "dorms",
+      "sheet": "s1",
+      "level": "campus",
+      "polygons": [
+        [
+          [
+            110.0,
+            82.0
+          ],
+          [
+            140.0,
+            82.0
+          ],
+          [
+            140.0,
+            100.0
+          ],
+          [
+            110.0,
+            100.0
+          ]
+        ]
+      ],
+      "label_at": [
+        125.0,
+        91.0
+      ],
+      "name": "Alumni Memorial Residences",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    }
+  ],
+  "doors": [
+    {
+      "id": "d_charles_street_gate_the_beach",
+      "zone_a": "charles_street_gate",
+      "zone_b": "the_beach",
+      "sheet": "s1",
+      "at": [
+        80.0,
+        91.0
+      ],
+      "axis": "v",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open ground",
+      "lock_open": null
+    },
+    {
+      "id": "d_the_beach_bloomberg_center",
+      "zone_a": "the_beach",
+      "zone_b": "bloomberg_center",
+      "sheet": "s1",
+      "at": [
+        50.0,
+        91.0
+      ],
+      "axis": "v",
+      "width": 1.0,
+      "kind": "door",
+      "lock": null,
+      "label": "Glass doors",
+      "lock_open": null
+    },
+    {
+      "id": "d_charles_street_gate_dorms",
+      "zone_a": "charles_street_gate",
+      "zone_b": "dorms",
+      "sheet": "s1",
+      "at": [
+        110.0,
+        91.0
+      ],
+      "axis": "v",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open ground",
+      "lock_open": null
+    },
+    {
+      "id": "d_the_beach_eisenhower_library",
+      "zone_a": "the_beach",
+      "zone_b": "eisenhower_library",
+      "sheet": "s1",
+      "at": [
+        69.0,
+        82.0
+      ],
+      "axis": "h",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open ground",
+      "lock_open": null
+    },
+    {
+      "id": "d_eisenhower_library_keyser_quad",
+      "zone_a": "eisenhower_library",
+      "zone_b": "keyser_quad",
+      "sheet": "s1",
+      "at": [
+        91.5,
+        60.0
+      ],
+      "axis": "h",
+      "width": 1.0,
+      "kind": "door",
+      "lock": null,
+      "label": "Library doors onto the quad",
+      "lock_open": null
+    },
+    {
+      "id": "d_charles_street_gate_eisenhower_library",
+      "zone_a": "charles_street_gate",
+      "zone_b": "eisenhower_library",
+      "sheet": "s1",
+      "at": [
+        91.5,
+        82.0
+      ],
+      "axis": "h",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open ground",
+      "lock_open": null
+    },
+    {
+      "id": "d_charles_street_gate_homewood_museum",
+      "zone_a": "charles_street_gate",
+      "zone_b": "homewood_museum",
+      "sheet": "s1",
+      "at": [
+        106.5,
+        82.0
+      ],
+      "axis": "h",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open ground",
+      "lock_open": null
+    },
+    {
+      "id": "d_homewood_museum_dorms",
+      "zone_a": "homewood_museum",
+      "zone_b": "dorms",
+      "sheet": "s1",
+      "at": [
+        125.0,
+        82.0
+      ],
+      "axis": "h",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open ground",
+      "lock_open": null
+    },
+    {
+      "id": "d_homewood_museum_keyser_quad",
+      "zone_a": "homewood_museum",
+      "zone_b": "keyser_quad",
+      "sheet": "s1",
+      "at": [
+        106.5,
+        60.0
+      ],
+      "axis": "h",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open ground",
+      "lock_open": null
+    },
+    {
+      "id": "d_homewood_museum_levering_dining",
+      "zone_a": "homewood_museum",
+      "zone_b": "levering_dining",
+      "sheet": "s1",
+      "at": [
+        125.0,
+        60.0
+      ],
+      "axis": "h",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open ground",
+      "lock_open": null
+    },
+    {
+      "id": "d_power_plant_bloomberg_center",
+      "zone_a": "power_plant",
+      "zone_b": "bloomberg_center",
+      "sheet": "s1",
+      "at": [
+        35.0,
+        82.0
+      ],
+      "axis": "h",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Service drive",
+      "lock_open": null
+    },
+    {
+      "id": "d_power_plant_decker_wyman_quads",
+      "zone_a": "power_plant",
+      "zone_b": "decker_wyman_quads",
+      "sheet": "s1",
+      "at": [
+        35.0,
+        60.0
+      ],
+      "axis": "h",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Service drive",
+      "lock_open": null
+    },
+    {
+      "id": "d_gilman_hall_keyser_quad",
+      "zone_a": "gilman_hall",
+      "zone_b": "keyser_quad",
+      "sheet": "s1",
+      "at": [
+        80.0,
+        49.0
+      ],
+      "axis": "v",
+      "width": 1.0,
+      "kind": "door",
+      "lock": null,
+      "label": "Gilman doors",
+      "lock_open": null
+    },
+    {
+      "id": "d_gilman_hall_decker_wyman_quads",
+      "zone_a": "gilman_hall",
+      "zone_b": "decker_wyman_quads",
+      "sheet": "s1",
+      "at": [
+        50.0,
+        49.0
+      ],
+      "axis": "v",
+      "width": 1.0,
+      "kind": "door",
+      "lock": null,
+      "label": "Gilman doors",
+      "lock_open": null
+    },
+    {
+      "id": "d_decker_wyman_quads_wyman_park",
+      "zone_a": "decker_wyman_quads",
+      "zone_b": "wyman_park",
+      "sheet": "s1",
+      "at": [
+        35.0,
+        38.0
+      ],
+      "axis": "h",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open ground",
+      "lock_open": null
+    },
+    {
+      "id": "d_gilman_hall_engineering",
+      "zone_a": "gilman_hall",
+      "zone_b": "engineering",
+      "sheet": "s1",
+      "at": [
+        65.0,
+        38.0
+      ],
+      "axis": "h",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open ground",
+      "lock_open": null
+    },
+    {
+      "id": "d_keyser_quad_machine_shops",
+      "zone_a": "keyser_quad",
+      "zone_b": "machine_shops",
+      "sheet": "s1",
+      "at": [
+        95.0,
+        38.0
+      ],
+      "axis": "h",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open ground",
+      "lock_open": null
+    },
+    {
+      "id": "d_levering_dining_athletics",
+      "zone_a": "levering_dining",
+      "zone_b": "athletics",
+      "sheet": "s1",
+      "at": [
+        125.0,
+        38.0
+      ],
+      "axis": "h",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open ground",
+      "lock_open": null
+    },
+    {
+      "id": "d_keyser_quad_levering_dining",
+      "zone_a": "keyser_quad",
+      "zone_b": "levering_dining",
+      "sheet": "s1",
+      "at": [
+        110.0,
+        49.0
+      ],
+      "axis": "v",
+      "width": 1.0,
+      "kind": "door",
+      "lock": null,
+      "label": "Levering doors",
+      "lock_open": null
+    },
+    {
+      "id": "d_engineering_machine_shops",
+      "zone_a": "engineering",
+      "zone_b": "machine_shops",
+      "sheet": "s1",
+      "at": [
+        80.0,
+        29.0
+      ],
+      "axis": "v",
+      "width": 1.0,
+      "kind": "door",
+      "lock": null,
+      "label": "Connecting bridge",
+      "lock_open": null
+    },
+    {
+      "id": "d_wyman_park_engineering",
+      "zone_a": "wyman_park",
+      "zone_b": "engineering",
+      "sheet": "s1",
+      "at": [
+        50.0,
+        29.0
+      ],
+      "axis": "v",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open ground",
+      "lock_open": null
+    },
+    {
+      "id": "d_machine_shops_athletics",
+      "zone_a": "machine_shops",
+      "zone_b": "athletics",
+      "sheet": "s1",
+      "at": [
+        110.0,
+        29.0
+      ],
+      "axis": "v",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open ground",
+      "lock_open": null
+    }
+  ],
+  "transitions": [],
+  "openings": [
+    {
+      "id": "o_engineering_n",
+      "zone": "engineering",
+      "sheet": "s1",
+      "at": [
+        65.0,
+        20.0
+      ],
+      "axis": "h",
+      "kind": "window",
+      "facing": "N",
+      "label": "Window"
+    },
+    {
+      "id": "o_machine_shops_n",
+      "zone": "machine_shops",
+      "sheet": "s1",
+      "at": [
+        95.0,
+        20.0
+      ],
+      "axis": "h",
+      "kind": "window",
+      "facing": "N",
+      "label": "Window"
+    },
+    {
+      "id": "o_athletics_n",
+      "zone": "athletics",
+      "sheet": "s1",
+      "at": [
+        125.0,
+        20.0
+      ],
+      "axis": "h",
+      "kind": "window",
+      "facing": "N",
+      "label": "Window"
+    },
+    {
+      "id": "o_athletics_e",
+      "zone": "athletics",
+      "sheet": "s1",
+      "at": [
+        140.0,
+        29.0
+      ],
+      "axis": "v",
+      "kind": "window",
+      "facing": "E",
+      "label": "Window"
+    },
+    {
+      "id": "o_levering_dining_e",
+      "zone": "levering_dining",
+      "sheet": "s1",
+      "at": [
+        140.0,
+        49.0
+      ],
+      "axis": "v",
+      "kind": "window",
+      "facing": "E",
+      "label": "Window"
+    },
+    {
+      "id": "o_power_plant_w",
+      "zone": "power_plant",
+      "sheet": "s1",
+      "at": [
+        20.0,
+        71.0
+      ],
+      "axis": "v",
+      "kind": "window",
+      "facing": "W",
+      "label": "Window"
+    },
+    {
+      "id": "o_homewood_museum_e",
+      "zone": "homewood_museum",
+      "sheet": "s1",
+      "at": [
+        140.0,
+        71.0
+      ],
+      "axis": "v",
+      "kind": "window",
+      "facing": "E",
+      "label": "Window"
+    },
+    {
+      "id": "o_bloomberg_center_s",
+      "zone": "bloomberg_center",
+      "sheet": "s1",
+      "at": [
+        35.0,
+        100.0
+      ],
+      "axis": "h",
+      "kind": "window",
+      "facing": "S",
+      "label": "Window"
+    },
+    {
+      "id": "o_bloomberg_center_w",
+      "zone": "bloomberg_center",
+      "sheet": "s1",
+      "at": [
+        20.0,
+        91.0
+      ],
+      "axis": "v",
+      "kind": "window",
+      "facing": "W",
+      "label": "Window"
+    },
+    {
+      "id": "o_charles_street_gate_main",
+      "zone": "charles_street_gate",
+      "sheet": "s1",
+      "at": [
+        95.0,
+        100.0
+      ],
+      "axis": "h",
+      "kind": "double",
+      "facing": "S",
+      "label": "Main entrance"
+    },
+    {
+      "id": "o_dorms_s",
+      "zone": "dorms",
+      "sheet": "s1",
+      "at": [
+        125.0,
+        100.0
+      ],
+      "axis": "h",
+      "kind": "window",
+      "facing": "S",
+      "label": "Window"
+    },
+    {
+      "id": "o_dorms_e",
+      "zone": "dorms",
+      "sheet": "s1",
+      "at": [
+        140.0,
+        91.0
+      ],
+      "axis": "v",
+      "kind": "window",
+      "facing": "E",
+      "label": "Window"
+    }
+  ],
+  "party": {
+    "id": "main",
+    "zone": null,
+    "sheet": null
+  }
+}

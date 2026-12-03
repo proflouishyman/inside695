@@ -1,0 +1,728 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_087",
+  "title": "Gwynns Falls / Leakin Park (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_087",
+    "title": "Gwynns Falls / Leakin Park (interior)",
+    "zones": [
+      {
+        "id": "main_gate",
+        "name": "Franklintown Road entrance",
+        "scene_feature": "Stone gateposts, a map board and a gravel lot at the road.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "woods_edge",
+        "name": "Gwynns Falls stream bank",
+        "scene_feature": "A muddy bank, big trees and the rushing creek below the trail.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "playground",
+        "name": "Carrie Murray Nature Center yard",
+        "scene_feature": "A low nature-center building, a dry pond and a lost field-trip backpack.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "ball_field",
+        "name": "Meadow clearing",
+        "scene_feature": "Open grass with long weeds, deer tracks and old goalposts.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "picnic_grove",
+        "name": "Picnic grove",
+        "scene_feature": "Tables, grills and tall shade trees.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "park_path",
+        "name": "Gwynns Falls Trail",
+        "scene_feature": "Paved trail through the woods with benches and mile markers.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "maintenance_building",
+        "name": "Parks maintenance barn",
+        "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "pavilion",
+        "name": "Crimea mansion ruin",
+        "scene_feature": "A burned-out stone mansion shell and a stable, with a miniature railroad shed beside it.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "park_path",
+        "playground"
+      ],
+      [
+        "park_path",
+        "ball_field"
+      ],
+      [
+        "park_path",
+        "picnic_grove"
+      ],
+      [
+        "park_path",
+        "main_gate"
+      ],
+      [
+        "park_path",
+        "pavilion"
+      ],
+      [
+        "park_path",
+        "maintenance_building"
+      ],
+      [
+        "woods_edge",
+        "ball_field"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_087",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_087",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_087",
+    "title": "Gwynns Falls / Leakin Park (interior)",
+    "zones": [
+      {
+        "id": "main_gate",
+        "name": "Franklintown Road entrance",
+        "walk_order": 1,
+        "scene_feature": "Stone gateposts, a map board and a gravel lot at the road.",
+        "read_aloud": "A gravel lot lies at the end of Franklintown Road, ringed by stone gateposts and a sign for the park. A van sits crooked across two spaces with its sliding door open. Trail maps on a rack flutter. The woods begin immediately, dense and dark, and the road behind you is empty. Cicadas drone and stop. A faint smell of woodsmoke hangs, though no smoke is visible. The park is huge, and wilder than anything else in the city.",
+        "look_closer": [
+          {
+            "text": "A trail map rack holds maps with a route to the nature center circled.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Dark smears on the pavement show where people ran toward the street.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Gwynns Falls Trail",
+            "text": "Cicadas, abruptly silent."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Gwynns Falls Trail",
+            "text": "Go to the trail"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Vehicle noise would carry down the valley."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Gateway to a huge woodland: easy to get lost."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "woods_edge",
+        "name": "Gwynns Falls stream bank",
+        "walk_order": 2,
+        "scene_feature": "A muddy bank, big trees and the rushing creek below the trail.",
+        "read_aloud": "Gwynns Falls rushes over rocks below a steep bank, loud and white. Huge beeches and oaks shade the banks and moss covers the stones. A rope swing hangs from a high branch, and a pair of sneakers sits on a rock. Footprints in the mud lead into the water and not out again. The cold breath of the creek smells of stone and leaves. On the far bank something pale lies half in the shallows.",
+        "look_closer": [
+          {
+            "text": "The pale shape in the shallows is a torn tent and a pack.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Torn clothing snagged on the brush, and a trail of broken stems.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "ball_field",
+            "zone": "Meadow clearing",
+            "text": "Roaring water."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "ball_field",
+            "zone": "Meadow clearing",
+            "text": "Go to the meadow"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The creek masks sound."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Water is cold and moving, but upstream is the city."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "playground",
+        "name": "Carrie Murray Nature Center yard",
+        "walk_order": 3,
+        "scene_feature": "A low nature-center building, a dry pond and a lost field-trip backpack.",
+        "read_aloud": "A low wooden nature center stands in a clearing, its porch lined with picnic tables and a dry pond with a signboard of frogs. The door hangs open. A field-trip backpack lies on the porch, still zipped, with a name tag reading ROOM 12. Inside, a diorama of woodland animals sits under dust and a child's crayon drawing is taped to the window. A trail of muddy prints crosses the floor. Silence, thick as felt.",
+        "look_closer": [
+          {
+            "text": "Inside: a first-aid kit, a staff radio and a rack of field guides.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Small sneakers, a dropped juice box and a trampled sun hat.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Gwynns Falls Trail",
+            "text": "A clock ticking inside."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Gwynns Falls Trail",
+            "text": "Go to the trail"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Wooden floors creak."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Good shelter if barred; no way out but the front."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "ball_field",
+        "name": "Meadow clearing",
+        "walk_order": 4,
+        "scene_feature": "Open grass with long weeds, deer tracks and old goalposts.",
+        "read_aloud": "A wide meadow of tall yellow grass opens in the woods, swaying in wind. A line of old goalposts stands at one end, and the grass is flattened in long lanes. Deer tracks, bootprints and drag marks cross it. Dragonflies hang over the seed heads. The meadow smells of hay and warm earth. In the middle, a lone folding chair faces the woods. At the tree line, a brown shape that might be a deer stands very still.",
+        "look_closer": [
+          {
+            "text": "Flattened lanes lead toward the mansion ruin.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Cleats and a dropped glove lie in a long line, as if shed while running.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "woods_edge",
+            "zone": "Gwynns Falls stream bank",
+            "text": "Wind through the grass."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "woods_edge",
+            "zone": "Gwynns Falls stream bank",
+            "text": "Go to the creek"
+          },
+          {
+            "zone_id": "park_path",
+            "zone": "Gwynns Falls Trail",
+            "text": "Go to the trail"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Grass hides low movement."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A good place to see trouble coming; a bad place to run."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "picnic_grove",
+        "name": "Picnic grove",
+        "walk_order": 5,
+        "scene_feature": "Tables, grills and tall shade trees.",
+        "read_aloud": "Picnic tables stand among old oaks near the trail, a large stone grill smoking faintly. The embers are warm. Someone has been here recently. A kettle, a bag of rice and a pot sit on a table beside a hand-lettered sign: TAKE WHAT YOU NEED. LEAVE WHAT YOU CAN. A small cairn of stones stands at the center. The woods are still. Nothing moves except the thin wisp of smoke.",
+        "look_closer": [
+          {
+            "text": "The kettle is still warm; a note lists directions to a camp.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Spilled drinks, dropped plates and an overturned chair.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Gwynns Falls Trail",
+            "text": "A branch snapping."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Gwynns Falls Trail",
+            "text": "Go to the trail"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The grill smoke may draw eyes."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Someone is nearby and watching."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "park_path",
+        "name": "Gwynns Falls Trail",
+        "walk_order": 6,
+        "scene_feature": "Paved trail through the woods with benches and mile markers.",
+        "read_aloud": "The paved trail winds through deep woods, crossing the creek on a footbridge. Benches rest at intervals and mile markers count down. A jogger's stroller lies on its side across the bridge, wheels still. A railroad-tie fence follows the way. Light filters green and gold through the canopy. The sound of the creek rises and falls. At a bend, the trail narrows and the trees close overhead like a roof.",
+        "look_closer": [
+          {
+            "text": "The stroller holds a blanket, a pacifier and a folded note.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Scuff marks and a long dark smear lead off the path.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gate",
+            "zone": "Franklintown Road entrance",
+            "text": "The creek rising and falling."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gate",
+            "zone": "Franklintown Road entrance",
+            "text": "Go to the entrance"
+          },
+          {
+            "zone_id": "playground",
+            "zone": "Carrie Murray Nature Center yard",
+            "text": "Go to the nature center"
+          },
+          {
+            "zone_id": "ball_field",
+            "zone": "Meadow clearing",
+            "text": "Go to the meadow"
+          },
+          {
+            "zone_id": "picnic_grove",
+            "zone": "Picnic grove",
+            "text": "Go to the grove"
+          },
+          {
+            "zone_id": "maintenance_building",
+            "zone": "Parks maintenance barn",
+            "text": "Go to the barn"
+          },
+          {
+            "zone_id": "pavilion",
+            "zone": "Crimea mansion ruin",
+            "text": "Go to the mansion ruin"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Footsteps on the bridge boom."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The footbridge is a chokepoint."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "maintenance_building",
+        "name": "Parks maintenance barn",
+        "walk_order": 7,
+        "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
+        "read_aloud": "A cinder-block barn sits back from the trail, hung with a rusted padlock and a keep-out notice. The side door is pried open. Inside: mowers, a chainsaw, rakes, tarps, a stack of firewood and cans of fuel. A hand-drawn map on the wall marks every trail and bridge, with red Xs. On a cot in the corner lies a sleeping bag, and a pot of cold soup with a spoon standing in it, as if the owner stepped out for a moment.",
+        "look_closer": [
+          {
+            "text": "A chainsaw and fuel are here, with a hand-drawn trail map.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A work log on a clipboard stops mid-line on the last Thursday.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Gwynns Falls Trail",
+            "text": "A drip; a mouse."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Gwynns Falls Trail",
+            "text": "Go to the trail"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Tools clang; a chainsaw would be heard for a mile."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Someone has lived here a while."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "pavilion",
+        "name": "Crimea mansion ruin",
+        "walk_order": 8,
+        "scene_feature": "A burned-out stone mansion shell and a stable, with a miniature railroad shed beside it.",
+        "read_aloud": "A great stone shell stands in a clearing, its roof gone and its windows empty. Black scorch marks climb the walls. Ivy has taken the porch. Beside it a long stable is open to the sky, and nearby a small shed holds a child's miniature railroad, its tiny rails rusting in the grass. Inside the shell, charred beams lie in drifts of ash and broken glass. The place smells of old fire and wet stone. Something shifts in the cellar.",
+        "look_closer": [
+          {
+            "text": "The cellar stair is half-collapsed; a faint light shows below.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Initials and tally marks scratched into the rail, newer than the old graffiti.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Gwynns Falls Trail",
+            "text": "Stone ticking; the cellar breathing."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Gwynns Falls Trail",
+            "text": "Go to the trail"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The shell echoes."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A dark cellar below: dangerous, maybe valuable."
+          ],
+          "complication": "None.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Park grounds",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "woods_edge",
+          "playground",
+          "ball_field",
+          "picnic_grove",
+          "park_path",
+          "maintenance_building",
+          "main_gate",
+          "pavilion"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

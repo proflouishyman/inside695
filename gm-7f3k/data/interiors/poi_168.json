@@ -1,0 +1,622 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_168",
+  "title": "LTC Melvin H. Cade Armory (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_168",
+    "title": "LTC Melvin H. Cade Armory (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "Motor pool yard",
+        "scene_feature": "Fenced gravel motor pool behind a chain-link gate, a guard hut, trucks on blocks and a stack of sandbags.",
+        "layout": {
+          "x": 1455,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "loading_dock",
+        "name": "Vehicle bay",
+        "scene_feature": "Roll-up vehicle doors, a deuce-and-a-half and two Humvees (or their empty stalls), tool chests and a fuel point.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "records_room",
+        "name": "Arms room",
+        "scene_feature": "Steel cage door, rifle racks, a sign-out ledger and a wall of ammunition cans (what is left of them).",
+        "layout": {
+          "x": 335,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "office_closet",
+        "name": "Supply cage",
+        "scene_feature": "Wire cage of cots, helmets, field gear, MRE cases and cleaning kits.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "front_office",
+        "name": "Orderly room",
+        "scene_feature": "Desks, a flag, a duty roster and an unit crest above a dead radio.",
+        "layout": {
+          "x": 1175,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Drill hall",
+        "scene_feature": "Vast drill hall with a high arched roof, a basketball hoop, folding cots in rows and long shadows.",
+        "layout": {
+          "x": 615,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "yard",
+        "front_office"
+      ],
+      [
+        "yard",
+        "warehouse_floor"
+      ],
+      [
+        "front_office",
+        "office_closet"
+      ],
+      [
+        "office_closet",
+        "records_room"
+      ],
+      [
+        "loading_dock",
+        "warehouse_floor"
+      ],
+      [
+        "loading_dock",
+        "records_room"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_168",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_168",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_168",
+    "title": "LTC Melvin H. Cade Armory (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "Motor pool yard",
+        "walk_order": 1,
+        "scene_feature": "Fenced gravel motor pool behind a chain-link gate, a guard hut, trucks on blocks and a stack of sandbags.",
+        "read_aloud": "A chain-link gate hangs open on a bent hinge, and a guard hut stands empty behind it with its window blown in. Inside the fence a wide gravel lot holds a few trucks in olive drab, two of them with their hoods up and engines gutted. Sandbags have been stacked chest-high near the main doors, then partly torn down. A flag hangs from a pole in limp, sun-bleached tatters. Tyre ruts and boot prints churn the gravel to mud. Nothing moves, and the silence has weight.",
+        "look_closer": [
+          {
+            "text": "Spent brass glitters in the gravel near the sandbags.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The truck cabs have radios torn out and a map taped inside a door.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A chalk notice on the gate: ROAD CLOSED - MOVED TO RALLY POINT.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "front_office",
+            "zone": "Orderly room",
+            "text": "A faint dry sound carries from orderly room."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Orderly room",
+            "text": "Through to Orderly room"
+          },
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Drill hall",
+            "text": "Through to Drill hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "front_office",
+        "name": "Orderly room",
+        "walk_order": 2,
+        "scene_feature": "Desks, a flag, a duty roster and an unit crest above a dead radio.",
+        "read_aloud": "An orderly room, tidy until the last hour. A duty roster hangs on the wall with names crossed out down the page. Desks stand in a rough square, their drawers pulled and the files scattered. A unit crest hangs behind the commander's chair, a dead radio and a coffee cup beside it. The window looks over the yard and the broken gate. Papers drift under the draught. Someone has chalked an arrow on the floor pointing to the drill hall and written 'GO' beside it.",
+        "look_closer": [
+          {
+            "text": "The roster has a column headed 'reported' and most boxes are empty.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A map pinned behind the desk marks assembly points across the city.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A locked key cabinet holds the vehicle and arms-room keys, or did.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply cage",
+            "text": "A faint dry sound carries from supply cage."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply cage",
+            "text": "Through to Supply cage"
+          },
+          {
+            "zone_id": "yard",
+            "zone": "Motor pool yard",
+            "text": "Motor pool yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "office_closet",
+        "name": "Supply cage",
+        "walk_order": 3,
+        "scene_feature": "Wire cage of cots, helmets, field gear, MRE cases and cleaning kits.",
+        "read_aloud": "A cage of wire mesh and metal shelves crammed with the soft stuff of an army: folded cots, olive blankets, helmets stacked like melons, boxes of ration packs split open. The padlock hangs cut. Dust lies thick on the top shelves but not on the middle ones. A radio charger flashes no light. In the corner, a mop and bucket stand beside a stack of unopened cleaning kits. The air smells of canvas and cold oil.",
+        "look_closer": [
+          {
+            "text": "Several MRE cases are intact behind the cots.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Field jackets and helmets hang on a rail in sizes from small to extra large.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A cracked radio battery has leaked acid onto the shelf.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "front_office",
+            "zone": "Orderly room",
+            "text": "A faint dry sound carries from orderly room."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Orderly room",
+            "text": "Through to Orderly room"
+          },
+          {
+            "zone_id": "records_room",
+            "zone": "Arms room",
+            "text": "Through to Arms room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "records_room",
+        "name": "Arms room",
+        "walk_order": 4,
+        "scene_feature": "Steel cage door, rifle racks, a sign-out ledger and a wall of ammunition cans (what is left of them).",
+        "read_aloud": "The arms room door is a vault door, standing open. Inside, a steel cage of rifle racks runs floor to ceiling, almost all of it empty, chains swinging loose. Ammunition cans are stacked along the back wall in neat rows where they were not taken, and the stencilled lids are scuffed. A sign-out ledger lies open on a bench, the last entries scribbled in a hurry, signatures wandering. It is cold in here, and very quiet, like a bank after hours.",
+        "look_closer": [
+          {
+            "text": "The ledger's last entry reads 'all weapons to rally point' with no signature.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A few training rifles are chained in the racks, plus a stack of demil spares.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A handful of ammunition cans remain in the back corner, mostly blank.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Vehicle bay",
+            "text": "A faint dry sound carries from vehicle bay."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Vehicle bay",
+            "text": "Through to Vehicle bay"
+          },
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply cage",
+            "text": "Through to Supply cage"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "loading_dock",
+        "name": "Vehicle bay",
+        "walk_order": 5,
+        "scene_feature": "Roll-up vehicle doors, a deuce-and-a-half and two Humvees (or their empty stalls), tool chests and a fuel point.",
+        "read_aloud": "Huge roll-up doors stand shut along one wall, daylight leaking in thin lines at their seams. Tool chests, tyres and fuel drums fill the bay; stalls for vehicles that were driven away leave oil stains the shape of tank treads. The air stinks of diesel and old rubber. A heavy chain hangs from the overhead track and the creak of it, swinging gently, is the only sound. A smear of something dark runs across the concrete toward the drill hall door.",
+        "look_closer": [
+          {
+            "text": "A fuel drum is nearly full; another has a hand pump.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Tool chests contain wrenches, a cutting torch and a heavy crowbar.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The dark smear leads to the drill hall doors.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "records_room",
+            "zone": "Arms room",
+            "text": "A faint dry sound carries from arms room."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "records_room",
+            "zone": "Arms room",
+            "text": "Through to Arms room"
+          },
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Drill hall",
+            "text": "Through to Drill hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Drill hall",
+        "walk_order": 6,
+        "scene_feature": "Vast drill hall with a high arched roof, a basketball hoop, folding cots in rows and long shadows.",
+        "read_aloud": "A drill hall as big as a cathedral. The arched roof is lost in shadow, and daylight falls in a few pale shafts from high windows. Rows of folding cots stretch away in lines, many of them occupied by shapes under blankets that do not move. A basketball hoop hangs at one end, a banner above it for a long-gone tournament. The floor is scuffed polished wood. Somewhere in the vast dark a metal chair scrapes once and goes still. The smell is rot and old sweat.",
+        "look_closer": [
+          {
+            "text": "The cots form a field shelter set up in the first days and abandoned.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A stack of sealed supply crates sits near the stage, untouched.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Muffled scraping sounds come from the far end of the hall.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Vehicle bay",
+            "text": "A faint dry sound carries from vehicle bay."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Vehicle bay",
+            "text": "Through to Vehicle bay"
+          },
+          {
+            "zone_id": "yard",
+            "zone": "Motor pool yard",
+            "text": "Motor pool yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "loading_dock",
+          "records_room",
+          "warehouse_floor",
+          "office_closet",
+          "front_office",
+          "yard"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

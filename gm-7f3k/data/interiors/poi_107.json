@@ -1,0 +1,796 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_107",
+  "title": "Federal Reserve Bank of Richmond, Baltimore Branch (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_107",
+    "title": "Federal Reserve Bank of Richmond, Baltimore Branch (interior)",
+    "zones": [
+      {
+        "id": "public_lobby",
+        "name": "Public lobby",
+        "scene_feature": "Marble lobby with a visitor counter behind glass, a bench and the main doors.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "cash_vault",
+        "name": "Cash vault",
+        "scene_feature": "Round-door vault, steel cages and pallet racks of bundled currency.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "staff_lockers",
+        "name": "Staff locker room",
+        "scene_feature": "Rows of lockers, benches and a shower stall.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "security_control",
+        "name": "Security control room",
+        "scene_feature": "Dead camera monitors, alarm panels and a dead radio set.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "operations_floor",
+        "name": "Cash operations floor",
+        "scene_feature": "Counting machines, sorting tables and shredders behind glass.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "supply_room",
+        "name": "Supply room",
+        "scene_feature": "Strap bands, bags, forms and spare uniforms.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "executive_office",
+        "name": "Executive offices",
+        "scene_feature": "Desks, a flag, framed charts and a key cabinet.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "vehicle_dock",
+        "name": "Armored vehicle dock",
+        "scene_feature": "Enclosed dock with a roll-up door, an armored truck and a loading ramp.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the police_fire template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "public_lobby",
+        "executive_office"
+      ],
+      [
+        "public_lobby",
+        "vehicle_dock"
+      ],
+      [
+        "vehicle_dock",
+        "operations_floor"
+      ],
+      [
+        "operations_floor",
+        "cash_vault"
+      ],
+      [
+        "operations_floor",
+        "staff_lockers"
+      ],
+      [
+        "operations_floor",
+        "supply_room"
+      ],
+      [
+        "executive_office",
+        "supply_room"
+      ],
+      [
+        "executive_office",
+        "security_control"
+      ],
+      [
+        "security_control",
+        "staff_lockers"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_107",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_107",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_107",
+    "title": "Federal Reserve Bank of Richmond, Baltimore Branch (interior)",
+    "zones": [
+      {
+        "id": "public_lobby",
+        "name": "Public lobby",
+        "walk_order": 1,
+        "scene_feature": "Marble lobby with a visitor counter behind glass, a bench and the main doors.",
+        "read_aloud": "Marble and bronze, stripped of any warmth. The tall doors on South Sharp Street are sealed with a heavy iron grille, and the grille has been forced a hand's width, enough for a body to pass. Inside, the lobby is dim and echoing, a public counter behind thick glass, a bench, a framed print of the Federal Reserve's seal. The air smells of old floor polish and dead damp, with something rotten behind it. A line of drops runs across the floor to a door marked STAFF ONLY, now ajar. A banknote lies in the dust, then another, a thin trail of paper money leading in.",
+        "look_closer": [
+          {
+            "text": "The grille was cut with a torch or saw from outside, days ago.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The visitor counter's glass is chipped by a hammer.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A bronze plaque names the branch and the building's year.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "executive_office",
+            "zone": "Executive offices",
+            "text": "A faint scrape."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "executive_office",
+            "zone": "Executive offices",
+            "text": "Door to Executive offices"
+          },
+          {
+            "zone_id": "vehicle_dock",
+            "zone": "Armored vehicle dock",
+            "text": "Door to Armored vehicle dock"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Ordinary movement here is quiet; dropped or forced things are loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "operations_floor",
+        "name": "Cash operations floor",
+        "walk_order": 2,
+        "scene_feature": "Counting machines, sorting tables and shredders behind glass.",
+        "read_aloud": "A wide open room of sorting tables and cash-counting machines, each behind its sheet of glass. Banded bundles of currency lie where they were dropped, a few scattered across the floor in drifts. Metal chairs lie on their sides, and clipboard checklists are stacked in tidy piles. It is eerily orderly, as if the staff had put down their pens and walked out. A single machine still has a bundle in its hopper. Over everything lies the thin, dry smell of paper and warm dust. A coffee cup on a table holds a skin of mold.",
+        "look_closer": [
+          {
+            "text": "Orderly stacks of banded notes; the staff left in a drill, not a panic.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A shredder bin is full of shredded currency in drifts.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A supervisor's checklist lists the Day 4 'close of business' as unfinished.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "vehicle_dock",
+            "zone": "Armored vehicle dock",
+            "text": "A slow, hollow knock."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "vehicle_dock",
+            "zone": "Armored vehicle dock",
+            "text": "Door to Armored vehicle dock"
+          },
+          {
+            "zone_id": "cash_vault",
+            "zone": "Cash vault",
+            "text": "Door to Cash vault"
+          },
+          {
+            "zone_id": "staff_lockers",
+            "zone": "Staff locker room",
+            "text": "Door to Staff locker room"
+          },
+          {
+            "zone_id": "supply_room",
+            "zone": "Supply room",
+            "text": "Door to Supply room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Ordinary movement here is quiet; dropped or forced things are loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "security_control",
+        "name": "Security control room",
+        "walk_order": 3,
+        "scene_feature": "Dead camera monitors, alarm panels and a dead radio set.",
+        "read_aloud": "A narrow booth lined with dead monitors and a long alarm panel, its lights dark. A bank of keys hangs on a board, labelled in neat capitals. The air is warm and stale and smells of coffee, tobacco and a long vigil. Three folding cots stand against the wall with their blankets neatly squared, and a cold stove sits in the corner. The door has been wedged shut from the inside with a wooden chair-leg; it opens with a push. On the console, a logbook lies open. The last line: DAY 10. WE STAY. WE CANNOT FEED THEM.",
+        "look_closer": [
+          {
+            "text": "The log lists the number of armed contractors on shift as 'three' and then 'one'.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A key board lists the vault, the dock and the roof hatch.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Beside the cots, a duffel is gone, the straps cut.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "executive_office",
+            "zone": "Executive offices",
+            "text": "Something shifts, then stills."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "executive_office",
+            "zone": "Executive offices",
+            "text": "Door to Executive offices"
+          },
+          {
+            "zone_id": "staff_lockers",
+            "zone": "Staff locker room",
+            "text": "Door to Staff locker room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The vault door alarm panel is dead; the inner vault door is manual-only."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "cash_vault",
+        "name": "Cash vault",
+        "walk_order": 4,
+        "scene_feature": "Round-door vault, steel cages and pallet racks of bundled currency.",
+        "read_aloud": "The vault is a vast round door standing open like a mouth, its steel face as thick as a man is tall. Beyond it, a cold cage of racks and pallets runs back into darkness, stacked with shrink-wrapped blocks of banknotes, thousands of them, worth nothing to anyone now. Your light lands on a cluster of cages at the back where something has pulled a rolling ladder down across the aisle. The air has the dry metallic cold of a cellar. A single body, in a security uniform, lies tidy on a pallet with a folded jacket under its head and a note on its chest.",
+        "look_closer": [
+          {
+            "text": "The note reads 'Do not close the door. It will not open from the inside.'",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The note on the body is signed with initials only.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The vault's inner cage has a key on a hook just inside.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "operations_floor",
+            "zone": "Cash operations floor",
+            "text": "A drip, steady and patient."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "operations_floor",
+            "zone": "Cash operations floor",
+            "text": "Door to Cash operations floor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The vault door swings on counterweights and is loud if slammed."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "vehicle_dock",
+        "name": "Armored vehicle dock",
+        "walk_order": 5,
+        "scene_feature": "Enclosed dock with a roll-up door, an armored truck and a loading ramp.",
+        "read_aloud": "A concrete bay behind a roll-up door, reeking of diesel and heat-baked rubber. An armored truck sits nose-out with its rear door open and its cargo bay empty but for a few strap bands and a spilled bag of coins. Spare tyres, a hand-truck, a rack of fluorescent vests. A dead battery charger squats beside a workbench with a thermos on it. The truck's windshield is spidered with impacts from outside. The ramp door is jammed a metre up with a chain through the track, and light slips beneath it. From behind, a soft scrape, once, then silence.",
+        "look_closer": [
+          {
+            "text": "The truck's tank is nearly full; the keys hang on the visor.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The truck keys hang on the visor.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A rack of body armor stands behind the workbench.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "public_lobby",
+            "zone": "Public lobby",
+            "text": "A faint scrape."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "public_lobby",
+            "zone": "Public lobby",
+            "text": "Door to Public lobby"
+          },
+          {
+            "zone_id": "operations_floor",
+            "zone": "Cash operations floor",
+            "text": "Door to Cash operations floor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The roll-up door is loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "staff_lockers",
+        "name": "Staff locker room",
+        "walk_order": 6,
+        "scene_feature": "Rows of lockers, benches and a shower stall.",
+        "read_aloud": "A narrow room of tall lockers, benches and a tiled shower stall, all a uniform dull grey. A staff notice about bag checks hangs by the door. Locker doors have been forced in a few places, and a single uniform shirt lies in a puddle of dried water on the floor. The dark is complete away from the doorway, and your light shows only a few feet of floor at a time. Everything here is dusty, undisturbed and utterly silent, and the air has the stale chill of a room no one has opened in days.",
+        "look_closer": [
+          {
+            "text": "A locker holds a lunch and a flashlight.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A bag-check sign lists forbidden items.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "operations_floor",
+            "zone": "Cash operations floor",
+            "text": "A slow, hollow knock."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "operations_floor",
+            "zone": "Cash operations floor",
+            "text": "Door to Cash operations floor"
+          },
+          {
+            "zone_id": "security_control",
+            "zone": "Security control room",
+            "text": "Door to Security control room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Ordinary movement here is quiet; dropped or forced things are loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "supply_room",
+        "name": "Supply room",
+        "walk_order": 7,
+        "scene_feature": "Strap bands, bags, forms and spare uniforms.",
+        "read_aloud": "Shelves of strap bands, cash bags, forms and spare uniform shirts in plastic wrappers, with a staff fridge in the corner whose door hangs open on spoiled lunches. A box of emergency water pouches has been torn open, and a few remain. The air smells of cardboard and old cheese. The dark is complete away from the doorway, and your light shows only a few feet of floor at a time. Everything here is dusty, undisturbed and utterly silent, and the air has the stale chill of a room no one has opened in days.",
+        "look_closer": [
+          {
+            "text": "A few water pouches are still sealed in a torn box.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A shelf holds spare uniform shirts in wrappers.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "operations_floor",
+            "zone": "Cash operations floor",
+            "text": "Something shifts, then stills."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "operations_floor",
+            "zone": "Cash operations floor",
+            "text": "Door to Cash operations floor"
+          },
+          {
+            "zone_id": "executive_office",
+            "zone": "Executive offices",
+            "text": "Door to Executive offices"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Ordinary movement here is quiet; dropped or forced things are loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "executive_office",
+        "name": "Executive offices",
+        "walk_order": 8,
+        "scene_feature": "Desks, a flag, framed charts and a key cabinet.",
+        "read_aloud": "A carpeted office with a dark desk, framed charts of interest rates, a flag and a key cabinet. The window blinds are drawn, and a single chair has been pushed back from the desk. A mug stands untouched on a coaster. The room is quiet and carries the faint, sweet smell of rot from the adjoining corridor. The dark is complete away from the doorway, and your light shows only a few feet of floor at a time. Everything here is dusty, undisturbed and utterly silent, and the air has the stale chill of a room no one has opened in days.",
+        "look_closer": [
+          {
+            "text": "The key cabinet holds the building's master set.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A calendar on the desk is turned to the first week of the outbreak.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "public_lobby",
+            "zone": "Public lobby",
+            "text": "A drip, steady and patient."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "public_lobby",
+            "zone": "Public lobby",
+            "text": "Door to Public lobby"
+          },
+          {
+            "zone_id": "supply_room",
+            "zone": "Supply room",
+            "text": "Door to Supply room"
+          },
+          {
+            "zone_id": "security_control",
+            "zone": "Security control room",
+            "text": "Door to Security control room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Ordinary movement here is quiet; dropped or forced things are loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "cash_vault",
+          "staff_lockers",
+          "security_control",
+          "operations_floor",
+          "supply_room",
+          "executive_office",
+          "vehicle_dock",
+          "public_lobby"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

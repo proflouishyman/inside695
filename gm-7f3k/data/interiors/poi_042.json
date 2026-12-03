@@ -1,0 +1,742 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_042",
+  "title": "University of Maryland Baltimore area (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_042",
+    "title": "University of Maryland Baltimore area (interior)",
+    "zones": [
+      {
+        "id": "lobby",
+        "name": "Lobby and circulation desk",
+        "scene_feature": "Circulation desk, card catalogue and the main doors.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "library template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "staff_workroom",
+        "name": "Staff workroom",
+        "scene_feature": "Book carts, a cataloguing desk and a break-room fridge.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "library template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "stacks",
+        "name": "The stacks",
+        "scene_feature": "Tall shelves, a rolling ladder and a smell of paper.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "library template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "meeting_room",
+        "name": "Meeting room",
+        "scene_feature": "Folding tables and a whiteboard from a community talk.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "library template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "children_room",
+        "name": "Children's room",
+        "scene_feature": "Low shelves, beanbags and a mural of a dragon.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "library template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "reading_room",
+        "name": "Reading room",
+        "scene_feature": "Long tables, green lamps and big windows.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "library template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "book_drop",
+        "name": "Book drop room",
+        "scene_feature": "Return chute, carts and a stack of unshelved books.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "library template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "restrooms",
+        "name": "Restrooms",
+        "scene_feature": "Two restrooms and a drinking fountain.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "library template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "lobby",
+        "reading_room"
+      ],
+      [
+        "lobby",
+        "book_drop"
+      ],
+      [
+        "lobby",
+        "restrooms"
+      ],
+      [
+        "reading_room",
+        "children_room"
+      ],
+      [
+        "reading_room",
+        "stacks"
+      ],
+      [
+        "stacks",
+        "staff_workroom"
+      ],
+      [
+        "stacks",
+        "meeting_room"
+      ],
+      [
+        "staff_workroom",
+        "children_room"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_042",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_042",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_042",
+    "title": "University of Maryland Baltimore area (interior)",
+    "zones": [
+      {
+        "id": "lobby",
+        "name": "Lobby and circulation desk",
+        "walk_order": 1,
+        "scene_feature": "Circulation desk, card catalogue and the main doors.",
+        "read_aloud": "The glass doors of the Health Sciences and Human Services Library are propped with a book cart, and the lobby beyond is dim and cold. Turnstiles stand frozen. The circulation desk is scattered with sticky notes, an abandoned laptop and a tin of cough drops. A stand of printed handouts about the University of Maryland, Baltimore has been knocked over, and the fliers lie in dust. Light falls grey from tall windows toward Lombard Street. Scuffed footprints cross the floor in several directions, a few of them dark and dry. The building smells of old paper, carpet and something spoiled. Nothing answers when you speak.",
+        "look_closer": [
+          {
+            "text": "The desk's cash drawer is open and empty; a sign taped above says CLOSED - STAY HOME.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Footprints in dust lead toward the stairwell and the stacks.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "book_drop",
+            "zone": "Book drop room",
+            "text": "A faint sound carries from Book drop room."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "book_drop",
+            "zone": "Book drop room",
+            "text": "Through to Book drop room"
+          },
+          {
+            "zone_id": "reading_room",
+            "zone": "Reading room",
+            "text": "Through to Reading room"
+          },
+          {
+            "zone_id": "restrooms",
+            "zone": "Restrooms",
+            "text": "Through to Restrooms"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Template interior; threats and loot are set in the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "staff_workroom",
+        "name": "Staff workroom",
+        "walk_order": 2,
+        "scene_feature": "Book carts, a cataloguing desk and a break-room fridge.",
+        "read_aloud": "A cramped workroom behind the desk, crowded with book carts, a cataloguing computer gone black and a break-room fridge propped open to a smell you do not want to investigate. Cardboard boxes of new acquisitions sit unopened. Coffee-stained schedules curl off a corkboard. A cardigan hangs on a chair and a pair of reading glasses sits on a stack of paperwork. On the whiteboard, a staff phone tree is half erased, with the names of colleagues crossed off one by one. A kettle on the counter is still faintly warm to the touch, which is wrong.",
+        "look_closer": [
+          {
+            "text": "The whiteboard crossings-out run to the bottom: nine names, all struck through.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "In a drawer are a master key ring, batteries and a hand-crank flashlight.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "stacks",
+            "zone": "The stacks",
+            "text": "A faint sound carries from The stacks."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "stacks",
+            "zone": "The stacks",
+            "text": "Through to The stacks"
+          },
+          {
+            "zone_id": "children_room",
+            "zone": "Children's room",
+            "text": "Through to Children's room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Template interior; threats and loot are set in the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "stacks",
+        "name": "The stacks",
+        "walk_order": 3,
+        "scene_feature": "Tall shelves, a rolling ladder and a smell of paper.",
+        "read_aloud": "Tall steel shelves close in on either side, their spines a blur of grey and maroon in the failing light. Some aisles are neat. Others have been emptied, books heaped on the floor to make beds or fuel for a fire that never caught, scorch marks on the tile. The air is cold and stale, tasting of paper and mildew. A rolling ladder rests against a case. From deeper in the shelves comes a slow dragging sound that stops when you stop. A small hand-lettered sign reads QUIET PLEASE, with a bloody handprint on the Q.",
+        "look_closer": [
+          {
+            "text": "Between the shelves a nest of coats and books marks a camp abandoned in a hurry.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Medical and reference volumes here include first-aid texts and local maps.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "reading_room",
+            "zone": "Reading room",
+            "text": "A faint sound carries from Reading room."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "reading_room",
+            "zone": "Reading room",
+            "text": "Through to Reading room"
+          },
+          {
+            "zone_id": "meeting_room",
+            "zone": "Meeting room",
+            "text": "Through to Meeting room"
+          },
+          {
+            "zone_id": "staff_workroom",
+            "zone": "Staff workroom",
+            "text": "Through to Staff workroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Template interior; threats and loot are set in the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "meeting_room",
+        "name": "Meeting room",
+        "walk_order": 4,
+        "scene_feature": "Folding tables and a whiteboard from a community talk.",
+        "read_aloud": "Folding tables are set in a horseshoe around a whiteboard, and plastic water cups still sit at each place. A slide deck on the wall screen has long since gone black. The whiteboard still holds an agenda for a community talk, with the final item, Questions, underlined twice. Someone dragged the tables into a ring in the middle of the floor and slept there, sleeping bags rolled tight. The room is cold, smelling of dry-erase marker and cold coffee. A single chair has been set apart, facing the door, with a baseball bat resting across the arms.",
+        "look_closer": [
+          {
+            "text": "The bat has dried blood on one end and a name taped to the grip.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bottled water, a few cases, is stacked beneath the projector table.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "stacks",
+            "zone": "The stacks",
+            "text": "A faint sound carries from The stacks."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "stacks",
+            "zone": "The stacks",
+            "text": "Through to The stacks"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Template interior; threats and loot are set in the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "children_room",
+        "name": "Children's room",
+        "walk_order": 5,
+        "scene_feature": "Low shelves, beanbags and a mural of a dragon.",
+        "read_aloud": "Low shelves hold picture books in bright, faded spines. Beanbags are slumped in a corner and a mural of a dragon curls across the wall, one painted eye scratched out by a small hand. Paper stars hang from the ceiling, swaying very slightly. A tiny chair lies on its side and a lunchbox sits open on the carpet. Crayon drawings on the wall show a house with a big X on the door. The room is far too quiet. Even the dust seems to settle gently, as though afraid. Something about it makes your skin prickle.",
+        "look_closer": [
+          {
+            "text": "A child's crayon map shows the route to a church and the words SAFE PLACE.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Under a beanbag: a bag of crackers, juice boxes and a small first-aid kit.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "reading_room",
+            "zone": "Reading room",
+            "text": "A faint sound carries from Reading room."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "reading_room",
+            "zone": "Reading room",
+            "text": "Through to Reading room"
+          },
+          {
+            "zone_id": "staff_workroom",
+            "zone": "Staff workroom",
+            "text": "Through to Staff workroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Template interior; threats and loot are set in the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "reading_room",
+        "name": "Reading room",
+        "walk_order": 6,
+        "scene_feature": "Long tables, green lamps and big windows.",
+        "read_aloud": "Long wooden tables run under tall windows, their reading lamps dark. Chairs are pushed back where people stood up and left, jackets still draped, a tablet face-down, a thermos still half full. Dust drifts in the light. Along one wall someone has stacked tables into a barricade against the window, using books as chocks. The carpet is stained in a long smear to the door. A banner overhead announces a finals-week quiet hour. It is very quiet now. You catch the faint smell of rot beneath the paper.",
+        "look_closer": [
+          {
+            "text": "A student's notes at one table end abruptly, with a list of numbers and the word RUN.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A window barricade has a gap wide enough for a hand.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and circulation desk",
+            "text": "A faint sound carries from Lobby and circulation desk."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and circulation desk",
+            "text": "Through to Lobby and circulation desk"
+          },
+          {
+            "zone_id": "children_room",
+            "zone": "Children's room",
+            "text": "Through to Children's room"
+          },
+          {
+            "zone_id": "stacks",
+            "zone": "The stacks",
+            "text": "Through to The stacks"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Template interior; threats and loot are set in the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "book_drop",
+        "name": "Book drop room",
+        "walk_order": 7,
+        "scene_feature": "Return chute, carts and a stack of unshelved books.",
+        "read_aloud": "A back room where returned books pile up behind a metal chute, stacked on carts and spilling across the floor. The chute's flap has been wedged open and a cart pushed up against it. Beyond the flap, the outside alley is only a grey slot. Spines and covers are slick with damp. A scanner gun lies on the table with its cord yanked out. The room is cold and smells of mildew. Scratches run along the inside of the steel door at about head height, long, parallel and fresh enough to shine. Nothing is scratching now.",
+        "look_closer": [
+          {
+            "text": "The chute opens onto the alley outside; a person could crawl through it.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The returns log lists the last item scanned on Day 1.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and circulation desk",
+            "text": "A faint sound carries from Lobby and circulation desk."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and circulation desk",
+            "text": "Through to Lobby and circulation desk"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Template interior; threats and loot are set in the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "restrooms",
+        "name": "Restrooms",
+        "walk_order": 8,
+        "scene_feature": "Two restrooms and a drinking fountain.",
+        "read_aloud": "Two restrooms share a short tiled hall, doors propped with wet paper towels. Inside, the mirrors are fogged with dust and a faucet drips into a stained basin. Someone wrote in lipstick across the wall, WATER OFF DAY 6. A stall door is shut, locked from inside. A drinking fountain in the hall is dry, a paper cup balanced on its spout. The tile is cold under your boots and the smell of old drains rises. A pair of glasses lies on the floor by the sinks, one lens cracked. The shut stall door does not move.",
+        "look_closer": [
+          {
+            "text": "Water in the toilet tank is still clean; it can be scooped out and boiled.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The locked stall holds someone who did not leave.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and circulation desk",
+            "text": "A faint sound carries from Lobby and circulation desk."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and circulation desk",
+            "text": "Through to Lobby and circulation desk"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Template interior; threats and loot are set in the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "staff_workroom",
+          "stacks",
+          "meeting_room",
+          "children_room",
+          "reading_room",
+          "book_drop",
+          "lobby",
+          "restrooms"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

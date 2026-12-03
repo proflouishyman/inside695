@@ -1,0 +1,836 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_140",
+  "title": "National Brewing (Natty Boh) tower, Brewers Hill (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_140",
+    "title": "National Brewing (Natty Boh) tower, Brewers Hill (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "O'Donnell Street frontage",
+        "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
+        "layout": {
+          "x": 1455,
+          "y": 90,
+          "w": 265,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "loading_dock",
+        "name": "Loading dock",
+        "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 265,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "records_room",
+        "name": "Bottling records room",
+        "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
+        "layout": {
+          "x": 335,
+          "y": 90,
+          "w": 265,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "stairs",
+        "name": "Main stair",
+        "scene_feature": "Steel stairs up to the office mezzanine.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 265,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "front_office",
+        "name": "Lobby office",
+        "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
+        "layout": {
+          "x": 1175,
+          "y": 90,
+          "w": 265,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Ground-floor brewhouse floor",
+        "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
+        "layout": {
+          "x": 615,
+          "y": 90,
+          "w": 265,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "mezz_manager_office",
+        "name": "Top-floor suite",
+        "scene_feature": "Glass-walled office over the floor; a safe and a view of every aisle.",
+        "layout": {
+          "x": 55,
+          "y": 605,
+          "w": 550,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "mezz_stairs",
+        "name": "Upper stair landing",
+        "scene_feature": "Landing at the top of the steel stairs.",
+        "layout": {
+          "x": 620,
+          "y": 605,
+          "w": 550,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "mezz_break_room",
+        "name": "Studio suite",
+        "scene_feature": "Vending machine, microwave and a card table.",
+        "layout": {
+          "x": 1185,
+          "y": 605,
+          "w": 550,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "yard",
+        "front_office"
+      ],
+      [
+        "yard",
+        "warehouse_floor"
+      ],
+      [
+        "front_office",
+        "stairs"
+      ],
+      [
+        "stairs",
+        "records_room"
+      ],
+      [
+        "loading_dock",
+        "warehouse_floor"
+      ],
+      [
+        "loading_dock",
+        "records_room"
+      ],
+      [
+        "stairs",
+        "mezz_stairs"
+      ],
+      [
+        "mezz_stairs",
+        "mezz_manager_office"
+      ],
+      [
+        "mezz_stairs",
+        "mezz_break_room"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_140",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_140",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_140",
+    "title": "National Brewing (Natty Boh) tower, Brewers Hill (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "O'Donnell Street frontage",
+        "walk_order": 1,
+        "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
+        "read_aloud": "The avenue is quiet in a way no avenue should be. Red brick climbs away above you, five storeys of tall windows, many of them cracked, and at the very top the old tower stands against a flat white sky with its great lettering dark and silent. A self-storage banner hangs torn from one wall. Cars sit nose to tail along the kerb, one with its door open and a coat across the seat. Dry leaves and glass crunch underfoot. The ground-floor doors are a row of black mouths under little awnings, and one of them has been wedged open with a pallet.",
+        "look_closer": [
+          {
+            "text": "A shopping trolley stuffed with blankets and bottled water has been abandoned beside the gutter.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Someone chalked an arrow and the word SOUTH on the brick, then crossed it out.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "front_office",
+            "zone": "Lobby office",
+            "text": "A door bangs slowly in the draught inside."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Lobby office",
+            "text": "Head to Lobby office"
+          },
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Ground-floor brewhouse floor",
+            "text": "Head to Ground-floor brewhouse floor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Street is visible from many upper windows; anything loud carries down the avenue."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Interior invented to fit the real place; see the run sheet."
+          ],
+          "complication": "A distant shuffle on the avenue turns out to be a straggler drawn by your voices.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "loading_dock",
+        "name": "Loading dock",
+        "walk_order": 2,
+        "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
+        "read_aloud": "A raised concrete dock runs along the back of the building under a corrugated canopy, steel roll-up doors in a row, one rolled halfway up and jammed. A pallet jack stands where its driver left it. Wind pushes loose cardboard along the concrete with a dry hiss. Beyond the dock edge a small lot is full of parked vans, windows fogged, one with a smashed windscreen and a long dark stain down the door. A forklift has driven itself, or been driven, into a stack of kegs. Several have split, and the sweet stink of old beer is everywhere.",
+        "look_closer": [
+          {
+            "text": "In the nearest van, a delivery manifest for Day 3 and a locked tin of emergency flares.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Kegs along the wall, some still full and sealed: heavy, cold, and useless unless you can carry them.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Ground-floor brewhouse floor",
+            "text": "Something heavy shifts among the stacked pallets."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "records_room",
+            "zone": "Bottling records room",
+            "text": "Head to Bottling records room"
+          },
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Ground-floor brewhouse floor",
+            "text": "Head to Ground-floor brewhouse floor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The jammed door gives a way in from the lot and a way out in a hurry."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Interior invented to fit the real place; see the run sheet."
+          ],
+          "complication": "The half-raised door drops a few inches with a bang that wakes the floor.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "records_room",
+        "name": "Bottling records room",
+        "walk_order": 3,
+        "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
+        "read_aloud": "A windowless room that smells of paper and machine oil. Steel cabinets stand open with their drawers pulled out; folders are drifted across the floor in heaps as if someone searched in a hurry and gave up. A wall of old brewery photographs, glass-framed, shows the bottling line in the fifties, hundreds of bottles marching in rows. A desk lamp lies on its side. The only light is what leaks under the door from the loading dock, a grey line across the boards. A single bottle cap, the old red-white-blue kind, lies in the middle of the floor.",
+        "look_closer": [
+          {
+            "text": "A folder labelled TOURS holds hand-drawn maps of the building, a floor at a time, with the freight lift marked.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Under the desk, a toolbag with a pry bar, a headlamp that works, and a half-full thermos.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Loading dock",
+            "text": "A trailer door rattles in the wind outside."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Loading dock",
+            "text": "Head to Loading dock"
+          },
+          {
+            "zone_id": "stairs",
+            "zone": "Main stair",
+            "text": "Head to Main stair"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet, closed room; good place to rest."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Interior invented to fit the real place; see the run sheet."
+          ],
+          "complication": "The overloaded cabinet tips as someone leans on it, a crash that echoes through the wall.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "stairs",
+        "name": "Main stair",
+        "walk_order": 4,
+        "scene_feature": "Steel stairs up to the office mezzanine.",
+        "read_aloud": "A broad brick stairwell turns back on itself around an iron rail worn smooth by a century of hands. Daylight comes in grey and thin through one tall window on the landing. A fire door at the bottom stands propped open with a boot. On the treads you pass a dropped lanyard, a child's mitten, a trail of dark smears that dries to brown on the third step and then stops at a closed door. Your footsteps ring far too loudly. Up above, something scrapes, patient and regular, like a chair being dragged an inch at a time and then abandoned.",
+        "look_closer": [
+          {
+            "text": "The lanyard belongs to a tenant: a photo, a name, an access card that no door will read.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The smears end at a door chalked with a small cross; someone shut a person in, or out.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "mezz_stairs",
+            "zone": "Upper stair landing",
+            "text": "The slow scraping is louder up here."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Lobby office",
+            "text": "Head to Lobby office"
+          },
+          {
+            "zone_id": "mezz_stairs",
+            "zone": "Upper stair landing",
+            "text": "Head to Upper stair landing"
+          },
+          {
+            "zone_id": "records_room",
+            "zone": "Bottling records room",
+            "text": "Head to Bottling records room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Stair echo carries to every floor."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Interior invented to fit the real place; see the run sheet."
+          ],
+          "complication": "The propped fire door slips and slams, a bang that rolls through the building.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "front_office",
+        "name": "Lobby office",
+        "walk_order": 5,
+        "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
+        "read_aloud": "A glass-fronted lobby gone dim and cold. A reception desk of blond wood still holds a sign-in tablet with a dead screen, a bowl of mints and a cup of coffee skinned over with mould. Behind it a wall of brass mailboxes and a framed old photograph of the brewery in its working days: horses, drays, men in aprons. Footprints of dried mud lead to the stair and back out again, many pairs, all hurrying. The air smells of damp brick, old hops somehow still in the walls, and something sour beneath that.",
+        "look_closer": [
+          {
+            "text": "In the desk drawer are keys on a numbered ring, tagged for tenant suites and the loading dock.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A whiteboard lists tenants' names; one has written DON'T GO HOME - STAY HERE and nothing more.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "stairs",
+            "zone": "Main stair",
+            "text": "Soft knocking, slow and uneven, from somewhere up the stair."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "stairs",
+            "zone": "Main stair",
+            "text": "Head to Main stair"
+          },
+          {
+            "zone_id": "yard",
+            "zone": "O'Donnell Street frontage",
+            "text": "Head to O'Donnell Street frontage"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Glass doors: the lobby is visible from the street."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Interior invented to fit the real place; see the run sheet."
+          ],
+          "complication": "The dead tablet lights for one second with a stored alert chime that echoes up the stairwell.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Ground-floor brewhouse floor",
+        "walk_order": 6,
+        "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
+        "read_aloud": "Brick piers march away into gloom, a forest of iron columns holding up a ceiling you can barely see. Tall windows, grimed over, give the floor a grey light like deep water. Old brewing tanks stand in a corner, copper-green, with ladders and sealed doors. Newer shapes are mixed in with them: rows of storage lockers, crates, the heaped belongings of tenants who lived here and never left. Bedding on the floor in one corner. Cold food in cans in another. A fire axe hangs unclaimed from a pillar. The silence is enormous, and the floor beneath you is gritty with glass.",
+        "look_closer": [
+          {
+            "text": "A hand-made barricade of lockers across the far aisle, with a gap just wide enough for a person.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The old tanks are warm to the touch on one side where the sun reaches them; inside, a gurgle that is probably water.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard",
+            "zone": "O'Donnell Street frontage",
+            "text": "Wind in the broken windows, a long low note."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Loading dock",
+            "text": "Head to Loading dock"
+          },
+          {
+            "zone_id": "yard",
+            "zone": "O'Donnell Street frontage",
+            "text": "Head to O'Donnell Street frontage"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Large, open and echoing: a noisy scene brings everything on the floor."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Interior invented to fit the real place; see the run sheet."
+          ],
+          "complication": "The barricade of lockers shifts under your weight; a stack of metal rattles down the aisle.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "mezz_manager_office",
+        "name": "Top-floor suite",
+        "walk_order": 7,
+        "scene_feature": "Glass-walled office over the floor; a safe and a view of every aisle.",
+        "read_aloud": "A corner office with floor-to-ceiling windows, the best room in the building and the dustiest. A great desk of dark wood; a leather chair; a sideboard where bottles stand in a neat row with a wine glass beside them. The door has been locked from inside and then forced, the frame splintered. On the carpet lie a coat, a briefcase burst open, a scatter of papers. The air is stale and sweet. Through the glass you can see the whole sweep of rooftops to the harbour. A narrow stair in the corner leads up to the tower hatch, and the draught coming down it smells of rain.",
+        "look_closer": [
+          {
+            "text": "The briefcase holds a company laptop, a keyring, and a letter about a buyout that never closed.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The corner stair goes up to the roof and the old tower; the hatch is held shut with a chain and padlock.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "mezz_stairs",
+            "zone": "Upper stair landing",
+            "text": "A faint knock from the stair, patient."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "mezz_stairs",
+            "zone": "Upper stair landing",
+            "text": "Head to Upper stair landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The only route to the roof and tower; a defensible last refuge if the stairs are held."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Interior invented to fit the real place; see the run sheet."
+          ],
+          "complication": "The door frame gives way another inch with a crack that carries down the stairwell.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "mezz_stairs",
+        "name": "Upper stair landing",
+        "walk_order": 8,
+        "scene_feature": "Landing at the top of the steel stairs.",
+        "read_aloud": "The stair opens onto a half-lit landing where a tall window shows you the harbour roofs, brown and grey and still. A fire door, a freight-lift gate and a corridor of closed doors give onto the upper floor. The carpet is stained in a trail that goes left. The lift gate is pulled shut, its indicator dark, a hand-lettered sign taped to it reading DO NOT OPEN. Somewhere ahead a radio hisses, faint white noise, then stops. A cold draught carries the smell of an unclean room. Your own breath fogs in the damp.",
+        "look_closer": [
+          {
+            "text": "A fire extinguisher still full, and a box of tenants' mail left in a heap.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Behind the lift gate, the shaft: a drop and a taut cable, and the knocking of something moving far below.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "mezz_break_room",
+            "zone": "Studio suite",
+            "text": "The hiss of a battery radio, then silence."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "mezz_break_room",
+            "zone": "Studio suite",
+            "text": "Head to Studio suite"
+          },
+          {
+            "zone_id": "mezz_manager_office",
+            "zone": "Top-floor suite",
+            "text": "Head to Top-floor suite"
+          },
+          {
+            "zone_id": "stairs",
+            "zone": "Main stair",
+            "text": "Head to Main stair"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The corridor funnels sound both ways."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Interior invented to fit the real place; see the run sheet."
+          ],
+          "complication": "The lift cable twangs and something heavy slides past in the dark shaft.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "mezz_break_room",
+        "name": "Studio suite",
+        "walk_order": 9,
+        "scene_feature": "Vending machine, microwave and a card table.",
+        "read_aloud": "A big open workspace with a kitchenette and a dozen desks under a ceiling of exposed brick and old pipe. Someone camped here: sleeping bags, a camp stove, a tidy line of tinned food, then a ring of overturned chairs and a window broken from the inside. Screens are dark. A string of paper lanterns hangs across the room, a leftover party. A calendar on the wall is ticked off to Day 9 and then stops. Cold light falls through the windows across a table of half-eaten meals gone to mould, and a pair of binoculars lies on the sill facing the harbour.",
+        "look_closer": [
+          {
+            "text": "The binoculars show the harbour: smoke on the far side, and a ship adrift in the channel.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The stored food is mostly spoiled, but a case of water and a sealed bag of rice sit under a desk.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "mezz_stairs",
+            "zone": "Upper stair landing",
+            "text": "The wind sighs under the fire door."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "mezz_stairs",
+            "zone": "Upper stair landing",
+            "text": "Head to Upper stair landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Best vantage on the harbour; a lookout could watch the whole district."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Interior invented to fit the real place; see the run sheet."
+          ],
+          "complication": "A window pane, already cracked, falls from its frame and bursts on the street far below.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 500,
+        "zones": [
+          "loading_dock",
+          "records_room",
+          "warehouse_floor",
+          "stairs",
+          "front_office",
+          "yard"
+        ]
+      },
+      {
+        "id": "s2",
+        "label": "Office mezzanine",
+        "x": 40,
+        "y": 555,
+        "w": 1720,
+        "h": 500,
+        "zones": [
+          "mezz_manager_office",
+          "mezz_stairs",
+          "mezz_break_room"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

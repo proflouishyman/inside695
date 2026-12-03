@@ -1,0 +1,812 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_131",
+  "title": "Patient First, Eastern Avenue (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_131",
+    "title": "Patient First, Eastern Avenue (interior)",
+    "zones": [
+      {
+        "id": "waiting_room",
+        "name": "Waiting room",
+        "scene_feature": "Rows of chairs, a TV on a bracket, a sign-in clipboard and the street doors.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "clinic template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "exam_room_1",
+        "name": "Exam room 1",
+        "scene_feature": "Exam table, a sink, a scale and a poster about handwashing.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "clinic template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "exam_room_2",
+        "name": "Exam room 2",
+        "scene_feature": "Exam table, a sink, a scale and a poster about handwashing.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "clinic template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "dispensary",
+        "name": "Dispensary",
+        "scene_feature": "Locked medicine cabinets, a counter and a label printer.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "clinic template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "supply_room",
+        "name": "Supply room",
+        "scene_feature": "Gauze, gloves, linens and sharps bins.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "clinic template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "corridor",
+        "name": "Corridor",
+        "scene_feature": "Bright corridor with a nurse call board and a wall of leaflets.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "clinic template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "triage_desk",
+        "name": "Triage and reception",
+        "scene_feature": "Sliding glass window, a computer and a rack of forms.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "clinic template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "staff_room",
+        "name": "Staff room",
+        "scene_feature": "Lockers, a coffee maker and a whiteboard.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "clinic template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "restrooms",
+        "name": "Restrooms",
+        "scene_feature": "Two small restrooms.",
+        "layout": {
+          "x": 55,
+          "y": 575,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "clinic template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "exam_room_1",
+        "corridor"
+      ],
+      [
+        "exam_room_2",
+        "corridor"
+      ],
+      [
+        "dispensary",
+        "corridor"
+      ],
+      [
+        "supply_room",
+        "corridor"
+      ],
+      [
+        "waiting_room",
+        "corridor"
+      ],
+      [
+        "triage_desk",
+        "corridor"
+      ],
+      [
+        "staff_room",
+        "corridor"
+      ],
+      [
+        "restrooms",
+        "corridor"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_131",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_131",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_131",
+    "title": "Patient First, Eastern Avenue (interior)",
+    "zones": [
+      {
+        "id": "waiting_room",
+        "name": "Waiting room",
+        "walk_order": 1,
+        "scene_feature": "Rows of chairs, a TV on a bracket, a sign-in clipboard and the street doors.",
+        "read_aloud": "Grey daylight through the glass front shows rows of moulded chairs bolted in lines, a television dark on its bracket, a clipboard still hanging by its string at the sign-in window. Magazines are scattered like fallen leaves. People are still in the chairs. They sit slumped, heads down, hands in laps, as if the wait were unusually long. The air is stale and sweetish. A sheet taped inside the door lists names, dates and a row of tally marks, the last few written in a shaking hand.",
+        "look_closer": [
+          {
+            "text": "A child's coat on a chair, small hand-prints on the glass beside it.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The sign-in clipboard's last entry reads 'cough, fever, 3 days'.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "A faint, dry sound carries from corridor."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "Through to Corridor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "exam_room_1",
+        "name": "Exam room 1",
+        "walk_order": 2,
+        "scene_feature": "Exam table, a sink, a scale and a poster about handwashing.",
+        "read_aloud": "The exam room is cramped and dim, lit only by what leaks under the door. The paper on the table has been torn into long strips and a pillow made from a folded gown. A scale stands in the corner with its dial stuck at nothing. The handwashing poster is peeling at one corner. A bin overflows with gloves, blood-spotted gauze and an empty vial. The sink is bone dry. Someone barricaded the door from inside with a rolling stool and a chair, and then nobody came out.",
+        "look_closer": [
+          {
+            "text": "A coat stand wedged under the handle, dented from the outside.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A prescription pad with one page torn and a phone number scrawled on the next.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "A faint, dry sound carries from corridor."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "Through to Corridor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "exam_room_2",
+        "name": "Exam room 2",
+        "walk_order": 3,
+        "scene_feature": "Exam table, a sink, a scale and a poster about handwashing.",
+        "read_aloud": "A second exam room, stripped. Drawers hang open and their contents spill across the floor: tongue depressors, ear-tips, a tangle of blood-pressure cuffs. The table's paper is intact and strangely clean, a little island of tidiness. A window high in the wall lets in a bar of dusty light, in which flies turn. Someone has chalked a message on the wall beside the sink in block capitals: WE WENT OUT THE BACK. Below it a cross, drawn quickly, with an arrow pointing at the corridor.",
+        "look_closer": [
+          {
+            "text": "The cabinet under the sink was emptied in a hurry, not ransacked.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A bootprint in dried blood, heading for the corridor.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "A faint, dry sound carries from corridor."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "Through to Corridor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "dispensary",
+        "name": "Dispensary",
+        "walk_order": 4,
+        "scene_feature": "Locked medicine cabinets, a counter and a label printer.",
+        "read_aloud": "A narrow room behind a counter, where locked medicine cabinets line the walls from floor to ceiling. Most doors have been prised open with something flat and heavy, the frames bent and bright. Shelves have been swept almost clean. What remains lies scattered: single blister strips, bottles of cough syrup, a dropper, a half-melted box of insulin pens warm to the touch. A label printer still holds a roll of labels, curled. The place smells of bleach and cherry syrup. Somewhere behind the wall, a faint dragging sound.",
+        "look_closer": [
+          {
+            "text": "A cabinet near the floor was missed, its lock bent but not broken.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Boot prints and a dropped police-style flashlight, batteries dead.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "A faint, dry sound carries from corridor."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "Through to Corridor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "supply_room",
+        "name": "Supply room",
+        "walk_order": 5,
+        "scene_feature": "Gauze, gloves, linens and sharps bins.",
+        "read_aloud": "A windowless supply room, black as a cupboard. Your light finds metal shelves, many leaning, boxes of gloves, linens in plastic, sharps bins with red lids. A wheeled cart of dressings has been tipped on its side. There is order here that does not match the chaos outside the door, as if somebody tried to ration what was left before they ran out of time. A neat stack of gauze packs sits on a high shelf, cleverly out of reach of the reaching hands that grabbed everything below.",
+        "look_closer": [
+          {
+            "text": "High shelf: gauze, sutures, saline bags, kept back on purpose.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A pencilled inventory on the door, the last line reading 'ask Marcus'.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "A faint, dry sound carries from corridor."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "Through to Corridor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "corridor",
+        "name": "Corridor",
+        "walk_order": 6,
+        "scene_feature": "Bright corridor with a nurse call board and a wall of leaflets.",
+        "read_aloud": "A bright-painted corridor gone dingy in the dark. Wheelie bins of leaflets stand along the wall; a nurse-call board by the desk still has its little numbers, unlit. The floor is scuffed with dragging marks that run toward the back of the clinic, dry and brown. Doors stand open to either side, each a different shade of black. It is very quiet, and the quiet has a quality of listening. A single pair of gloves lies in the middle of the floor, fingers curled, one inside the other.",
+        "look_closer": [
+          {
+            "text": "Drag marks lead from the waiting room toward the staff room.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A dropped radio, the case cracked, the speaker silent.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "dispensary",
+            "zone": "Dispensary",
+            "text": "A faint, dry sound carries from dispensary."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "dispensary",
+            "zone": "Dispensary",
+            "text": "Through to Dispensary"
+          },
+          {
+            "zone_id": "exam_room_1",
+            "zone": "Exam room 1",
+            "text": "Through to Exam room"
+          },
+          {
+            "zone_id": "exam_room_2",
+            "zone": "Exam room 2",
+            "text": "Through to Exam room"
+          },
+          {
+            "zone_id": "restrooms",
+            "zone": "Restrooms",
+            "text": "Through to Restrooms"
+          },
+          {
+            "zone_id": "staff_room",
+            "zone": "Staff room",
+            "text": "Through to Staff room"
+          },
+          {
+            "zone_id": "supply_room",
+            "zone": "Supply room",
+            "text": "Through to Supply room"
+          },
+          {
+            "zone_id": "triage_desk",
+            "zone": "Triage and reception",
+            "text": "Through to Triage and"
+          },
+          {
+            "zone_id": "waiting_room",
+            "zone": "Waiting room",
+            "text": "Through to Waiting room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "triage_desk",
+        "name": "Triage and reception",
+        "walk_order": 7,
+        "scene_feature": "Sliding glass window, a computer and a rack of forms.",
+        "read_aloud": "Behind a sliding glass window, the triage desk looks as if someone stepped away for a moment. A computer monitor is blank; a cup of coffee has grown a pale skin. Rows of forms rest in plastic racks, a stapler, a bowl of wrapped mints. A cracked wall calendar still reads the week the sickness began, circled in red marker. The window slides open on dry rails with a scream of metal. Behind the desk, a rolling chair has been pushed hard against the door, and the floor beneath it is stained.",
+        "look_closer": [
+          {
+            "text": "Desk drawer: master keys on a lanyard and a packet of antibiotics.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A hand-drawn map of the building taped under the counter.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "A faint, dry sound carries from corridor."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "Through to Corridor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "staff_room",
+        "name": "Staff room",
+        "walk_order": 8,
+        "scene_feature": "Lockers, a coffee maker and a whiteboard.",
+        "read_aloud": "The staff room is a lived-in refuge gone wrong. Lockers hang open on a row of street clothes. A coffee maker stands on the counter, still half full of old brown water; a whiteboard lists shifts for a week that never came. Camping mats lie in a corner with blankets, an electric kettle unplugged, tins of soup. Somebody has been sleeping here lately, and recently: a toast crust is not yet dry, a cigarette butt lies beside the door. The window is blocked with a filing cabinet. The room waits, tense and watchful.",
+        "look_closer": [
+          {
+            "text": "Someone has written 'THEY KNOCK THREE TIMES' on the wall.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A locker with a keypad, scratched around but not forced.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "A faint, dry sound carries from corridor."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "Through to Corridor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "restrooms",
+        "name": "Restrooms",
+        "walk_order": 9,
+        "scene_feature": "Two small restrooms.",
+        "read_aloud": "Two small restrooms side by side, both doors hanging open on darkness. The smell tells you at once nothing has flushed in many days. In the nearer one, a bucket of grey water stands in the sink beside a roll of paper someone used as a note pad. The other holds only a mop and a long smear on the tile. The mirror is cracked across, with a handprint at its centre. A tap drips once, and you realise you have been holding your breath, listening for the second drip that does not come.",
+        "look_closer": [
+          {
+            "text": "Behind the cistern lid: a small waterproof bag of pills and a lighter.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Scratched into the stall door: three days since anyone answered.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "A faint, dry sound carries from corridor."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "corridor",
+            "zone": "Corridor",
+            "text": "Through to Corridor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "exam_room_1",
+          "exam_room_2",
+          "dispensary",
+          "supply_room",
+          "corridor",
+          "waiting_room",
+          "triage_desk",
+          "staff_room",
+          "restrooms"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

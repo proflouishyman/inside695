@@ -1,0 +1,912 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_169",
+  "title": "Evergreen Museum and Library (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_169",
+    "title": "Evergreen Museum and Library (interior)",
+    "zones": [
+      {
+        "id": "lobby",
+        "name": "Entrance hall",
+        "scene_feature": "Stone-floored entrance under the porte-cochere, a donor plaque and a visitor desk.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "collections_storage",
+        "name": "Rare book stacks",
+        "scene_feature": "Dark library stacks of leather spines, glass cases and cold, dry air.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "conservation_lab",
+        "name": "Bakst Theatre",
+        "scene_feature": "A tiny jewel-box theatre painted in blues and golds, with a proscenium stage and a few rows of seats.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "staff_offices",
+        "name": "Curator offices",
+        "scene_feature": "Desks, card catalogues and a locked cabinet of keys.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "gallery_west",
+        "name": "Drawing and dining rooms",
+        "scene_feature": "Gilded Age drawing and dining rooms: chandeliers, a long table and silver left set.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "central_hall",
+        "name": "Great hall and grand stair",
+        "scene_feature": "Tall oak hall, a sweeping staircase, portraits and a stained-glass window.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "gallery_east",
+        "name": "Arms and armor gallery",
+        "scene_feature": "Glass cases of antique swords, daggers, a few suits of armor and pistols, with a Japanese room beyond.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "gift_shop",
+        "name": "Museum shop",
+        "scene_feature": "Postcards, totes and a till behind a counter.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "cloakroom",
+        "name": "Butler pantry and kitchen",
+        "scene_feature": "Service corridor, pantry shelves and a cold black range.",
+        "layout": {
+          "x": 55,
+          "y": 575,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "lobby",
+        "central_hall"
+      ],
+      [
+        "lobby",
+        "gift_shop"
+      ],
+      [
+        "lobby",
+        "cloakroom"
+      ],
+      [
+        "central_hall",
+        "gallery_west"
+      ],
+      [
+        "central_hall",
+        "gallery_east"
+      ],
+      [
+        "central_hall",
+        "conservation_lab"
+      ],
+      [
+        "gallery_west",
+        "collections_storage"
+      ],
+      [
+        "gallery_east",
+        "staff_offices"
+      ],
+      [
+        "conservation_lab",
+        "collections_storage"
+      ],
+      [
+        "conservation_lab",
+        "staff_offices"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_169",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_169",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_169",
+    "title": "Evergreen Museum and Library (interior)",
+    "zones": [
+      {
+        "id": "lobby",
+        "name": "Entrance hall",
+        "walk_order": 1,
+        "scene_feature": "Stone-floored entrance under the porte-cochere, a donor plaque and a visitor desk.",
+        "read_aloud": "Heavy oak doors stand ajar beneath a carriage porch, and the stone floor of the entrance hall is cold and dull with unswept leaves. A brass plaque lists donors in long columns. A visitor desk faces you, its guest book open to a page of ordinary signatures, the last dated before everything stopped. A marble bust looks over the door with chipped eyes. Beyond it the house breathes in the dark, the smell of old paper, wax and damp wool. Your steps ring far too loud.",
+        "look_closer": [
+          {
+            "text": "The guest book's final page has a hurried note: 'we're in the library'.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A rack of brochures advertises a Noh theatre exhibit that never opened.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Muddy bootprints cross the marble toward the stairs.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and grand stair",
+            "text": "A faint dry sound carries from great hall and grand stair."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and grand stair",
+            "text": "Great hall and grand stair"
+          },
+          {
+            "zone_id": "cloakroom",
+            "zone": "Butler pantry and kitchen",
+            "text": "Butler pantry and kitchen"
+          },
+          {
+            "zone_id": "gift_shop",
+            "zone": "Museum shop",
+            "text": "Through to Museum shop"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "central_hall",
+        "name": "Great hall and grand stair",
+        "walk_order": 2,
+        "scene_feature": "Tall oak hall, a sweeping staircase, portraits and a stained-glass window.",
+        "read_aloud": "The great hall rises two storeys, oak-panelled and dim, with a sweeping staircase curling to a stained-glass window whose colours bleed weakly across the steps. Portraits of stern men and women watch from the walls. Dead chandeliers hang heavy overhead. The air smells of beeswax and dust. At the foot of the stairs a Persian rug has been dragged askew and a smear of dark stains leads up. A tall clock stands stopped at twenty past three.",
+        "look_closer": [
+          {
+            "text": "The staircase is wide enough to barricade; someone began to.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "One portrait frame hides a small alcove behind one.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The clock's case holds a key taped behind the pendulum.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "conservation_lab",
+            "zone": "Bakst Theatre",
+            "text": "A faint dry sound carries from bakst theatre."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "conservation_lab",
+            "zone": "Bakst Theatre",
+            "text": "Through to Bakst Theatre"
+          },
+          {
+            "zone_id": "gallery_east",
+            "zone": "Arms and armor gallery",
+            "text": "Arms and armor gallery"
+          },
+          {
+            "zone_id": "gallery_west",
+            "zone": "Drawing and dining rooms",
+            "text": "Drawing and dining rooms"
+          },
+          {
+            "zone_id": "lobby",
+            "zone": "Entrance hall",
+            "text": "Through to Entrance hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "gallery_east",
+        "name": "Arms and armor gallery",
+        "walk_order": 3,
+        "scene_feature": "Glass cases of antique swords, daggers, a few suits of armor and pistols, with a Japanese room beyond.",
+        "read_aloud": "Glass cases line this long room, and in them swords, daggers, helmets and a few pistols rest on faded velvet. Several cases have been smashed and the cloth hangs empty. Suits of armour stand in the corners, a mailed arm missing from one. A rope barrier lies tangled across the floor. Beyond an archway a Japanese room shows paper screens and lacquer in a hush of dust. The smell is brass polish and old metal. Floor tiles creak in the dark.",
+        "look_closer": [
+          {
+            "text": "Several swords and daggers remain in intact cases, labelled in a neat hand.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A cabinet of netsuke carvings sits untouched in the Japanese room.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The labels give each piece a date and donor; some names are the town's old families.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and grand stair",
+            "text": "A faint dry sound carries from great hall and grand stair."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and grand stair",
+            "text": "Great hall and grand stair"
+          },
+          {
+            "zone_id": "staff_offices",
+            "zone": "Curator offices",
+            "text": "Through to Curator offices"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "gallery_west",
+        "name": "Drawing and dining rooms",
+        "walk_order": 4,
+        "scene_feature": "Gilded Age drawing and dining rooms: chandeliers, a long table and silver left set.",
+        "read_aloud": "A drawing room and dining room opening into each other, grand and ruined. A long table is set for a dinner that never came, silver and glass gone grey with dust. Chandeliers hang with cobweb. Curtains hang half-torn from a bay window, letting a ribbon of daylight lie across the floor. A grand piano has its lid up and one string snapped. Someone has dragged chairs to the doors, then left. The room smells of cold ashes and candle wax.",
+        "look_closer": [
+          {
+            "text": "Silver service on the sideboard is heavy and sellable, if anyone cared.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A decanter of old brandy sits behind the sideboard door.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The chairs stacked against the door have been shifted from the outside.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and grand stair",
+            "text": "A faint dry sound carries from great hall and grand stair."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and grand stair",
+            "text": "Great hall and grand stair"
+          },
+          {
+            "zone_id": "collections_storage",
+            "zone": "Rare book stacks",
+            "text": "Rare book stacks"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "collections_storage",
+        "name": "Rare book stacks",
+        "walk_order": 5,
+        "scene_feature": "Dark library stacks of leather spines, glass cases and cold, dry air.",
+        "read_aloud": "The library stacks are dark and cold, a labyrinth of tall wooden shelves and glass-fronted cases that tower overhead. Leather spines glitter dully in the gloom of your light. The air is dry, with the scent of old paper and vellum. A reading table is strewn with open folios and a scatter of pencils. A rolling ladder stands partway along a shelf, where someone left it. Water stains on the ceiling show the roof has begun to fail.",
+        "look_closer": [
+          {
+            "text": "Rare books are worthless now, but their bindings burn very slowly.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A librarian's cart holds a folded map of Baltimore and a half-eaten sandwich.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The ladder has been wedged against a door, as if to hold it shut.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "conservation_lab",
+            "zone": "Bakst Theatre",
+            "text": "A faint dry sound carries from bakst theatre."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "conservation_lab",
+            "zone": "Bakst Theatre",
+            "text": "Through to Bakst Theatre"
+          },
+          {
+            "zone_id": "gallery_west",
+            "zone": "Drawing and dining rooms",
+            "text": "Drawing and dining rooms"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "conservation_lab",
+        "name": "Bakst Theatre",
+        "walk_order": 6,
+        "scene_feature": "A tiny jewel-box theatre painted in blues and golds, with a proscenium stage and a few rows of seats.",
+        "read_aloud": "A jewel-box theatre painted in deep blues and golds, with a small proscenium stage and a handful of gilt-edged seats. Painted figures cavort across the walls in faded grandeur. The curtain is drawn, the footlights dark. Dust sleeps in the velvet seats. On the stage a single chair faces the audience, and on the chair is a bundle of blankets. The theatre is perfectly still, an intimate and unnerving hush.",
+        "look_closer": [
+          {
+            "text": "Behind the curtain the stage has a trapdoor to the cellar.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A stack of costume trunks lies in the wings.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The blankets on the stage chair are warm to the touch.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and grand stair",
+            "text": "A faint dry sound carries from great hall and grand stair."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and grand stair",
+            "text": "Great hall and grand stair"
+          },
+          {
+            "zone_id": "collections_storage",
+            "zone": "Rare book stacks",
+            "text": "Rare book stacks"
+          },
+          {
+            "zone_id": "staff_offices",
+            "zone": "Curator offices",
+            "text": "Through to Curator offices"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "staff_offices",
+        "name": "Curator offices",
+        "walk_order": 7,
+        "scene_feature": "Desks, card catalogues and a locked cabinet of keys.",
+        "read_aloud": "A corridor of small offices, each with a desk, a green-shaded lamp and a card catalogue. Doors stand open in a row. Papers litter the floor; a swivel chair lies on its side. On one desk a mug of tea has dried to a stain. A bulletin board shows a faded staff rota and a notice about an upcoming exhibition. A key cabinet on the wall hangs open and bare. The air is stale and your footsteps sound like a trespass.",
+        "look_closer": [
+          {
+            "text": "The rota names who held the keys to the gallery cases.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A drawer holds a flashlight and a half-roll of batteries.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A window gives a view of the gardens and the driveway.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "conservation_lab",
+            "zone": "Bakst Theatre",
+            "text": "A faint dry sound carries from bakst theatre."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "conservation_lab",
+            "zone": "Bakst Theatre",
+            "text": "Through to Bakst Theatre"
+          },
+          {
+            "zone_id": "gallery_east",
+            "zone": "Arms and armor gallery",
+            "text": "Arms and armor gallery"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "gift_shop",
+        "name": "Museum shop",
+        "walk_order": 8,
+        "scene_feature": "Postcards, totes and a till behind a counter.",
+        "read_aloud": "The museum shop is a pretty, ruined little room. Postcards, tote bags and tea towels printed with the mansion's face lie across the floor. The till gapes open, its drawer empty. A rack of catalogues has been knocked over, and a small stuffed owl on the counter watches with glass eyes. A sign promises a members' discount in cheerful curly type. The place smells of lavender soap and mouse. Nothing here is worth anything now except the water bottles under the counter.",
+        "look_closer": [
+          {
+            "text": "Water bottles and snacks sit in a box under the counter.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A rack of reproduction letter openers lies scattered.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A note behind the till: 'staff meet at the rear stair'.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Entrance hall",
+            "text": "A faint dry sound carries from entrance hall."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Entrance hall",
+            "text": "Through to Entrance hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "cloakroom",
+        "name": "Butler pantry and kitchen",
+        "walk_order": 9,
+        "scene_feature": "Service corridor, pantry shelves and a cold black range.",
+        "read_aloud": "A service passage of whitewashed brick runs here, with a butler's pantry and the cold hulk of a black iron range. Pans hang from hooks, a dumbwaiter's door gapes open at waist height, and a table is dusted with spilled flour. The air smells of old soot and mice. A back door to the garden stands open, banging faintly in the wind. A pair of aprons hang on pegs, and in the pantry cupboards a few tins still sit in neat rows.",
+        "look_closer": [
+          {
+            "text": "The pantry still has tins, flour and dry pasta.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The dumbwaiter shaft leads up to the great hall.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A kitchen knife block holds a cleaver and a boning knife.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Entrance hall",
+            "text": "A faint dry sound carries from entrance hall."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Entrance hall",
+            "text": "Through to Entrance hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "collections_storage",
+          "conservation_lab",
+          "staff_offices",
+          "gallery_west",
+          "central_hall",
+          "gallery_east",
+          "gift_shop",
+          "lobby",
+          "cloakroom"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

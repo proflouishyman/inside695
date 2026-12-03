@@ -1,0 +1,574 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_056",
+  "title": "Holabird Avenue logistics warehouse, Dundalk (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_056",
+    "title": "Holabird Avenue logistics warehouse, Dundalk (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "Truck yard",
+        "scene_feature": "Fenced truck yard with trailers backed to the dock, a gate and a guard hut.",
+        "layout": {
+          "x": 1455,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "loading_dock",
+        "name": "Dock doors",
+        "scene_feature": "A row of roll-up dock doors, some open, with levellers and trailers still backed in.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "records_room",
+        "name": "Dispatch records room",
+        "scene_feature": "Filing cabinets, a copier and clipboards of bills of lading.",
+        "layout": {
+          "x": 335,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "office_closet",
+        "name": "Supply closet",
+        "scene_feature": "Pallet wrap, strapping, label rolls and cleaning gear.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "front_office",
+        "name": "Dispatch office",
+        "scene_feature": "Dispatcher's desks, a wall map of routes and a whiteboard of loads.",
+        "layout": {
+          "x": 1175,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Warehouse floor",
+        "scene_feature": "Tall racks of pallets under steel beams; forklifts and pallet jacks stranded in the aisles.",
+        "layout": {
+          "x": 615,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "yard",
+        "front_office"
+      ],
+      [
+        "yard",
+        "warehouse_floor"
+      ],
+      [
+        "front_office",
+        "office_closet"
+      ],
+      [
+        "office_closet",
+        "records_room"
+      ],
+      [
+        "loading_dock",
+        "warehouse_floor"
+      ],
+      [
+        "loading_dock",
+        "records_room"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_056",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_056",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_056",
+    "title": "Holabird Avenue logistics warehouse, Dundalk (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "Truck yard",
+        "walk_order": 1,
+        "scene_feature": "Fenced truck yard with trailers backed to the dock, a gate and a guard hut.",
+        "read_aloud": "A fenced truck yard, flat and hot, with trailers backed up at the dock like cattle at a trough and a few cabs left with their doors wide. A guard hut by the gate has a slumped chair inside. Papers have blown against the fence in drifts. Heat shimmers off the gravel and the smell of rotten food drifts out of the nearest trailer, thick enough to taste. Somewhere beyond the fence a gull cries. On one trailer door someone has painted a destination in white letters, then crossed it out.",
+        "look_closer": [
+          {
+            "text": "The crossed-out destination on the trailer door.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The guard hut's chair and logbook.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Warehouse floor",
+            "text": "Shrink-wrap crackles in the draught."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Dispatch office",
+            "text": "To Dispatch office"
+          },
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Warehouse floor",
+            "text": "To Warehouse floor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "front_office",
+        "name": "Dispatch office",
+        "walk_order": 2,
+        "scene_feature": "Dispatcher's desks, a wall map of routes and a whiteboard of loads.",
+        "read_aloud": "A long room of grey desks facing a wall map pinned with coloured string for routes. A whiteboard lists loads by trailer number, the last rows wiped and rewritten twice in a shaky hand. Phones lie off their cradles. A radio on a shelf hisses faintly where a battery is dying. Cold coffee, a tipped chair, a coat on the floor. Through the window the dock doors show as black rectangles. A door at the back is propped with a box, and from beyond it comes the sound of something dry rustling.",
+        "look_closer": [
+          {
+            "text": "The whiteboard of last loads.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The dying radio on the shelf.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply closet",
+            "text": "A faint dry scrape, then nothing."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply closet",
+            "text": "To Supply closet"
+          },
+          {
+            "zone_id": "yard",
+            "zone": "Truck yard",
+            "text": "To Truck yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Warehouse floor",
+        "walk_order": 3,
+        "scene_feature": "Tall racks of pallets under steel beams; forklifts and pallet jacks stranded in the aisles.",
+        "read_aloud": "A huge dim space, the roof lost in gloom, with racks four pallets high stretching into the dark. Shrink-wrap crackles in the draught. Pallets hold cases of water, jars, boxed cereal and cartons you cannot make out, and some have split, spilling cans across the concrete. Forklifts and pallet jacks are stranded in the aisles with keys still in them. In the cold bay at the back, the air is warm, sweet and ruined. Beyond the nearest rack something heavy shifts, and the whole row seems to listen.",
+        "look_closer": [
+          {
+            "text": "The split pallets of cans in the aisles.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The warm, ruined air from the cold bay.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Dock doors",
+            "text": "A trailer door ticks in the wind."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Dock doors",
+            "text": "To Dock doors"
+          },
+          {
+            "zone_id": "yard",
+            "zone": "Truck yard",
+            "text": "To Truck yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "loading_dock",
+        "name": "Dock doors",
+        "walk_order": 4,
+        "scene_feature": "A row of roll-up dock doors, some open, with levellers and trailers still backed in.",
+        "read_aloud": "A row of roll-up doors, three open and the rest shut, with a long concrete platform, rubber bumpers and dock levellers lying at odd angles. Trailers are still backed in; one has its ramp down and its cargo spilled across the boards. Yellow bollards are scarred. Light cuts through the open doors in long bars and the dust turns in them. Someone has chalked tally marks on a pillar, a long row, then stopped. A hand truck rests on its side, wheels still, and by it lies a boot, empty and unlaced.",
+        "look_closer": [
+          {
+            "text": "The tally marks chalked on the pillar.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The trailer with its ramp down and cargo spilled.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Warehouse floor",
+            "text": "Shrink-wrap crackles in the draught."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "records_room",
+            "zone": "Dispatch records room",
+            "text": "To Dispatch records room"
+          },
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Warehouse floor",
+            "text": "To Warehouse floor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "records_room",
+        "name": "Dispatch records room",
+        "walk_order": 5,
+        "scene_feature": "Filing cabinets, a copier and clipboards of bills of lading.",
+        "read_aloud": "A tight room of grey filing cabinets, drawers half out, spilling sheaves of bills of lading and delivery receipts. A copier sits with its lid up. A corkboard holds a driver rota, a schedule marked with a red pen, and a hand-written sheet headed FINAL LOADS with times and destinations, not in the printed style. The floor is ankle deep in paper. A coffee cup rests on a cabinet, and a lanyard hangs from a drawer pull. It is warm in here and quiet, and the paper smells faintly of damp and mouse.",
+        "look_closer": [
+          {
+            "text": "The FINAL LOADS sheet on the corkboard.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The lanyard on the drawer pull.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Dock doors",
+            "text": "A trailer door ticks in the wind."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Dock doors",
+            "text": "To Dock doors"
+          },
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply closet",
+            "text": "To Supply closet"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "office_closet",
+        "name": "Supply closet",
+        "walk_order": 6,
+        "scene_feature": "Pallet wrap, strapping, label rolls and cleaning gear.",
+        "read_aloud": "A narrow closet that smells of plastic and cardboard. Rolls of pallet wrap and strapping, label tape, box cutters in a tray, work gloves in a bin. A broom, a mop, jugs of floor cleaner. Someone has been sleeping here: a flattened cardboard bed, a rolled hi-vis vest for a pillow, and a wrapper from a vending-machine snack. A small battery lantern stands on the shelf, off. The door has a hook lock on the inside, and there are fingernail scratches on the outside of it.",
+        "look_closer": [
+          {
+            "text": "The cardboard bed and the hi-vis vest pillow.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The scratches on the outside of the door.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "front_office",
+            "zone": "Dispatch office",
+            "text": "Wind ticks through a loose panel."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Dispatch office",
+            "text": "To Dispatch office"
+          },
+          {
+            "zone_id": "records_room",
+            "zone": "Dispatch records room",
+            "text": "To Dispatch records room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "loading_dock",
+          "records_room",
+          "warehouse_floor",
+          "office_closet",
+          "front_office",
+          "yard"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

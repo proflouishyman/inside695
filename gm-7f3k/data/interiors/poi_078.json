@@ -1,0 +1,832 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_078",
+  "title": "Waverly apartment building, Greenmount Avenue (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_078",
+    "title": "Waverly apartment building, Greenmount Avenue (interior)",
+    "zones": [
+      {
+        "id": "shop",
+        "name": "Shop",
+        "scene_feature": "Counter, shelves, a security gate and a shop window facing the street.",
+        "layout": {
+          "x": 1330,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "back_yard",
+        "name": "Back yard",
+        "scene_feature": "Walled yard with a shed, a back gate and a fire-escape ladder.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "storeroom",
+        "name": "Storeroom",
+        "scene_feature": "Stock, a sink and a back door to the yard.",
+        "layout": {
+          "x": 480,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_entry",
+        "name": "Flat entry and stair foot",
+        "scene_feature": "Narrow hall with mailboxes and the stair up to the flat.",
+        "layout": {
+          "x": 905,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_bath",
+        "name": "Bathroom",
+        "scene_feature": "Clawfoot tub, mildewed tile and a small window.",
+        "layout": {
+          "x": 55,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_bedroom",
+        "name": "Bedroom",
+        "scene_feature": "Iron bed, a closet and a window over the yard.",
+        "layout": {
+          "x": 480,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_landing",
+        "name": "Flat landing",
+        "scene_feature": "Top of the stairs, coats on hooks and a door to the flat.",
+        "layout": {
+          "x": 905,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_living",
+        "name": "Living room and kitchenette",
+        "scene_feature": "Sofa, a small kitchen and a bay window over the street.",
+        "layout": {
+          "x": 1330,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "shop",
+        "flat_entry"
+      ],
+      [
+        "shop",
+        "storeroom"
+      ],
+      [
+        "storeroom",
+        "back_yard"
+      ],
+      [
+        "storeroom",
+        "flat_entry"
+      ],
+      [
+        "flat_entry",
+        "flat_landing"
+      ],
+      [
+        "flat_landing",
+        "flat_living"
+      ],
+      [
+        "flat_landing",
+        "flat_bath"
+      ],
+      [
+        "flat_living",
+        "flat_bedroom"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_078",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_078",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_078",
+    "title": "Waverly apartment building, Greenmount Avenue (interior)",
+    "zones": [
+      {
+        "id": "shop",
+        "name": "Shop",
+        "walk_order": 1,
+        "scene_feature": "Counter, shelves, a security gate and a shop window facing the street.",
+        "read_aloud": "The shop window faces Greenmount Avenue behind a rolled-down security gate, bent where someone tried to lift it. Inside is dim and smells of old coffee and stale air. A counter runs along one wall, a cash register hangs open and empty, and the shelves lean, half-stripped, with a few dented cans and a rack of faded greeting cards. A fan of flyers lies by the door. Light seeps through the window slats in dusty bars, and the street outside is utterly silent.",
+        "look_closer": [
+          {
+            "text": "A security gate.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A shop window facing the street.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The dust is disturbed in places, and in others it has not been touched in days.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "A faint creak and the tick of settling timber carry through from here."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "Doorway to the next room"
+          },
+          {
+            "zone_id": "storeroom",
+            "zone": "Storeroom",
+            "text": "Doorway to Storeroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: careful searching. Noticeable (1 on d6): forcing doors, knocking furniture, dropping gear."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day 14: no grid power since Day 9."
+          ],
+          "complication": "A loose board or rusted hinge gives a sudden loud creak.",
+          "sources": [
+            "Round 10: real neighbourhood and building type; interior invented"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_entry",
+        "name": "Flat entry and stair foot",
+        "walk_order": 2,
+        "scene_feature": "Narrow hall with mailboxes and the stair up to the flat.",
+        "read_aloud": "A narrow hall at the foot of a steep stair, a wall of dented mailboxes beside you. Some are open, one stuffed with paper to the lip. Plain linoleum, a bike chained to the radiator, a faint smell of mildew and cooked onion long gone cold. The stair goes up into black. On the third step a boot lies on its side, laces trailing. Nothing moves above, but something on the second floor ticks, once, like a heel on a floorboard.",
+        "look_closer": [
+          {
+            "text": "Narrow hall with mailboxes.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The stair up to the flat.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The dust is disturbed in places, and in others it has not been touched in days.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "shop",
+            "zone": "Shop",
+            "text": "A faint creak and the tick of settling timber carry through from here."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "shop",
+            "zone": "Shop",
+            "text": "Doorway to Shop"
+          },
+          {
+            "zone_id": "storeroom",
+            "zone": "Storeroom",
+            "text": "Doorway to Storeroom"
+          },
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "Doorway to Flat landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: careful searching. Noticeable (1 on d6): forcing doors, knocking furniture, dropping gear."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day 14: no grid power since Day 9."
+          ],
+          "complication": "A loose board or rusted hinge gives a sudden loud creak.",
+          "sources": [
+            "Round 10: real neighbourhood and building type; interior invented"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_landing",
+        "name": "Flat landing",
+        "walk_order": 3,
+        "scene_feature": "Top of the stairs, coats on hooks and a door to the flat.",
+        "read_aloud": "The stair tops out in a cramped landing with coats on hooks and one slipper on the floor. A single door stands ajar into the flat, and through it comes a thin stripe of light and a smell of damp and old tea. The paint on the wall is scored with long shallow scratches at the height of your shoulder. The floor beneath you flexes and creaks; you feel it carry your weight down into the shop below.",
+        "look_closer": [
+          {
+            "text": "Top of the stairs.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Coats on hooks.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A door to the flat.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "A faint creak and the tick of settling timber carry through from here."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "Doorway to the next room"
+          },
+          {
+            "zone_id": "flat_living",
+            "zone": "Living room and kitchenette",
+            "text": "Doorway to Living room and kitchenette"
+          },
+          {
+            "zone_id": "flat_bath",
+            "zone": "Bathroom",
+            "text": "Doorway to Bathroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: careful searching. Noticeable (1 on d6): forcing doors, knocking furniture, dropping gear."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day 14: no grid power since Day 9."
+          ],
+          "complication": "A loose board or rusted hinge gives a sudden loud creak.",
+          "sources": [
+            "Round 10: real neighbourhood and building type; interior invented"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_living",
+        "name": "Living room and kitchenette",
+        "walk_order": 4,
+        "scene_feature": "Sofa, a small kitchen and a bay window over the street.",
+        "read_aloud": "A cramped living room with a small kitchenette, a sofa heaped with blankets and a bay window over Greenmount Avenue, its curtain half-drawn. The room is cold and tidy, and wrong: plates on the table, a mug with a skin on the tea. Out the window the avenue lies empty, cars parked askew, a traffic light dark on its arm. A radio sits on the sill with its battery cover off and no batteries.",
+        "look_closer": [
+          {
+            "text": "A small kitchen.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A bay window over the street.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The dust is disturbed in places, and in others it has not been touched in days.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "A faint creak and the tick of settling timber carry through from here."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "Doorway to Flat landing"
+          },
+          {
+            "zone_id": "flat_bedroom",
+            "zone": "Bedroom",
+            "text": "Doorway to Bedroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: careful searching. Noticeable (1 on d6): forcing doors, knocking furniture, dropping gear."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day 14: no grid power since Day 9."
+          ],
+          "complication": "A loose board or rusted hinge gives a sudden loud creak.",
+          "sources": [
+            "Round 10: real neighbourhood and building type; interior invented"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_bedroom",
+        "name": "Bedroom",
+        "walk_order": 5,
+        "scene_feature": "Iron bed, a closet and a window over the yard.",
+        "read_aloud": "An iron bed with a quilt pulled to the pillow, a closet door slightly open and a window over the back yard. The window sash is propped with a book, and a draught moves the curtain. On the nightstand are a prayer card, a flashlight and a glass of water that has not been touched in days. Under the bed, something shifts and goes still. The room smells of lavender and, underneath, of the sickroom.",
+        "look_closer": [
+          {
+            "text": "A window over the yard.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The dust is disturbed in places, and in others it has not been touched in days.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Marks on the walls and floor tell a little of who was here last.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_living",
+            "zone": "Living room and kitchenette",
+            "text": "A faint creak and the tick of settling timber carry through from here."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_living",
+            "zone": "Living room and kitchenette",
+            "text": "Doorway to Living room and kitchenette"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: careful searching. Noticeable (1 on d6): forcing doors, knocking furniture, dropping gear."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day 14: no grid power since Day 9."
+          ],
+          "complication": "A loose board or rusted hinge gives a sudden loud creak.",
+          "sources": [
+            "Round 10: real neighbourhood and building type; interior invented"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "storeroom",
+        "name": "Storeroom",
+        "walk_order": 6,
+        "scene_feature": "Stock, a sink and a back door to the yard.",
+        "read_aloud": "Stock cartons, a deep sink and a rear door to the yard. The back room is colder than the shop, lit by a crack under the door. Boxes have been torn open and stripped, and the floor is littered with torn cellophane. A mop bucket stands in the corner, filled with grey water. The rear door is bolted, but someone has scratched a message into the paint: a date, and the word OUT.",
+        "look_closer": [
+          {
+            "text": "A back door to the yard.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The dust is disturbed in places, and in others it has not been touched in days.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Marks on the walls and floor tell a little of who was here last.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "shop",
+            "zone": "Shop",
+            "text": "A faint creak and the tick of settling timber carry through from here."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "shop",
+            "zone": "Shop",
+            "text": "Doorway to Shop"
+          },
+          {
+            "zone_id": "back_yard",
+            "zone": "Back yard",
+            "text": "Doorway to Back yard"
+          },
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "Doorway to the next room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: careful searching. Noticeable (1 on d6): forcing doors, knocking furniture, dropping gear."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day 14: no grid power since Day 9."
+          ],
+          "complication": "A loose board or rusted hinge gives a sudden loud creak.",
+          "sources": [
+            "Round 10: real neighbourhood and building type; interior invented"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "back_yard",
+        "name": "Back yard",
+        "walk_order": 7,
+        "scene_feature": "Walled yard with a shed, a back gate and a fire-escape ladder.",
+        "read_aloud": "Walled yard with a shed, a back gate and a fire-escape ladder. It is dark here, with only a grey seep of daylight through the cracks, and the dust lies thick. Since the power died there has been no hum, no light and no voice, only the small sounds of a building settling and the faint smell of a place left to rot while its people ran, hid or died, and every board you step on answers you.",
+        "look_closer": [
+          {
+            "text": "Walled yard with a shed.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A fire-escape ladder.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The dust is disturbed in places, and in others it has not been touched in days.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "storeroom",
+            "zone": "Storeroom",
+            "text": "A faint creak and the tick of settling timber carry through from here."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "storeroom",
+            "zone": "Storeroom",
+            "text": "Doorway to Storeroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: careful searching. Noticeable (1 on d6): forcing doors, knocking furniture, dropping gear."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day 14: no grid power since Day 9."
+          ],
+          "complication": "A loose board or rusted hinge gives a sudden loud creak.",
+          "sources": [
+            "Round 10: real neighbourhood and building type; interior invented"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_bath",
+        "name": "Bathroom",
+        "walk_order": 8,
+        "scene_feature": "Clawfoot tub, mildewed tile and a small window.",
+        "read_aloud": "Clawfoot tub, mildewed tile and a small window. It is dark here, with only a grey seep of daylight through the cracks, and the dust lies thick. Since the power died there has been no hum, no light and no voice, only the small sounds of a building settling and the faint smell of a place left to rot while its people ran, hid or died, and every board you step on answers you.",
+        "look_closer": [
+          {
+            "text": "Mildewed tile.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A small window.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The dust is disturbed in places, and in others it has not been touched in days.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "A faint creak and the tick of settling timber carry through from here."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "Doorway to Flat landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: careful searching. Noticeable (1 on d6): forcing doors, knocking furniture, dropping gear."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day 14: no grid power since Day 9."
+          ],
+          "complication": "A loose board or rusted hinge gives a sudden loud creak.",
+          "sources": [
+            "Round 10: real neighbourhood and building type; interior invented"
+          ],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Shop below",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 500,
+        "zones": [
+          "back_yard",
+          "storeroom",
+          "flat_entry",
+          "shop"
+        ]
+      },
+      {
+        "id": "s2",
+        "label": "Flat above",
+        "x": 40,
+        "y": 555,
+        "w": 1720,
+        "h": 500,
+        "zones": [
+          "flat_bath",
+          "flat_bedroom",
+          "flat_landing",
+          "flat_living"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

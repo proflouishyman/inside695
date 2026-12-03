@@ -1,0 +1,669 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_010",
+  "title": "Sandtown-Winchester / Bolton Hill (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_010",
+    "title": "Sandtown-Winchester / Bolton Hill (interior)",
+    "zones": [
+      {
+        "id": "lobby",
+        "name": "Lobby and front desk",
+        "scene_feature": "Front desk, bulletin boards and the main doors.",
+        "layout": {
+          "x": 1255,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "locker_rooms",
+        "name": "Locker rooms",
+        "scene_feature": "Benches, steel lockers and a damp tile floor.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "equipment_storage",
+        "name": "Equipment storage",
+        "scene_feature": "Cages of balls, mats, folding tables and a trophy case.",
+        "layout": {
+          "x": 295,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "rec_offices",
+        "name": "Offices",
+        "scene_feature": "Program schedules, a first-aid kit and a petty-cash box.",
+        "layout": {
+          "x": 535,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "main_gym",
+        "name": "Main gym",
+        "scene_feature": "Basketball court, folding bleachers and a scoreboard stuck at 0-0.",
+        "layout": {
+          "x": 775,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "multipurpose_room",
+        "name": "Multipurpose room",
+        "scene_feature": "Stacked chairs, a mirror wall and a stack of mats.",
+        "layout": {
+          "x": 1015,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "snack_bar",
+        "name": "Snack bar and kitchen",
+        "scene_feature": "Counter, a dead fridge and a soda machine.",
+        "layout": {
+          "x": 1495,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "lobby",
+        "main_gym"
+      ],
+      [
+        "lobby",
+        "multipurpose_room"
+      ],
+      [
+        "lobby",
+        "snack_bar"
+      ],
+      [
+        "main_gym",
+        "locker_rooms"
+      ],
+      [
+        "main_gym",
+        "equipment_storage"
+      ],
+      [
+        "main_gym",
+        "rec_offices"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_010",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_010",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_010",
+    "title": "Sandtown-Winchester / Bolton Hill (interior)",
+    "zones": [
+      {
+        "id": "lobby",
+        "name": "Lobby and front desk",
+        "walk_order": 1,
+        "scene_feature": "Front desk, bulletin boards and the main doors.",
+        "read_aloud": "The doors are propped open with a brick and a dusty grey light lies across a front desk with a bell, a sign-in book and a bin of lost-and-found gloves. Bulletin boards are layered with flyers: basketball signup, tenant meetings, a coalition vote scrawled over in marker, and a hand-drawn map of the neighbourhood with blocks coloured in. A banner over the desk reads NOBODY GETS LEFT. Someone has stacked chairs in front of the inner doors, then pushed them aside. The air smells of floor polish gone sour.",
+        "look_closer": [
+          {
+            "text": "Bulletin boards are layered with flyers: basketball signup, tenant meetings, a coalition vote scrawled over in marker, and a hand-drawn map of the neighbourhood with blocks coloured in.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Someone has stacked chairs in front of the inner doors, then pushed them aside.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "A faint sound drifts from that way."
+          },
+          {
+            "zone_id": "multipurpose_room",
+            "zone": "Multipurpose room",
+            "text": "A faint sound drifts from that way."
+          },
+          {
+            "zone_id": "snack_bar",
+            "zone": "Snack bar and kitchen",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "To the Main gym"
+          },
+          {
+            "zone_id": "multipurpose_room",
+            "zone": "Multipurpose room",
+            "text": "To the Multipurpose room"
+          },
+          {
+            "zone_id": "snack_bar",
+            "zone": "Snack bar and kitchen",
+            "text": "To the Snack bar and kitchen"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing doors or knocking over stock carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of metal or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "locker_rooms",
+        "name": "Locker rooms",
+        "walk_order": 2,
+        "scene_feature": "Benches, steel lockers and a damp tile floor.",
+        "read_aloud": "Rows of dented steel lockers line a damp tile floor that smells of mildew and old sweat. Some lockers hang open, their contents tipped out: a sneaker, a towel, a half-eaten snack. A bench has been pulled across the doorway as a barricade, then shoved aside. In the dim, a puddle has formed under a dead showerhead, and your footsteps echo. On one locker door someone has scratched a tally of days, and a name, and an arrow pointing out.",
+        "look_closer": [
+          {
+            "text": "Some lockers hang open, their contents tipped out: a sneaker, a towel, a half-eaten snack.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "In the dim, a puddle has formed under a dead showerhead, and your footsteps echo.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "To the Main gym"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing doors or knocking over stock carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of metal or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "equipment_storage",
+        "name": "Equipment storage",
+        "walk_order": 3,
+        "scene_feature": "Cages of balls, mats, folding tables and a trophy case.",
+        "read_aloud": "A cage-fronted room of basketballs, mats, folding tables and a trophy case, its glass cracked, with its shelves picked bare. Someone has been taking the equipment for other uses: the first-aid mats gone, the whistles gone, a bat missing from the rack. Dust lies thick on the trophies, except for a clean ring where one stood. A clipboard reads LEND-OUT LOG with names and dates. The room is cold and close and smells of rubber.",
+        "look_closer": [
+          {
+            "text": "Someone has been taking the equipment for other uses: the first-aid mats gone, the whistles gone, a bat missing from the rack.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A clipboard reads LEND-OUT LOG with names and dates.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "To the Main gym"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing doors or knocking over stock carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of metal or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "rec_offices",
+        "name": "Offices",
+        "walk_order": 4,
+        "scene_feature": "Program schedules, a first-aid kit and a petty-cash box.",
+        "read_aloud": "A cramped office with filing cabinets, a desk and a corkboard of program schedules. The petty-cash box is open and empty; a first-aid kit has been taken and its wrapper left. A hand-drawn org chart on the whiteboard has names crossed out and re-written, and a second chart beneath it, in a different hand, with other names. Someone has underlined WHO DECIDES? twice. A radiator stands cold, and the window is covered with a blanket.",
+        "look_closer": [
+          {
+            "text": "The petty-cash box is open and empty; a first-aid kit has been taken and its wrapper left.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "twice.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "To the Main gym"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing doors or knocking over stock carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of metal or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "main_gym",
+        "name": "Main gym",
+        "walk_order": 5,
+        "scene_feature": "Basketball court, folding bleachers and a scoreboard stuck at 0-0.",
+        "read_aloud": "The gym opens up in front of you, a vast dim barn that smells of varnish and sleeping bodies. The scoreboard is stuck at 0-0. Rows of mats and blankets cover the court in neat lines, with chalk marks claiming family spaces. Pots and water jugs sit along the bleachers, and laundry hangs from the basketball hoops. Hand-lettered signs divide the floor: WEST SIDE, EAST SIDE. A few belongings lie abandoned, and a ball rolls slowly into a corner on its own.",
+        "look_closer": [
+          {
+            "text": "The scoreboard is stuck at 0-0.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Hand-lettered signs divide the floor: WEST SIDE, EAST SIDE.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "A faint sound drifts from that way."
+          },
+          {
+            "zone_id": "equipment_storage",
+            "zone": "Equipment storage",
+            "text": "A faint sound drifts from that way."
+          },
+          {
+            "zone_id": "locker_rooms",
+            "zone": "Locker rooms",
+            "text": "A faint sound drifts from that way."
+          },
+          {
+            "zone_id": "rec_offices",
+            "zone": "Offices",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "To the Lobby and front desk"
+          },
+          {
+            "zone_id": "equipment_storage",
+            "zone": "Equipment storage",
+            "text": "To the Equipment storage"
+          },
+          {
+            "zone_id": "locker_rooms",
+            "zone": "Locker rooms",
+            "text": "To the Locker rooms"
+          },
+          {
+            "zone_id": "rec_offices",
+            "zone": "Offices",
+            "text": "To the Offices"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing doors or knocking over stock carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of metal or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "multipurpose_room",
+        "name": "Multipurpose room",
+        "walk_order": 6,
+        "scene_feature": "Stacked chairs, a mirror wall and a stack of mats.",
+        "read_aloud": "A long room with a mirror wall and stacked chairs, repurposed as a clinic and a meeting space. A table has a basin, a roll of gauze and a handwritten schedule of who is sick and who is watching them. The mirrors show you your own pale faces. A whiteboard lists grievances in two columns under two names, and the arguments have spilled out into the margins. Stacked mats serve as a bed behind a curtain, and someone has left it hurriedly.",
+        "look_closer": [
+          {
+            "text": "A table has a basin, a roll of gauze and a handwritten schedule of who is sick and who is watching them.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A whiteboard lists grievances in two columns under two names, and the arguments have spilled out into the margins.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "To the Lobby and front desk"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing doors or knocking over stock carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of metal or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "snack_bar",
+        "name": "Snack bar and kitchen",
+        "walk_order": 7,
+        "scene_feature": "Counter, a dead fridge and a soda machine.",
+        "read_aloud": "A snack bar with a serving counter, a dead fridge and a soda machine, its glass cracked. The kitchen behind is a mess of pots, with a few cans lined up on a shelf and a tally chalked on the wall: FOOD, WATER, DAYS. The fridge hums nothing. The air is sweet and foul at once. A dented ladle hangs on a nail, and a hand-lettered sign says RATIONS BY FAMILY. A door to the lobby swings slowly on its hinge.",
+        "look_closer": [
+          {
+            "text": "The kitchen behind is a mess of pots, with a few cans lined up on a shelf and a tally chalked on the wall: FOOD, WATER, DAYS.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A dented ladle hangs on a nail, and a hand-lettered sign says RATIONS BY FAMILY.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "To the Lobby and front desk"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing doors or knocking over stock carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of metal or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "locker_rooms",
+          "equipment_storage",
+          "rec_offices",
+          "main_gym",
+          "multipurpose_room",
+          "lobby",
+          "snack_bar"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

@@ -1,0 +1,736 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_005",
+  "title": "Maryland Zoo (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_005",
+    "title": "Maryland Zoo (interior)",
+    "zones": [
+      {
+        "id": "main_gate",
+        "name": "Main gate and plaza",
+        "scene_feature": "Stone gateposts, a map board and a paved plaza at the street.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "woods_edge",
+        "name": "Woods and stream edge",
+        "scene_feature": "Tree line, a muddy stream bank and a trampled path.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "playground",
+        "name": "Playground",
+        "scene_feature": "Swings, a slide and sand with a lost shoe.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "ball_field",
+        "name": "Field",
+        "scene_feature": "Open grass with a backstop, goalposts and long weeds.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "picnic_grove",
+        "name": "Picnic grove",
+        "scene_feature": "Tables, grills and tall shade trees.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "park_path",
+        "name": "Main path",
+        "scene_feature": "Paved loop path with benches and lamp posts.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "maintenance_building",
+        "name": "Maintenance building",
+        "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "pavilion",
+        "name": "Pavilion",
+        "scene_feature": "Open roof on posts, picnic tables and a grill.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "park_path",
+        "playground"
+      ],
+      [
+        "park_path",
+        "ball_field"
+      ],
+      [
+        "park_path",
+        "picnic_grove"
+      ],
+      [
+        "park_path",
+        "main_gate"
+      ],
+      [
+        "park_path",
+        "pavilion"
+      ],
+      [
+        "park_path",
+        "maintenance_building"
+      ],
+      [
+        "woods_edge",
+        "ball_field"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_005",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_005",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_005",
+    "title": "Maryland Zoo (interior)",
+    "zones": [
+      {
+        "id": "main_gate",
+        "name": "Main gate and plaza",
+        "walk_order": 1,
+        "scene_feature": "Stone gateposts, a map board and a paved plaza at the street.",
+        "read_aloud": "The zoo's entrance plaza is quiet in a way no zoo should be. A ticket kiosk stands with its shutters down, a cartoon giraffe grinning from its side, and a map board shows a route marked YOU ARE HERE over a scrawl of dried mud. Strollers lie tipped on their sides. The wind carries a smell you do not expect: wet straw, rank fur, and under it something that has been dead a good while. From deep inside the grounds comes a single long call, a deep rumbling roar that rolls through the trees and dies. Nothing answers it. The turnstiles are locked, but the gate beside them stands ajar.",
+        "look_closer": [
+          {
+            "text": "The map board is scrawled with arrows and the word 'cats' circled twice.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A discarded keeper's radio on the kiosk floor still holds a faint battery light.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "A slow, heavy footfall on the gravel."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "To the main path"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Shouting at the gate brings answering calls from inside."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Escaped big animals (invented) hunt the path.",
+            "The gate is the safest way in."
+          ],
+          "complication": "A hoarse roar answers anything you call.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "woods_edge",
+        "name": "Woods and stream edge",
+        "walk_order": 2,
+        "scene_feature": "Tree line, a muddy stream bank and a trampled path.",
+        "read_aloud": "The path ends at a tree line, and the Maryland woods begin: oak and tulip poplar, a muddy stream bank, ferns, wet leaves. Fallen log fences mark where the wilderness exhibits once began, and now the wire is torn and hangs from a post. The air smells of mud and animal. Tracks cross the soft earth, big pads and small hooves together, and something has been dragged through the reeds. A black-and-white shape moves among the trunks, then is gone, and the birds that were singing suddenly stop. The stream runs brown and loud, and its noise covers whatever approaches.",
+        "look_closer": [
+          {
+            "text": "Fresh tracks lead to the water: big cat pads, bear-sized prints, a wolf.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A torn keeper's jacket hangs from a bush; its pocket holds a radio and keys.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "ball_field",
+            "zone": "Field",
+            "text": "Rustle of long grass."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "ball_field",
+            "zone": "Field",
+            "text": "To the savanna field"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The stream masks sound; the woods swallow it."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Escaped native-wildlife exhibits (invented): black bear, river otters, bobcat.",
+            "Zombies mix with the wild animals."
+          ],
+          "complication": "The birds stop singing, all at once.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "playground",
+        "name": "Playground",
+        "walk_order": 3,
+        "scene_feature": "Swings, a slide and sand with a lost shoe.",
+        "read_aloud": "A children's zoo, built small. Painted fiberglass animals stand in a ring, a slide shaped like a turtle, a barn with half-doors, and a sandy pen where goats and a pot-bellied pig once wandered. The sand holds a lost shoe, a juice box, and a pair of child's sunglasses. The goat pen's gate hangs open and its hay is trampled flat. A smell of old straw and animal droppings hangs thick. In the barn's dimness a pale shape lies curled in the straw, breathing slowly, and a smaller one lies beside it very still. The place is horribly cheerful, still painted blue and yellow and red.",
+        "look_closer": [
+          {
+            "text": "The pen's feed bucket is half full of pellets and has been guarded by something recently.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A zip-lock bag of keepers' lunches hangs from the barn hook.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "The slow scrape of a hoof."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "To the main path"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "A child's toy that squeaks can be heard from the whole loop."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The animals here are not dangerous; a goat herd (invented) may follow the party.",
+            "A dormant family sits in the barn."
+          ],
+          "complication": "A goat bleats from the shadows, loud and sudden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "ball_field",
+        "name": "Field",
+        "walk_order": 4,
+        "scene_feature": "Open grass with a backstop, goalposts and long weeds.",
+        "read_aloud": "The path opens onto a wide grassy field ringed by tall moat walls and a rail, long weeds nodding where lions and zebras once drew crowds. The grass is trampled flat in a broad track, the kind a herd makes. A small hut stands at the far end with its door torn off, and a bench has been dragged into the middle of the grass. The air smells of dung and heat and dust. A line of giraffes would stand in the distance, but only one is visible, standing perfectly still, head turned toward you, watching, and very far away a second shape lies on its side in the grass, not moving at all.",
+        "look_closer": [
+          {
+            "text": "The trampled track leads toward the woods, where something large has gone.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The torn door of the hut lies thirty feet away, bent as if by a great weight.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "woods_edge",
+            "zone": "Woods and stream edge",
+            "text": "A deep, rumbling call."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "To the main path"
+          },
+          {
+            "zone_id": "woods_edge",
+            "zone": "Woods and stream edge",
+            "text": "To the woods and stream"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Open ground: any noise carries to the woods."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The giraffe is real and alive: harmless but spooked by noise.",
+            "A starving large predator lurks at the field's edge."
+          ],
+          "complication": "The giraffe bolts; a zombie group is flushed from the grass.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "picnic_grove",
+        "name": "Picnic grove",
+        "walk_order": 5,
+        "scene_feature": "Tables, grills and tall shade trees.",
+        "read_aloud": "A grove of tall shade trees stands over rows of wooden picnic tables, their tops gone green with moss. Grills sit rusting in a line, and a bin has been tipped over, trash strewn in a long trail. Paper plates and plastic forks lie rotting on a table as if the meal were still being served. The light is dim and mottled and the air smells of old smoke and wet bark. Someone has hung a tarp between two trees and slept under it; the ashes of a fire still sit in a ring of stones. A sleeping bag lies half unrolled, and a single child's boot stands beside it, upright, as if waiting.",
+        "look_closer": [
+          {
+            "text": "The campfire ashes are cold but not old: someone slept here within a few days.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A thermos in the tarp's shelter holds a mouthful of water and a note: DON'T GO TO THE CATS.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "A twig snaps."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "To the main path"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "A fire is visible through the trees."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The sleeper (invented, Mara Pell, a zoo keeper) hides in the pavilion.",
+            "The note warns of the big cats."
+          ],
+          "complication": "A branch cracks overhead and a heavy shape drops.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "park_path",
+        "name": "Main path",
+        "walk_order": 6,
+        "scene_feature": "Paved loop path with benches and lamp posts.",
+        "read_aloud": "The zoo's main path runs between ranked exhibits, wide and paved, curving among trees. Signs point in a dozen directions: PENGUIN COAST, AFRICAN JOURNEY, CHILDREN'S ZOO, TRAIN. A bench sits at each bend, and a lamp post holds a cracked hanging basket of dead flowers. Fur and feathers drift along the gutters. The pavement is dark with stains. The wind has a peculiar hollow sound here, passing through empty enclosures, and in the near distance an ostrich-like call booms once and echoes. The path forks ahead, a shortcut of trampled grass to one side. The silence between the calls is enormous.",
+        "look_closer": [
+          {
+            "text": "Every direction sign has been scratched with claw marks at hip height.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Paw prints in the dust trace a circuit around the loop.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gate",
+            "zone": "Main gate and plaza",
+            "text": "The gate hinge creaking."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "playground",
+            "zone": "Playground",
+            "text": "To the children's zoo"
+          },
+          {
+            "zone_id": "ball_field",
+            "zone": "Field",
+            "text": "To the savanna field"
+          },
+          {
+            "zone_id": "picnic_grove",
+            "zone": "Picnic grove",
+            "text": "To the picnic grove"
+          },
+          {
+            "zone_id": "main_gate",
+            "zone": "Main gate and plaza",
+            "text": "To the main gate"
+          },
+          {
+            "zone_id": "pavilion",
+            "zone": "Pavilion",
+            "text": "To the train pavilion"
+          },
+          {
+            "zone_id": "maintenance_building",
+            "zone": "Maintenance building",
+            "text": "To the keepers' building"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The paved loop carries footsteps and echoes widely."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The hub of all routes; patrolled by an escaped predator (invented).",
+            "Signs help players find the penguins, the train and the keepers' building."
+          ],
+          "complication": "A claw rake across metal rings out ahead.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "maintenance_building",
+        "name": "Maintenance building",
+        "walk_order": 7,
+        "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
+        "read_aloud": "A low concrete-block building behind the exhibits, painted green and tucked behind a screen of trees. Inside it is cold and smells of disinfectant and old fish. A wheeled cart holds buckets, a hose, and a row of rubber boots. A break table has two mugs, a spread of keys, and a whiteboard of animal feed charts, with names crossed off one by one. A chest freezer in the corner hums no more, and when you lift its lid the stench rolls out. At the back a heavy steel cage with a keypad lock stands, empty and bent outward, its bars bright where something large has torn through.",
+        "look_closer": [
+          {
+            "text": "The feed chart lists every animal and its diet; the last entry is dated on a Day-3 date.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A steel cabinet holds tranquilizer darts and a dart rifle, locked.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "Scraping at the bars."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "To the main path"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The chest freezer lid slamming would carry to the path."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Real animal-control gear (invented): dart rifle, nets, heavy gloves.",
+            "The keypad cage once held a large predator."
+          ],
+          "complication": "The cabinet's lock gives way and the cage door clangs.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "pavilion",
+        "name": "Pavilion",
+        "walk_order": 8,
+        "scene_feature": "Open roof on posts, picnic tables and a grill.",
+        "read_aloud": "An open-sided pavilion with a green roof on wooden posts, benches along its edge and the dust-covered shell of a small train waiting at a platform. The cars are painted in cheery colors, their wheels rusted. A carousel stands nearby under its own canopy, the horses frozen mid-gallop, their poles crooked. Painted manes and gilded saddles show dull in the gray light. Birds have nested in the roof beams. The air smells of old oil and straw. On the platform a keeper's coat lies folded over a bench, with a thermos, a radio, and a cleaning cloth, as though its owner had only just stepped away.",
+        "look_closer": [
+          {
+            "text": "The train's engine compartment holds a working battery and a coil of cable.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The carousel's central column has a hidden hatch with a keeper's stash.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "The rhythmic creak of a swinging sign."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "To the main path"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Sound travels in the open pavilion."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Keeper Mara Pell (invented) is hiding here with a small group.",
+            "The hatch holds food and a flare gun."
+          ],
+          "complication": "The carousel groans and turns a few feet by itself.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Park grounds",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "woods_edge",
+          "playground",
+          "ball_field",
+          "picnic_grove",
+          "park_path",
+          "maintenance_building",
+          "main_gate",
+          "pavilion"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

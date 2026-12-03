@@ -1,0 +1,840 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_177",
+  "title": "Guilford Arms Collection (the Ashcombe house) (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_177",
+    "title": "Guilford Arms Collection (the Ashcombe house) (interior)",
+    "zones": [
+      {
+        "id": "lobby",
+        "name": "Entrance hall",
+        "scene_feature": "Black-and-white marble floor, a hat stand and the heavy oak front door.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "collections_storage",
+        "name": "Vault and strongroom",
+        "scene_feature": "Steel strongroom door behind the library, racks of long arms and a wall of drawers.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "conservation_lab",
+        "name": "Armourer workshop",
+        "scene_feature": "A bench with oils, rouge cloth, mannequin torsos and half-cleaned blades.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "staff_offices",
+        "name": "Study and library",
+        "scene_feature": "Leather chairs, dark shelves of catalogues and a desk with a locked drawer.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "gallery_west",
+        "name": "Long gallery (swords and polearms)",
+        "scene_feature": "Sabres, rapiers and halberds mounted in fans along panelled walls.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "central_hall",
+        "name": "Great hall and staircase",
+        "scene_feature": "Tall hall with suits of armour either side of a sweeping stair.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "gallery_east",
+        "name": "Firearms gallery",
+        "scene_feature": "Glass cases of flintlock pistols, muskets and a Kentucky rifle.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "gift_shop",
+        "name": "Kitchen and pantry",
+        "scene_feature": "Old range, copper pots and a pantry gone to rot.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "cloakroom",
+        "name": "Mud room and back door",
+        "scene_feature": "Coat pegs, boots and a back door to the garden.",
+        "layout": {
+          "x": 55,
+          "y": 575,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "museum_small template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "lobby",
+        "central_hall"
+      ],
+      [
+        "lobby",
+        "gift_shop"
+      ],
+      [
+        "lobby",
+        "cloakroom"
+      ],
+      [
+        "central_hall",
+        "gallery_west"
+      ],
+      [
+        "central_hall",
+        "gallery_east"
+      ],
+      [
+        "central_hall",
+        "conservation_lab"
+      ],
+      [
+        "gallery_west",
+        "collections_storage"
+      ],
+      [
+        "gallery_east",
+        "staff_offices"
+      ],
+      [
+        "conservation_lab",
+        "collections_storage"
+      ],
+      [
+        "conservation_lab",
+        "staff_offices"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_177",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_177",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_177",
+    "title": "Guilford Arms Collection (the Ashcombe house) (interior)",
+    "zones": [
+      {
+        "id": "lobby",
+        "name": "Entrance hall",
+        "walk_order": 1,
+        "scene_feature": "Black-and-white marble floor, a hat stand and the heavy oak front door.",
+        "read_aloud": "The heavy oak front door stands a hand's width open, hinges squealing in the wind. Beyond it, a black-and-white marble floor stretches to the foot of a broad staircase, scuffed by dirty boots. A hat stand holds a single grey fedora and a rain-stained umbrella. Old oil portraits stare down from the panelled walls, and one canvas has been slashed from corner to corner. The air smells of dust, beeswax and an animal sourness. A trail of muddy prints leads from the door toward the great hall and then loops back, as though whoever made them could not decide where to hide.",
+        "look_closer": [
+          {
+            "text": "The muddy prints belong to looters who got in the first week.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A hidden bell-pull by the door once called a servant.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and staircase",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and staircase",
+            "text": "To Great hall and staircase"
+          },
+          {
+            "zone_id": "cloakroom",
+            "zone": "Mud room and back door",
+            "text": "To Mud room and back door"
+          },
+          {
+            "zone_id": "gift_shop",
+            "zone": "Kitchen and pantry",
+            "text": "To Kitchen and pantry"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "collections_storage",
+        "name": "Vault and strongroom",
+        "walk_order": 2,
+        "scene_feature": "Steel strongroom door behind the library, racks of long arms and a wall of drawers.",
+        "read_aloud": "The strongroom door has a combination dial the size of a dinner plate, and it is shut. Inside, if you can open it, racks of long arms stand in the dark, each wrapped in cloth, along with drawers of pistols and swords. A faint smell of oil and cedar leaks around the door seal. The floor outside is scored by something heavy that has been dragged and abandoned: a trolley, a crowbar and a broken sledgehammer. Someone has hammered at the door for hours. A thin line of fresh scratches around the dial reveal a trembling hand.",
+        "look_closer": [
+          {
+            "text": "The strongroom holds the best of the collection: working long arms and powder.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The combination has been tried and fails; the right numbers lie in the study letter.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "conservation_lab",
+            "zone": "Armourer workshop",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "conservation_lab",
+            "zone": "Armourer workshop",
+            "text": "To Armourer workshop"
+          },
+          {
+            "zone_id": "gallery_west",
+            "zone": "Long gallery (swords and polearms)",
+            "text": "To Long gallery (swords and polearms)"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "conservation_lab",
+        "name": "Armourer workshop",
+        "walk_order": 3,
+        "scene_feature": "A bench with oils, rouge cloth, mannequin torsos and half-cleaned blades.",
+        "read_aloud": "A workshop at the back of the house, all benches and tool racks. Pots of oil and rouge cloth sit by a vice, and half-cleaned blades lie in a row on a white towel. A mannequin torso wears a half-assembled suit of plate. Lamp shades hang over the benches, dark. Racks of files, hammers and tiny screwdrivers gleam. A jar of solvent stands uncapped; its sharp smell stings your nose. A heavy leather apron hangs on a hook, with a scarf and a pair of thick gloves. A door beyond leads to the strongroom, shut tight.",
+        "look_closer": [
+          {
+            "text": "Tools here can repair or polish a weapon.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The strongroom door is a steel door with a combination dial.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and staircase",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and staircase",
+            "text": "To Great hall and staircase"
+          },
+          {
+            "zone_id": "collections_storage",
+            "zone": "Vault and strongroom",
+            "text": "To Vault and strongroom"
+          },
+          {
+            "zone_id": "staff_offices",
+            "zone": "Study and library",
+            "text": "To Study and library"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "staff_offices",
+        "name": "Study and library",
+        "walk_order": 4,
+        "scene_feature": "Leather chairs, dark shelves of catalogues and a desk with a locked drawer.",
+        "read_aloud": "The study is a small, book-lined room in leather and shadow. A heavy desk holds a green-shaded lamp, a catalogue of the collection and a magnifying glass. Shelves of leather-bound volumes line the walls, and a worn armchair faces the cold fireplace. A wind-up clock ticks on the mantel. One drawer is locked; the lock has been tried and scratched. On the blotter lies a half-written letter: 'To my nephew, if you find this, the vault code is the year of...' and the sentence trails away. The room smells of pipe smoke and mould.",
+        "look_closer": [
+          {
+            "text": "The letter gives a partial clue to the strongroom combination.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The locked drawer holds the vault's brass key.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "conservation_lab",
+            "zone": "Armourer workshop",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "conservation_lab",
+            "zone": "Armourer workshop",
+            "text": "To Armourer workshop"
+          },
+          {
+            "zone_id": "gallery_east",
+            "zone": "Firearms gallery",
+            "text": "To Firearms gallery"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "gallery_west",
+        "name": "Long gallery (swords and polearms)",
+        "walk_order": 5,
+        "scene_feature": "Sabres, rapiers and halberds mounted in fans along panelled walls.",
+        "read_aloud": "A long, narrow gallery panelled in dark oak, its walls hung with swords and polearms mounted in fans and stars. Sabres, rapiers and cutlasses glitter dully, halberds standing in pairs between them. Several mounts have been stripped, leaving pale rectangles on the wood. Dust clings to everything, and a trail of dropped sheaths leads toward the far door. At the end of the gallery a heavy case lies tipped on its side, and a rapier sticks upright from the floorboards, still quivering. Or maybe that is only your tired eyes.",
+        "look_closer": [
+          {
+            "text": "Many blades are display pieces, dull and blunt; the sharp ones are in the vault.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A tipped case has rolled a rare cavalry sabre into the corner.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and staircase",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and staircase",
+            "text": "To Great hall and staircase"
+          },
+          {
+            "zone_id": "collections_storage",
+            "zone": "Vault and strongroom",
+            "text": "To Vault and strongroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "central_hall",
+        "name": "Great hall and staircase",
+        "walk_order": 6,
+        "scene_feature": "Tall hall with suits of armour either side of a sweeping stair.",
+        "read_aloud": "A tall, echoing hall open to the roof, lit by a high window that throws a wedge of pale light across the floor. Suits of armour stand sentinel either side of a sweeping staircase. One has been knocked down and lies in pieces, helmet rolled against the wall. A chandelier hangs crooked, one chain snapped. The floor is covered with scuffs and a streak of old blood. Somewhere in the house a clock ticks, wound by hand and not yet stopped. Your steps echo, and above you a stair tread creaks under a weight that is not yours.",
+        "look_closer": [
+          {
+            "text": "The fallen armour was dragged to block the stair; someone fled upward.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A wind-up mantel clock keeps ticking in the study.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "conservation_lab",
+            "zone": "Armourer workshop",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "conservation_lab",
+            "zone": "Armourer workshop",
+            "text": "To Armourer workshop"
+          },
+          {
+            "zone_id": "gallery_east",
+            "zone": "Firearms gallery",
+            "text": "To Firearms gallery"
+          },
+          {
+            "zone_id": "gallery_west",
+            "zone": "Long gallery (swords and polearms)",
+            "text": "To Long gallery (swords and polearms)"
+          },
+          {
+            "zone_id": "lobby",
+            "zone": "Entrance hall",
+            "text": "To Entrance hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "gallery_east",
+        "name": "Firearms gallery",
+        "walk_order": 7,
+        "scene_feature": "Glass cases of flintlock pistols, muskets and a Kentucky rifle.",
+        "read_aloud": "Glass cases fill this room, each holding a flintlock pistol, a musket or a long rifle laid on faded velvet. Brass plaques give names and dates in tidy script. Three cases are smashed, their velvet bare; shards crunch underfoot. A Kentucky long rifle hangs on the far wall, its lock rusting, and a powder horn dangles below. The air smells of old oil and smoke. A faint tapping comes from the glass, as if something outside the window is trying the sash. Fingerprints on the velvet are fresh enough to see.",
+        "look_closer": [
+          {
+            "text": "These are antique and need powder and ball that you will not find easily.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The smashed cases were emptied of the three best pistols.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and staircase",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_hall",
+            "zone": "Great hall and staircase",
+            "text": "To Great hall and staircase"
+          },
+          {
+            "zone_id": "staff_offices",
+            "zone": "Study and library",
+            "text": "To Study and library"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "gift_shop",
+        "name": "Kitchen and pantry",
+        "walk_order": 8,
+        "scene_feature": "Old range, copper pots and a pantry gone to rot.",
+        "read_aloud": "The kitchen is a flagstone room with an old iron range, copper pots hung from a rack and a long scrubbed table. A pantry door stands open on shelves of tinned goods and glass jars, mostly raided. The air smells of sour milk and rotted vegetables. A pan on the range holds a skin of old grease. Flies drift in the light from the window. On the table lies a tin opener and a box of matches, set neatly side by side, as if someone had just finished a meal and gone to wash their hands. From the cellar stair comes a faint scraping.",
+        "look_closer": [
+          {
+            "text": "A few sealed tins remain in the back of the pantry.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The cellar stair leads to a wine cellar with one dormant occupant.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Entrance hall",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Entrance hall",
+            "text": "To Entrance hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "cloakroom",
+        "name": "Mud room and back door",
+        "walk_order": 9,
+        "scene_feature": "Coat pegs, boots and a back door to the garden.",
+        "read_aloud": "A narrow mud room just inside the back door, hung with waxed coats and tweed jackets. Wellington boots stand in a row on a rack, and a pair of walking sticks leans in the corner. A door to the garden is bolted and barred with a plank, but someone has scratched at it from outside. A window beside it has been smashed and the glass swept in a tidy pile. Cold air slips in. On a peg hangs a lanyard with a key tag in brass. The smell is damp wool and earth. Somewhere beyond the glass, a dragging footstep.",
+        "look_closer": [
+          {
+            "text": "The brass key tag opens the garden shed.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The barred door shows the house was defended, then abandoned.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Entrance hall",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Entrance hall",
+            "text": "To Entrance hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "collections_storage",
+          "conservation_lab",
+          "staff_offices",
+          "gallery_west",
+          "central_hall",
+          "gallery_east",
+          "gift_shop",
+          "lobby",
+          "cloakroom"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

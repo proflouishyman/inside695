@@ -1,0 +1,756 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_176",
+  "title": "Baltimore Police Academy (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_176",
+    "title": "Baltimore Police Academy (interior)",
+    "zones": [
+      {
+        "id": "front_lobby",
+        "name": "Academy lobby and desk",
+        "scene_feature": "Visitor desk behind glass, a memorial plaque wall and the main doors.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "holding_cells",
+        "name": "Indoor firing range",
+        "scene_feature": "A long low room of shooting lanes, paper targets on pulleys and a muffled hush; brass still on the floor.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "locker_room",
+        "name": "Locker rooms",
+        "scene_feature": "Rows of recruit lockers and benches, some still holding gear bags.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "radio_room",
+        "name": "Radio room",
+        "scene_feature": "Dispatch-training consoles, a map wall and a dead radio set.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "squad_room",
+        "name": "Classroom wing",
+        "scene_feature": "Rows of recruit desks, whiteboards of the law and a duty roster.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "supply_closet",
+        "name": "Armoury and quartermaster",
+        "scene_feature": "Cages, ammunition lockers behind a vault door and a counter for issuing gear.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "captains_office",
+        "name": "Command office",
+        "scene_feature": "Desk, a flag and a locked gun cabinet.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "apparatus_bays",
+        "name": "Vehicle bay and defensive-tactics gym",
+        "scene_feature": "Big bay doors, training cruisers, mats and padded dummies.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "police_fire template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "front_lobby",
+        "captains_office"
+      ],
+      [
+        "front_lobby",
+        "apparatus_bays"
+      ],
+      [
+        "apparatus_bays",
+        "squad_room"
+      ],
+      [
+        "squad_room",
+        "holding_cells"
+      ],
+      [
+        "squad_room",
+        "locker_room"
+      ],
+      [
+        "squad_room",
+        "supply_closet"
+      ],
+      [
+        "captains_office",
+        "supply_closet"
+      ],
+      [
+        "captains_office",
+        "radio_room"
+      ],
+      [
+        "radio_room",
+        "locker_room"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_176",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_176",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_176",
+    "title": "Baltimore Police Academy (interior)",
+    "zones": [
+      {
+        "id": "front_lobby",
+        "name": "Academy lobby and desk",
+        "walk_order": 1,
+        "scene_feature": "Visitor desk behind glass, a memorial plaque wall and the main doors.",
+        "read_aloud": "A broad lobby with a polished floor, now dull with dust. A visitor desk sits behind scratched glass, a stack of badges and a hand-lettered sign: NO WEAPONS BEYOND THIS POINT. The memorial wall of names and badges is bright and silent. A flag droops from a stand, one corner snagged on a chair. A bench holds a folded jacket and a thermos. The smell is old polish and cold coffee, and under it the sweet reek of something forgotten in the wall vent. Through the glass you see the long dark corridor into the academy, and a light at the end blinking faintly, then not.",
+        "look_closer": [
+          {
+            "text": "The visitor log's last entry is the day of the first sirens.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A memorial wall lists fallen officers; a fresh name has been added in marker.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "apparatus_bays",
+            "zone": "Vehicle bay and defensive-tactics gym",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "apparatus_bays",
+            "zone": "Vehicle bay and defensive-tactics gym",
+            "text": "To Vehicle bay and defensive-tactics gym"
+          },
+          {
+            "zone_id": "captains_office",
+            "zone": "Command office",
+            "text": "To Command office"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "holding_cells",
+        "name": "Indoor firing range",
+        "walk_order": 2,
+        "scene_feature": "A long low room of shooting lanes, paper targets on pulleys and a muffled hush; brass still on the floor.",
+        "read_aloud": "A low, long room in which every sound is swallowed by acoustic tile. Shooting lanes run down its length, each with a paper target on a pulley and a scarred bench at the firing line. Brass lies thick on the floor and crunches underfoot. A rack of ear protection hangs by the door. The air smells of burnt powder, oil and rubber, and a heavy steel door at the far end stands ajar. Down in the lanes someone has propped a target with a hand-lettered sign reading: STOP THEM IN THE HEAD. Their first bullet holes are dead centre.",
+        "look_closer": [
+          {
+            "text": "The head-shot sign is a recruit's grim joke, but the range really does teach it.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A target at lane three has been blasted again and again, newest holes highest.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "squad_room",
+            "zone": "Classroom wing",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "squad_room",
+            "zone": "Classroom wing",
+            "text": "To Classroom wing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "locker_room",
+        "name": "Locker rooms",
+        "walk_order": 3,
+        "scene_feature": "Rows of recruit lockers and benches, some still holding gear bags.",
+        "read_aloud": "Rows of grey recruit lockers stand open, some stripped, some still holding gym bags and shower sandals. Benches run down the middle between puddles that dried to rings. A mirror along one wall is cracked in a star. Towels lie on the floor in a long trail toward the door, as if someone dragged a body or left in a rush. The air carries the scent of mildew, chlorine and old sweat, and in the showers you hear the slow drip of a tap that never quite stops. A pair of boots lies near the last bench, unlaced.",
+        "look_closer": [
+          {
+            "text": "A few lockers still hold uniforms and personal gear.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The towel trail leads to the classroom wing.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "radio_room",
+            "zone": "Radio room",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "radio_room",
+            "zone": "Radio room",
+            "text": "To Radio room"
+          },
+          {
+            "zone_id": "squad_room",
+            "zone": "Classroom wing",
+            "text": "To Classroom wing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "radio_room",
+        "name": "Radio room",
+        "walk_order": 4,
+        "scene_feature": "Dispatch-training consoles, a map wall and a dead radio set.",
+        "read_aloud": "This is the training dispatch room: consoles in a horseshoe, headsets on hooks, a wall map of the city with coloured pins marking precincts. The monitors are dark and the radio set is silent, but a handset swings from its cord as if recently touched. A log on the desk records calls in two handwritings, ending in a column of times with no details. The air is cold and smells of old electronics. One console still has a hand-sketched map taped to it, a route from the academy to the Northern District.",
+        "look_closer": [
+          {
+            "text": "A hand-sketched route points to the Northern District station.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The call log ends with repeated requests for backup that never came.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "captains_office",
+            "zone": "Command office",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "captains_office",
+            "zone": "Command office",
+            "text": "To Command office"
+          },
+          {
+            "zone_id": "locker_room",
+            "zone": "Locker rooms",
+            "text": "To Locker rooms"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "squad_room",
+        "name": "Classroom wing",
+        "walk_order": 5,
+        "scene_feature": "Rows of recruit desks, whiteboards of the law and a duty roster.",
+        "read_aloud": "Rows of recruit desks face a podium, with whiteboards covered in diagrams of use-of-force law and field notes. A duty roster on the wall is half-ticked, the last line reading RANGE - 0600. Textbooks lie open, pencils beside them. A coffee machine in the corner is dry and cold. The floor holds scattered paper, and the windows are shuttered with desks stacked against them. Someone made this a refuge for a night. A single chair faces the door, and on its seat lies a baton and a note: SLEEP IN SHIFTS.",
+        "look_closer": [
+          {
+            "text": "The desks stacked at the windows show a defence that held for a night.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The baton and note are from the last cadet to keep watch.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "apparatus_bays",
+            "zone": "Vehicle bay and defensive-tactics gym",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "apparatus_bays",
+            "zone": "Vehicle bay and defensive-tactics gym",
+            "text": "To Vehicle bay and defensive-tactics gym"
+          },
+          {
+            "zone_id": "holding_cells",
+            "zone": "Indoor firing range",
+            "text": "To Indoor firing range"
+          },
+          {
+            "zone_id": "locker_room",
+            "zone": "Locker rooms",
+            "text": "To Locker rooms"
+          },
+          {
+            "zone_id": "supply_closet",
+            "zone": "Armoury and quartermaster",
+            "text": "To Armoury and quartermaster"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "supply_closet",
+        "name": "Armoury and quartermaster",
+        "walk_order": 6,
+        "scene_feature": "Cages, ammunition lockers behind a vault door and a counter for issuing gear.",
+        "read_aloud": "A cage counter divides the room, with a vault door behind it standing partway open. Shelves hold gun-cleaning kits, holsters, spare duty belts and boxes of training ammunition, most overturned. A ledger on the counter lists issues by recruit number, the last line scrawled in haste. The floor is slick with spilled solvent that stings your eyes. The smell of oil and metal is thick. Behind the vault door, a hint of motion, a soft click like a cylinder turning, and then nothing.",
+        "look_closer": [
+          {
+            "text": "The vault door is a time-lock; it only opened because a staff officer unlocked it before leaving.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Ledger shows 40 pistols out and 12 back.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "captains_office",
+            "zone": "Command office",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "captains_office",
+            "zone": "Command office",
+            "text": "To Command office"
+          },
+          {
+            "zone_id": "squad_room",
+            "zone": "Classroom wing",
+            "text": "To Classroom wing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "captains_office",
+        "name": "Command office",
+        "walk_order": 7,
+        "scene_feature": "Desk, a flag and a locked gun cabinet.",
+        "read_aloud": "A neat, spare office: a desk, a flag, a framed photo of a graduating class. A gun cabinet in the corner has its glass door shattered, and the shelf inside is bare. A single coffee mug sits next to an open appointment book, its pages blank for the final week. A window looks out on the parking lot, where cruisers sit with doors open and tyres flat. The air smells of leather and dust. On the desk, under the mug, lies an envelope marked in capital letters: FOR WHOEVER COMES.",
+        "look_closer": [
+          {
+            "text": "The envelope names a cache hidden in the vehicle bay.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The empty gun cabinet shows the staff armed themselves and left.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "radio_room",
+            "zone": "Radio room",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "radio_room",
+            "zone": "Radio room",
+            "text": "To Radio room"
+          },
+          {
+            "zone_id": "supply_closet",
+            "zone": "Armoury and quartermaster",
+            "text": "To Armoury and quartermaster"
+          },
+          {
+            "zone_id": "front_lobby",
+            "zone": "Academy lobby and desk",
+            "text": "To Academy lobby and desk"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "apparatus_bays",
+        "name": "Vehicle bay and defensive-tactics gym",
+        "walk_order": 8,
+        "scene_feature": "Big bay doors, training cruisers, mats and padded dummies.",
+        "read_aloud": "A big vehicle bay with rollup doors, one of them dented inward. Training cruisers stand in a row, some with their light bars shattered, and padded dummies for defensive-tactics drills are stacked against the wall like sleeping men. A mat area marked with tape fills one end. The concrete floor is oil-stained and cold, and your voice comes back from the high roof. A cruiser's driver door hangs open, the keys still in the ignition, the dash dark. Near the back doors you smell petrol and something older.",
+        "look_closer": [
+          {
+            "text": "A cruiser has a half-tank and a key in the ignition.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The dummies are stuffed with sand, heavy and dense.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "squad_room",
+            "zone": "Classroom wing",
+            "text": "Something shifts, faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "squad_room",
+            "zone": "Classroom wing",
+            "text": "To Classroom wing"
+          },
+          {
+            "zone_id": "front_lobby",
+            "zone": "Academy lobby and desk",
+            "text": "To Academy lobby and desk"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud noise here carries through the building."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-14 state: dark, no power, signs of flight and looting."
+          ],
+          "complication": "The place has been picked over; what is left is hidden.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "holding_cells",
+          "locker_room",
+          "radio_room",
+          "squad_room",
+          "supply_closet",
+          "captains_office",
+          "apparatus_bays",
+          "front_lobby"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

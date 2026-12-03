@@ -1,0 +1,644 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_173",
+  "title": "Baltimore Aikido (Woodberry) (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_173",
+    "title": "Baltimore Aikido (Woodberry) (interior)",
+    "zones": [
+      {
+        "id": "lobby",
+        "name": "Lobby and front desk",
+        "scene_feature": "Front desk, bulletin boards and the main doors.",
+        "layout": {
+          "x": 1255,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "locker_rooms",
+        "name": "Locker rooms",
+        "scene_feature": "Benches, steel lockers and a damp tile floor.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "equipment_storage",
+        "name": "Equipment storage",
+        "scene_feature": "Cages of balls, mats, folding tables and a trophy case.",
+        "layout": {
+          "x": 295,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "rec_offices",
+        "name": "Offices",
+        "scene_feature": "Program schedules, a first-aid kit and a petty-cash box.",
+        "layout": {
+          "x": 535,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "main_gym",
+        "name": "Main gym",
+        "scene_feature": "Basketball court, folding bleachers and a scoreboard stuck at 0-0.",
+        "layout": {
+          "x": 775,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "multipurpose_room",
+        "name": "Multipurpose room",
+        "scene_feature": "Stacked chairs, a mirror wall and a stack of mats.",
+        "layout": {
+          "x": 1015,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "snack_bar",
+        "name": "Snack bar and kitchen",
+        "scene_feature": "Counter, a dead fridge and a soda machine.",
+        "layout": {
+          "x": 1495,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rec_center template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "lobby",
+        "main_gym"
+      ],
+      [
+        "lobby",
+        "multipurpose_room"
+      ],
+      [
+        "lobby",
+        "snack_bar"
+      ],
+      [
+        "main_gym",
+        "locker_rooms"
+      ],
+      [
+        "main_gym",
+        "equipment_storage"
+      ],
+      [
+        "main_gym",
+        "rec_offices"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_173",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_173",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_173",
+    "title": "Baltimore Aikido (Woodberry) (interior)",
+    "zones": [
+      {
+        "id": "lobby",
+        "name": "Lobby and front desk",
+        "walk_order": 1,
+        "scene_feature": "Front desk, bulletin boards and the main doors.",
+        "read_aloud": "The dojo's entrance is a small brick vestibule in a converted mill building, with a shoe rack by the door and a row of cubbies. A bench holds a pair of cracked sandals and a child's slippers. A bulletin board lists the class schedule and a seminar flyer, curling at the corners. The air smells of old sweat, tatami straw and cold coffee. Beyond a half-open sliding door the practice hall shows a wide expanse of pale mats. Someone has propped a long wooden staff across the entrance and hung a bed sheet over the glass of the door, as if to hide what is inside. The floor is gritty with dust.",
+        "look_closer": [
+          {
+            "text": "The schedule has a date three days before the outbreak crossed out in felt pen.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A sign-in sheet with names and belt ranks; the last entries are in a shaky hand.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "A mat creaking, as if something heavy shifted."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "To the main gym"
+          },
+          {
+            "zone_id": "multipurpose_room",
+            "zone": "Multipurpose room",
+            "text": "To the multipurpose room"
+          },
+          {
+            "zone_id": "snack_bar",
+            "zone": "Snack bar and kitchen",
+            "text": "To the snack bar and kitchen"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Sheet over the glass hides the hall."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Sheet over the glass hides the hall."
+          ],
+          "complication": "Sheet over the glass hides the hall.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "locker_rooms",
+        "name": "Locker rooms",
+        "walk_order": 2,
+        "scene_feature": "Benches, steel lockers and a damp tile floor.",
+        "read_aloud": "A cramped changing room with benches, a row of grey lockers and a plain wooden rack for hakama. Most of the lockers hang open, with a few clothes still folded inside. A bar of soap sits on a wet shelf. The air is warm and fetid, thick with old sweat and mildew. Someone has chalked a line across the floor and written 'STAY BEHIND THIS LINE' in careful letters. Beyond, a single shower runs a thin trickle of cold water from a broken pipe, pooling on the tile. A towel hangs over the shower head. A pair of clean white uniforms hang on a hook, the only clean things in sight.",
+        "look_closer": [
+          {
+            "text": "A locker holds a bag with cash, a phone and a water bottle full to the brim.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The white uniforms are tough cotton: good for bandages, or for blending in with the cult at the door.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "Thin water trickling."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "To the main gym"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The broken pipe is a source of (dirty) water."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The broken pipe is a source of (dirty) water."
+          ],
+          "complication": "The broken pipe is a source of (dirty) water.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "equipment_storage",
+        "name": "Equipment storage",
+        "walk_order": 3,
+        "scene_feature": "Cages of balls, mats, folding tables and a trophy case.",
+        "read_aloud": "The storage closet is a long, narrow space lined with racks of wooden training weapons: bokken in a barrel, jo staffs in a stand, tanto trainers in a box and a few heavy practice swords that are not so blunt. A mat roller leans against the wall beside stacks of folded blue mats. The floor is clean, and the smell is of oiled wood and rubber. A shrine shelf holds a small figure and a candle gone out, with an offering of rice dried in a bowl. A few of the barrel's bokken have been taken, leaving pale rings on the floor. A canvas bag in the corner has been zipped shut and propped with a bokken as a bar.",
+        "look_closer": [
+          {
+            "text": "Bokken and jo: hard wooden clubs, good against anything with a head.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The canvas bag holds a sword in a lacquered scabbard, the dojo's pride.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "Wood clacking against wood."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "To the main gym"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Best melee loot on the site; a bag holds a real sword."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Best melee loot on the site; a bag holds a real sword."
+          ],
+          "complication": "Best melee loot on the site; a bag holds a real sword.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "rec_offices",
+        "name": "Offices",
+        "walk_order": 4,
+        "scene_feature": "Program schedules, a first-aid kit and a petty-cash box.",
+        "read_aloud": "The office is a glass-walled cubicle above the practice hall with a desk, a filing cabinet and a window onto the mats. Papers cover the desk: membership forms, a lease from the mill's owners and a ledger of dues. A dusty computer sleeps on the desk. A calendar shows a tournament and a belt test, both circled. A thermos and a half-eaten sandwich sit forgotten on the sill. The window looks down on the mats, where several figures sit very still in their uniforms. A paper sign on the glass reads 'OBSERVATION - PLEASE KNOCK'. The door is locked from inside, and a small key hangs on a nail.",
+        "look_closer": [
+          {
+            "text": "The ledger names the club members, many of them local; any could be a lead.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The window gives a view of the hall: a quiet way to count what waits there.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "The office window ticking in the wind."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gym",
+            "zone": "Main gym",
+            "text": "To the main gym"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Locked from inside; the view is the point."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Locked from inside; the view is the point."
+          ],
+          "complication": "Locked from inside; the view is the point.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "main_gym",
+        "name": "Main gym",
+        "walk_order": 5,
+        "scene_feature": "Basketball court, folding bleachers and a scoreboard stuck at 0-0.",
+        "read_aloud": "The practice hall is the old mill floor: a vast room of exposed brick and heavy wood beams, with tall windows looking over the Jones Falls. A great square of pale blue mats covers the center. A scroll hangs on the far wall with a calligraphy character on it, flanked by photos of a stern founder. Sunlight falls in dusty shafts across the mats. A dozen figures in white uniforms kneel in rows, motionless, facing the wall, heads bowed. A bell sits on a low table, its striker beside it. The air is warm and heavy and smells of straw and old sweat. The kneelers do not turn.",
+        "look_closer": [
+          {
+            "text": "The kneeling figures are dormant students, still in seiza; the bell would wake them.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A ledge above the windows holds a rope for a hanging banner, a handy way up.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "Absolute, listening silence."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "To the lobby and front desk"
+          },
+          {
+            "zone_id": "equipment_storage",
+            "zone": "Equipment storage",
+            "text": "To the equipment storage"
+          },
+          {
+            "zone_id": "locker_rooms",
+            "zone": "Locker rooms",
+            "text": "To the locker rooms"
+          },
+          {
+            "zone_id": "rec_offices",
+            "zone": "Offices",
+            "text": "To the offices"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "A dozen dormant kneel on the mats; do not ring the bell."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A dozen dormant kneel on the mats; do not ring the bell."
+          ],
+          "complication": "A dozen dormant kneel on the mats; do not ring the bell.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "multipurpose_room",
+        "name": "Multipurpose room",
+        "walk_order": 6,
+        "scene_feature": "Stacked chairs, a mirror wall and a stack of mats.",
+        "read_aloud": "A smaller room off the entry, used for children's classes and tea afterwards. Foam mats are heaped in a corner and tiny uniforms hang on a rail. A table is set with paper cups and a plate of crackers, long stale. Children's drawings of animals in uniforms are taped to the wall, along with a poster that reads 'RESPECT - COURTESY - COURAGE'. Cots have been set up along one wall, each with a blanket folded at its foot, a crisp little camp. The floor has been swept. A kettle sits on a camp stove, and a pot of water has gone cold. The room is quiet and strangely hopeful, though no one is in it.",
+        "look_closer": [
+          {
+            "text": "Cots and blankets for twelve: someone intended to shelter a group here.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The stale crackers and a few unopened juice boxes.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "A kettle ticking as it cools."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "To the lobby and front desk"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Abandoned camp: the shelterers left in a hurry or are in the hall."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Abandoned camp: the shelterers left in a hurry or are in the hall."
+          ],
+          "complication": "Abandoned camp: the shelterers left in a hurry or are in the hall.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "snack_bar",
+        "name": "Snack bar and kitchen",
+        "walk_order": 7,
+        "scene_feature": "Counter, a dead fridge and a soda machine.",
+        "read_aloud": "The snack bar is a tiny kitchen corner with a counter, a fridge and a hot plate. The fridge door hangs open, and what came out of it has long since dried. A bowl of fruit has turned to grey fur. On the counter stand a rice cooker, a tea tin and a row of ceramic cups. A hand-written menu hangs on the wall: green tea, rice crackers, miso soup. A mop and bucket stand in the corner, and the bucket's water is black. The window shows the old mill race below, running full and loud. Someone has scratched a note into the counter in the soft wood: 'WE GO TO THE MILL ROOF.'",
+        "look_closer": [
+          {
+            "text": "The tea tin and rice cooker hold a day's food for several people.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The scratched note says where the survivors went: the roof of the mill.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "The mill race roaring below the window."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby and front desk",
+            "text": "To the lobby and front desk"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The note points at the mill roof and a neighbouring site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The note points at the mill roof and a neighbouring site."
+          ],
+          "complication": "The note points at the mill roof and a neighbouring site.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "locker_rooms",
+          "equipment_storage",
+          "rec_offices",
+          "main_gym",
+          "multipurpose_room",
+          "lobby",
+          "snack_bar"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

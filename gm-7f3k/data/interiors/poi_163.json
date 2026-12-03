@@ -1,0 +1,765 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_163",
+  "title": "Bank of America, Eastern Avenue (Canton) (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_163",
+    "title": "Bank of America, Eastern Avenue (Canton) (interior)",
+    "zones": [
+      {
+        "id": "lobby",
+        "name": "Lobby",
+        "scene_feature": "Rope-line queue posts, a pen table and a long window onto the street.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "bank_branch template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "break_room",
+        "name": "Staff room and server closet",
+        "scene_feature": "A microwave, a calendar of birthdays and a humming rack of dead network gear.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "bank_branch template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "vault",
+        "name": "Vault and safe-deposit room",
+        "scene_feature": "A round steel door standing ajar on its time lock, and rows of numbered boxes in the dark beyond.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "bank_branch template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions. Placeholder lock: key and bypass to be decided.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "manager_office",
+        "name": "Branch manager's office",
+        "scene_feature": "A glass-walled office: framed certificates, a desk safe and a window onto the lobby.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "bank_branch template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "loan_offices",
+        "name": "Platform desks and loan offices",
+        "scene_feature": "Little desks with brochures, pens on chains and a loan-rates board nobody updated.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "bank_branch template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "teller_line",
+        "name": "Teller line",
+        "scene_feature": "A counter of bandit glass, tickets on spikes and drawers pulled out and emptied.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "bank_branch template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "atm_vestibule",
+        "name": "ATM vestibule",
+        "scene_feature": "Two dead cash machines, one with its face prised off.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "bank_branch template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "drive_through",
+        "name": "Drive-through lane",
+        "scene_feature": "A covered lane, a pneumatic tube and a teller window facing the cars.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "bank_branch template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "lobby",
+        "atm_vestibule"
+      ],
+      [
+        "lobby",
+        "drive_through"
+      ],
+      [
+        "lobby",
+        "teller_line"
+      ],
+      [
+        "lobby",
+        "loan_offices"
+      ],
+      [
+        "teller_line",
+        "vault"
+      ],
+      [
+        "teller_line",
+        "manager_office"
+      ],
+      [
+        "loan_offices",
+        "break_room"
+      ],
+      [
+        "break_room",
+        "vault"
+      ],
+      [
+        "vault",
+        "manager_office"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_163",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_163",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_163",
+    "title": "Bank of America, Eastern Avenue (Canton) (interior)",
+    "zones": [
+      {
+        "id": "lobby",
+        "name": "Lobby",
+        "walk_order": 1,
+        "scene_feature": "Rope-line queue posts, a pen table and a long window onto the street.",
+        "read_aloud": "Rope-line posts snake across the lobby in a queue nobody ever finished. The long front window gives a grey bar of daylight onto a tiled floor strewn with brochures and shattered glass, and a pen table stands tipped over beside a poster promising low rates. The place is cold and smells of carpet and old fear. A line of people once stood here: coats and bags lie in a ragged row where they dropped them, and the floor beyond is stained dark. The teller line ahead is silent behind its glass. A crowbar is stuck in the vault door's frame, still wedged where someone gave up.",
+        "look_closer": [
+          {
+            "text": "Coats, bags and shoes in a row where a customer line broke.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A hand-lettered sign: BANK CLOSED. EVERYONE GO HOME. Someone wrote GOD HELP US under it.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "atm_vestibule",
+            "zone": "ATM vestibule",
+            "text": "The window glass ticks in the wind."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "atm_vestibule",
+            "zone": "ATM vestibule",
+            "text": "Through to ATM vestibule"
+          },
+          {
+            "zone_id": "drive_through",
+            "zone": "Drive-through lane",
+            "text": "Through to Drive-through lane"
+          },
+          {
+            "zone_id": "loan_offices",
+            "zone": "Platform desks and loan offices",
+            "text": "Through to Platform desks and loan"
+          },
+          {
+            "zone_id": "teller_line",
+            "zone": "Teller line",
+            "text": "Through to Teller line"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents and creatures per the run sheet; interior is a template invented to fit the real place."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "break_room",
+        "name": "Staff room and server closet",
+        "walk_order": 2,
+        "scene_feature": "A microwave, a calendar of birthdays and a humming rack of dead network gear.",
+        "read_aloud": "A narrow staff room with a microwave, a table with four chairs and a calendar of birthdays pinned to a corkboard. A rack of network gear in the corner has gone dark and cold. Lockers stand open along one wall, with coats and lunches inside, and a framed Employee of the Month photograph watches from above the sink. On the table are playing cards in an unfinished hand. The smell is old coffee and plastic. A back door to the staff corridor is blocked with a mop bucket and a wet floor sign that nobody picked up.",
+        "look_closer": [
+          {
+            "text": "The playing cards: an unfinished hand, five cards face down.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Lockers: one coat holds a wallet and a set of house keys.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loan_offices",
+            "zone": "Platform desks and loan offices",
+            "text": "The fridge is silent; the hum that used to fill this room is gone."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loan_offices",
+            "zone": "Platform desks and loan offices",
+            "text": "Through to Platform desks and loan"
+          },
+          {
+            "zone_id": "vault",
+            "zone": "Vault and safe-deposit room",
+            "text": "Through to Vault and safe-deposit room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents and creatures per the run sheet; interior is a template invented to fit the real place."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "vault",
+        "name": "Vault and safe-deposit room",
+        "walk_order": 3,
+        "scene_feature": "A round steel door standing ajar on its time lock, and rows of numbered boxes in the dark beyond.",
+        "read_aloud": "A round steel door stands ajar, held by a rubber wedge and a crowbar, its time lock dial stuck on a number. Behind it a steel room is lined with rows of numbered deposit boxes; many gape empty, their lids bent, but dozens are still shut and dented where people tried to pry them. A table holds a lantern and a roll of sticky tape. The air is cold and tastes of metal. At the back a pair of boots stick out from behind a rack of trays, and they are not moving. The place seems both safe and a trap.",
+        "look_closer": [
+          {
+            "text": "Dozens of shut boxes with fresh pry marks, and a drawer of unclaimed keys.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A hand-lettered list on the inside of the door: names, box numbers, and what each box held.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "break_room",
+            "zone": "Staff room and server closet",
+            "text": "Absolute stillness inside the vault."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "break_room",
+            "zone": "Staff room and server closet",
+            "text": "Through to Staff room and server"
+          },
+          {
+            "zone_id": "manager_office",
+            "zone": "Branch manager's office",
+            "text": "Through to Branch manager's office"
+          },
+          {
+            "zone_id": "teller_line",
+            "zone": "Teller line",
+            "text": "Through to Teller line"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [
+            {
+              "id": "poi_163_lock_vault",
+              "description": "Placeholder lock on Vault and safe-deposit room: locked or barred; the writer decides the key and any other way in.",
+              "scope": "zone",
+              "open": false,
+              "open_how": null,
+              "key": null
+            }
+          ],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents and creatures per the run sheet; interior is a template invented to fit the real place."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "manager_office",
+        "name": "Branch manager's office",
+        "walk_order": 4,
+        "scene_feature": "A glass-walled office: framed certificates, a desk safe and a window onto the lobby.",
+        "read_aloud": "A glass-walled office looks over the lobby, its door shut and the blinds half down. Framed certificates hang on the wall with a family photo and a Ravens pennant. A desk safe stands open and empty. The chair is swivelled to face the window as if its owner watched the whole thing. Pens and papers cover the desk; the monitor is dark. A thermos holds cold tea. A faint scent of cologne and cold sweat. On the blotter a note is half written in a neat hand: Do not open the vault until the time lock cycles, they said, but",
+        "look_closer": [
+          {
+            "text": "The unfinished note on the blotter, ending mid-sentence.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A key ring in the drawer with a tag reading BOXES MASTER.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "teller_line",
+            "zone": "Teller line",
+            "text": "The blinds sway and tick against the glass."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "teller_line",
+            "zone": "Teller line",
+            "text": "Through to Teller line"
+          },
+          {
+            "zone_id": "vault",
+            "zone": "Vault and safe-deposit room",
+            "text": "Through to Vault and safe-deposit room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents and creatures per the run sheet; interior is a template invented to fit the real place."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "loan_offices",
+        "name": "Platform desks and loan offices",
+        "walk_order": 5,
+        "scene_feature": "Little desks with brochures, pens on chains and a loan-rates board nobody updated.",
+        "read_aloud": "A row of little desks stands by the window, each with a brochure rack, a bowl of mints gone to rock and a pen on a chain. A rate board on the wall still lists a mortgage rate in cheerful red numbers. The desks are neat except the last, which has been slept on: a blanket, a half-eaten bar, a child's sock. The smell is dust and mint. The window looks onto the street, where a car sits with its door open. Somebody was careful to close each drawer before leaving, as if they planned to return.",
+        "look_closer": [
+          {
+            "text": "A child's sock and a nest of blankets under the last desk.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A brochure rack with maps of the neighbourhood and a Canton walking guide.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "break_room",
+            "zone": "Staff room and server closet",
+            "text": "The window frame creaks."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "break_room",
+            "zone": "Staff room and server closet",
+            "text": "Through to Staff room and server"
+          },
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby",
+            "text": "Through to Lobby"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents and creatures per the run sheet; interior is a template invented to fit the real place."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "teller_line",
+        "name": "Teller line",
+        "walk_order": 6,
+        "scene_feature": "A counter of bandit glass, tickets on spikes and drawers pulled out and emptied.",
+        "read_aloud": "A counter of thick glass runs the length of the room, divided by little stations, each with a drawer and a pass-through slot. The glass at one station is starred by a hammer. Behind it the cash drawers hang open and empty, but the notes lie scattered where people tossed them aside, because by Day 5 nobody wanted money. Tickets are spiked on a pole. A cold smell of metal and carpet. A stool lies on its side, and a coffee mug on the counter has a lipstick mark and a crust of dry coffee. The door to the vault stands at the end.",
+        "look_closer": [
+          {
+            "text": "Loose banknotes on the floor, fanned like leaves.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A teller's note taped inside a drawer: WE WILL STAY UNTIL SOMEONE COMES.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby",
+            "text": "Paper rustles and a drawer pings as it settles."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby",
+            "text": "Through to Lobby"
+          },
+          {
+            "zone_id": "manager_office",
+            "zone": "Branch manager's office",
+            "text": "Through to Branch manager's office"
+          },
+          {
+            "zone_id": "vault",
+            "zone": "Vault and safe-deposit room",
+            "text": "Through to Vault and safe-deposit room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents and creatures per the run sheet; interior is a template invented to fit the real place."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "atm_vestibule",
+        "name": "ATM vestibule",
+        "walk_order": 7,
+        "scene_feature": "Two dead cash machines, one with its face prised off.",
+        "read_aloud": "A small glass-walled vestibule of tiles and chrome, its two cash machines dark and one with its face prised off and its guts hanging. The door has been wedged open with a cinder block. Cold wind pushes litter across the floor. A receipt spool has unrolled across the tiles in a long white ribbon. Scratches and a streak of dried blood mark the glass door, and on the wall beside the machines someone has scrawled the word EMPTY with a thumbprint of red. The street beyond is quiet, and the quiet is not comforting.",
+        "look_closer": [
+          {
+            "text": "The prised-off ATM face: a clumsy job, tool marks of a pry bar.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A receipt spool with a final balance printed on it: $3.12.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby",
+            "text": "Wind whistles through the open door."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby",
+            "text": "Through to Lobby"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents and creatures per the run sheet; interior is a template invented to fit the real place."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "drive_through",
+        "name": "Drive-through lane",
+        "walk_order": 8,
+        "scene_feature": "A covered lane, a pneumatic tube and a teller window facing the cars.",
+        "read_aloud": "A covered lane runs beside the building, with a teller window facing the cars, a pneumatic tube canister and a speaker post. Under the canopy it is dim and the concrete is stained. A sedan sits abandoned in the lane with its door open and a child's seat in the back. The tube canister, when you look, holds a note instead of a deposit slip: FOUND YOUR MOM, MEET AT THE HARBOR. The teller window is shut with its blind drawn, and a bunch of dead flowers lies on the island. Something rustles behind the car.",
+        "look_closer": [
+          {
+            "text": "The note in the tube canister, a plea to a missing person.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The abandoned sedan: keys in the ignition, half a tank of fuel.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby",
+            "text": "Something rustles in the car, then stops."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "lobby",
+            "zone": "Lobby",
+            "text": "Through to Lobby"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents and creatures per the run sheet; interior is a template invented to fit the real place."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Branch floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "break_room",
+          "vault",
+          "manager_office",
+          "loan_offices",
+          "teller_line",
+          "atm_vestibule",
+          "lobby",
+          "drive_through"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

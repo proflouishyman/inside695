@@ -1,0 +1,756 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_099",
+  "title": "Anchorage Marina, Canton (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_099",
+    "title": "Anchorage Marina, Canton (interior)",
+    "zones": [
+      {
+        "id": "yard_lot",
+        "name": "Marina lot and gate",
+        "scene_feature": "Gravel lot, trailers, a sliding gate and a few abandoned cars.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "waterside",
+        "name": "Fuel dock",
+        "scene_feature": "Floating fuel dock, bollards and black water; a drifting cooler.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "shed_a",
+        "name": "Boatyard shed",
+        "scene_feature": "Corrugated shed: outboards, hulls on stands and paint cans.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "loading_apron",
+        "name": "Travel-lift apron",
+        "scene_feature": "Concrete apron with a boat travel lift and shrink-wrapped hulls.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "shed_b",
+        "name": "Ship's store",
+        "scene_feature": "Chandlery with rope, flares, life jackets and a dead cash register.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "signal_cabin",
+        "name": "Harbormaster hut",
+        "scene_feature": "Tiny hut with a VHF radio, a log book and a stove.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "yard_tracks",
+        "name": "Pier walkways",
+        "scene_feature": "Floating docks and finger piers, boats rocking against fenders.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "gatehouse",
+        "name": "Gate office",
+        "scene_feature": "Desk, key board for slip gates and a kettle.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rail_yard_or_pier template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "yard_lot",
+        "gatehouse"
+      ],
+      [
+        "yard_lot",
+        "yard_tracks"
+      ],
+      [
+        "yard_tracks",
+        "loading_apron"
+      ],
+      [
+        "yard_tracks",
+        "shed_a"
+      ],
+      [
+        "yard_tracks",
+        "shed_b"
+      ],
+      [
+        "yard_tracks",
+        "signal_cabin"
+      ],
+      [
+        "loading_apron",
+        "waterside"
+      ],
+      [
+        "loading_apron",
+        "shed_a"
+      ],
+      [
+        "loading_apron",
+        "shed_b"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_099",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_099",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_099",
+    "title": "Anchorage Marina, Canton (interior)",
+    "zones": [
+      {
+        "id": "yard_lot",
+        "name": "Marina lot and gate",
+        "walk_order": 1,
+        "scene_feature": "Gravel lot, trailers, a sliding gate and a few abandoned cars.",
+        "read_aloud": "A gravel lot behind a chain-link fence and a sliding gate that stands a few feet open. Boat trailers sit askew, hulls still strapped on, and a pickup has been abandoned with its door hanging wide. The sky over Canton's rooftops is flat and grey, and the harbor beyond smells of salt, diesel and slow decay. A flag at the pole hangs limp. Rigging taps against masts somewhere past the fence, a steady, hollow ticking that never stops. No one has switched on the floodlights in days, and the dock office windows are dark.",
+        "look_closer": [
+          {
+            "text": "Someone chalked 'BOATS GONE - 3 DAYS' beside the gate.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A cooler in the pickup holds a few cans, warm and bulging.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "gatehouse",
+            "zone": "Gate office",
+            "text": "Rigging ticking on the masts."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "gatehouse",
+            "zone": "Gate office",
+            "text": "Through to Gate office"
+          },
+          {
+            "zone_id": "yard_tracks",
+            "zone": "Pier walkways",
+            "text": "Through to Pier walkways"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "A kicked gate rattles down the fence line.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "gatehouse",
+        "name": "Gate office",
+        "walk_order": 2,
+        "scene_feature": "Desk, key board for slip gates and a kettle.",
+        "read_aloud": "A cramped office with a desk, a pegboard of labelled slip keys and a kettle standing cold on a hot plate. A paper schedule of dock fees is pinned to the wall beside a tide chart, its last tick two weeks old. A thermos sits on the desk, sticky with dried coffee. The window looks over the lot and, past it, the masts. There is a clipboard of guest-slip assignments, and a heavy rubber-coated flashlight rests in a drawer, batteries intact. The smell is of mildew and old paper, and the stool by the desk is on its side.",
+        "look_closer": [
+          {
+            "text": "The pegboard is missing six keys, all for the biggest slips.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A radio logbook records a final call to 'anyone listening'.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard_lot",
+            "zone": "Marina lot and gate",
+            "text": "Dock lines creaking."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "yard_lot",
+            "zone": "Marina lot and gate",
+            "text": "Through to Marina lot and gate"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "The stool crashes if kicked.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "yard_tracks",
+        "name": "Pier walkways",
+        "walk_order": 3,
+        "scene_feature": "Floating docks and finger piers, boats rocking against fenders.",
+        "read_aloud": "The pier walkways are a maze of floating planks and finger piers, rocking just faintly underfoot. Boats of all sizes squeeze in, fenders squealing, their covers flapping. Some hulls sit low, taking water; others have been cut loose and drifted into their neighbours. Plastic crates and dock carts sit abandoned. The planking is slick with dew and bird droppings. Water slaps below your feet, black and unreadable. The sound of your own steps is the loudest thing here. At the far end of a pier, one cabin light is on, dim and yellow, powered by a battery.",
+        "look_closer": [
+          {
+            "text": "One sailboat has its ladder down, and a trail of wet footprints leads aboard.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A fisherman's net is wrapped around a piling, holding something heavy under the surface.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard_lot",
+            "zone": "Marina lot and gate",
+            "text": "Water slapping hulls."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "yard_lot",
+            "zone": "Marina lot and gate",
+            "text": "Through to Marina lot and gate"
+          },
+          {
+            "zone_id": "loading_apron",
+            "zone": "Travel-lift apron",
+            "text": "Through to Travel-lift apron"
+          },
+          {
+            "zone_id": "shed_a",
+            "zone": "Boatyard shed",
+            "text": "Through to Boatyard shed"
+          },
+          {
+            "zone_id": "shed_b",
+            "zone": "Ship's store",
+            "text": "Through to Ship's store"
+          },
+          {
+            "zone_id": "signal_cabin",
+            "zone": "Harbormaster hut",
+            "text": "Through to Harbormaster hut"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Planks flex and boom under running feet.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "loading_apron",
+        "name": "Travel-lift apron",
+        "walk_order": 4,
+        "scene_feature": "Concrete apron with a boat travel lift and shrink-wrapped hulls.",
+        "read_aloud": "A broad concrete apron runs from the boatyard to the water, with a big travel-lift crane standing over a slipway, its slings dangling. Shrink-wrapped hulls on stands wait in rows like cocoons, some torn open and flapping. Puddles hold rainbow slicks of fuel. Dock carts and jack stands lie where they were left. Gulls pick over an overturned bin. The wind off the harbor is cold and heavy with brine, and the water at the slip is black and quiet. One cradle sits empty, its boat gone, a clean rectangle in the dirt where it stood.",
+        "look_closer": [
+          {
+            "text": "A wrench set lies open under the lift, as if work stopped mid-task.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The travel lift's key is missing, but the ignition has been hot-wired.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard_tracks",
+            "zone": "Pier walkways",
+            "text": "Plastic wrap flapping."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "yard_tracks",
+            "zone": "Pier walkways",
+            "text": "Through to Pier walkways"
+          },
+          {
+            "zone_id": "waterside",
+            "zone": "Fuel dock",
+            "text": "Through to Fuel dock"
+          },
+          {
+            "zone_id": "shed_a",
+            "zone": "Boatyard shed",
+            "text": "Through to Boatyard shed"
+          },
+          {
+            "zone_id": "shed_b",
+            "zone": "Ship's store",
+            "text": "Through to Ship's store"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "The lift's chains clank loudly if touched.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "shed_a",
+        "name": "Boatyard shed",
+        "walk_order": 5,
+        "scene_feature": "Corrugated shed: outboards, hulls on stands and paint cans.",
+        "read_aloud": "A corrugated shed with a roll-up door half open on a floor strewn with outboard motors, paint cans and bits of fibreglass. A hull on stands fills the middle, half-sanded, a sanding block still lying on the deck. The air is thick with resin and rust. Light stripes through gaps in the metal wall. Tool chests stand open, drawers hanging, and the wall pegboard has outlines drawn around tools that are no longer there. Something heavy shifted in the rafters when you stepped in, and a fine rain of dust settled.",
+        "look_closer": [
+          {
+            "text": "A workbench drawer holds a flare gun with two cartridges.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The outboard on the stand has a full tank, smelling of gasoline.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard_tracks",
+            "zone": "Pier walkways",
+            "text": "Metal ticking in the sun."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "yard_tracks",
+            "zone": "Pier walkways",
+            "text": "Through to Pier walkways"
+          },
+          {
+            "zone_id": "loading_apron",
+            "zone": "Travel-lift apron",
+            "text": "Through to Travel-lift apron"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "The roll-up door is loud.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "shed_b",
+        "name": "Ship's store",
+        "walk_order": 6,
+        "scene_feature": "Chandlery with rope, flares, life jackets and a dead cash register.",
+        "read_aloud": "The ship's store has a bell over the door that clanks dully, a brass ship's clock stopped at ten past four, and shelves of rope, shackles and sailing gear in tidy rows. Life jackets hang like bats along one wall. The counter holds an old cash register with its drawer open. Windows are fogged with dust. Nautical charts of the Chesapeake lie flat in a rack, edges curled, and someone has marked a route out through the harbor mouth in pencil. A dried puddle lies at the foot of the counter, long since brown, and a wet-weather jacket hangs on a peg.",
+        "look_closer": [
+          {
+            "text": "The pencilled route leads along the shipping channel toward the bridge.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A locked cabinet beneath the counter holds signal flares and a handheld VHF.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard_tracks",
+            "zone": "Pier walkways",
+            "text": "A faint pinging."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "yard_tracks",
+            "zone": "Pier walkways",
+            "text": "Through to Pier walkways"
+          },
+          {
+            "zone_id": "loading_apron",
+            "zone": "Travel-lift apron",
+            "text": "Through to Travel-lift apron"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "The bell clangs if the door is pushed.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "signal_cabin",
+        "name": "Harbormaster hut",
+        "walk_order": 7,
+        "scene_feature": "Tiny hut with a VHF radio, a log book and a stove.",
+        "read_aloud": "A harbormaster's hut perched at the end of the pier on pilings, about the size of a garden shed. Inside are a radio set, a stool, a kettle and a log book with a pen tied on a string. Windows on three sides show the harbor in grey, empty light. The VHF squelches faintly when you touch it, an empty hiss, and then silence. Charts cover the walls under old tape. A blanket and a half-eaten tin of beans sit beside the stool. The wood boards under your feet creak with each swell. It smells of damp wool and salt.",
+        "look_closer": [
+          {
+            "text": "The log's last entry reads: 'Taking the Marlow out at dawn with the Reyes family. If you read this, follow.'",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The radio still has battery power, hissing weakly.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard_tracks",
+            "zone": "Pier walkways",
+            "text": "A hiss, like breath, on the radio."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "yard_tracks",
+            "zone": "Pier walkways",
+            "text": "Through to Pier walkways"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "The hut shakes and creaks with every step.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "waterside",
+        "name": "Fuel dock",
+        "walk_order": 8,
+        "scene_feature": "Floating fuel dock, bollards and black water; a drifting cooler.",
+        "read_aloud": "The fuel dock floats at the very edge of the marina, a low platform with a dead pump, a hose coiled on a hook, and a sign reading CASH ONLY. The water here is black and thick, with a skin of oil and a drift of litter. Something large and pale bobs by the piling, turning slowly. Seagulls scream. The air tastes of diesel and seaweed. Past the breakwater, the harbor lies empty and grey toward the far shore. A rope trails from a cleat into the water and goes taut at intervals, as though something below is tugging at it.",
+        "look_closer": [
+          {
+            "text": "A drowned cooler floats beside the dock, packed with fishing line and a pistol-grip flare.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The rope on the cleat is cut, not frayed.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loading_apron",
+            "zone": "Travel-lift apron",
+            "text": "Wet knocking against the piling."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_apron",
+            "zone": "Travel-lift apron",
+            "text": "Through to Travel-lift apron"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Sound over the water carries a mile.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Yard and sheds",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "waterside",
+          "shed_a",
+          "loading_apron",
+          "shed_b",
+          "signal_cabin",
+          "yard_tracks",
+          "gatehouse",
+          "yard_lot"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

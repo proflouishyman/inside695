@@ -1,0 +1,574 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_054",
+  "title": "Jones Falls valley workshop, Clipper Mill Rd (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_054",
+    "title": "Jones Falls valley workshop, Clipper Mill Rd (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "Mill yard",
+        "scene_feature": "Gravel yard between the workshop and the Jones Falls, with a stalled pickup and stacks of scrap.",
+        "layout": {
+          "x": 1455,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "loading_dock",
+        "name": "Roll-up bay",
+        "scene_feature": "A tall roll-up door bay for engines on pallets, jammed half open.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "records_room",
+        "name": "Parts and notebook room",
+        "scene_feature": "Parts bins, hand-lettered job tags and a ring-bound repair notebook.",
+        "layout": {
+          "x": 335,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "office_closet",
+        "name": "Supply closet",
+        "scene_feature": "Shelves of oil, gaskets, filters and cleaning gear.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "front_office",
+        "name": "Shop office",
+        "scene_feature": "A counter, a dead phone and a wall of customer tags on hooks.",
+        "layout": {
+          "x": 1175,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Workshop floor",
+        "scene_feature": "Benches of half-rebuilt engines and generators under old mill beams.",
+        "layout": {
+          "x": 615,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "yard",
+        "front_office"
+      ],
+      [
+        "yard",
+        "warehouse_floor"
+      ],
+      [
+        "front_office",
+        "office_closet"
+      ],
+      [
+        "office_closet",
+        "records_room"
+      ],
+      [
+        "loading_dock",
+        "warehouse_floor"
+      ],
+      [
+        "loading_dock",
+        "records_room"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_054",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_054",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_054",
+    "title": "Jones Falls valley workshop, Clipper Mill Rd (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "Mill yard",
+        "walk_order": 1,
+        "scene_feature": "Gravel yard between the workshop and the Jones Falls, with a stalled pickup and stacks of scrap.",
+        "read_aloud": "Gravel crunches under your feet. The yard sits low against the brick wall of an old mill, and past the fence you can hear the Jones Falls running over its stones, louder than it should be in the silence. A pickup stands with its door open and a pile of small engines sagging on its bed. Oil stains the gravel black. Pallets and scrap tube lie in untidy stacks. A cat's dish by the door is empty and dry. Nothing moves on the expressway above the trees, and nothing has for days.",
+        "look_closer": [
+          {
+            "text": "The pickup's job tag, with a customer name and a promised date.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Wet footprints leading from the river gate to the shop door.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Workshop floor",
+            "text": "A slow dragging scratch from the back of the shop."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Shop office",
+            "text": "To Shop office"
+          },
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Workshop floor",
+            "text": "To Workshop floor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "front_office",
+        "name": "Shop office",
+        "walk_order": 2,
+        "scene_feature": "A counter, a dead phone and a wall of customer tags on hooks.",
+        "read_aloud": "A dusty counter, a phone with no dial tone, and a wall of hooks hung with paper tags in careful handwriting: names, engine models, promised dates. The calendar is open to the second week of the month, three days circled. A mug of tea has grown a grey skin. The window shows the yard in washed-out light. Someone has dragged a filing cabinet across the inner door and then, you see, dragged it half back again. A pen lies on the floor with its cap off. The room smells of coffee, oil and old cigarette smoke.",
+        "look_closer": [
+          {
+            "text": "The cabinet dragged across the inner door.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Customer tags: who brought in generators in the last week.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard",
+            "zone": "Mill yard",
+            "text": "The river runs over stones beyond the fence."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply closet",
+            "text": "To Supply closet"
+          },
+          {
+            "zone_id": "yard",
+            "zone": "Mill yard",
+            "text": "To Mill yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Workshop floor",
+        "walk_order": 3,
+        "scene_feature": "Benches of half-rebuilt engines and generators under old mill beams.",
+        "read_aloud": "High old beams, brick walls with tall dim windows, and a long space cut into pools of grey and black. Workbenches run down both sides, each holding an engine in pieces: pistons in a tray, a carburetor in a dozen parts on a clean rag, a generator with its cover off. One job is half done, tools still laid out in order. A stool lies on its side. Dark patches stain the concrete between the benches, and from the back of the shop comes a faint dragging scratch, stop and start.",
+        "look_closer": [
+          {
+            "text": "The half-done job: a generator with its cover off, the carburetor set out in order.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The scratching from the back of the shop.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard",
+            "zone": "Mill yard",
+            "text": "The river runs over stones beyond the fence."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Roll-up bay",
+            "text": "To Roll-up bay"
+          },
+          {
+            "zone_id": "yard",
+            "zone": "Mill yard",
+            "text": "To Mill yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "loading_dock",
+        "name": "Roll-up bay",
+        "walk_order": 4,
+        "scene_feature": "A tall roll-up door bay for engines on pallets, jammed half open.",
+        "read_aloud": "A wide roll-up door stands about waist high off the ground, jammed on its track. Daylight slides under it in a hard white bar. Bumpers are scuffed black, and a hand truck lies on its side with a gas can strapped to it, half emptied. Someone tried to load something out in a hurry: there is a dropped crate of spark plugs, shiny and scattered across the boards. Cold air flows in from the bar of light and carries the river smell. A rope has been tied to the door handle and cut.",
+        "look_closer": [
+          {
+            "text": "The cut rope on the door handle.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The scattered spark plugs and the half-emptied gas can.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Workshop floor",
+            "text": "A slow dragging scratch from the back of the shop."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "records_room",
+            "zone": "Parts and notebook room",
+            "text": "To Parts and notebook room"
+          },
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Workshop floor",
+            "text": "To Workshop floor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "records_room",
+        "name": "Parts and notebook room",
+        "walk_order": 5,
+        "scene_feature": "Parts bins, hand-lettered job tags and a ring-bound repair notebook.",
+        "read_aloud": "A narrow room lined to the ceiling with parts bins, each lettered by hand. A desk lamp with nothing behind it. On the desk, a ring-bound notebook lies open, pages swollen and ruffled, columns of dates, engine models and what look like street names. The chair has been pushed back and not pushed in. A tin of mints and a framed photo of a younger woman beside a boat sit by the lamp. The air is stale and warm, and a faint smell of spilled fuel hangs in it.",
+        "look_closer": [
+          {
+            "text": "The repair notebook, open on the desk.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The framed photo of a woman beside a boat.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Roll-up bay",
+            "text": "A faint dry scrape, then nothing."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Roll-up bay",
+            "text": "To Roll-up bay"
+          },
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply closet",
+            "text": "To Supply closet"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "office_closet",
+        "name": "Supply closet",
+        "walk_order": 6,
+        "scene_feature": "Shelves of oil, gaskets, filters and cleaning gear.",
+        "read_aloud": "A tight closet, shelves to the ceiling, smelling of rubber and solvent. Quart cans of oil stand in neat rows, filters in their boxes, gasket paper on rolls, spark plugs in labelled trays. Someone has already been through here: a shelf is swept bare and a flashlight lies on the floor, dead. A mop leans in a bucket of grey water. On a hook behind the door hangs a canvas apron, the pockets heavy with something that clinks.",
+        "look_closer": [
+          {
+            "text": "The canvas apron with the clinking pockets.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The swept-bare shelf and the dead flashlight.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "front_office",
+            "zone": "Shop office",
+            "text": "Wind ticks through a loose panel."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Shop office",
+            "text": "To Shop office"
+          },
+          {
+            "zone_id": "records_room",
+            "zone": "Parts and notebook room",
+            "text": "To Parts and notebook room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "loading_dock",
+          "records_room",
+          "warehouse_floor",
+          "office_closet",
+          "front_office",
+          "yard"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

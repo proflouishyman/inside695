@@ -95,7 +95,329 @@
     }
   }
 
+  /* ---- house sheets (ui_scale < 1): auto-fit plan + legend strip, collision-free labels, badges and door swings.
+   * Every symbol that takes space is registered as an obstacle (plan coordinates, squares) before the next one is placed:
+   * doors (swing box chosen among both sides / hinges, else a sliding symbol), stair icons, then room labels, then badges.
+   * Anything that still cannot be placed without overlap is pushed onto state.problems (the test fails on any). */
+  function rectsHit(a, b, pad) { return a.x0 < b.x1 + pad && b.x0 < a.x1 + pad && a.y0 < b.y1 + pad && b.y0 < a.y1 + pad; }
+  function rectOf(pts) {
+    var r = { x0: 1e9, y0: 1e9, x1: -1e9, y1: -1e9 };
+    pts.forEach(function (p) { r.x0 = Math.min(r.x0, p[0]); r.y0 = Math.min(r.y0, p[1]); r.x1 = Math.max(r.x1, p[0]); r.y1 = Math.max(r.y1, p[1]); });
+    return r;
+  }
+  function polyArea(poly) { var a = 0; for (var i = 0; i < poly.length; i++) { var p = poly[i], q = poly[(i + 1) % poly.length]; a += p[0] * q[1] - q[0] * p[1]; } return Math.abs(a / 2); }
+  function boxInZone(r, z, grow) {          // the whole box lies inside the zone (all four corners in one polygon)
+    var c = [[r.x0 + grow, r.y0 + grow], [r.x1 - grow, r.y0 + grow], [r.x1 - grow, r.y1 - grow], [r.x0 + grow, r.y1 - grow]];
+    return z.polygons.some(function (pl) { return c.every(function (p) { return inPoly(p, pl); }); });
+  }
+
+  function drawHouseSheet(host, data, sheet, opts, state) {
+    var gm = opts.view === 'gm', V = sheet.view, K = sheet.ui_scale;
+    var problems = state.problems = state.problems || [];
+    var svg = el('svg', { viewBox: V.x + ' ' + V.y + ' ' + V.w + ' ' + V.h, class: 'fp-svg fp-house', role: 'img', 'aria-label': 'Floor plan: ' + (sheet.title || 'sheet ' + sheet.order) }, host);
+    var defs = el('defs', {}, svg);
+    function hatch(id, bg, ln) {
+      var p = el('pattern', { id: id, width: 1.2, height: 1.2, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' }, defs);
+      el('rect', { width: 1.2, height: 1.2, fill: bg }, p);
+      el('line', { x1: 0, y1: 0, x2: 0, y2: 1.2, stroke: ln, 'stroke-width': .18 }, p);
+    }
+    hatch('fp-hatchc-' + sheet.id, '#ece1be', '#d8c89d');     // neighbours: pale context
+    hatch('fp-hatcho-' + sheet.id, '#e7d9b3', '#cdb98a');     // own footprint beyond the modelled rooms
+    var clip = el('clipPath', { id: 'fp-clip-' + sheet.id }, defs);
+    el('rect', { x: V.x, y: V.y, width: V.w, height: V.h }, clip);
+    var paper = el('rect', { x: V.x, y: V.y, width: V.w, height: V.h, class: 'fp-paper' }, svg);
+    var world = el('g', { 'clip-path': 'url(#fp-clip-' + sheet.id + ')' }, svg);
+    var grid = el('g', { class: 'fp-grid' }, world);
+    for (var gx = Math.ceil(V.x); gx <= V.x + V.w; gx++) el('line', { x1: gx, y1: V.y, x2: gx, y2: V.y + V.h, class: gx % 5 === 0 ? 'fp-g5' : 'fp-g1' }, grid);
+    for (var gy = Math.ceil(V.y); gy <= V.y + V.h; gy++) el('line', { x1: V.x, y1: gy, x2: V.x + V.w, y2: gy, class: gy % 5 === 0 ? 'fp-g5' : 'fp-g1' }, grid);
+    (sheet.streets || []).forEach(function (st) { el('polyline', { points: pts(st.polyline), class: 'fp-street' }, world); });
+    (sheet.streets || []).forEach(function (st) {
+      if (st.label_at) el('text', { x: st.label_at[0], y: st.label_at[1], class: 'fp-streetname', 'text-anchor': 'middle', transform: 'rotate(' + st.label_angle + ' ' + st.label_at[0] + ' ' + st.label_at[1] + ')' }, world, st.name.toUpperCase());
+    });
+    var zones = data.zones.filter(function (z) { return z.sheet === sheet.id; });
+    var byId = {}; data.zones.forEach(function (z) { byId[z.zone_id] = z; });
+    zones.forEach(function (z) { z.bb = bbox(z.polygons); });
+    // The house's own footprint = the building footprint holding the most room label points; yards sit on invented 'bridge' footprints.
+    var feet = sheet.footprints || [], hits = feet.map(function (f) { return f.role === 'building' ? zones.filter(function (z) { return inPoly(z.label_at, f.polygon); }).length : -1; });
+    var own = hits.indexOf(Math.max.apply(null, hits));
+    feet.forEach(function (f, i) {
+      if (f.role !== 'building') return;
+      el('polygon', { points: pts(f.polygon), class: 'fp-foot ' + (i === own ? 'own' : 'ctx'), fill: 'url(#' + (i === own ? 'fp-hatcho-' : 'fp-hatchc-') + sheet.id + ')' }, world);
+    });
+    function zoneKind(z) {
+      var fi = -1; feet.forEach(function (f, i) { if (f.role === 'building' && inPoly(z.label_at, f.polygon)) fi = i; });
+      return fi === own ? 'in' : fi >= 0 ? 'neigh' : 'outdoor';
+    }
+    var isKnown = function (z) { return gm || z.state === 'visited'; };
+    zones.forEach(function (z) {
+      var kn = isKnown(z);
+      var g = el('g', { class: 'fp-zone ' + (gm ? 'gm' : z.state) + ' ' + zoneKind(z) + (kn ? ' clickable' : ''), 'data-zone': z.zone_id, tabindex: kn ? 0 : -1 }, svg);
+      z.polygons.forEach(function (poly) { el('polygon', { points: pts(poly), class: 'fp-room' }, g); });
+      state.zoneEls[z.zone_id] = g;
+      if (kn) {
+        var act = function () { state.selectZone(z.zone_id, true); };
+        g.addEventListener('click', act);
+        g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); act(); } });
+      }
+    });
+    function zoneAt(p) { return zones.filter(function (z) { return z.polygons.some(function (pl) { return inPoly(p, pl); }); })[0] || null; }
+
+    // ---- obstacles (plan coordinates) and the door/opening pass
+    var obst = [];
+    function plan(d, lx, ly) { return d.axis === 'v' ? [d.at[0] - ly, d.at[1] + lx] : [d.at[0] + lx, d.at[1] + ly]; }
+    function localBox(d, w, side, depth) {      // local box x in [-w/2, w/2], y in [-depth, 0] (side +1) or [0, depth] (side -1), in plan coordinates
+      var y0 = side > 0 ? -depth : 0, y1 = side > 0 ? 0 : depth;
+      return rectOf([plan(d, -w / 2, y0), plan(d, w / 2, y0), plan(d, w / 2, y1), plan(d, -w / 2, y1)]);
+    }
+    var walls = el('g', { class: 'fp-doors' }, svg);
+    function swing(g, hx, dirx, len, side) {
+      var s = side > 0 ? 1 : -1;
+      el('line', { x1: hx, y1: 0, x2: hx, y2: -s * len, class: 'fp-leaf' }, g);
+      el('path', { d: 'M' + hx + ',' + (-s * len) + ' A' + len + ',' + len + ' 0 0 ' + (dirx * s > 0 ? 1 : 0) + ' ' + (hx + dirx * len) + ',0', class: 'fp-swing' }, g);
+    }
+    function slide(g, w, side) {                // sliding / pocket symbol: a thin panel beside the opening, with an arrow
+      var s = side > 0 ? 1 : -1;
+      el('line', { x1: -w / 2, y1: -s * .28, x2: w / 2, y2: -s * .28, class: 'fp-slideline' }, g);
+      el('path', { d: 'M' + (-w * .2) + ',' + (-s * .28) + ' H' + (w * .2) + ' M' + (w * .08) + ',' + (-s * .4) + ' L' + (w * .2) + ',' + (-s * .28) + ' L' + (w * .08) + ',' + (-s * .16), class: 'fp-slidearrow' }, g);
+    }
+    // Place one door-like item. `item` = {id, at, axis, width, kind, label, lock, lock_open, home (zone it must swing into, or null), cls}
+    function placeDoor(item) {
+      var w = item.width, kind = item.kind, g = el('g', { class: item.cls + ' k-' + kind, 'data-door': item.id, transform: 'translate(' + item.at[0] + ',' + item.at[1] + ')' + (item.axis === 'v' ? ' rotate(90)' : '') }, walls);
+      var gapBox = localBox(item, w, 1, .33), gapBox2 = localBox(item, w, -1, .33);
+      var gap = { x0: Math.min(gapBox.x0, gapBox2.x0), y0: Math.min(gapBox.y0, gapBox2.y0), x1: Math.max(gapBox.x1, gapBox2.x1), y1: Math.max(gapBox.y1, gapBox2.y1) };
+      el('rect', { x: -w / 2, y: -.17, width: w, height: .34, class: 'fp-gap' }, g);   // paper-coloured: opens the wall for the door
+      var swings = kind === 'door' || kind === 'locked' || kind === 'double', done = false;
+      if (swings) {
+        var len = kind === 'double' ? w / 2 : w, cands = [];
+        [1, -1].forEach(function (side) {
+          var z = zoneAt(plan(item, 0, -side * w * .6));
+          if (item.home && z !== item.home) return;
+          cands.push({ side: side, z: z, area: z ? polyArea(z.polygons[0]) : 0 });
+        });
+        cands.sort(function (a, b) { return b.area - a.area; });
+        for (var ci = 0; ci < cands.length && !done; ci++) {
+          var c = cands[ci], hinges = kind === 'double' ? [1] : [1, -1];
+          for (var hi = 0; hi < hinges.length && !done; hi++) {
+            var box = localBox(item, w, c.side, len);
+            var ok = c.z && boxInZone(box, c.z, .03) && !obst.some(function (o) { return rectsHit(box, o.r, -.02); });
+            // hinge side decides which end of the box the leaf stands on; the box is the same, but choose the hinge away from a neighbouring door
+            if (!ok) continue;
+            if (kind === 'double') { swing(g, -w / 2, 1, len, c.side); swing(g, w / 2, -1, len, c.side); }
+            else swing(g, -hinges[hi] * w / 2, hinges[hi], len, c.side);
+            obst.push({ r: box, id: item.id }); done = true;
+          }
+        }
+        if (!done) {                              // no clear swing on either side: sliding symbol
+          var sb = localBox(item, w, 1, .35), sb2 = localBox(item, w, -1, .35);
+          slide(g, w, 1); item.slid = true;
+          obst.push({ r: gap, id: item.id });
+          done = true;
+        } else obst.push({ r: gap, id: item.id + '#gap' });
+      } else {
+        if (kind === 'archway') { el('line', { x1: -w / 2, y1: -.32, x2: -w / 2, y2: .32, class: 'fp-jamb' }, g); el('line', { x1: w / 2, y1: -.32, x2: w / 2, y2: .32, class: 'fp-jamb' }, g); }
+        else if (kind === 'window') { el('rect', { x: -w / 2, y: -.2, width: w, height: .4, class: 'fp-glass' }, g); el('line', { x1: -w / 2, y1: 0, x2: w / 2, y2: 0, class: 'fp-glassline' }, g); }
+        else if (kind === 'grille') el('line', { x1: -w / 2, y1: 0, x2: w / 2, y2: 0, class: 'fp-grille' }, g);
+        else if (kind === 'secret') el('text', { x: 0, y: .3, class: 'fp-secret', 'text-anchor': 'middle', style: 'font-size:.8px' }, g, 'S');
+        obst.push({ r: gap, id: item.id });
+      }
+      if (kind === 'locked' && gm) padlock(g, 0, 0);
+      if (gm && item.label) el('title', {}, g, item.label + (item.lock ? ' [' + item.lock + (item.lock_open ? ', opened' : ', closed') + ']' : ''));
+    }
+    data.doors.filter(function (d) { return d.sheet === sheet.id; }).forEach(function (d) {
+      placeDoor({ id: d.id, at: d.at, axis: d.axis, width: d.width, kind: d.kind, label: d.label, lock: d.lock, lock_open: d.lock_open, home: null, cls: 'fp-door' });
+    });
+    data.openings.filter(function (o) { return o.sheet === sheet.id; }).forEach(function (o) {
+      var home = byId[o.zone];
+      var isWin = o.kind === 'window';
+      var it = { id: 'o:' + o.id, at: o.at, axis: o.axis, width: o.kind === 'double' ? 1.2 : o.kind === 'window' ? .6 : .7,   /* = make_house.OPEN_W */ kind: isWin ? 'window' : o.kind === 'double' ? 'double' : 'door', label: o.label, home: home, cls: 'fp-open' };
+      if (isWin) {                              // windows: the glass sits in the wall; no swing, small obstacle
+        placeDoor(it);
+      } else placeDoor(it);
+    });
+
+    // ---- stair / passage icons (they may move inside their room to keep clear of swings)
+    var orderOf = {}; data.sheets.forEach(function (s) { orderOf[s.id] = s.order; });
+    var trans = el('g', { class: 'fp-transs' }, svg);
+    var IS = .62;   // house stair icons are drawn at 0.62 of the sheet scale so they fit a 1-square stair hall
+    function iconBox(kind) { return kind === 'elevator' ? [.7 * K * IS, .7 * K * IS] : [.9 * K * IS, (kind === 'stairs' ? .7 : kind === 'bridge' ? .5 : .55) * K * IS]; }
+    data.transitions.forEach(function (t) {
+      [[t.sheet_from, t.at_a, t.sheet_to, t.zone_b, t.zone_a], [t.sheet_to, t.at_b, t.sheet_from, t.zone_a, t.zone_b]].forEach(function (e) {
+        if (e[0] !== sheet.id) return;
+        var z = byId[e[4]], hb = iconBox(t.kind), hw = hb[0], hh = hb[1];
+        var pos = null, best = 1e9, wb = z.bb;
+        for (var x = wb.x0 + hw + .15; x <= wb.x1 - hw - .15 + 1e-6; x += .05) for (var y = wb.y0 + hh + .15; y <= wb.y1 - hh - .15 + 1e-6; y += .05) {
+          var r = { x0: x - hw, y0: y - hh, x1: x + hw, y1: y + hh };
+          if (!boxInZone(r, z, 0) || obst.some(function (o) { return rectsHit(r, o.r, .04); })) continue;
+          var dd = Math.hypot(x - e[1][0], y - e[1][1]);
+          if (dd < best) { best = dd; pos = [x, y]; }
+        }
+        if (!pos) { pos = e[1]; problems.push('sheet ' + sheet.id + ': no clear spot for the ' + t.kind + ' icon in ' + z.zone_id); }
+        obst.push({ r: { x0: pos[0] - hw, y0: pos[1] - hh, x1: pos[0] + hw, y1: pos[1] + hh }, id: t.id });
+        var same = e[2] === sheet.id;
+        var g = el('g', { class: 'fp-trans k-' + t.kind + (same ? '' : ' link'), 'data-trans': t.id, transform: 'translate(' + pos[0] + ',' + pos[1] + ') scale(' + (K * IS) + ')' }, trans);
+        stairIcon(g, t.kind);
+        if (t.lock && gm) padlock(g, -.95, -.55);
+        if (!same) {
+          g.setAttribute('tabindex', 0);
+          var go = function () { state.selectSheet(e[2], true); };
+          g.addEventListener('click', go);
+          g.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') go(); });
+          el('title', {}, g, t.label + ' - open sheet ' + orderOf[e[2]] + ' (zone ' + e[3] + ')');
+        } else el('title', {}, g, t.label);
+      });
+    });
+
+    // ---- labels (id + name inside the room when they fit clear of everything), then badges in free corners.
+    // What does not fit inside its room becomes a callout: a small circle outside the plan's rooms with a leader line to the room.
+    var FS_NAME = [.42, .36, .3], OPTIONS = [[.62, FS_NAME[0]], [.62, FS_NAME[1]], [.58, FS_NAME[2]], [.62, null], [.5, null], [.4, null]];
+    var labelsG = el('g', { class: 'fp-labels', 'pointer-events': 'none' }, svg);
+    var callouts = [];                           // boxes of callouts placed so far (outside every room)
+    function buildLabel(z, idFs, nameFs) {       // a group at the origin, measured by the browser; null when the name needs more than 3 lines
+      var g = el('g', { class: 'fp-label' }, labelsG), y = idFs * .85;
+      el('text', { x: 0, y: y, class: 'fp-zid', 'text-anchor': 'middle', style: 'font-size:' + idFs + 'px' }, g, z.zone_id);
+      if (nameFs) {
+        var lines = wrap(z.name || '', nameFs, z.bb.w - .45);
+        if (lines.length > 3) { labelsG.removeChild(g); return null; }
+        lines.forEach(function (ln, i) { el('text', { x: 0, y: y + (i + 1) * nameFs * 1.2 + .06, class: 'fp-name', 'text-anchor': 'middle', style: 'font-size:' + nameFs + 'px' }, g, ln); });
+      }
+      var b = g.getBBox();
+      need(b.width > 0 && b.height > 0, 'label of zone ' + z.zone_id + ' has no measurable size (is the plan hidden?)');
+      return { g: g, w: b.width, h: b.height, ox: b.x + b.width / 2, oy: b.y + b.height / 2 };
+    }
+    function findSpot(z, w, h, ctr, extra) {    // nearest free axis-aligned box of w x h inside the zone, or null
+      var wb = z.bb, best = null, bd = 1e9;
+      for (var x = wb.x0 + w / 2 + .2; x <= wb.x1 - w / 2 - .2 + 1e-6; x += .1) for (var y = wb.y0 + h / 2 + .2; y <= wb.y1 - h / 2 - .2 + 1e-6; y += .1) {
+        var r = { x0: x - w / 2, y0: y - h / 2, x1: x + w / 2, y1: y + h / 2 };
+        if (!boxInZone(r, z, 0)) continue;
+        if (obst.some(function (o) { return rectsHit(r, o.r, .1); }) || extra.some(function (o) { return rectsHit(r, o, .08); })) continue;
+        var dd = Math.hypot(x - ctr[0], y - ctr[1]);
+        if (dd < bd) { bd = dd; best = [x, y]; }
+      }
+      return best;
+    }
+    function findOutside(z, w, h) {              // nearest free box of w x h on paper that is inside no room of this sheet, or null
+      var best = null, bd = 1e9, c = z.label_at;
+      for (var x = V.x + w / 2 + .15; x <= V.x + V.w - w / 2 - .15; x += .1) for (var y = V.y + h / 2 + .15; y <= V.y + V.h - h / 2 - .15; y += .1) {
+        var r = { x0: x - w / 2, y0: y - h / 2, x1: x + w / 2, y1: y + h / 2 };
+        if (zones.some(function (q) { return rectsHit(r, q.bb, -.0) && q.polygons.some(function (pl) { return rectsHit(r, rectOf(pl), 0); }); })) continue;
+        if (obst.some(function (o) { return rectsHit(r, o.r, .05); }) || callouts.some(function (o) { return rectsHit(r, o, .05); })) continue;
+        var dd = Math.hypot(x - c[0], y - c[1]);
+        if (dd < bd) { bd = dd; best = [x, y]; }
+      }
+      return best;
+    }
+    function callout(z, text, cls, r) {          // circle with `text` outside the rooms, leader line to the room's centre; returns false when no free paper is left
+      var sp = findOutside(z, r * 2, r * 2);
+      if (!sp) return false;
+      callouts.push({ x0: sp[0] - r, y0: sp[1] - r, x1: sp[0] + r, y1: sp[1] + r });
+      var g = el('g', { class: 'fp-label callout ' + cls }, labelsG);
+      el('line', { x1: sp[0], y1: sp[1], x2: z.label_at[0], y2: z.label_at[1], class: 'fp-leader' }, g);
+      el('circle', { cx: sp[0], cy: sp[1], r: r, class: 'fp-callcirc' }, g);
+      el('text', { x: sp[0], y: sp[1] + r * .36, class: cls === 'zb' ? 'fp-zbadgen' : 'fp-zid', 'text-anchor': 'middle', style: 'font-size:' + (r * 1.0) + 'px' + (cls === 'zb' ? ';fill:#fff' : '') }, g, text);
+      return true;
+    }
+    var legendRows = [];
+    zones.forEach(function (z) {
+      if (!isKnown(z)) return;
+      var wantZ = gm && z.zombies > 0, hasTok = data.party && data.party.sheet === sheet.id && data.party.zone === z.zone_id;
+      var done = null, firstFit = null;
+      for (var oi = 0; oi < OPTIONS.length && !done; oi++) {
+        var lab = buildLabel(z, OPTIONS[oi][0], OPTIONS[oi][1]);
+        if (!lab) continue;
+        var spot = findSpot(z, lab.w, lab.h, z.label_at, []), keep = false;
+        if (spot) {
+          var extra = [{ x0: spot[0] - lab.w / 2, y0: spot[1] - lab.h / 2, x1: spot[0] + lab.w / 2, y1: spot[1] + lab.h / 2 }], badge = {}, ok = true;
+          [['z', wantZ, .6 * K], ['t', hasTok, .65 * K]].forEach(function (b) {
+            if (!b[1]) return;
+            var s2 = findSpot(z, b[2] * 2, b[2] * 2, [z.bb.x1, z.bb.y0], extra);
+            if (!s2) { ok = false; return; }
+            badge[b[0]] = s2; extra.push({ x0: s2[0] - b[2], y0: s2[1] - b[2], x1: s2[0] + b[2], y1: s2[1] + b[2] });
+          });
+          if (ok) { done = { lab: lab, spot: spot, badge: badge, extra: extra, named: !!OPTIONS[oi][1] }; keep = true; }
+          else if (!firstFit) { firstFit = { lab: lab, spot: spot, named: !!OPTIONS[oi][1] }; keep = true; }
+        }
+        if (!keep) labelsG.removeChild(lab.g);
+        else if (firstFit && !done && firstFit.lab !== lab) labelsG.removeChild(lab.g);
+      }
+      if (done && firstFit && firstFit.lab !== done.lab) labelsG.removeChild(firstFit.lab.g);
+      var use = done || (firstFit && { lab: firstFit.lab, spot: firstFit.spot, badge: {}, extra: [{ x0: firstFit.spot[0] - firstFit.lab.w / 2, y0: firstFit.spot[1] - firstFit.lab.h / 2, x1: firstFit.spot[0] + firstFit.lab.w / 2, y1: firstFit.spot[1] + firstFit.lab.h / 2 }], named: firstFit.named });
+      var badges = {};
+      if (use) {
+        use.lab.g.setAttribute('transform', 'translate(' + (use.spot[0] - use.lab.ox) + ',' + (use.spot[1] - use.lab.oy) + ')');
+        z.named = use.named; badges = use.badge;
+        if (!done) {                              // the label fits but its badges do not: try each badge again alone around the label, else callout
+          [['z', wantZ, .6 * K], ['t', hasTok, .65 * K]].forEach(function (b) {
+            if (!b[1]) return;
+            var s2 = findSpot(z, b[2] * 2, b[2] * 2, [z.bb.x1, z.bb.y0], use.extra);
+            if (s2) { badges[b[0]] = s2; use.extra.push({ x0: s2[0] - b[2], y0: s2[1] - b[2], x1: s2[0] + b[2], y1: s2[1] + b[2] }); }
+          });
+        }
+      } else if (!callout(z, z.zone_id, 'id', .42)) problems.push('sheet ' + sheet.id + ': room ' + z.zone_id + ' has no room for its id inside or beside the plan');
+      if (wantZ && !badges.z && !callout(z, z.zombies, 'zb', .34)) problems.push('sheet ' + sheet.id + ': no room for the zombie badge of ' + z.zone_id);
+      if (hasTok && !badges.t) problems.push('sheet ' + sheet.id + ': no room for the party token in ' + z.zone_id);
+      if (badges.z) { var gz = el('g', { class: 'fp-badge' }, svg); el('circle', { cx: badges.z[0], cy: badges.z[1], r: .6 * K, class: 'fp-zbadge' }, gz); el('text', { x: badges.z[0], y: badges.z[1] + .3 * K * .8, class: 'fp-zbadgen', 'text-anchor': 'middle', style: 'font-size:' + (K * .8) + 'px' }, gz, z.zombies); el('title', {}, gz, z.zombies + ' zombies'); }
+      if (badges.t) { var tk = el('g', { class: 'fp-token', transform: 'translate(' + badges.t[0] + ',' + badges.t[1] + ') scale(' + (K * .65) + ')', 'pointer-events': 'none' }, svg); el('circle', { r: 1, class: 'fp-tokenring' }, tk); el('text', { y: .38, class: 'fp-tokentext', 'text-anchor': 'middle' }, tk, 'P'); el('title', {}, tk, 'The party is here'); }
+      legendRows.push(z);
+    });
+
+    // ---- legend: every room's id and name (the name is also inside the room when it fits), north arrow, true-length scale bar.
+    // Tall plans get the legend as a strip on the right, wide plans get it in columns below, so the plan keeps most of the width either way.
+    var FS_L = .5, LH = .62, LW = 6.6, IDW = Math.max(1.4, .32 * Math.max.apply(null, legendRows.map(function (z) { return z.zone_id.length; }).concat([0])) + .3) /* IDW widens for long readable ids (make_building) */, GAP = .4, right = V.h >= V.w * .95;
+    var leg = el('g', { class: 'fp-legendstrip' }, svg);
+    var rows = legendRows.map(function (z) {
+      var lines = wrap(z.name || '', FS_L, LW - IDW), meta = [];
+      if (gm && z.discoverables && z.discoverables.total > 0) meta.push(['fp-found' + (z.discoverables.found === z.discoverables.total ? ' all' : ''), 'found ' + z.discoverables.found + '/' + z.discoverables.total]);
+      if (gm && z.zombies > 0) meta.push(['fp-legz', 'zombies ' + z.zombies]);
+      return { z: z, lines: lines, meta: meta, h: lines.length * LH + (meta.length ? .52 : 0) + GAP };
+    });
+    function drawRow(r, x, y) {
+      var t = el('text', { x: x, y: y, class: 'fp-zid', style: 'font-size:' + FS_L + 'px' }, leg, r.z.zone_id);
+      r.lines.forEach(function (ln, i) { el('text', { x: x + IDW, y: y + i * LH, class: 'fp-legrow', style: 'font-size:' + FS_L + 'px' }, leg, ln); });
+      if (r.meta.length) {
+        var m = el('text', { x: x + IDW, y: y + (r.lines.length - 1) * LH + .52 }, leg);
+        r.meta.forEach(function (c, i) { el('tspan', { class: c[0], dx: i ? .6 : 0, style: 'font-size:' + (FS_L * .82) + 'px' }, m, c[1]); });
+      }
+    }
+    function arrow(x, y) {
+      var na = el('g', { class: 'fp-north', transform: 'translate(' + x + ',' + y + ') scale(.5)' }, svg);
+      el('circle', { r: 2.4, class: 'fp-ncircle' }, na);
+      el('path', { d: 'M0,-2 L1,.8 L0,.2 L-1,.8 Z', class: 'fp-narrow' }, na);
+      el('text', { y: -2.9, class: 'fp-nt', 'text-anchor': 'middle' }, na, 'N');
+    }
+    function scalebar(x, y) {                 // 4 squares = 20 ft, drawn at true length
+      var sb = el('g', { class: 'fp-scale', transform: 'translate(' + x + ',' + y + ')' }, svg);
+      for (var i = 0; i < 4; i++) el('rect', { x: i, y: 0, width: 1, height: .35, class: i % 2 ? 'fp-sb1' : 'fp-sb0' }, sb);
+      el('text', { x: 0, y: -.3, class: 'fp-sbt', 'text-anchor': 'middle', style: 'font-size:.5px' }, sb, '0');
+      el('text', { x: 4, y: -.3, class: 'fp-sbt', 'text-anchor': 'middle', style: 'font-size:.5px' }, sb, '20 ft');
+      el('text', { x: 0, y: 1.25, class: 'fp-sbt', style: 'font-size:.46px' }, sb, 'one square = 5 ft');
+    }
+    var W2, H2;
+    if (right) {
+      var LX = V.x + V.w + 1, y = V.y + 2.2;
+      el('text', { x: LX, y: V.y + 1.1, class: 'fp-legh', style: 'font-size:.46px' }, leg, 'ROOMS ON THIS LEVEL');
+      rows.forEach(function (r) { drawRow(r, LX, y); y += r.h; });
+      H2 = Math.max(V.h, y - V.y + 4.2); W2 = V.w + 1 + IDW + LW + .4;
+      scalebar(LX, V.y + H2 - 2.2); arrow(LX + 7, V.y + H2 - 2.3);
+      el('line', { x1: V.x + V.w + .5, y1: V.y, x2: V.x + V.w + .5, y2: V.y + H2, class: 'fp-stripline' }, svg);
+    } else {
+      var CW = IDW + LW + .4, cols = Math.max(1, Math.floor(V.w / CW)), per = Math.ceil(rows.length / cols), by = V.y + V.h + 1.8, ey = by;
+      el('text', { x: V.x + .5, y: V.y + V.h + 1, class: 'fp-legh', style: 'font-size:.46px' }, leg, 'ROOMS ON THIS LEVEL');
+      for (var c = 0; c < cols; c++) {
+        var cy = by;
+        rows.slice(c * per, (c + 1) * per).forEach(function (r) { drawRow(r, V.x + .5 + c * CW, cy); cy += r.h; });
+        ey = Math.max(ey, cy);
+      }
+      H2 = ey - V.y + 3.4; W2 = V.w;
+      scalebar(V.x + .5, V.y + H2 - 1.5); arrow(V.x + V.w - 2.2, V.y + H2 - 1.6);
+      el('line', { x1: V.x, y1: V.y + V.h + .1, x2: V.x + V.w, y2: V.y + V.h + .1, class: 'fp-stripline' }, svg);
+    }
+    svg.setAttribute('viewBox', V.x + ' ' + V.y + ' ' + W2 + ' ' + H2);
+    paper.setAttribute('width', W2); paper.setAttribute('height', H2);
+    return svg;
+  }
+
   function drawSheet(host, data, sheet, opts, state) {
+    if ((sheet.ui_scale || 1) < 1) return drawHouseSheet(host, data, sheet, opts, state);   // houses: see above
     var view = opts.view, gm = view === 'gm', V = sheet.view, K = sheet.ui_scale || 1;   // K < 1: small plans (houses) shrink labels and symbols
     var svg = el('svg', { viewBox: V.x + ' ' + V.y + ' ' + V.w + ' ' + V.h, class: 'fp-svg', role: 'img', 'aria-label': 'Floor plan: ' + (sheet.title || 'sheet ' + sheet.order) }, host);
     var defs = el('defs', {}, svg);
@@ -243,7 +565,7 @@
     var tabs = document.createElement('div'); tabs.className = 'fp-tabs'; tabs.setAttribute('role', 'tablist');
     container.appendChild(tabs);
     var body = document.createElement('div'); body.className = 'fp-body'; container.appendChild(body);
-    var state = { zoneEls: {}, sheet: null, zone: null };
+    var state = { zoneEls: {}, sheet: null, zone: null, problems: [] };
     var tabEls = {};
     sheets.forEach(function (s) {
       var b = document.createElement('button');
@@ -255,7 +577,7 @@
     state.selectSheet = function (id, user) {
       var s = sheets.filter(function (x) { return x.id === id; })[0];
       need(s, 'unknown sheet ' + id);
-      state.sheet = id; state.zoneEls = {};
+      state.sheet = id; state.zoneEls = {}; state.problems = [];
       body.innerHTML = '';
       drawSheet(body, data, s, { view: view }, state);
       sheets.forEach(function (x) { tabEls[x.id].setAttribute('aria-selected', x.id === id ? 'true' : 'false'); tabEls[x.id].classList.toggle('on', x.id === id); });
@@ -278,12 +600,13 @@
     };
     var legend = document.createElement('p'); legend.className = 'fp-legend';
     legend.textContent = 'Thick lines are walls (hatched = rest of the building, not modelled). Gap with a swing arc = door; red padlock = locked; blue bar = window or glass. Boxed symbol with \u2192 = stair, bridge or passage that continues on another sheet (click it). P = party.' + (view === 'gm' ? ' Red number = zombies; "found a/b" = discoverables found.' : '');
+    if (data.sheets.some(function (s) { return (s.ui_scale || 1) < 1; })) legend.textContent += ' House plans: pale thin outlines are neighbouring buildings (context only); dashed rooms are open ground; a circled id outside the walls with a dotted leader is a callout for a room too small to hold its label.';
     container.appendChild(legend);
     var first = options.sheet || (data.party && data.party.sheet) || sheets[0].id;
     state.selectSheet(first, false);
     if (options.select) state.selectZone(options.select, false);
     return { selectSheet: function (id) { state.selectSheet(id, false); }, selectZone: function (z) { state.selectZone(z, false); },
-             current: function () { return { sheet: state.sheet, zone: state.zone }; }, destroy: function () { container.innerHTML = ''; } };
+             current: function () { return { sheet: state.sheet, zone: state.zone }; }, problems: function () { return state.problems.slice(); }, destroy: function () { container.innerHTML = ''; } };
   }
 
   global.FloorPlan = { render: render, SCHEMAS: SCHEMAS };

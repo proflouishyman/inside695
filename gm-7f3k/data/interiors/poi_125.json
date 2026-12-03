@@ -1,0 +1,835 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_125",
+  "title": "DiPasquale's Italian Marketplace (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_125",
+    "title": "DiPasquale's Italian Marketplace (interior)",
+    "zones": [
+      {
+        "id": "entrance_hall",
+        "name": "Entrance hall",
+        "scene_feature": "Main doors, a notice board and a stack of flyers.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "cold_storage",
+        "name": "Cold storage",
+        "scene_feature": "Walk-in coolers, now warm and sour.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "back_offices",
+        "name": "Back offices",
+        "scene_feature": "Market manager's desk, stall-rent ledgers and a cash box.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "loading_dock",
+        "name": "Loading dock",
+        "scene_feature": "Roll-up doors, hand trucks and a stack of crates.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "west_stalls",
+        "name": "West stalls",
+        "scene_feature": "Butcher and fish counters, scales and hooks; stalls shuttered or ransacked.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "central_aisle",
+        "name": "Central aisle",
+        "scene_feature": "Wide concourse under a high roof, with a clock and a few stalls' signs.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "east_stalls",
+        "name": "East stalls",
+        "scene_feature": "Produce, bakery and spice stalls; stained crates and cloth awnings.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "cafe_corner",
+        "name": "Cafe corner",
+        "scene_feature": "Counter, stools and an espresso machine.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flower_stall",
+        "name": "Flower and gift stall",
+        "scene_feature": "Dead flowers and trinkets.",
+        "layout": {
+          "x": 55,
+          "y": 575,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "entrance_hall",
+        "central_aisle"
+      ],
+      [
+        "entrance_hall",
+        "cafe_corner"
+      ],
+      [
+        "entrance_hall",
+        "flower_stall"
+      ],
+      [
+        "central_aisle",
+        "west_stalls"
+      ],
+      [
+        "central_aisle",
+        "east_stalls"
+      ],
+      [
+        "central_aisle",
+        "back_offices"
+      ],
+      [
+        "west_stalls",
+        "cold_storage"
+      ],
+      [
+        "east_stalls",
+        "loading_dock"
+      ],
+      [
+        "cafe_corner",
+        "west_stalls"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_125",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_125",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_125",
+    "title": "DiPasquale's Italian Marketplace (interior)",
+    "zones": [
+      {
+        "id": "entrance_hall",
+        "name": "Entrance hall",
+        "walk_order": 1,
+        "scene_feature": "Main doors, a notice board and a stack of flyers.",
+        "read_aloud": "The door chime has not rung in two weeks, and now your push of the door gives only a dull clack. A narrow vestibule of green tile and brass leads to the market. A notice board holds flyers for church suppers and a lost cat, curled at the edges. A stack of paper shopping bags leans in a corner. The smell reaches you at once, rich and wrong: cured meat, aged cheese, garlic, and beneath it all, rot. The light is dim and amber through the old front windows. Somewhere deeper in, a metal hook swings and ticks against a rail.",
+        "look_closer": [
+          {
+            "text": "The notice board holds a Sunday-gravy supper sign and a handwritten DAY 4: CLOSING EARLY.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The latch has been forced and then relatched, from inside.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "A hook ticking on a rail."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "Way to Central aisle"
+          },
+          {
+            "zone_id": "cafe_corner",
+            "zone": "Cafe corner",
+            "text": "Way to Cafe corner"
+          },
+          {
+            "zone_id": "flower_stall",
+            "zone": "Flower and gift stall",
+            "text": "Way to Flower and gift stall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noise rules per the run sheet; see threats."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Carmela's locked-in daily routine; she hears every footfall.",
+            "Interior invented; contents to be stocked by the GM."
+          ],
+          "complication": "Something shifts in the dark just as you commit to moving.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "cold_storage",
+        "name": "Cold storage",
+        "walk_order": 2,
+        "scene_feature": "Walk-in coolers, now warm and sour.",
+        "read_aloud": "The walk-in cooler hangs open, thick door propped by a case of wine. Inside it is warm, close and sweet with decay, shelves bowed under trays of cheese and salumi gone to grey fur. Flies fill the air. Hooks hang from the ceiling rail, some bare and some with the dark wrinkled shapes of hams. The floor is slimy. At the back a stack of sealed olive-oil tins sits clean and intact on a pallet, and behind it a narrow door leads to a staircase going up.",
+        "look_closer": [
+          {
+            "text": "The sealed olive-oil tins and tinned tomatoes are unharmed and heavy.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The narrow door leads to the flats above.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "west_stalls",
+            "zone": "West stalls",
+            "text": "Flies in a thick drone."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "west_stalls",
+            "zone": "West stalls",
+            "text": "Way to West stalls"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noise rules per the run sheet; see threats."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The flats stair is the survivors' route; Carmela can move upstairs.",
+            "Interior invented; contents to be stocked by the GM."
+          ],
+          "complication": "Something shifts in the dark just as you commit to moving.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "back_offices",
+        "name": "Back offices",
+        "walk_order": 3,
+        "scene_feature": "Market manager's desk, stall-rent ledgers and a cash box.",
+        "read_aloud": "A tiny office crammed with paper: a battered desk, a wall calendar from the year before, stall-rent ledgers stacked in careful piles. A cash box sits open with a few bills left in it. A framed photograph of a family in front of the market door hangs crooked on the wall. A kettle and two cups stand on a hotplate that has been cold for days. Everything is neat and still. The air smells of coffee and old cigars. A key hangs on a nail beside the door, labelled in a firm hand: STAIRS.",
+        "look_closer": [
+          {
+            "text": "The ledger lists every stall and its tenant; the entries stop Day 4.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The nail key opens the stair door to the flats.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "The calendar page ticking in a draught."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "Way to Central aisle"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noise rules per the run sheet; see threats."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The ledger names a stallholder who has a rooftop garden.",
+            "Interior invented; contents to be stocked by the GM."
+          ],
+          "complication": "Something shifts in the dark just as you commit to moving.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "loading_dock",
+        "name": "Loading dock",
+        "walk_order": 4,
+        "scene_feature": "Roll-up doors, hand trucks and a stack of crates.",
+        "read_aloud": "A rear door with a bar across it leads to a short ramp and a roll-up door. Hand trucks and stacked crates fill the space. Light leaks through the door in a thin bright line. The air is cool and smells of cardboard, brine and diesel. A bicycle leans against the wall with a basket of oranges, gone soft. A heavy chain loops through the roll-up handle and a padlock, and beyond it you can hear the alley: a rattle, a scrape, a faint steady thump. A crate has been shoved against the door as a second barrier.",
+        "look_closer": [
+          {
+            "text": "The crates are sealed pasta and canned tomatoes from the last delivery.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A bicycle basket holds a lock, a hat and an unopened bottle of wine.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "east_stalls",
+            "zone": "East stalls",
+            "text": "A steady thump against the roll-up door."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "east_stalls",
+            "zone": "East stalls",
+            "text": "Way to East stalls"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noise rules per the run sheet; see threats."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dead are in the alley; keep the chain up.",
+            "Interior invented; contents to be stocked by the GM."
+          ],
+          "complication": "Something shifts in the dark just as you commit to moving.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "west_stalls",
+        "name": "West stalls",
+        "walk_order": 5,
+        "scene_feature": "Butcher and fish counters, scales and hooks; stalls shuttered or ransacked.",
+        "read_aloud": "The butcher and fish counters stand shuttered or ransacked, scales still on their stands. Hooks hang from the rail overhead, rattling against each other in a draught. The marble slab of the butcher counter is smeared dark, and flies crawl on the glass. Old sawdust still lies in drifts on the floor, tracked with boot prints. A cleaver is wedged in a chopping block. At the fish stall, ice has melted away to a flat grey puddle, and a faint salt tang lingers under the smell of death. A whisper of movement comes from behind the counter.",
+        "look_closer": [
+          {
+            "text": "The butcher's cabinet still holds vacuum-packed salumi in the back, sealed.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The cleaver is good steel and razor sharp.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "Hooks rattling on the rail."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "Way to Central aisle"
+          },
+          {
+            "zone_id": "cold_storage",
+            "zone": "Cold storage",
+            "text": "Way to Cold storage"
+          },
+          {
+            "zone_id": "cafe_corner",
+            "zone": "Cafe corner",
+            "text": "Way to Cafe corner"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noise rules per the run sheet; see threats."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Two or three dormant shoppers stand behind the counters.",
+            "Interior invented; contents to be stocked by the GM."
+          ],
+          "complication": "Something shifts in the dark just as you commit to moving.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "central_aisle",
+        "name": "Central aisle",
+        "walk_order": 6,
+        "scene_feature": "Wide concourse under a high roof, with a clock and a few stalls' signs.",
+        "read_aloud": "The concourse runs the length of the market beneath a high roof of old iron trusses. A clock hangs over the centre, stopped at ten past nine, and painted signs list stalls: Meats, Fish, Bread, Produce, Spices. The floor is worn tile, scattered with paper bags and a few dropped coins. Sun slants down through a skylight, striping the tiles. In the long hush every small sound carries: a bag skittering, a tile cracking underfoot. Figures stand in the light, perfectly still, shopping bags hanging from their hands.",
+        "look_closer": [
+          {
+            "text": "A hand-painted market map on the wall lists stalls and a note: MARY'S FLOWERS, UPSTAIRS GARDEN.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A woven basket on the floor holds a loaf of bread, hard but sound.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "entrance_hall",
+            "zone": "Entrance hall",
+            "text": "Your own steps echoing under the trusses."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "entrance_hall",
+            "zone": "Entrance hall",
+            "text": "Way to Entrance hall"
+          },
+          {
+            "zone_id": "west_stalls",
+            "zone": "West stalls",
+            "text": "Way to West stalls"
+          },
+          {
+            "zone_id": "east_stalls",
+            "zone": "East stalls",
+            "text": "Way to East stalls"
+          },
+          {
+            "zone_id": "back_offices",
+            "zone": "Back offices",
+            "text": "Way to Back offices"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noise rules per the run sheet; see threats."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Open space: noise carries to every stall.",
+            "Interior invented; contents to be stocked by the GM."
+          ],
+          "complication": "Something shifts in the dark just as you commit to moving.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "east_stalls",
+        "name": "East stalls",
+        "walk_order": 7,
+        "scene_feature": "Produce, bakery and spice stalls; stained crates and cloth awnings.",
+        "read_aloud": "Stained crates and cloth awnings mark the produce, bakery and spice stalls. A rack of bread stands bare but for crumbs, and the oven behind is cold. A glass jar of dried chillies is spilled in a drift of red. Barrels of olives sit open, the brine scummed over. A great sack of flour has been slit open and rats have been at it. The smell is a ghost of everything sweet: yeast, cinnamon, orange peel. Under it, rot. A sleeping cat, or what was a cat, lies curled on a cushion in the bakery window.",
+        "look_closer": [
+          {
+            "text": "The spice stall's back shelf holds sealed jars of salt, pepper and saffron.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bakery tins hold dry biscotti, hard and edible.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "Rats scrabbling in flour."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "Way to Central aisle"
+          },
+          {
+            "zone_id": "loading_dock",
+            "zone": "Loading dock",
+            "text": "Way to Loading dock"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noise rules per the run sheet; see threats."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Spices and salt are valuable trade goods.",
+            "Interior invented; contents to be stocked by the GM."
+          ],
+          "complication": "Something shifts in the dark just as you commit to moving.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "cafe_corner",
+        "name": "Cafe corner",
+        "walk_order": 8,
+        "scene_feature": "Counter, stools and an espresso machine.",
+        "read_aloud": "A small counter with a chrome espresso machine, a row of stools and a few round tables with chairs tipped back on them. A chalkboard menu still lists today's pastry: a date in a woman's neat hand, Day 4. Cups sit on the counter with a dried ring of coffee in each. The machine is cold. A string of old Christmas lights hangs along the wall, dark. From a corner table a thin, tuneless humming drifts, then stops mid-note.",
+        "look_closer": [
+          {
+            "text": "The humming comes from a phonograph horn, wound once and run down.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Under the counter: coffee beans in a sealed tin, sugar and a first-aid box.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "entrance_hall",
+            "zone": "Entrance hall",
+            "text": "A faint hum that cuts out."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "entrance_hall",
+            "zone": "Entrance hall",
+            "text": "Way to Entrance hall"
+          },
+          {
+            "zone_id": "west_stalls",
+            "zone": "West stalls",
+            "text": "Way to West stalls"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noise rules per the run sheet; see threats."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Carmela hides here or in the flats; she hums to keep calm.",
+            "Interior invented; contents to be stocked by the GM."
+          ],
+          "complication": "Something shifts in the dark just as you commit to moving.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flower_stall",
+        "name": "Flower and gift stall",
+        "walk_order": 9,
+        "scene_feature": "Dead flowers and trinkets.",
+        "read_aloud": "Dead flowers fill buckets and jars, stems brown and crisp, petals fallen in a thick carpet. A shelf of trinkets and candles stands behind them: small saints, painted plates, a glass jar of rosary beads. The air smells of dry leaf and faint sweetness. A hand-painted sign reads MARY'S FLOWERS and a smaller one ALL FRESH TODAY. Behind the stall a ladder rises to a hatch in the ceiling, and a bucket of clean water stands at the foot of it, still dripping from a recent filling.",
+        "look_closer": [
+          {
+            "text": "The bucket of water is fresh; someone filled it this morning.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The ladder leads to a hatch and the rooftop garden.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "entrance_hall",
+            "zone": "Entrance hall",
+            "text": "A drip from the full bucket."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "entrance_hall",
+            "zone": "Entrance hall",
+            "text": "Way to Entrance hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noise rules per the run sheet; see threats."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Rooftop garden: Carmela's supply of herbs and tomatoes.",
+            "Interior invented; contents to be stocked by the GM."
+          ],
+          "complication": "Something shifts in the dark just as you commit to moving.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Market hall",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "cold_storage",
+          "back_offices",
+          "loading_dock",
+          "west_stalls",
+          "central_aisle",
+          "east_stalls",
+          "cafe_corner",
+          "entrance_hall",
+          "flower_stall"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

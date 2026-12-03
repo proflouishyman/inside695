@@ -1,0 +1,728 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_089",
+  "title": "Lake Roland area (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_089",
+    "title": "Lake Roland area (interior)",
+    "zones": [
+      {
+        "id": "main_gate",
+        "name": "Main gate and plaza",
+        "scene_feature": "Stone gateposts, a map board and a paved plaza at the street.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "woods_edge",
+        "name": "Woods and stream edge",
+        "scene_feature": "Tree line, a muddy stream bank and a trampled path.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "playground",
+        "name": "Playground",
+        "scene_feature": "Swings, a slide and sand with a lost shoe.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "ball_field",
+        "name": "Field",
+        "scene_feature": "Open grass with a backstop, goalposts and long weeds.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "picnic_grove",
+        "name": "Picnic grove",
+        "scene_feature": "Tables, grills and tall shade trees.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "park_path",
+        "name": "Main path",
+        "scene_feature": "Paved loop path with benches and lamp posts.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "maintenance_building",
+        "name": "Maintenance building",
+        "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "pavilion",
+        "name": "Pavilion",
+        "scene_feature": "Open roof on posts, picnic tables and a grill.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "park_path",
+        "playground"
+      ],
+      [
+        "park_path",
+        "ball_field"
+      ],
+      [
+        "park_path",
+        "picnic_grove"
+      ],
+      [
+        "park_path",
+        "main_gate"
+      ],
+      [
+        "park_path",
+        "pavilion"
+      ],
+      [
+        "park_path",
+        "maintenance_building"
+      ],
+      [
+        "woods_edge",
+        "ball_field"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_089",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_089",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_089",
+    "title": "Lake Roland area (interior)",
+    "zones": [
+      {
+        "id": "main_gate",
+        "name": "Main gate and plaza",
+        "walk_order": 1,
+        "scene_feature": "Stone gateposts, a map board and a paved plaza at the street.",
+        "read_aloud": "A gravel lot at the park entrance, fringed with trash cans and a wooden kiosk with a trail map. Half a dozen cars sit in the spaces, doors open, one with its hazard lights long dead and a dog's leash trailing out of the back. A swarm of small flies hangs over a car trunk. The sign says 'Welcome to Lake Roland.' Through the trees to the south you can hear water: the long steady hush of the spillway. The cool air smells of mud, algae and wood smoke from a fire that went out days ago.",
+        "look_closer": [
+          {
+            "text": "A ranger's notice taped to the kiosk, 'PARK CLOSED - HEAD HOME.'",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The car trunk holds jugs of water, a tent and a bag of dog food.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "The spillway hush."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "Go to the main path"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Car alarm batteries are long dead; car doors thump loudly."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day-trippers and dog walkers abandoned cars here (invented)."
+          ],
+          "complication": "Flies lift off in a cloud when the trunk opens.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "park_path",
+        "name": "Main path",
+        "walk_order": 2,
+        "scene_feature": "Paved loop path with benches and lamp posts.",
+        "read_aloud": "A wide gravel trail runs along the lake edge under sycamores, flanked by split-rail fence and benches with plaques. Heaps of drifted leaves hide the crushed stone. The lake gleams through the trunks, flat and green and a little too still. A bicycle lies on its side in the middle of the path with a pannier torn open. Down the trail someone has strung a line of fishing wire between two trees, hung with empty cans: a crude alarm. The air smells of pond water and wet leaves.",
+        "look_closer": [
+          {
+            "text": "The can alarm is rigged by a survivor; some cans hold a pebble.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A cracked mile-marker sign reads '1.2 mi' and someone has added a tally.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "playground",
+            "zone": "Playground",
+            "text": "Cans clinking faintly in a breeze."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "playground",
+            "zone": "Playground",
+            "text": "Go to the playground"
+          },
+          {
+            "zone_id": "ball_field",
+            "zone": "Field",
+            "text": "Go to the field"
+          },
+          {
+            "zone_id": "picnic_grove",
+            "zone": "Picnic grove",
+            "text": "Go to the picnic grove"
+          },
+          {
+            "zone_id": "main_gate",
+            "zone": "Main gate and plaza",
+            "text": "Go to the main gate and"
+          },
+          {
+            "zone_id": "pavilion",
+            "zone": "Pavilion",
+            "text": "Go to the pavilion"
+          },
+          {
+            "zone_id": "maintenance_building",
+            "zone": "Maintenance building",
+            "text": "Go to the maintenance building"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Cans and wire ring if tripped."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A lone survivor (invented) camps near the end of the trail and guards it with a can alarm."
+          ],
+          "complication": "The wire catches ankles.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "playground",
+        "name": "Playground",
+        "walk_order": 3,
+        "scene_feature": "Swings, a slide and sand with a lost shoe.",
+        "read_aloud": "The play area is a bright wooden climbing frame with slides and a rope bridge. The wood chips are scattered, and one swing sways though the air is still. A stroller sits at the edge, a baby's blanket draped over the handle, wet from a recent shower. Bugs crawl on the slide. Two pairs of small shoes lie by the bottom step of the frame. The trees close in all around and the sky is a pale square above. A faint, sing-song hum comes from inside the covered tower.",
+        "look_closer": [
+          {
+            "text": "Inside the covered tower: a nest of blankets and empty juice boxes.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A mother's bag has diapers, wipes and a prescription bottle.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "A thin humming from the tower."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "Go to the main path"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Plastic slides boom if struck."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A mother and child hid here and left; the hum is a hungry sleeper (invented)."
+          ],
+          "complication": "The stroller's wheels squeal.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "ball_field",
+        "name": "Field",
+        "walk_order": 4,
+        "scene_feature": "Open grass with a backstop, goalposts and long weeds.",
+        "read_aloud": "The open lawn slopes down toward the water, big enough for three games at once. The grass is long and flattened in broad trails where something heavy has been dragged. Pennant flags on the backstop snap in the wind. Plastic chairs ring the sidelines, some knocked down, all damp. A cooler has been kicked open, bottles scattered over the grass. At the water's edge, a rowboat lies half in the reeds, one oar floating. A heron stands in the shallows and does not move.",
+        "look_closer": [
+          {
+            "text": "The rowboat has a life jacket, a thermos and a rope.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A scorecard on a clipboard has the last inning left blank.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "The heron's croak."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "Go to the main path"
+          },
+          {
+            "zone_id": "woods_edge",
+            "zone": "Woods and stream edge",
+            "text": "Go to the woods and stream"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Open lawn: voices carry over the water."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A big gathering (invented): the dragged trails lead to the grove."
+          ],
+          "complication": "Open ground in daylight.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "picnic_grove",
+        "name": "Picnic grove",
+        "walk_order": 5,
+        "scene_feature": "Tables, grills and tall shade trees.",
+        "read_aloud": "Tall oaks shade a ring of picnic tables, grills and a stone barbecue pit. Strings of paper lanterns hang between trees, half fallen. A long banner reads 'FAMILY REUNION' with the letters sagging. Paper plates, red cups and chicken bones cover the ground. The smell of old grease and flies is thick. Figures slump over the tables in their reunion best, some in hats, perfectly still. A radio sits on a table, its antenna extended, silent.",
+        "look_closer": [
+          {
+            "text": "A battery radio, dead, with a faded scribble: 'Channel 7 was saying go to Baltimore.'",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A cake knife, a case of bottled water and a tin of burnt ribs.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "Lanterns knocking against each other."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "Go to the main path"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Paper and plastic rustle loudly."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A reunion of about twelve (invented); most are dormant at the tables."
+          ],
+          "complication": "One sits upright in a lawn chair.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "maintenance_building",
+        "name": "Maintenance building",
+        "walk_order": 6,
+        "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
+        "read_aloud": "The ranger station is a squat stone and wood lodge with a green roof and a flagpole at an angle. A county truck is parked next to it, one door ajar. Inside a front counter has brochures, a first-aid cabinet and a wall radio that hisses with static. Maps cover the wall, with the dam, trails and boat ramp circled. A cot has been set up in the back with a blanket and a half-finished game of solitaire. A gun-safe door gapes open. The place smells of coffee grounds and old smoke.",
+        "look_closer": [
+          {
+            "text": "The wall radio gets only static, but a log on the desk lists the last calls.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The first-aid cabinet is half full; a tool locker has axes and a chainsaw.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "Radio static."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "Go to the main path"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The radio hiss attracts attention if turned up."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "County rangers' station; the ranger lead (invented) left a log for anyone who comes."
+          ],
+          "complication": "The truck's keys are in the ignition but the tank is empty.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "pavilion",
+        "name": "Pavilion",
+        "walk_order": 7,
+        "scene_feature": "Open roof on posts, picnic tables and a grill.",
+        "read_aloud": "A big stone pavilion with a slate roof stands beside the boathouse at the water's edge. A dock runs out beside it with canoes and kayaks racked on posts. Rental signs hang from chains. Inside, the benches are covered with life jackets and paddles. A cash box on a counter has been smashed open and a coffee urn lies on its side. Beyond the dock, the lake is a flat grey mirror with a long line of dead trees standing in it. Something pale floats near the far bank. The wind brings the smell of the water.",
+        "look_closer": [
+          {
+            "text": "Life jackets, paddles and a coil of dock line, all usable.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A canoe with a paddle across it is tied at the end of the dock.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "Water lapping on the dock."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Main path",
+            "text": "Go to the main path"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Wooden dock boards boom underfoot."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Boat rental: a quiet way across the lake to the far shore (invented)."
+          ],
+          "complication": "The pale float is a body in a hoodie.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "woods_edge",
+        "name": "Woods and stream edge",
+        "walk_order": 8,
+        "scene_feature": "Tree line, a muddy stream bank and a trampled path.",
+        "read_aloud": "North of the field the woods thicken to oak and beech, cut by the rail embankment and a creek feeding the lake. The trail dips under a low bridge, and the Light Rail track runs above, silent now. A stalled two-car train sits on the embankment with its doors open and its windows dark. A mud trail runs beneath the embankment into brush. The creek runs brown over rocks. The ground is a mess of leaves, trampled ferns and torn clothes. A trail of dark footprints crosses the creek and returns again.",
+        "look_closer": [
+          {
+            "text": "The Light Rail cars: bags, a sleeping bag and a conductor's lantern.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A backpack caught in the roots holds crackers and a map.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "ball_field",
+            "zone": "Field",
+            "text": "Water over rocks; a faint creak of the train."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "ball_field",
+            "zone": "Field",
+            "text": "Go to the field"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Metal ticks as the train cools; the creek masks steps."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A stalled Light Rail train on the embankment: dormant riders inside (invented)."
+          ],
+          "complication": "The railbed is a fast route north and south.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Park grounds",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "woods_edge",
+          "playground",
+          "ball_field",
+          "picnic_grove",
+          "park_path",
+          "maintenance_building",
+          "main_gate",
+          "pavilion"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

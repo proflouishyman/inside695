@@ -1,0 +1,728 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_104",
+  "title": "Fort Armistead (Hawkins Point) (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_104",
+    "title": "Fort Armistead (Hawkins Point) (interior)",
+    "zones": [
+      {
+        "id": "park_gate",
+        "name": "Park gate",
+        "scene_feature": "Bollards and a chain across the old road, a faded park sign and a gravel pull-off.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "wooded_ravine",
+        "name": "Wooded ravine",
+        "scene_feature": "Steep wooded draw down toward the refinery fence; poison ivy and a muddy trail.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "shore_pier",
+        "name": "Shoreline and fishing pier",
+        "scene_feature": "Rip-rap shore and a short fishing pier looking at the dead Key Bridge.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "gun_battery",
+        "name": "Gun battery plateau",
+        "scene_feature": "Massive concrete gun emplacements on the bluff, grass-topped and open to the wind.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "picnic_shelter",
+        "name": "Picnic shelter",
+        "scene_feature": "Open shelter, tables and grills under oaks; a good lookout, a bad hiding place.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "park_road",
+        "name": "Park road",
+        "scene_feature": "Cracked loop road up the bluff, weeds in every seam, benches and a few fishermen's cars.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "magazine_bunker",
+        "name": "Magazine bunker",
+        "scene_feature": "Dark concrete bunker with iron doors, cool and dry, passages running back into the hill.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "fire_control_tower",
+        "name": "Fire-control tower",
+        "scene_feature": "Concrete observation tower with narrow slits and a dark stair to the roof.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "park_road",
+        "shore_pier"
+      ],
+      [
+        "park_road",
+        "gun_battery"
+      ],
+      [
+        "park_road",
+        "picnic_shelter"
+      ],
+      [
+        "park_road",
+        "park_gate"
+      ],
+      [
+        "park_road",
+        "fire_control_tower"
+      ],
+      [
+        "park_road",
+        "magazine_bunker"
+      ],
+      [
+        "wooded_ravine",
+        "gun_battery"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_104",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_104",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_104",
+    "title": "Fort Armistead (Hawkins Point) (interior)",
+    "zones": [
+      {
+        "id": "park_gate",
+        "name": "Park gate",
+        "walk_order": 1,
+        "scene_feature": "Bollards and a chain across the old road, a faded park sign and a gravel pull-off.",
+        "read_aloud": "A gravel pull-off and a pair of rusted bollards mark the old park entrance. A chain hangs across the road, cut and dropped. A faded sign shows hiking trails and the words PARK CLOSES AT DUSK. Beyond, a cracked road climbs between oaks into the hill. The ground is soft with dead leaves. The air smells of mud, pine and creosote, with a metallic note drifting from the refinery below. Somewhere a shutter bangs. A pickup truck sits abandoned in the pull-off, its door open, a child's seat in the back and a dusty windshield.",
+        "look_closer": [
+          {
+            "text": "The pickup's cab holds a map, a thermos, and a note: GONE TO THE FORT. MEET AT THE GUNS.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh tire tracks cross the chain and go up into the park.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_road",
+            "zone": "Park road",
+            "text": "Wind in the oaks and a distant metallic clink."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_road",
+            "zone": "Park road",
+            "text": "Toward the park road"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The road is the only vehicle approach."
+          ],
+          "complication": "The cut chain was cut recently; someone is using the park.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "park_road",
+        "name": "Park road",
+        "walk_order": 2,
+        "scene_feature": "Cracked loop road up the bluff, weeds in every seam, benches and a few fishermen's cars.",
+        "read_aloud": "The old park road loops up the bluff, cracked and furred with weeds. Oak and tulip poplars arch overhead, dropping wet leaves that stick to your boots. Benches sit by the verge, one with a thermos and a rotted sandwich, as if someone stepped away. Rusted barriers and a trash can lie overturned. The smell is leaf-mold and wet iron. Branches creak. Through gaps in the trees the Patapsco glints grey and wide, and you can see the broken ribs of a great bridge to the north. A faint curl of smoke rises from the hilltop.",
+        "look_closer": [
+          {
+            "text": "A small cairn of stones by the bench holds a laminated trail map with a red X on the guns.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Boot prints in the mud, several sizes, heading up.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "gun_battery",
+            "zone": "Gun battery plateau",
+            "text": "Wind over open concrete, and a voice, very faint, singing."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "shore_pier",
+            "zone": "Shoreline and fishing pier",
+            "text": "Toward shoreline and fishing pier"
+          },
+          {
+            "zone_id": "gun_battery",
+            "zone": "Gun battery plateau",
+            "text": "Toward the gun battery plateau"
+          },
+          {
+            "zone_id": "picnic_shelter",
+            "zone": "Picnic shelter",
+            "text": "Toward the picnic shelter"
+          },
+          {
+            "zone_id": "park_gate",
+            "zone": "Park gate",
+            "text": "Toward the park gate"
+          },
+          {
+            "zone_id": "fire_control_tower",
+            "zone": "Fire-control tower",
+            "text": "Toward the fire-control tower"
+          },
+          {
+            "zone_id": "magazine_bunker",
+            "zone": "Magazine bunker",
+            "text": "Toward the magazine bunker"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The hub: every zone is reached from this loop."
+          ],
+          "complication": "The trees give cover for an ambush from either side of the road.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "gun_battery",
+        "name": "Gun battery plateau",
+        "walk_order": 3,
+        "scene_feature": "Massive concrete gun emplacements on the bluff, grass-topped and open to the wind.",
+        "read_aloud": "Giant slabs of concrete rise from the hilltop in a long stepped line, with deep circular pits where huge guns once stood. Weeds crack the surface and the iron rails on the wall are rust-red. Wind howls across it. From here the whole harbor is spread out: the dead bridge to the north, the refinery stacks to the south, the grey river. Metal staples and bolts stick from the concrete. In one pit a tarp has been stretched into a shelter and a fire pit holds cold ash. A rifle leans against the wall beside a camp chair. Nobody is in sight, though a pot is still warm.",
+        "look_closer": [
+          {
+            "text": "Under the tarp are bedrolls, a camp stove and two ammo cans, neatly arranged.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Scratched into the concrete: a tally of boats seen, and a row of short fresh scratches below it.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_road",
+            "zone": "Park road",
+            "text": "A dull clang from inside the hill, like a door."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_road",
+            "zone": "Park road",
+            "text": "Toward the park road"
+          },
+          {
+            "zone_id": "wooded_ravine",
+            "zone": "Wooded ravine",
+            "text": "Toward the wooded ravine"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The battery plateau is the best defensive ground and the camp's centre."
+          ],
+          "complication": "Anyone camped here sees the party coming from a half-mile off.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "magazine_bunker",
+        "name": "Magazine bunker",
+        "walk_order": 4,
+        "scene_feature": "Dark concrete bunker with iron doors, cool and dry, passages running back into the hill.",
+        "read_aloud": "A heavy iron door stands ajar in the concrete face of the hill. Inside, a long dark passage runs back, smelling of damp, cement and old oil. Your light picks out low arched rooms with shelves cut into the walls and cables hanging like vines. Water drips and the sound carries. Far back there is a pale glow, a lantern, and the murmur of a conversation that stops when you breathe. The floor is slick with a green sheen. Something metal rolls across the stone and falls silent. The cold presses against your face.",
+        "look_closer": [
+          {
+            "text": "Rusted shell hoists and blast doors are still in place; most are jammed shut by corrosion.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh bootprints go in and none come out.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_road",
+            "zone": "Park road",
+            "text": "Wind howling in the passage mouth."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_road",
+            "zone": "Park road",
+            "text": "Toward the park road"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A good place to hide forty people, or to be trapped by them."
+          ],
+          "complication": "The far end holds the camp's stores and its watchers; a lantern lights the dark.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "picnic_shelter",
+        "name": "Picnic shelter",
+        "walk_order": 5,
+        "scene_feature": "Open shelter, tables and grills under oaks; a good lookout, a bad hiding place.",
+        "read_aloud": "An open wooden shelter stands under big oaks, its picnic tables scarred with initials and graffiti. A charcoal grill rusts at the edge, its grate piled with leaves. The ground is a mat of acorns and litter. A cooler lies tipped on its side with its lid off, empty. The roof drips. From the shelter you can see the road and most of the hillside, and anyone standing here can be seen from the road. The wind is cold in the oaks, and the creak of the roof posts sounds almost like speech.",
+        "look_closer": [
+          {
+            "text": "Under a table, a dropped backpack holds a school notebook and a cheap flashlight.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Scratches on a post count days, up to eleven, then stop.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_road",
+            "zone": "Park road",
+            "text": "Footsteps scuffing leaves, near and then far."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_road",
+            "zone": "Park road",
+            "text": "Toward the park road"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "A rest point; a good lookout but a bad place to sleep."
+          ],
+          "complication": "Anyone resting here is seen from the road and the guns.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "fire_control_tower",
+        "name": "Fire-control tower",
+        "walk_order": 6,
+        "scene_feature": "Concrete observation tower with narrow slits and a dark stair to the roof.",
+        "read_aloud": "A concrete tower rises from the trees, tall and grey, with narrow slits on each face and an iron door at the base that hangs on one hinge. Inside is a dark square shaft with an iron stair spiralling up into black. The air is cold and smells of stone and bird droppings. Pigeon feathers drift down the shaft. Your steps ring on the stair and echo back. At the top, a hatch opens onto the roof and a wide view of the harbor, the broken bridge, and the smoke on the far shore. A sniper's perch has been built here from sandbags and a lawn chair.",
+        "look_closer": [
+          {
+            "text": "A chair and sandbags, a set of binoculars, and a logbook of boats and people seen.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A signal mirror on a lanyard lies beside the binoculars.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_road",
+            "zone": "Park road",
+            "text": "Wind in the slits and the whistle of a bird."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_road",
+            "zone": "Park road",
+            "text": "Toward the park road"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The observation post of the park's current holders."
+          ],
+          "complication": "Whoever is on the roof sees the party first and decides how it goes.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "shore_pier",
+        "name": "Shoreline and fishing pier",
+        "walk_order": 7,
+        "scene_feature": "Rip-rap shore and a short fishing pier looking at the dead Key Bridge.",
+        "read_aloud": "A rubble shore of broken concrete and rusty rebar slopes down to the river. A short fishing pier juts out, its planks bowed and gaps showing black water. A bait bucket and two rods lie where someone dropped them. The broken span of the bridge stands to the north, enormous and silent. Waves slap the riprap. The smell is brine, diesel and rot. Far out a dark shape floats, a hull perhaps or something that was a person, drifting with the current. A flock of gulls works along the tide line and does not look up.",
+        "look_closer": [
+          {
+            "text": "The fishing rods are good ones, with line wound neatly; the bait bucket holds squirming worms.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A small rowboat is chained to a post with a padlock and no oars.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_road",
+            "zone": "Park road",
+            "text": "Wind and the clack of the pier planks."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_road",
+            "zone": "Park road",
+            "text": "Toward the park road"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Fishing here is real food, if the party risks the open shore."
+          ],
+          "complication": "The rowboat is the camp's way off the point.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "wooded_ravine",
+        "name": "Wooded ravine",
+        "walk_order": 8,
+        "scene_feature": "Steep wooded draw down toward the refinery fence; poison ivy and a muddy trail.",
+        "read_aloud": "A steep wooded draw drops away from the battery, thick with tangled vines and poison ivy. Mud pulls at your boots. A trickle of water runs down the middle, the colour of tea. Below, through the trees, you can make out a chain-link fence and the tall grey tanks of the refinery. The path is trampled by many feet. The air is damp and cold and smells of leaf rot and petroleum. Branches rattle in a wind you do not feel. Something heavy shifts in the brush, then stills. A torn red jacket hangs on a branch.",
+        "look_closer": [
+          {
+            "text": "Footprints lead down toward the fence and none come back up.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The red jacket is a park ranger's, with a name patch torn off.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "gun_battery",
+            "zone": "Gun battery plateau",
+            "text": "Branches clacking and a slow dragging sound in the brush."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "gun_battery",
+            "zone": "Gun battery plateau",
+            "text": "Toward the gun battery plateau"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Normal voices carry to adjacent zones; a shout or gunshot is Loud across the site."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The back way out of the park and into the refinery."
+          ],
+          "complication": "The refinery fence is a death trap of dormant stragglers drawn by the noise.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Park grounds",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "wooded_ravine",
+          "shore_pier",
+          "gun_battery",
+          "picnic_shelter",
+          "park_road",
+          "magazine_bunker",
+          "park_gate",
+          "fire_control_tower"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

@@ -1,0 +1,574 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_057",
+  "title": "Eastern Avenue print shop, Highlandtown (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_057",
+    "title": "Eastern Avenue print shop, Highlandtown (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "Alley yard",
+        "scene_feature": "A fenced back alley yard with a dumpster, paper bales and a delivery van.",
+        "layout": {
+          "x": 1455,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "loading_dock",
+        "name": "Rear delivery door",
+        "scene_feature": "A steel back door and short ramp where paper stock came in.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "records_room",
+        "name": "Job files room",
+        "scene_feature": "Job envelopes, proofs on a spike and a locked cabinet of customer files.",
+        "layout": {
+          "x": 335,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "office_closet",
+        "name": "Supply closet",
+        "scene_feature": "Ink cans, solvents, plates and cleaning gear.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "front_office",
+        "name": "Front counter",
+        "scene_feature": "A shop counter with sample cards, a service bell and a wall of finished flyers.",
+        "layout": {
+          "x": 1175,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Press room",
+        "scene_feature": "Two printing presses, a paper cutter and racks of stock under sodium lights.",
+        "layout": {
+          "x": 615,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "yard",
+        "front_office"
+      ],
+      [
+        "yard",
+        "warehouse_floor"
+      ],
+      [
+        "front_office",
+        "office_closet"
+      ],
+      [
+        "office_closet",
+        "records_room"
+      ],
+      [
+        "loading_dock",
+        "warehouse_floor"
+      ],
+      [
+        "loading_dock",
+        "records_room"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_057",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_057",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_057",
+    "title": "Eastern Avenue print shop, Highlandtown (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "Alley yard",
+        "walk_order": 1,
+        "scene_feature": "A fenced back alley yard with a dumpster, paper bales and a delivery van.",
+        "read_aloud": "A narrow fenced yard behind the row, reached by an alley that smells of cold grease and cat. Bales of waste paper stand against the wall, swollen with rain, and a white delivery van with the shop's name half scraped off sits in the middle with its back doors open. A dumpster has tipped. Colourful sheets of paper, printed and unused, have blown into the corners. Above the roofs a sheet flaps from an upper window. The alley is silent, and the silence feels listening.",
+        "look_closer": [
+          {
+            "text": "The van with the shop's name half scraped off.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The sheet flapping from the upper window.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Press room",
+            "text": "Rollers tick as the metal cools."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Front counter",
+            "text": "To Front counter"
+          },
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Press room",
+            "text": "To Press room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "front_office",
+        "name": "Front counter",
+        "walk_order": 2,
+        "scene_feature": "A shop counter with sample cards, a service bell and a wall of finished flyers.",
+        "read_aloud": "A shop counter with a brass service bell, a laminated price list and a rack of sample cards, all sun-faded. Behind it, a wall pinned with finished flyers for church suppers, lost cats and a street festival, curling at the corners. The front window glows dully, the ink-stained glass throwing a green light over everything. A stack of fresh handbills lies untouched by the register. The door to the back stands ajar. On the counter, a hand-written note under the bell reads BACK SOON, with the hour crossed out.",
+        "look_closer": [
+          {
+            "text": "The handwritten note under the service bell.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The stack of fresh handbills by the register.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard",
+            "zone": "Alley yard",
+            "text": "A sheet flaps from an upper window."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply closet",
+            "text": "To Supply closet"
+          },
+          {
+            "zone_id": "yard",
+            "zone": "Alley yard",
+            "text": "To Alley yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Press room",
+        "walk_order": 3,
+        "scene_feature": "Two printing presses, a paper cutter and racks of stock under sodium lights.",
+        "read_aloud": "Two heavy offset presses stand in a long room under old sodium lights, silent and dead. Their rollers are crusted with half-dried ink, red and blue streaked down the housing like old blood. A paper cutter sits with its blade up and its handle chained. Racks of paper stock reach the ceiling, and bundled flyers fill a cart. The air is sharp with solvent. On the nearest press a half-run sheet hangs in the feed, its headline cut off mid-word. Something has been dragged through the ink: a long smear to the back office door.",
+        "look_closer": [
+          {
+            "text": "The half-run sheet in the press feed.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The ink smear dragged to the back door.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "yard",
+            "zone": "Alley yard",
+            "text": "A sheet flaps from an upper window."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Rear delivery door",
+            "text": "To Rear delivery door"
+          },
+          {
+            "zone_id": "yard",
+            "zone": "Alley yard",
+            "text": "To Alley yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "records_room",
+        "name": "Job files room",
+        "walk_order": 4,
+        "scene_feature": "Job envelopes, proofs on a spike and a locked cabinet of customer files.",
+        "read_aloud": "A small crowded room with a desk piled with job envelopes, proofs speared on a spike, and a row of locked filing cabinets. A cork map of the neighbourhood is pinned with coloured dots, as if for deliveries. A kettle, a mug, a cushion on the chair. The room is hot and close and smells of paper and sweat. The door has a chair wedged under its handle from inside, and on the inside of the door a calendar has been marked off, day after day, down to an angry final line. A radio stands unplugged.",
+        "look_closer": [
+          {
+            "text": "The calendar marked off inside the door.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The cork map with the coloured dots.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Rear delivery door",
+            "text": "Something settles with a soft metallic clank."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Rear delivery door",
+            "text": "To Rear delivery door"
+          },
+          {
+            "zone_id": "office_closet",
+            "zone": "Supply closet",
+            "text": "To Supply closet"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "loading_dock",
+        "name": "Rear delivery door",
+        "walk_order": 5,
+        "scene_feature": "A steel back door and short ramp where paper stock came in.",
+        "read_aloud": "A heavy steel door with a short ramp, wedged ajar on a stack of paper. The delivery bay is dim and cold, with a pallet jack parked next to a pallet of unopened paper reams, shrink-wrapped and dusty. Light sneaks in around the door edge. Oil stains the concrete. A coil of strapping lies on the ground like a dropped belt. A broken lock hangs from the frame, and the marks show it was forced from outside. Bootprints cross the dust. You can smell outside air, alleys and rot.",
+        "look_closer": [
+          {
+            "text": "The forced lock and the bootprints.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The pallet of unopened paper reams.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Press room",
+            "text": "Rollers tick as the metal cools."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "records_room",
+            "zone": "Job files room",
+            "text": "To Job files room"
+          },
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Press room",
+            "text": "To Press room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "office_closet",
+        "name": "Supply closet",
+        "walk_order": 6,
+        "scene_feature": "Ink cans, solvents, plates and cleaning gear.",
+        "read_aloud": "A closet the size of a wardrobe, crowded with cans of ink, bottles of cleaning solvent, boxes of aluminium printing plates in grey paper, and rolls of tape. Rags hang from a nail, stiff with old ink. The sharp chemical smell makes your eyes water. A hand-written sign reads KEEP LID ON. A cracked flashlight lies on a shelf, and a child's drawing of a dog and a van is taped to the door. It looks like nobody has opened this since the shop shut.",
+        "look_closer": [
+          {
+            "text": "The child's drawing on the door.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The cracked flashlight on the shelf.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "front_office",
+            "zone": "Front counter",
+            "text": "Wind ticks through a loose panel."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Front counter",
+            "text": "To Front counter"
+          },
+          {
+            "zone_id": "records_room",
+            "zone": "Job files room",
+            "text": "To Job files room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors, dropping metal or shouting is noticeable here and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents, people and creatures per the run sheet; interior is an invented template fitted to the real street."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "loading_dock",
+          "records_room",
+          "warehouse_floor",
+          "office_closet",
+          "front_office",
+          "yard"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

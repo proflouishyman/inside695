@@ -1,0 +1,796 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_108",
+  "title": "U.S. Coast Guard Yard (Curtis Bay) (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_108",
+    "title": "U.S. Coast Guard Yard (Curtis Bay) (interior)",
+    "zones": [
+      {
+        "id": "main_gate",
+        "name": "Main gate and lot",
+        "scene_feature": "Fenced lot with a sliding gate, parked trucks and floodlights.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the rail_yard_or_pier template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "bulkhead",
+        "name": "Bulkhead on Curtis Creek",
+        "scene_feature": "Steel bulkhead, mooring bollards and black water; patrol boats tied up.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the rail_yard_or_pier template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "machine_shop",
+        "name": "Machine shop",
+        "scene_feature": "Big shed: lathes, welders, a rusted forklift and pallets of fittings.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the rail_yard_or_pier template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "drydock_apron",
+        "name": "Drydock and crane apron",
+        "scene_feature": "Concrete apron with a gantry crane rail, a drydock and cradled hulls.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the rail_yard_or_pier template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "stores_shed",
+        "name": "Stores shed",
+        "scene_feature": "Long shed stacked with crates, line, paint and spare engines.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the rail_yard_or_pier template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "ops_office",
+        "name": "Operations office",
+        "scene_feature": "Small office with a duty board, a stove, a kettle and a dead radio.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the rail_yard_or_pier template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "hardstand",
+        "name": "Hardstand and rail spur",
+        "scene_feature": "Boat cradles, a rail spur, parked wagons and cinders.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the rail_yard_or_pier template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "gatehouse",
+        "name": "Gatehouse",
+        "scene_feature": "Guard desk, a gate controller, a kettle and a time clock.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "Interior from the rail_yard_or_pier template, retitled for the real place; see the run sheet.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "main_gate",
+        "gatehouse"
+      ],
+      [
+        "main_gate",
+        "hardstand"
+      ],
+      [
+        "hardstand",
+        "drydock_apron"
+      ],
+      [
+        "hardstand",
+        "machine_shop"
+      ],
+      [
+        "hardstand",
+        "stores_shed"
+      ],
+      [
+        "hardstand",
+        "ops_office"
+      ],
+      [
+        "drydock_apron",
+        "bulkhead"
+      ],
+      [
+        "drydock_apron",
+        "machine_shop"
+      ],
+      [
+        "drydock_apron",
+        "stores_shed"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_108",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_108",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_108",
+    "title": "U.S. Coast Guard Yard (Curtis Bay) (interior)",
+    "zones": [
+      {
+        "id": "main_gate",
+        "name": "Main gate and lot",
+        "walk_order": 1,
+        "scene_feature": "Fenced lot with a sliding gate, parked trucks and floodlights.",
+        "read_aloud": "A sliding steel gate hangs a hand's width open on a dead motor, and beyond it the Yard stretches out in pale concrete and grey sky. A sign: U.S. COAST GUARD YARD, AUTHORIZED PERSONNEL ONLY. A guard booth stands dark, its window cracked. The lot holds a dozen work trucks, a staff van with its doors flung wide, and the long, flat smell of salt, diesel and low tide. A heap of seaman's bags has been abandoned in a heap by the gate, and from beyond the bulkhead comes the slow slap of water on steel. Gulls wheel; nothing else moves.",
+        "look_closer": [
+          {
+            "text": "A clipboard in the booth lists 'visitors' by Day 6; the last is a ferry crew.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A clipboard in the booth lists the last vehicles through.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A gate remote hangs on a lanyard behind the booth door.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "gatehouse",
+            "zone": "Gatehouse",
+            "text": "A faint scrape."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "gatehouse",
+            "zone": "Gatehouse",
+            "text": "Door to Gatehouse"
+          },
+          {
+            "zone_id": "hardstand",
+            "zone": "Hardstand and rail spur",
+            "text": "Door to Hardstand and rail spur"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Ordinary movement here is quiet; dropped or forced things are loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "gatehouse",
+        "name": "Gatehouse",
+        "walk_order": 2,
+        "scene_feature": "Guard desk, a gate controller, a kettle and a time clock.",
+        "read_aloud": "The gatehouse is a small block of concrete and glass, its door sticky with salt. Inside, a guard desk, a gate controller with every light out, a time clock and a kettle. The air is stale and cold, with the sweetish note of rot. A coat hangs on the back of the chair, and a thermos stands upright, as if its owner had stepped outside. A logbook lies open: the last entries are signatures, then a single line, WE ARE LEAVING BY BOAT. The window gives a view over the lot, the gate and the mouth of the creek.",
+        "look_closer": [
+          {
+            "text": "The log lists boats and their crews by name; two boats are marked 'returned'.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The logbook lists boats by name and crew.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A coat in the chair has a lighter and a pack of gum.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gate",
+            "zone": "Main gate and lot",
+            "text": "A slow, hollow knock."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gate",
+            "zone": "Main gate and lot",
+            "text": "Door to Main gate and lot"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Ordinary movement here is quiet; dropped or forced things are loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "machine_shop",
+        "name": "Machine shop",
+        "walk_order": 3,
+        "scene_feature": "Big shed: lathes, welders, a rusted forklift and pallets of fittings.",
+        "read_aloud": "A shed the size of a hangar, ribbed with steel and gloom. Lathes and welders stand in rows under dust sheets, and an overhead crane hangs motionless on its rail. Cutting oil and hot metal have given way to a cold stale smell, with a trace of rot. The floor is scattered with tools, hard hats and coffee cups, dropped mid-shift. A rusted forklift stands in the central aisle, forks lowered. Along the far wall, a pile of coveralls has been heaped into a sort of nest, and in it, still shapes. Your steps ring on the concrete.",
+        "look_closer": [
+          {
+            "text": "A tool crib is locked with a padlock and a message in grease pencil: 'KEYS WITH SUPERVISOR.'",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The tool crib padlock is rusted and could be cut.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A welder's mask on a bench still holds a note: 'Cradle B - hull plate.'",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "hardstand",
+            "zone": "Hardstand and rail spur",
+            "text": "Something shifts, then stills."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "hardstand",
+            "zone": "Hardstand and rail spur",
+            "text": "Door to Hardstand and rail spur"
+          },
+          {
+            "zone_id": "drydock_apron",
+            "zone": "Drydock and crane apron",
+            "text": "Door to Drydock and crane apron"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Tools dropped on concrete are loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "drydock_apron",
+        "name": "Drydock and crane apron",
+        "walk_order": 4,
+        "scene_feature": "Concrete apron with a gantry crane rail, a drydock and cradled hulls.",
+        "read_aloud": "An open concrete apron under a vast grey sky, edged by a gantry crane's rails. Beyond it the drydock lies empty and black, its floor wet and hung with weed, its walls stepped with concrete. A hull sits in cradles on the near side, a white cutter's bow rising above you, rust streaking its flanks. The wind carries salt and creosote. Mooring lines lie in coils; chain and shackles heap by the rails. From the cutter's deck a rope ladder hangs, its end swaying. In the damp air, a thin, constant dripping. No one calls from the deck.",
+        "look_closer": [
+          {
+            "text": "A gangway to the cutter is chained at the top.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The gangway chain has a padlock on the cutter's top end.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Coils of line and shackles lie by the rails.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "hardstand",
+            "zone": "Hardstand and rail spur",
+            "text": "A drip, steady and patient."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "hardstand",
+            "zone": "Hardstand and rail spur",
+            "text": "Door to Hardstand and rail spur"
+          },
+          {
+            "zone_id": "bulkhead",
+            "zone": "Bulkhead on Curtis Creek",
+            "text": "Door to Bulkhead on Curtis Creek"
+          },
+          {
+            "zone_id": "machine_shop",
+            "zone": "Machine shop",
+            "text": "Door to Machine shop"
+          },
+          {
+            "zone_id": "stores_shed",
+            "zone": "Stores shed",
+            "text": "Door to Stores shed"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Sound carries over open water."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "bulkhead",
+        "name": "Bulkhead on Curtis Creek",
+        "walk_order": 5,
+        "scene_feature": "Steel bulkhead, mooring bollards and black water; patrol boats tied up.",
+        "read_aloud": "A long steel bulkhead runs along the water, black and glittering under the dull sky. Mooring bollards stand in a row, thick with rust and old line. A few patrol boats lie tied up, two rafted together, fenders squealing slowly as the tide moves them. The creek beyond is flat and the colour of pewter, the far bank low and industrial. The air smells of mud, diesel and decay. A figure hangs forward over a rail near the second boat, perfectly still; below it, the water is stained. A fuel dock stands unattended, its hose coiled.",
+        "look_closer": [
+          {
+            "text": "One boat's engine hatch is open and the tank gauge reads about half.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The fuel dock gauge reads about half.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "One boat's hatch is open and the key is in the ignition.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "drydock_apron",
+            "zone": "Drydock and crane apron",
+            "text": "A faint scrape."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "drydock_apron",
+            "zone": "Drydock and crane apron",
+            "text": "Door to Drydock and crane apron"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The bulkhead rings with any footstep."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "stores_shed",
+        "name": "Stores shed",
+        "walk_order": 6,
+        "scene_feature": "Long shed stacked with crates, line, paint and spare engines.",
+        "read_aloud": "A long shed stacked to the rafters with crates, coils of line, paint drums and spare engines under tarps. Shelves of galley tins line one wall, partly emptied. The place smells of paint, rope and damp cardboard. A handwritten manifest on a clipboard hangs from a nail, the last line dated Day 8. The dark is complete away from the doorway, and your light shows only a few feet of floor at a time. Everything here is dusty, undisturbed and utterly silent, and the air has the stale chill of a room no one has opened in days.",
+        "look_closer": [
+          {
+            "text": "The manifest lists tins, line and spare engines.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A crate of flares stands behind the paint drums.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "hardstand",
+            "zone": "Hardstand and rail spur",
+            "text": "A slow, hollow knock."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "hardstand",
+            "zone": "Hardstand and rail spur",
+            "text": "Door to Hardstand and rail spur"
+          },
+          {
+            "zone_id": "drydock_apron",
+            "zone": "Drydock and crane apron",
+            "text": "Door to Drydock and crane apron"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Ordinary movement here is quiet; dropped or forced things are loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "ops_office",
+        "name": "Operations office",
+        "walk_order": 7,
+        "scene_feature": "Small office with a duty board, a stove, a kettle and a dead radio.",
+        "read_aloud": "A small office above the lot with a duty board, a kettle, a stove and a dead radio. Charts of Curtis Creek hang on the wall, pinned with coloured tags. A cot is made up in the corner, and a mug of tea stands cold on the desk. From the window you can see the bulkhead and the gate at once. The dark is complete away from the doorway, and your light shows only a few feet of floor at a time. Everything here is dusty, undisturbed and utterly silent, and the air has the stale chill of a room no one has opened in days.",
+        "look_closer": [
+          {
+            "text": "The charts show Curtis Creek channels in coloured pins.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A mug of tea, long cold, stands on the desk beside a ring of small keys.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "hardstand",
+            "zone": "Hardstand and rail spur",
+            "text": "Something shifts, then stills."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "hardstand",
+            "zone": "Hardstand and rail spur",
+            "text": "Door to Hardstand and rail spur"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Ordinary movement here is quiet; dropped or forced things are loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "hardstand",
+        "name": "Hardstand and rail spur",
+        "walk_order": 8,
+        "scene_feature": "Boat cradles, a rail spur, parked wagons and cinders.",
+        "read_aloud": "A broad yard of cinders and rail, the spur running out to a stop block. Boat cradles stand in rows, some bearing small boats in various states of repair, some empty. Parked wagons lie rusted on the siding. Weeds grow through the ballast, and gulls pick at something by the fence. The dark is complete away from the doorway, and your light shows only a few feet of floor at a time. Everything here is dusty, undisturbed and utterly silent, and the air has the stale chill of a room no one has opened in days.",
+        "look_closer": [
+          {
+            "text": "One small boat on a cradle has fuel in its tank.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A wagon's door holds a few rusted tools.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "main_gate",
+            "zone": "Main gate and lot",
+            "text": "A drip, steady and patient."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "main_gate",
+            "zone": "Main gate and lot",
+            "text": "Door to Main gate and lot"
+          },
+          {
+            "zone_id": "drydock_apron",
+            "zone": "Drydock and crane apron",
+            "text": "Door to Drydock and crane apron"
+          },
+          {
+            "zone_id": "machine_shop",
+            "zone": "Machine shop",
+            "text": "Door to Machine shop"
+          },
+          {
+            "zone_id": "stores_shed",
+            "zone": "Stores shed",
+            "text": "Door to Stores shed"
+          },
+          {
+            "zone_id": "ops_office",
+            "zone": "Operations office",
+            "text": "Door to Operations office"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Ordinary movement here is quiet; dropped or forced things are loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented interior; see run sheet for threats and loot."
+          ],
+          "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Yard and sheds",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "bulkhead",
+          "machine_shop",
+          "drydock_apron",
+          "stores_shed",
+          "ops_office",
+          "hardstand",
+          "gatehouse",
+          "main_gate"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

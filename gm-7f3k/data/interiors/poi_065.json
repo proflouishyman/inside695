@@ -1,0 +1,826 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_065",
+  "title": "Hollins Market (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_065",
+    "title": "Hollins Market (interior)",
+    "zones": [
+      {
+        "id": "entrance_hall",
+        "name": "Entrance hall",
+        "scene_feature": "Main doors, a notice board and a stack of flyers.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "cold_storage",
+        "name": "Cold storage",
+        "scene_feature": "Walk-in coolers, now warm and sour.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "back_offices",
+        "name": "Back offices",
+        "scene_feature": "Market manager's desk, stall-rent ledgers and a cash box.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "loading_dock",
+        "name": "Loading dock",
+        "scene_feature": "Roll-up doors, hand trucks and a stack of crates.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "west_stalls",
+        "name": "West stalls",
+        "scene_feature": "Butcher and fish counters, scales and hooks; stalls shuttered or ransacked.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "central_aisle",
+        "name": "Central aisle",
+        "scene_feature": "Wide concourse under a high roof, with a clock and a few stalls' signs.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "east_stalls",
+        "name": "East stalls",
+        "scene_feature": "Produce, bakery and spice stalls; stained crates and cloth awnings.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "cafe_corner",
+        "name": "Cafe corner",
+        "scene_feature": "Counter, stools and an espresso machine.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flower_stall",
+        "name": "Flower and gift stall",
+        "scene_feature": "Dead flowers and trinkets.",
+        "layout": {
+          "x": 55,
+          "y": 575,
+          "w": 195,
+          "h": 470
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "market_hall template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "entrance_hall",
+        "central_aisle"
+      ],
+      [
+        "entrance_hall",
+        "cafe_corner"
+      ],
+      [
+        "entrance_hall",
+        "flower_stall"
+      ],
+      [
+        "central_aisle",
+        "west_stalls"
+      ],
+      [
+        "central_aisle",
+        "east_stalls"
+      ],
+      [
+        "central_aisle",
+        "back_offices"
+      ],
+      [
+        "west_stalls",
+        "cold_storage"
+      ],
+      [
+        "east_stalls",
+        "loading_dock"
+      ],
+      [
+        "cafe_corner",
+        "west_stalls"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_065",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_065",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_065",
+    "title": "Hollins Market (interior)",
+    "zones": [
+      {
+        "id": "entrance_hall",
+        "name": "Entrance hall",
+        "walk_order": 1,
+        "scene_feature": "Main doors, a notice board and a stack of flyers.",
+        "read_aloud": "The brick market house stands on its corner with tall arched doorways, and the nearest one has been dragged half open and propped with a milk crate. Inside, the dark swallows you at once. Handwritten notices cover the wall by the door: prices crossed out, then crossed out again, then a message in marker, DO NOT DRINK THE TAP. A cart lies on its side across the threshold. The air is warm and tastes of old meat and mildew, and it is far too quiet for a place this size.",
+        "look_closer": [
+          {
+            "text": "Inside, the dark swallows you at once.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Handwritten notices cover the wall by the door: prices crossed out, then crossed out again, then a message in marker, DO NOT DRINK THE TAP.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "To Central aisle"
+          },
+          {
+            "zone_id": "cafe_corner",
+            "zone": "Cafe corner",
+            "text": "To Cafe corner"
+          },
+          {
+            "zone_id": "flower_stall",
+            "zone": "Flower and gift stall",
+            "text": "To Flower and gift stall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing shutters or knocking over stock carries through the hall."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of tin or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "central_aisle",
+        "name": "Central aisle",
+        "walk_order": 2,
+        "scene_feature": "Wide concourse under a high roof, with a clock and a few stalls' signs.",
+        "read_aloud": "The long aisle runs ahead of you down the hall, lit in dusty bars by the high windows and black everywhere else. Stall awnings sag on both sides. Plastic crates, split sacks and a pair of children's shoes lie scattered along the middle, and a dried dark trail curls around the corner of a counter and out of sight. Overhead, pigeons shift on the iron beams and their wings clap, once, loud enough to make your heart jump.",
+        "look_closer": [
+          {
+            "text": "Stall awnings sag on both sides.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Plastic crates, split sacks and a pair of children's shoes lie scattered along the middle, and a dried dark trail curls around the corner of a counter and out of sight.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "entrance_hall",
+            "zone": "Entrance hall",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "entrance_hall",
+            "zone": "Entrance hall",
+            "text": "To Entrance hall"
+          },
+          {
+            "zone_id": "west_stalls",
+            "zone": "West stalls",
+            "text": "To West stalls"
+          },
+          {
+            "zone_id": "east_stalls",
+            "zone": "East stalls",
+            "text": "To East stalls"
+          },
+          {
+            "zone_id": "back_offices",
+            "zone": "Back offices",
+            "text": "To Back offices"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing shutters or knocking over stock carries through the hall."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of tin or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "west_stalls",
+        "name": "West stalls",
+        "walk_order": 3,
+        "scene_feature": "Butcher and fish counters, scales and hooks; stalls shuttered or ransacked.",
+        "read_aloud": "Here were the meat and seafood counters, and the heat in this end of the hall is the worst. Cases stand open and slick, tilted trays dripping slow brown drops onto the floor tiles. Flies roar up and settle again. A stainless table still holds a cutting board and a long knife, set down carefully, as if someone meant to come back. A chalkboard above reads CRAB TODAY, and below it somebody has added the words WE ARE STAYING.",
+        "look_closer": [
+          {
+            "text": "Cases stand open and slick, tilted trays dripping slow brown drops onto the floor tiles.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Flies roar up and settle again.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "To Central aisle"
+          },
+          {
+            "zone_id": "cold_storage",
+            "zone": "Cold storage",
+            "text": "To Cold storage"
+          },
+          {
+            "zone_id": "cafe_corner",
+            "zone": "Cafe corner",
+            "text": "To Cafe corner"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing shutters or knocking over stock carries through the hall."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of tin or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "east_stalls",
+        "name": "East stalls",
+        "walk_order": 4,
+        "scene_feature": "Produce, bakery and spice stalls; stained crates and cloth awnings.",
+        "read_aloud": "The produce and bread stalls on this side were picked over fast and then abandoned. Wooden bins hold fuzzy black shapes that were fruit. A few dented cans sit behind a counter where nobody thought to look, and a half-eaten loaf has been gnawed by rats. A stall owner's folding chair sits at the end of the row, a blanket still over its back, and something shifts under the next counter and goes quiet.",
+        "look_closer": [
+          {
+            "text": "Wooden bins hold fuzzy black shapes that were fruit.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A few dented cans sit behind a counter where nobody thought to look, and a half-eaten loaf has been gnawed by rats.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "To Central aisle"
+          },
+          {
+            "zone_id": "loading_dock",
+            "zone": "Loading dock",
+            "text": "To Loading dock"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing shutters or knocking over stock carries through the hall."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of tin or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "back_offices",
+        "name": "Back offices",
+        "walk_order": 5,
+        "scene_feature": "Market manager's desk, stall-rent ledgers and a cash box.",
+        "read_aloud": "A plain door off the aisle opens onto the market office: a steel desk, a rattling filing cabinet, a corkboard thick with stall rental notices and a calendar still turned to the summer. The petty cash drawer hangs open and empty. Beside the window someone has pushed a cot against the wall and left a bag of dry rice, a camp stove and a note saying TAKE WHAT YOU NEED, SHARE WITH THE NEXT. The note is dated Day 5.",
+        "look_closer": [
+          {
+            "text": "The petty cash drawer hangs open and empty.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Beside the window someone has pushed a cot against the wall and left a bag of dry rice, a camp stove and a note saying TAKE WHAT YOU NEED, SHARE WITH THE NEXT.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "central_aisle",
+            "zone": "Central aisle",
+            "text": "To Central aisle"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing shutters or knocking over stock carries through the hall."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of tin or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "cold_storage",
+        "name": "Cold storage",
+        "walk_order": 6,
+        "scene_feature": "Walk-in coolers, now warm and sour.",
+        "read_aloud": "The big walk-in cooler stands at the back, its heavy door wedged with a brick. The smell that rolls out is thick enough to feel on your skin, sweet and foul, and the floor inside is a skin of slick water. Rows of steel racks carry crates that have burst and run together. In the dark at the far end, something wet drips, and drips, and then drags once across the concrete.",
+        "look_closer": [
+          {
+            "text": "The smell that rolls out is thick enough to feel on your skin, sweet and foul, and the floor inside is a skin of slick water.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Rows of steel racks carry crates that have burst and run together.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "west_stalls",
+            "zone": "West stalls",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "west_stalls",
+            "zone": "West stalls",
+            "text": "To West stalls"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing shutters or knocking over stock carries through the hall."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of tin or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "loading_dock",
+        "name": "Loading dock",
+        "walk_order": 7,
+        "scene_feature": "Roll-up doors, hand trucks and a stack of crates.",
+        "read_aloud": "A roll-up door at the rear stands a hand's width off the ground, and the grey daylight beneath it makes a long bright line across a floor of broken pallets. A hand truck leans against a stack of milk crates, and a clipboard with a delivery schedule hangs from a nail. Outside, an alley runs between rowhouse backs. The latch is dented as if someone tried to force it from the other side, and then gave up.",
+        "look_closer": [
+          {
+            "text": "A hand truck leans against a stack of milk crates, and a clipboard with a delivery schedule hangs from a nail.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Outside, an alley runs between rowhouse backs.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "east_stalls",
+            "zone": "East stalls",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "east_stalls",
+            "zone": "East stalls",
+            "text": "To East stalls"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing shutters or knocking over stock carries through the hall."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of tin or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "cafe_corner",
+        "name": "Cafe corner",
+        "walk_order": 8,
+        "scene_feature": "Counter, stools and an espresso machine.",
+        "read_aloud": "A small lunch counter sits in the corner, six stools bolted along it. The coffee urn is cold and the pie case holds nothing but a paper doily. Someone has lined up eight plastic cups on the counter, each half-filled with water and gone green. The jukebox is dark, its glass cracked in a spider web. A mop leans against the wall, the bucket beside it dry, and a single boot lies under a stool.",
+        "look_closer": [
+          {
+            "text": "The coffee urn is cold and the pie case holds nothing but a paper doily.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Someone has lined up eight plastic cups on the counter, each half-filled with water and gone green.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "entrance_hall",
+            "zone": "Entrance hall",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "entrance_hall",
+            "zone": "Entrance hall",
+            "text": "To Entrance hall"
+          },
+          {
+            "zone_id": "west_stalls",
+            "zone": "West stalls",
+            "text": "To West stalls"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing shutters or knocking over stock carries through the hall."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of tin or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flower_stall",
+        "name": "Flower and gift stall",
+        "walk_order": 9,
+        "scene_feature": "Dead flowers and trinkets.",
+        "read_aloud": "The flower stall is the only part of the hall with any colour left, and it is the wrong colour: black-brown petals in tall tin buckets, green slime at the water line, ribbons and tags still tied to stems. Greeting cards and souvenir mugs fill the back shelves, all faded in the sun from the skylight. A wreath of dried roses hangs on a nail beside a small framed photo of a smiling family, and the whole corner smells sweetly of rot.",
+        "look_closer": [
+          {
+            "text": "Greeting cards and souvenir mugs fill the back shelves, all faded in the sun from the skylight.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A wreath of dried roses hangs on a nail beside a small framed photo of a smiling family, and the whole corner smells sweetly of rot.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "entrance_hall",
+            "zone": "Entrance hall",
+            "text": "A faint sound drifts from that way."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "entrance_hall",
+            "zone": "Entrance hall",
+            "text": "To Entrance hall"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Loud (1-3 on d6): forcing shutters or knocking over stock carries through the hall."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant or scattered dead may be placed here; see the run sheet threats."
+          ],
+          "complication": "A loose scrap of tin or paper skitters in a draught, a small noise that makes everyone look round.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Market hall",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "cold_storage",
+          "back_offices",
+          "loading_dock",
+          "west_stalls",
+          "central_aisle",
+          "east_stalls",
+          "cafe_corner",
+          "entrance_hall",
+          "flower_stall"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

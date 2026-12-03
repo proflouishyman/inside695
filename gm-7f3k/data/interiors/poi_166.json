@@ -1,0 +1,816 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_166",
+  "title": "First Cash Pawn, Greenmount Avenue (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_166",
+    "title": "First Cash Pawn, Greenmount Avenue (interior)",
+    "zones": [
+      {
+        "id": "shop",
+        "name": "Pawn shop floor",
+        "scene_feature": "Glass cases of jewellery, guitars on the wall, a TV wall and a steel counter with a locked gun cabinet behind it.",
+        "layout": {
+          "x": 1330,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "back_yard",
+        "name": "Back yard",
+        "scene_feature": "Walled yard with a shed, a back gate and a fire-escape ladder.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "storeroom",
+        "name": "Pawn storeroom",
+        "scene_feature": "Tagged goods on shelves, a safe and a back door to the yard.",
+        "layout": {
+          "x": 480,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_entry",
+        "name": "Flat entry and stair foot",
+        "scene_feature": "Narrow hall with mailboxes and the stair up to the flat.",
+        "layout": {
+          "x": 905,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_bath",
+        "name": "Bathroom",
+        "scene_feature": "Clawfoot tub, mildewed tile and a small window.",
+        "layout": {
+          "x": 55,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_bedroom",
+        "name": "Bedroom",
+        "scene_feature": "Iron bed, a closet and a window over the yard.",
+        "layout": {
+          "x": 480,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_landing",
+        "name": "Flat landing",
+        "scene_feature": "Top of the stairs, coats on hooks and a door to the flat.",
+        "layout": {
+          "x": 905,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_living",
+        "name": "Living room and kitchenette",
+        "scene_feature": "Sofa, a small kitchen and a bay window over the street.",
+        "layout": {
+          "x": 1330,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "shop",
+        "flat_entry"
+      ],
+      [
+        "shop",
+        "storeroom"
+      ],
+      [
+        "storeroom",
+        "back_yard"
+      ],
+      [
+        "storeroom",
+        "flat_entry"
+      ],
+      [
+        "flat_entry",
+        "flat_landing"
+      ],
+      [
+        "flat_landing",
+        "flat_living"
+      ],
+      [
+        "flat_landing",
+        "flat_bath"
+      ],
+      [
+        "flat_living",
+        "flat_bedroom"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_166",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_166",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_166",
+    "title": "First Cash Pawn, Greenmount Avenue (interior)",
+    "zones": [
+      {
+        "id": "shop",
+        "name": "Pawn shop floor",
+        "walk_order": 1,
+        "scene_feature": "Glass cases of jewellery, guitars on the wall, a TV wall and a steel counter with a locked gun cabinet behind it.",
+        "read_aloud": "The steel shutter is dragged half up and jammed, a gap just wide enough to crawl under. Inside, the glass counters have been smashed and the trays swept bare; shards crunch underfoot. Guitars still hang on the wall, one with its strings snapped and curled. A row of dead flat-screen televisions stares back at you from a shelf, your own shapes dim in their black glass. The air smells of old cigarettes, dust and something sweetish at the back. Behind the counter a steel cabinet hangs open, its lock punched out.",
+        "look_closer": [
+          {
+            "text": "Pawn tickets are scattered across the floor, some with wedding rings stapled to them.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The open cabinet behind the counter has a few empty shelf brackets and one forgotten cleaning rod.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A hand-lettered sign on the shutter: NO CASH. NO GUNS. WE ARE EMPTY.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "A faint dry sound carries from flat entry and stair foot."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "Flat entry and stair foot"
+          },
+          {
+            "zone_id": "storeroom",
+            "zone": "Pawn storeroom",
+            "text": "Through to Pawn storeroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "storeroom",
+        "name": "Pawn storeroom",
+        "walk_order": 2,
+        "scene_feature": "Tagged goods on shelves, a safe and a back door to the yard.",
+        "read_aloud": "A narrow back room lit only by the gap in the door behind you. Shelves hold tagged goods in plastic bags: power tools, a bicycle wheel, a trumpet case, a stack of DVDs. A steel safe in the corner stands open and empty, and on its door someone has scratched a tally of days. A sink drips once, slowly, from a stiff tap. The back door to the yard is chained from inside and the chain is cut clean through.",
+        "look_closer": [
+          {
+            "text": "Tagged tool bags hold drills, a circular saw and a hatchet nobody redeemed.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The tally on the safe door stops at nine strokes.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A utility knife and a roll of duct tape lie on the workbench.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "shop",
+            "zone": "Pawn shop floor",
+            "text": "A faint dry sound carries from pawn shop floor."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "shop",
+            "zone": "Pawn shop floor",
+            "text": "Pawn shop floor"
+          },
+          {
+            "zone_id": "back_yard",
+            "zone": "Back yard",
+            "text": "Through to Back yard"
+          },
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "Flat entry and stair foot"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "back_yard",
+        "name": "Back yard",
+        "walk_order": 3,
+        "scene_feature": "Walled yard with a shed, a back gate and a fire-escape ladder.",
+        "read_aloud": "A small walled yard with weeds pushing through the cracked concrete. A dumpster leans against the far wall, lid propped open by overflowing trash. The rusted fire escape ladder hangs just out of reach above a stack of pallets. Beyond the back gate a narrow alley runs between the building and the next block, filled with wind-blown paper and a single overturned shopping cart. The sky is open and very bright after the dark inside. Somewhere past the wall a loose sheet of metal clacks in the wind.",
+        "look_closer": [
+          {
+            "text": "Fresh drag marks lead from the back door to the gate.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The pallets can be stacked to reach the fire escape ladder.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A discarded duffel bag in the dumpster still holds a few folded shirts.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "storeroom",
+            "zone": "Pawn storeroom",
+            "text": "A faint dry sound carries from pawn storeroom."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "storeroom",
+            "zone": "Pawn storeroom",
+            "text": "Through to Pawn storeroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_entry",
+        "name": "Flat entry and stair foot",
+        "walk_order": 4,
+        "scene_feature": "Narrow hall with mailboxes and the stair up to the flat.",
+        "read_aloud": "A narrow hall with a bank of dented mailboxes and a flight of bare wooden steps. The paint is the colour of weak tea, and a runner of old newspaper has been laid along the wall. At the foot of the stairs a child's shoe lies on its side. The air is warmer here and stale, with the sourness of a place where people sat out a long wait. The door to the shop is hanging, and the stairs creak in the dark overhead.",
+        "look_closer": [
+          {
+            "text": "Mailboxes are labelled in marker; most are stuffed with takeout menus.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The newspaper on the wall is dated before the collapse and used as insulation.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Scratches on the stair bannister mark where something heavy was dragged up.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "A faint dry sound carries from flat landing."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "Through to Flat landing"
+          },
+          {
+            "zone_id": "shop",
+            "zone": "Pawn shop floor",
+            "text": "Pawn shop floor"
+          },
+          {
+            "zone_id": "storeroom",
+            "zone": "Pawn storeroom",
+            "text": "Through to Pawn storeroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_landing",
+        "name": "Flat landing",
+        "walk_order": 5,
+        "scene_feature": "Top of the stairs, coats on hooks and a door to the flat.",
+        "read_aloud": "The landing is cramped, with a row of coat hooks, a cracked mirror and a rubber mat soaked dark in one corner. The doors off it stand open at different angles, as if people left in a hurry and nobody shut them. A thin bar of daylight comes through a gap in the boarded window. The floorboards tick and shift as you cross them. A damp, coppery smell lingers near the mat.",
+        "look_closer": [
+          {
+            "text": "Coats on the hooks have pockets: keys, a bus pass, loose change.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The boarded window gives a view of Greenmount Avenue and the street below.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The dark stain on the mat dried days ago.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "A faint dry sound carries from flat entry and stair foot."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "Flat entry and stair foot"
+          },
+          {
+            "zone_id": "flat_bath",
+            "zone": "Bathroom",
+            "text": "Through to Bathroom"
+          },
+          {
+            "zone_id": "flat_living",
+            "zone": "Living room and kitchenette",
+            "text": "Living room and kitchenette"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_living",
+        "name": "Living room and kitchenette",
+        "walk_order": 6,
+        "scene_feature": "Sofa, a small kitchen and a bay window over the street.",
+        "read_aloud": "A small living room with a sagging sofa, a bay window papered over with cardboard and a kitchenette crammed into one corner. Plates are still stacked in the sink. On the table a radio sits dead, a notepad beside it covered in scrawled frequencies that trail off into doodles. Someone has pushed the sofa against the door as a barricade, then pulled it away again. Cold tea in a mug has a skin on it. It is quiet enough to hear your own breath.",
+        "look_closer": [
+          {
+            "text": "The notepad lists local radio frequencies and the word NOTHING underlined twice.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The kitchenette cupboards still hold tins, a jar of peanut butter and rice.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A framed photo of the shop's previous owner stands on the shelf.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "A faint dry sound carries from flat landing."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "Through to Flat landing"
+          },
+          {
+            "zone_id": "flat_bedroom",
+            "zone": "Bedroom",
+            "text": "Through to Bedroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_bedroom",
+        "name": "Bedroom",
+        "walk_order": 7,
+        "scene_feature": "Iron bed, a closet and a window over the yard.",
+        "read_aloud": "A narrow bedroom with an iron bed, its blanket kicked into a heap and its mattress dented from someone lying curled for days. A wardrobe stands open, clothes tumbled out. The window over the yard is cracked and taped. On the nightstand, a glass of water has dried to a ring beside a bottle of pills and a wristwatch stopped at four. Nothing moves. The room holds the particular stillness of somewhere left in a hurry.",
+        "look_closer": [
+          {
+            "text": "The pill bottle is half full; the label is a blood pressure medicine.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Under the mattress is a roll of old banknotes, worthless now.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The window gives a view over the yard and the fire escape.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_living",
+            "zone": "Living room and kitchenette",
+            "text": "A faint dry sound carries from living room and kitchenette."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_living",
+            "zone": "Living room and kitchenette",
+            "text": "Living room and kitchenette"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_bath",
+        "name": "Bathroom",
+        "walk_order": 8,
+        "scene_feature": "Clawfoot tub, mildewed tile and a small window.",
+        "read_aloud": "A tiny bathroom with a clawfoot tub and a mildewed curtain half torn from its rings. The tub has been filled with water and left, a skin of dust on its surface. A single bar of soap sits in a dish. Tiles are cracked and the mirror has fogged and spotted. The window is small and high, giving a slice of grey sky. Water drips somewhere. It smells of mould and cold stone.",
+        "look_closer": [
+          {
+            "text": "The tub water is stored supply: several days of it, going stale.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A small first aid kit sits behind the mirror.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Someone has written a phone number on the tile in lipstick.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "A faint dry sound carries from flat landing."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "Through to Flat landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Pawn shop floor below",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 500,
+        "zones": [
+          "back_yard",
+          "storeroom",
+          "flat_entry",
+          "shop"
+        ]
+      },
+      {
+        "id": "s2",
+        "label": "Flat above",
+        "x": 40,
+        "y": 555,
+        "w": 1720,
+        "h": 500,
+        "zones": [
+          "flat_bath",
+          "flat_bedroom",
+          "flat_landing",
+          "flat_living"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

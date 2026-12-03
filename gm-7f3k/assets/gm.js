@@ -4,7 +4,7 @@
 // All text goes through textContent (never innerHTML).
 (function () {
   "use strict";
-  var SCHEMAS = { characters: "inside695.gm.characters/1", enclaves: "inside695.gm.enclaves/1", log: "inside695.gm.log/1", ward: "inside695.gm.ward/1", news: "inside695.gm.news/1", turns: "inside695.gm.turns/1" };
+  var SCHEMAS = { characters: "inside695.gm.characters/1", enclaves: "inside695.gm.enclaves/1", log: "inside695.gm.log/1", ward: "inside695.gm.ward/1", news: "inside695.gm.news/1", bestiary: "inside695.gm.bestiary/1", house_rules: "inside695.gm.house_rules/1", turns: "inside695.gm.turns/1" };
   var UNKNOWN = "—unknown—";
   var ATTRS = ["str", "dex", "con", "int", "wis", "cha"];
   var SAVES = ["physical", "evasion", "mental", "luck"];
@@ -134,6 +134,41 @@
     }), [1, 2, 3]));
   }
 
+  // House rules (gm/rules_config.json house_rules): each rule with its source. Shown on the dashboard and above the Bestiary.
+  function houseRulesPanel(d) {
+    var p = panel("House rules");
+    if (!d.rules.length) p.appendChild(h("p", "hint", "No house rules."));
+    d.rules.forEach(function (r) {
+      need(typeof r.id === "string" && typeof r.rule === "string" && typeof r.source === "string", "house_rules: bad rule " + r.id);
+      p.appendChild(h("p", "", r.rule + " (" + r.source + ")"));
+    });
+  }
+
+  // Bestiary: every zombie profile (GM only) with its AI illustration when one is recorded. Click an image to enlarge.
+  function bestiaryPanel(b) {
+    var p = panel("Bestiary (zombie profiles)");
+    var grid = h("div", "bestiary");
+    b.profiles.forEach(function (z) {
+      need(typeof z.id === "string" && typeof z.name === "string" && "art" in z, "bestiary: bad profile " + z.id);
+      var card = h("article", "beast");
+      if (z.art) {
+        var fig = h("figure", "portrait");
+        fig.appendChild(Portrait.element(z.art, "", "", z.name));
+        fig.appendChild(h("figcaption", "", z.art.caption));
+        fig.addEventListener("click", function () { Portrait.lightbox(z.art, "", z.name); });
+        card.appendChild(fig);
+      }
+      card.appendChild(h("h3", "", z.name + " (" + z.kind + ")"));
+      var stat = [z.hd !== null ? "HD " + z.hd : null, z.hp !== null ? "HP " + z.hp : null, "AC " + (z.ac === null ? "none" : z.ac),
+        z.atk === null ? "no attack" : "atk " + signed(z.atk) + " " + z.dmg, "trauma " + z.trauma, z.move_m === null ? null : "move " + z.move_m + " m",
+        "morale " + z.morale, "skill " + z.skill, "save " + z.save].filter(Boolean).join(" · ");
+      card.appendChild(h("p", "lead", stat));
+      card.appendChild(h("p", "", z.text));
+      grid.appendChild(card);
+    });
+    p.appendChild(grid);
+  }
+
   function dashboard(e, log, ward, newsEx, turnsEx) {
     var k = mainParty(ward).knowledge;
     setClock(ward, "party in " + k.party_location + " (" + zoneName(ward, k.site_id, k.party_location) + ")");
@@ -242,6 +277,8 @@
     return table(["Item", "Qty", "Enc"], list.length ? list.map(function (i) { return [i.item, String(i.qty), String(i.enc * i.qty)]; }) : [["nothing", "", ""]], [1, 2]);
   }
 
+  var portraits = {};   // id -> {path, caption} from the player data/portraits.json (relative to the site root)
+
   function showSheet(c, ward) {
     var s = document.getElementById("sheet");
     s.textContent = "";
@@ -250,6 +287,13 @@
     s.appendChild(t);
     var ident = [c.gender ? c.gender.charAt(0).toUpperCase() + c.gender.slice(1) : "", c.race_ethnicity || "", c.pronouns || ""].filter(Boolean).join(" \u00b7 ");
     if (ident) s.appendChild(h("p", "lead identity", ident));
+    if (portraits[c.id]) {
+      var fig = h("figure", "portrait");
+      fig.appendChild(Portrait.element(portraits[c.id], "../", "", c.name));
+      fig.appendChild(h("figcaption", "", portraits[c.id].caption));
+      fig.addEventListener("click", function () { Portrait.lightbox(portraits[c.id], "../", c.name); });
+      s.appendChild(fig);
+    }
     s.appendChild(h("p", "lead", "Level " + c.level + " " + c.background + " / " + c.occupation_text + ", age " + c.age + ", XP " + c.xp +
       " - " + (c.player ? "played by " + c.player : c.status)));
     var site = c.location.split(":")[0], zone = c.location.split(":")[1];
@@ -333,6 +377,7 @@
       need(typeof c.id === "string" && c.attributes && c.hp && c.saves && c.location && c.gm_secrets !== undefined, "character " + c.id + " lacks required GM fields");
       var b = h("button", "card");
       b.type = "button";
+      if (portraits[c.id]) b.appendChild(Portrait.element(portraits[c.id], "../", "thumb", c.name));
       b.appendChild(h("span", "nm", c.name));
       b.appendChild(h("span", "sub", c.occupation_text));
       b.appendChild(h("span", "tag " + (c.status === "pc" ? "pc" : ""), c.status === "pc" ? c.player : c.status));
@@ -354,14 +399,14 @@
 
   // ---------------- boot ----------------
   var page = document.body.getAttribute("data-page");
-  var jobs = { index: ["enclaves", "log", "ward", "news", "turns"], characters: ["characters", "ward"] }[page];
+  var jobs = { index: ["enclaves", "log", "ward", "news", "turns", "bestiary", "house_rules"], characters: ["characters", "ward"] }[page];
   if (!jobs) { fail("unknown page " + page); return; }
   Promise.all(jobs.map(getJSON)).then(function (r) {
     var by = {};
     jobs.forEach(function (n, i) { by[n] = r[i]; });
     need(Array.isArray(by.ward.sites) && Array.isArray(by.ward.parties), "ward.json: sites/parties missing");
-    if (page === "index") { validateEnclaves(by.enclaves); need(Array.isArray(by.log.events) && Array.isArray(by.log.rolls), "log.json: events/rolls missing"); need(Array.isArray(by.turns.enclave_months) && Array.isArray(by.turns.outside_weeks) && Array.isArray(by.turns.clock_history), "turns.json: enclave_months/outside_weeks/clock_history missing"); dashboard(by.enclaves, by.log, by.ward, by.news, by.turns); }
-    else if (page === "characters") { need(Array.isArray(by.characters.characters), "characters.json: characters missing"); characters(by.characters, by.ward); }
+    if (page === "index") { validateEnclaves(by.enclaves); need(Array.isArray(by.log.events) && Array.isArray(by.log.rolls), "log.json: events/rolls missing"); need(Array.isArray(by.turns.enclave_months) && Array.isArray(by.turns.outside_weeks) && Array.isArray(by.turns.clock_history), "turns.json: enclave_months/outside_weeks/clock_history missing"); dashboard(by.enclaves, by.log, by.ward, by.news, by.turns); need(Array.isArray(by.bestiary.profiles), "bestiary.json: profiles missing"); bestiaryPanel(by.bestiary); need(Array.isArray(by.house_rules.rules), "house_rules.json: rules missing"); houseRulesPanel(by.house_rules); }
+    else if (page === "characters") { need(Array.isArray(by.characters.characters), "characters.json: characters missing"); return Portrait.load("../data/portraits.json").then(function (p) { portraits = p; characters(by.characters, by.ward); }); }
     else fail("unknown page " + page);
   }).catch(function (e) { fail(e.message); });
 })();

@@ -1,0 +1,836 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_128",
+  "title": "Goetze's Candy factory (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_128",
+    "title": "Goetze's Candy factory (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "Yard",
+        "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
+        "layout": {
+          "x": 1455,
+          "y": 90,
+          "w": 265,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "loading_dock",
+        "name": "Loading dock",
+        "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 265,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "records_room",
+        "name": "Records room",
+        "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
+        "layout": {
+          "x": 335,
+          "y": 90,
+          "w": 265,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "stairs",
+        "name": "Stairs to the mezzanine",
+        "scene_feature": "Steel stairs up to the office mezzanine.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 265,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "front_office",
+        "name": "Front office",
+        "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
+        "layout": {
+          "x": 1175,
+          "y": 90,
+          "w": 265,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Warehouse floor",
+        "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
+        "layout": {
+          "x": 615,
+          "y": 90,
+          "w": 265,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "mezz_manager_office",
+        "name": "Manager's office",
+        "scene_feature": "Glass-walled office over the floor; a safe and a view of every aisle.",
+        "layout": {
+          "x": 55,
+          "y": 605,
+          "w": 550,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "mezz_stairs",
+        "name": "Mezzanine stair landing",
+        "scene_feature": "Landing at the top of the steel stairs.",
+        "layout": {
+          "x": 620,
+          "y": 605,
+          "w": 550,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "mezz_break_room",
+        "name": "Break room",
+        "scene_feature": "Vending machine, microwave and a card table.",
+        "layout": {
+          "x": 1185,
+          "y": 605,
+          "w": 550,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "yard",
+        "front_office"
+      ],
+      [
+        "yard",
+        "warehouse_floor"
+      ],
+      [
+        "front_office",
+        "stairs"
+      ],
+      [
+        "stairs",
+        "records_room"
+      ],
+      [
+        "loading_dock",
+        "warehouse_floor"
+      ],
+      [
+        "loading_dock",
+        "records_room"
+      ],
+      [
+        "stairs",
+        "mezz_stairs"
+      ],
+      [
+        "mezz_stairs",
+        "mezz_manager_office"
+      ],
+      [
+        "mezz_stairs",
+        "mezz_break_room"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_128",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_128",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_128",
+    "title": "Goetze's Candy factory (interior)",
+    "zones": [
+      {
+        "id": "yard",
+        "name": "Yard",
+        "walk_order": 1,
+        "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
+        "read_aloud": "A chain-link fence encloses a gravel yard with trailers backed up to it, nose to tail. The gate is chained from inside, and a guard hut beside it has its window smashed out. A sweet, hot-sugar and vanilla smell hangs over the place, impossibly cheerful against the trash and dust. Birds pick at spilled candy wrappers in drifts. A pedestrian wicket in the fence stands unlatched and swings in the wind. Beyond the trailers, the dark plant looms in dirty brick, silent.",
+        "look_closer": [
+          {
+            "text": "Wrappers around the guard hut have been bundled, like someone was collecting them for something.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A trailer door hangs open and the cargo inside has been picked over.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "front_office",
+            "zone": "Front office",
+            "text": "A faint noise carries from nearby."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Front office",
+            "text": "To the front office"
+          },
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Warehouse floor",
+            "text": "To the warehouse floor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Moving through here makes ordinary noise."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented contents; see the run sheet for threats and loot."
+          ],
+          "complication": "Noise here may draw attention from adjacent zones.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "loading_dock",
+        "name": "Loading dock",
+        "walk_order": 2,
+        "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
+        "read_aloud": "The raised dock is jammed with pallets of finished candy cases wrapped in plastic, some split open so that chewy bars and boxed caramels spill across the concrete. Roll-up doors stand at different heights. Ants stream in a dark line along the edge, and flies cloud over a stain by the leveller. It is hot and close, and the sugar-vanilla smell is nearly thick enough to taste. A forklift's forks have punctured a pallet. There is a thin, wet noise from deeper in.",
+        "look_closer": [
+          {
+            "text": "A packing slip on a pallet lists a shipment to a grocery chain, never picked up.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The ants' trail leads to a candy case that someone has hidden under a tarp.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "records_room",
+            "zone": "Records room",
+            "text": "A faint noise carries from nearby."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "records_room",
+            "zone": "Records room",
+            "text": "To the records room"
+          },
+          {
+            "zone_id": "warehouse_floor",
+            "zone": "Warehouse floor",
+            "text": "To the warehouse floor"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Moving through here makes ordinary noise."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented contents; see the run sheet for threats and loot."
+          ],
+          "complication": "Noise here may draw attention from adjacent zones.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "records_room",
+        "name": "Records room",
+        "walk_order": 3,
+        "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
+        "read_aloud": "The records room is cramped and smells of toner and old paper. Filing cabinets stand with their drawers pulled out and manifests slumped across the floor. A copier hunches in the corner with its lid up. A wall calendar shows production schedules in red, the last box checked on a Monday. The lights are off and the window shows only grey. It is deeply quiet, and papers rustle faintly in a draught from the dock. A mouse skitters off with a piece of chewed wrapper.",
+        "look_closer": [
+          {
+            "text": "A manifest lists a shipment of corn syrup due the week the plant went silent.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Under a cabinet, a spare key ring is labeled OFFICE / COOLER / DOCK.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Loading dock",
+            "text": "A faint noise carries from nearby."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Loading dock",
+            "text": "To the loading dock"
+          },
+          {
+            "zone_id": "stairs",
+            "zone": "Stairs to the mezzanine",
+            "text": "To the stairs to the"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Moving through here makes ordinary noise."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented contents; see the run sheet for threats and loot."
+          ],
+          "complication": "Noise here may draw attention from adjacent zones.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "stairs",
+        "name": "Stairs to the mezzanine",
+        "walk_order": 4,
+        "scene_feature": "Steel stairs up to the office mezzanine.",
+        "read_aloud": "Steel stairs climb to the mezzanine, the treads tacky with spilled syrup, the rails sticky under your hand. Each step rings. The stairwell is dim, lit only by dusty grey light from above. Boot prints in the stickiness go up, and a trail of dark drops goes down. The sweet smell is thick enough to cling. From above comes a murmur of voices, cut off at once when your footfall clangs, and then a hush as if someone is listening.",
+        "look_closer": [
+          {
+            "text": "A broomstick is wedged in the railing at the top like a trip bar.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The fourth step is cracked, and anyone who steps on it makes a loud bang.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "front_office",
+            "zone": "Front office",
+            "text": "A faint noise carries from nearby."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "front_office",
+            "zone": "Front office",
+            "text": "To the front office"
+          },
+          {
+            "zone_id": "mezz_stairs",
+            "zone": "Mezzanine stair landing",
+            "text": "To the mezzanine stair landing"
+          },
+          {
+            "zone_id": "records_room",
+            "zone": "Records room",
+            "text": "To the records room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Moving through here makes ordinary noise."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented contents; see the run sheet for threats and loot."
+          ],
+          "complication": "Noise here may draw attention from adjacent zones.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "front_office",
+        "name": "Front office",
+        "walk_order": 5,
+        "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
+        "read_aloud": "The front office is stale and orderly. A dispatcher's desk faces a window onto the gate, and a calendar on the wall is stopped on a Friday. A candy dish on the counter is full of wrapped caramels, crusted with dust. Coats hang on pegs. The window glass is dirty with fingerprints, as though a person has stood here for hours watching the yard. The coffee in the pot has grown a skin of mould. A phone lies off its cradle, and the line is dead.",
+        "look_closer": [
+          {
+            "text": "The sign-in sheet shows eight names under the night shift, six with no time out.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The dispatcher's log has a last entry: Gates locked. Nobody in or out.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "stairs",
+            "zone": "Stairs to the mezzanine",
+            "text": "A faint noise carries from nearby."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "stairs",
+            "zone": "Stairs to the mezzanine",
+            "text": "To the stairs to the"
+          },
+          {
+            "zone_id": "yard",
+            "zone": "Yard",
+            "text": "To the yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Moving through here makes ordinary noise."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented contents; see the run sheet for threats and loot."
+          ],
+          "complication": "Noise here may draw attention from adjacent zones.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "warehouse_floor",
+        "name": "Warehouse floor",
+        "walk_order": 6,
+        "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
+        "read_aloud": "The warehouse is a cavern of racked pallets under sodium lights that no longer glow. Gold dust-light slants through the high windows, and forklifts sit stranded in the aisles at odd angles. The racks are stacked with tall cases of candy and sacks of sugar, a fortune in calories. The air is warm and sticky-sweet, and the shuffle of slow feet comes from somewhere among the shelves. A pallet lies toppled across one aisle, spilling its contents in a drift.",
+        "look_closer": [
+          {
+            "text": "A forklift sits with its forks raised and a body-shaped stain on the seat.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Stacks of cases in one aisle have been cleared into a small, hidden camp.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Loading dock",
+            "text": "A faint noise carries from nearby."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "loading_dock",
+            "zone": "Loading dock",
+            "text": "To the loading dock"
+          },
+          {
+            "zone_id": "yard",
+            "zone": "Yard",
+            "text": "To the yard"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Moving through here makes ordinary noise."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented contents; see the run sheet for threats and loot."
+          ],
+          "complication": "Noise here may draw attention from adjacent zones.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "mezz_stairs",
+        "name": "Mezzanine stair landing",
+        "walk_order": 7,
+        "scene_feature": "Landing at the top of the steel stairs.",
+        "read_aloud": "The landing is a small steel platform with a rail, above the wide dark floor of the plant. From here you can see down every aisle, and anything moving there can see you. The stairs below are tacky with syrup. Two doors lead off into offices. A thin draught carries the smell of cooked sugar and, under it, damp. Someone has propped a broom handle in the corner like a weapon, and a bucket of rocks is tucked by the rail.",
+        "look_closer": [
+          {
+            "text": "A bucket of rocks by the rail is plainly meant to be thrown down the stairs.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A rope lies coiled beside the door, with one end tied to the rail.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "mezz_break_room",
+            "zone": "Break room",
+            "text": "A faint noise carries from nearby."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "mezz_break_room",
+            "zone": "Break room",
+            "text": "To the break room"
+          },
+          {
+            "zone_id": "mezz_manager_office",
+            "zone": "Manager's office",
+            "text": "To the manager's office"
+          },
+          {
+            "zone_id": "stairs",
+            "zone": "Stairs to the mezzanine",
+            "text": "To the stairs to the"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Moving through here makes ordinary noise."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented contents; see the run sheet for threats and loot."
+          ],
+          "complication": "Noise here may draw attention from adjacent zones.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "mezz_manager_office",
+        "name": "Manager's office",
+        "walk_order": 8,
+        "scene_feature": "Glass-walled office over the floor; a safe and a view of every aisle.",
+        "read_aloud": "The glass office hangs above the plant, and the glass has been taped over with cardboard on the lower panes. Inside is a desk and a steel safe, a filing cabinet dragged across the door, and a view through a slit to every aisle. The room smells of unwashed bodies and candy. A blanket is balled in a corner, and tins of fruit syrup are lined up on the sill. The chair is turned toward the slit, and a baseball bat leans beside it.",
+        "look_closer": [
+          {
+            "text": "The safe is open and holds only company papers and a handwritten list of rations.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A hand-drawn map of the floor on the desk marks places to avoid with red X's.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "mezz_stairs",
+            "zone": "Mezzanine stair landing",
+            "text": "A faint noise carries from nearby."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "mezz_stairs",
+            "zone": "Mezzanine stair landing",
+            "text": "To the mezzanine stair landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Moving through here makes ordinary noise."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented contents; see the run sheet for threats and loot."
+          ],
+          "complication": "Noise here may draw attention from adjacent zones.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "mezz_break_room",
+        "name": "Break room",
+        "walk_order": 9,
+        "scene_feature": "Vending machine, microwave and a card table.",
+        "read_aloud": "A small break room with a card table, a microwave and a vending machine whose front has been smashed. Wrappers fill the floor. A camp stove stands on the table with a pot of boiled water, and cots have been pushed against the walls. A corkboard still carries notices about a company picnic and a retirement party. Two chairs face the door, and someone has set a knife on the table between them. It is warm, close, and smells of burnt sugar and unwashed clothes.",
+        "look_closer": [
+          {
+            "text": "A child's drawing of the factory is pinned to the corkboard, signed with a first name.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A cot has a cell phone under the pillow, battery dead, with a photo of a family on the lock screen.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "mezz_stairs",
+            "zone": "Mezzanine stair landing",
+            "text": "A faint noise carries from nearby."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "mezz_stairs",
+            "zone": "Mezzanine stair landing",
+            "text": "To the mezzanine stair landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Moving through here makes ordinary noise."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Invented contents; see the run sheet for threats and loot."
+          ],
+          "complication": "Noise here may draw attention from adjacent zones.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Ground floor",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 500,
+        "zones": [
+          "loading_dock",
+          "records_room",
+          "warehouse_floor",
+          "stairs",
+          "front_office",
+          "yard"
+        ]
+      },
+      {
+        "id": "s2",
+        "label": "Office mezzanine",
+        "x": 40,
+        "y": 555,
+        "w": 1720,
+        "h": 500,
+        "zones": [
+          "mezz_manager_office",
+          "mezz_stairs",
+          "mezz_break_room"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

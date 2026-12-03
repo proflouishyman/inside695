@@ -1,0 +1,574 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_165",
+  "title": "First Cash Pawn, Eastern Avenue (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_165",
+    "title": "First Cash Pawn, Eastern Avenue (interior)",
+    "zones": [
+      {
+        "id": "showroom",
+        "name": "Showroom",
+        "scene_feature": "Glass counters of watches and rings, walls of guitars, tools and TVs, and a sticker-covered front door.",
+        "layout": {
+          "x": 1455,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "pawn_shop template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "back_lot",
+        "name": "Back lot",
+        "scene_feature": "A fenced lot with a dumpster, pallets and a steel door with three locks.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "pawn_shop template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "back_office",
+        "name": "Back office and safe",
+        "scene_feature": "A cluttered desk, a monitor wall of dead cameras and a floor safe.",
+        "layout": {
+          "x": 335,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "pawn_shop template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "cage",
+        "name": "Caged back room",
+        "scene_feature": "Chain-link cage of tagged loans: guitars, tools, bicycles, boxes of paper tickets.",
+        "layout": {
+          "x": 615,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "pawn_shop template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "repair_bench",
+        "name": "Repair and testing bench",
+        "scene_feature": "Soldering iron, tool wall and a rack of half-tested power tools.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "pawn_shop template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "intake_counter",
+        "name": "Buying counter",
+        "scene_feature": "Bandit glass, a scale and a tray for rings, with a pass-through drawer.",
+        "layout": {
+          "x": 1175,
+          "y": 90,
+          "w": 265,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "pawn_shop template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "showroom",
+        "intake_counter"
+      ],
+      [
+        "intake_counter",
+        "repair_bench"
+      ],
+      [
+        "intake_counter",
+        "cage"
+      ],
+      [
+        "cage",
+        "back_office"
+      ],
+      [
+        "repair_bench",
+        "back_office"
+      ],
+      [
+        "cage",
+        "back_lot"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_165",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_165",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_165",
+    "title": "First Cash Pawn, Eastern Avenue (interior)",
+    "zones": [
+      {
+        "id": "showroom",
+        "name": "Showroom",
+        "walk_order": 1,
+        "scene_feature": "Glass counters of watches and rings, walls of guitars, tools and TVs, and a sticker-covered front door.",
+        "read_aloud": "The front window is plastered with stickers and neon signs, all dead, and the glass door has a gate dragged halfway down. Inside, the light is brown and thin. Glass counters run in rows, their tops shattered and their trays empty or tipped, with rings and watches scattered on the floor. Guitars hang on every wall like a flock of roosting birds, and TVs are stacked face to the wall. The smell is cold metal, dust and old cigarette smoke. A row of tools stands on a pegboard, gleaming, left because they are heavy. Someone has been here, and something may still be.",
+        "look_closer": [
+          {
+            "text": "Counter trays of rings and watches, left by looters in a hurry.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A wall of guitars, a baseball bat and a rack of tools.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "intake_counter",
+            "zone": "Buying counter",
+            "text": "A guitar string hums faintly in the draught."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "intake_counter",
+            "zone": "Buying counter",
+            "text": "Through to Buying counter"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents and creatures per the run sheet; interior is a template invented to fit the real place."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "back_lot",
+        "name": "Back lot",
+        "walk_order": 2,
+        "scene_feature": "A fenced lot with a dumpster, pallets and a steel door with three locks.",
+        "read_aloud": "A fenced lot behind the shop with a dumpster, pallets of broken crates, and a steel door with three heavy locks, two of which have been cut. A van has been parked nose-in against the fence as a blockade, its tyres flat. Bicycles lie in a heap. A coil of razor wire sits on the fence like a dead snake. The air smells of rust and rotting cardboard, and a patch of weeds has pushed up through the asphalt. At the far corner a gap in the fence leads to an alley; a dark stain runs toward it.",
+        "look_closer": [
+          {
+            "text": "The cut padlocks: bolt cutters, and a dropped glove.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The gap in the fence and the stain that leads through it.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "cage",
+            "zone": "Caged back room",
+            "text": "A loose sheet of tin bangs against the fence."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "cage",
+            "zone": "Caged back room",
+            "text": "Through to Caged back room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents and creatures per the run sheet; interior is a template invented to fit the real place."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "back_office",
+        "name": "Back office and safe",
+        "walk_order": 3,
+        "scene_feature": "A cluttered desk, a monitor wall of dead cameras and a floor safe.",
+        "read_aloud": "A cramped office with a steel desk, a floor safe and a wall of dead monitors that once showed every corner of the shop. The desk is covered in loan slips, a calculator and a cold mug. A calendar shows the days crossed off through Day 5. A floor safe sits open with its door off its hinges; a crowbar and a rope lie beside it. The room smells of cigarettes and sweat. A cot has been wedged against the door, and on it lies a folded jacket with a wallet and a pocketknife in the pocket.",
+        "look_closer": [
+          {
+            "text": "The floor safe, open and empty but for a few loose papers.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A cot behind the door: the owner lived here at the end.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "cage",
+            "zone": "Caged back room",
+            "text": "The silence in the small room presses close."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "cage",
+            "zone": "Caged back room",
+            "text": "Through to Caged back room"
+          },
+          {
+            "zone_id": "repair_bench",
+            "zone": "Repair and testing bench",
+            "text": "Through to Repair and testing bench"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents and creatures per the run sheet; interior is a template invented to fit the real place."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "cage",
+        "name": "Caged back room",
+        "walk_order": 4,
+        "scene_feature": "Chain-link cage of tagged loans: guitars, tools, bicycles, boxes of paper tickets.",
+        "read_aloud": "A chain-link cage fills the back room, floor to ceiling, with a padlocked gate hanging open. Inside are shelves of tagged loans: guitars in cases, power tools, bicycles, boxes of paper tickets, a rack of long cases that once held guns. Many shelves are bare and the floor is a mess of tags and packing. A flashlight lies on the floor, dead. The air is cold and smells of oil and old cardboard. Chalk marks on the concrete show where someone dragged a heavy case out. A shadow in the corner turns out to be a coat.",
+        "look_closer": [
+          {
+            "text": "Long gun cases, empty, and a shelf of ammunition boxes with torn labels.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bicycles with tickets: ready to ride, if you take one.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "back_lot",
+            "zone": "Back lot",
+            "text": "The chain-link rattles faintly."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "back_lot",
+            "zone": "Back lot",
+            "text": "Through to Back lot"
+          },
+          {
+            "zone_id": "back_office",
+            "zone": "Back office and safe",
+            "text": "Through to Back office and safe"
+          },
+          {
+            "zone_id": "intake_counter",
+            "zone": "Buying counter",
+            "text": "Through to Buying counter"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents and creatures per the run sheet; interior is a template invented to fit the real place."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "repair_bench",
+        "name": "Repair and testing bench",
+        "walk_order": 5,
+        "scene_feature": "Soldering iron, tool wall and a rack of half-tested power tools.",
+        "read_aloud": "A cramped bench under a gooseneck lamp, with a soldering iron, a vice, a tray of tiny screws and a half-tested power drill. A pegboard of tools hangs above, outlines drawn around each. Several outlines are empty. A radio with its back off and an unfinished cup of tea sit beside a stool. The air smells of flux and machine oil. On the bench, a handwritten ticket reads PICK UP FRIDAY, and the date is Day 3. A drawer is crowded with batteries, wire and a small revolver in a rag.",
+        "look_closer": [
+          {
+            "text": "The outlines of tools missing from the pegboard: someone took the best.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A drawer of batteries and a revolver wrapped in a rag.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "back_office",
+            "zone": "Back office and safe",
+            "text": "A faint metallic ticking from the dead radio."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "back_office",
+            "zone": "Back office and safe",
+            "text": "Through to Back office and safe"
+          },
+          {
+            "zone_id": "intake_counter",
+            "zone": "Buying counter",
+            "text": "Through to Buying counter"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents and creatures per the run sheet; interior is a template invented to fit the real place."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "intake_counter",
+        "name": "Buying counter",
+        "walk_order": 6,
+        "scene_feature": "Bandit glass, a scale and a tray for rings, with a pass-through drawer.",
+        "read_aloud": "A long counter with bandit glass, a pass-through drawer and a brass scale on a cloth. Behind it a stool stands pushed back and a ledger lies open to a page of names, items and numbers in cramped handwriting. Rings sit in a tray, tagged. The glass has a single neat bullet hole and a spider-web of cracks around it. Cold air from the back room moves the tags. The place smells of metal polish and cold sweat. A hand-lettered sign says WE BUY GOLD, and below it, in marker, WE DO NOT BUY ANYTHING TODAY.",
+        "look_closer": [
+          {
+            "text": "The bullet-holed glass and a drag mark toward the cage.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The ledger of pledged items, with owners' names and phone numbers.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "cage",
+            "zone": "Caged back room",
+            "text": "Tags tap against the counter in the draught."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "cage",
+            "zone": "Caged back room",
+            "text": "Through to Caged back room"
+          },
+          {
+            "zone_id": "repair_bench",
+            "zone": "Repair and testing bench",
+            "text": "Through to Repair and testing bench"
+          },
+          {
+            "zone_id": "showroom",
+            "zone": "Showroom",
+            "text": "Through to Showroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over furniture is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Contents and creatures per the run sheet; interior is a template invented to fit the real place."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Pawn shop",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "back_lot",
+          "back_office",
+          "cage",
+          "repair_bench",
+          "intake_counter",
+          "showroom"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

@@ -1,0 +1,752 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_127",
+  "title": "Beans & Bread / Fells Point food pantries (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_127",
+    "title": "Beans & Bread / Fells Point food pantries (interior)",
+    "zones": [
+      {
+        "id": "shop",
+        "name": "Shop",
+        "scene_feature": "Counter, shelves, a security gate and a shop window facing the street.",
+        "layout": {
+          "x": 1330,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "back_yard",
+        "name": "Back yard",
+        "scene_feature": "Walled yard with a shed, a back gate and a fire-escape ladder.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "storeroom",
+        "name": "Storeroom",
+        "scene_feature": "Stock, a sink and a back door to the yard.",
+        "layout": {
+          "x": 480,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_entry",
+        "name": "Flat entry and stair foot",
+        "scene_feature": "Narrow hall with mailboxes and the stair up to the flat.",
+        "layout": {
+          "x": 905,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_bath",
+        "name": "Bathroom",
+        "scene_feature": "Clawfoot tub, mildewed tile and a small window.",
+        "layout": {
+          "x": 55,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_bedroom",
+        "name": "Bedroom",
+        "scene_feature": "Iron bed, a closet and a window over the yard.",
+        "layout": {
+          "x": 480,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_landing",
+        "name": "Flat landing",
+        "scene_feature": "Top of the stairs, coats on hooks and a door to the flat.",
+        "layout": {
+          "x": 905,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_living",
+        "name": "Living room and kitchenette",
+        "scene_feature": "Sofa, a small kitchen and a bay window over the street.",
+        "layout": {
+          "x": 1330,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "shop",
+        "flat_entry"
+      ],
+      [
+        "shop",
+        "storeroom"
+      ],
+      [
+        "storeroom",
+        "back_yard"
+      ],
+      [
+        "storeroom",
+        "flat_entry"
+      ],
+      [
+        "flat_entry",
+        "flat_landing"
+      ],
+      [
+        "flat_landing",
+        "flat_living"
+      ],
+      [
+        "flat_landing",
+        "flat_bath"
+      ],
+      [
+        "flat_living",
+        "flat_bedroom"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_127",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_127",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_127",
+    "title": "Beans & Bread / Fells Point food pantries (interior)",
+    "zones": [
+      {
+        "id": "shop",
+        "name": "Shop",
+        "walk_order": 1,
+        "scene_feature": "Counter, shelves, a security gate and a shop window facing the street.",
+        "read_aloud": "The security gate has been dragged half up and left jammed at knee height, so you duck under it into brown, close dark. Folding tables stand in a ragged line down the old sales floor, still stencilled with sign-up sheets curling in the heat. A shelf of empty cardboard flats, a drift of torn grocery bags, a single can of beets rolled under a counter. The air is thick with sour milk and something sweeter beneath it. Near the back, a pair of shoes stands neatly side by side, with nobody in them.",
+        "look_closer": [
+          {
+            "text": "Sign-up sheets run to Day 5, then stop in the middle of a name.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Dried handprints on the inside of the glass, at every height.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "A faint, dry sound carries from flat entry and stair foot."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "Through to Flat entry"
+          },
+          {
+            "zone_id": "storeroom",
+            "zone": "Storeroom",
+            "text": "Through to Storeroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "back_yard",
+        "name": "Back yard",
+        "walk_order": 2,
+        "scene_feature": "Walled yard with a shed, a back gate and a fire-escape ladder.",
+        "read_aloud": "A walled brick yard, hot and green with weeds forcing through the paving. Plastic milk crates lie stacked against a fence, and a gate to the alley hangs by one hinge, scraped bright where something dragged it. A fire-escape ladder stops a body's length above the ground. Flies drone over a dumpster whose lid has sagged open. Everything out here smells of old fruit left to turn. Somewhere over the walls a loose shutter taps against brick, tap, tap, tap, every few seconds.",
+        "look_closer": [
+          {
+            "text": "The alley gate has been forced from outside, not inside.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A child's bicycle leans against the fence, tyres flat.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "storeroom",
+            "zone": "Storeroom",
+            "text": "A faint, dry sound carries from storeroom."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "storeroom",
+            "zone": "Storeroom",
+            "text": "Through to Storeroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "storeroom",
+        "name": "Storeroom",
+        "walk_order": 3,
+        "scene_feature": "Stock, a sink and a back door to the yard.",
+        "read_aloud": "A narrow back room where the building's ordinary light never reached, and now there is none at all. Pallet racks run to the ceiling, mostly bare, with a few survivors on the lowest shelf: dented tins, a sack of rice slit open and spilled, jars with the labels peeled. A deep steel sink drips from a tap nobody turned off. The back door is barred with a broom handle. On the floor, a trail of crushed rice leads toward the stairs, and then stops.",
+        "look_closer": [
+          {
+            "text": "A volunteers' whiteboard rota ends with the word STAY.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The rice trail is dusted with prints, bare feet and shoes.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "shop",
+            "zone": "Shop",
+            "text": "A faint, dry sound carries from shop."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "back_yard",
+            "zone": "Back yard",
+            "text": "Through to Back yard"
+          },
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "Through to Flat entry"
+          },
+          {
+            "zone_id": "shop",
+            "zone": "Shop",
+            "text": "Through to Shop"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_entry",
+        "name": "Flat entry and stair foot",
+        "walk_order": 4,
+        "scene_feature": "Narrow hall with mailboxes and the stair up to the flat.",
+        "read_aloud": "A cramped front hall at the foot of the stair, floored with cracked black and white tile. Mailboxes line one wall, their little doors open and stuffed with unread flyers. The street door is bolted top and bottom, a chair jammed under the knob. Dim daylight leaks down the staircase from above. It smells of mildew and cooked cabbage, years old. Overhead a floorboard creaks once, patiently, the way a house settles in the cooling evening. Then it is quiet again.",
+        "look_closer": [
+          {
+            "text": "A coat on a peg still holds a set of keys and a church bulletin.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scratches on the door, low down, from the inside.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "A faint, dry sound carries from flat landing."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "Through to Flat landing"
+          },
+          {
+            "zone_id": "shop",
+            "zone": "Shop",
+            "text": "Through to Shop"
+          },
+          {
+            "zone_id": "storeroom",
+            "zone": "Storeroom",
+            "text": "Through to Storeroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_bath",
+        "name": "Bathroom",
+        "walk_order": 5,
+        "scene_feature": "Clawfoot tub, mildewed tile and a small window.",
+        "read_aloud": "A tiny bathroom with a clawfoot tub and tile gone grey with damp. The window over the yard is propped open on a paint stirrer, letting in a sticky breath of air. The tub is half full of brown water with a skin of dust, a bucket beside it. A toothbrush stands in a glass; a towel hangs folded on the rail. Whoever was here worked hard to keep one thing clean. On the mirror, someone has written a date in toothpaste, and crossed it out.",
+        "look_closer": [
+          {
+            "text": "Water collected in the tub: a few days' drinking, if boiled.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The mirror reads DAY 9, scratched out and replaced with DAY 12.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "A faint, dry sound carries from flat landing."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "Through to Flat landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_bedroom",
+        "name": "Bedroom",
+        "walk_order": 6,
+        "scene_feature": "Iron bed, a closet and a window over the yard.",
+        "read_aloud": "A small bedroom under the eaves, built around an iron bed. The blanket is pulled tight, almost military, with a rosary laid across the pillow. The window faces the yard, and a chair sits before it as though someone spent long hours watching the alley. A closet door stands open on a few dresses and a cardigan. Dust has settled everywhere except one clean ring on the sill, where a mug stood. The mattress dips in the middle, still holding its shape.",
+        "look_closer": [
+          {
+            "text": "A notebook of tally marks beneath the pillow, days in groups of five.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "In the closet, a hidden shoebox of cash and a church key ring.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_living",
+            "zone": "Living room and kitchenette",
+            "text": "A faint, dry sound carries from living room and kitchenette."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_living",
+            "zone": "Living room and kitchenette",
+            "text": "Through to Living room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_landing",
+        "name": "Flat landing",
+        "walk_order": 7,
+        "scene_feature": "Top of the stairs, coats on hooks and a door to the flat.",
+        "read_aloud": "The stairs end in a small landing where the ceiling slopes close above your head and the heat gathers like a hand. Coats hang on hooks by the door to the flat, and an umbrella stands in a pot. A single window at the stair-head shows the church spire to the east, black against a hazy sky. The boards underfoot are worn into hollows. A line of dried reddish drops leads from the stairs to the living-room door, then returns, as if someone tried twice.",
+        "look_closer": [
+          {
+            "text": "A heavy walking stick leans in the corner, well used.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A faint smell of smoke from the living room, old and cold.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "A faint, dry sound carries from flat entry and stair foot."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_bath",
+            "zone": "Bathroom",
+            "text": "Through to Bathroom"
+          },
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "Through to Flat entry"
+          },
+          {
+            "zone_id": "flat_living",
+            "zone": "Living room and kitchenette",
+            "text": "Through to Living room"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_living",
+        "name": "Living room and kitchenette",
+        "walk_order": 8,
+        "scene_feature": "Sofa, a small kitchen and a bay window over the street.",
+        "read_aloud": "A tidy living room with a sofa, a small kitchen in the corner and a bay window over Eastern Avenue. The curtain is pinned shut with clothes-pegs and a single beam of light slices across the carpet. A camp stove stands on the counter beside a half-eaten tin of peaches, the spoon still in it. Photos of a church picnic crowd the wall. On the table, a handwritten list of neighbours' names, each with a tick or a cross. At the bottom: where is everyone?",
+        "look_closer": [
+          {
+            "text": "The list pairs names with flat numbers on the block.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Through the curtain gap, a line of figures stands motionless in the street.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "A faint, dry sound carries from flat landing."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_bedroom",
+            "zone": "Bedroom",
+            "text": "Through to Bedroom"
+          },
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "Through to Flat landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Generated interior; creatures and loot per the run sheet."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Shop below",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 500,
+        "zones": [
+          "back_yard",
+          "storeroom",
+          "flat_entry",
+          "shop"
+        ]
+      },
+      {
+        "id": "s2",
+        "label": "Flat above",
+        "x": 40,
+        "y": 555,
+        "w": 1720,
+        "h": 500,
+        "zones": [
+          "flat_bath",
+          "flat_bedroom",
+          "flat_landing",
+          "flat_living"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

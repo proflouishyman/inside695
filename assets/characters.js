@@ -152,14 +152,15 @@
   // Attack (bk 44-45). Target AC is required unless "auto-hit (no AC)" is ticked (GM-declared no-AC target, bk 222: no d20 is rolled);
   // Trauma Target defaults to the field's visible 6 (bk 45). Weapons that are non-lethal by default (unarmed, clubs,
   // bk 79) roll no Trauma Die unless "lethal" is ticked. Sheet fields that are absent are reported as "not on sheet"
-  // by dice.js, never defaulted here.
-  function rollAttack(c, w, acIn, ttIn, autoIn, lethalIn) {
+  // by dice.js, never defaulted here. Headshot (house rule headshots_kill_zombies): -4 to hit, needs the target type.
+  function rollAttack(c, w, acIn, ttIn, autoIn, lethalIn, hsIn, kindIn, visorIn) {
     DiceUI.run(c.name, "Attack: " + w.name, function () {
       var auto = autoIn.checked;
       if (!auto && acIn.value === "") throw new Error("enter the target's AC first (or tick auto-hit for a target with no AC)");
       var tt = ttIn.value === "" ? null : parseInt(ttIn.value, 10);
       return Dice.attack({ attackBonus: w.attack_bonus, targetAC: auto ? null : parseInt(acIn.value, 10), autoHit: auto,
         weaponName: w.name, lethal: lethalIn.checked, damage: w.damage,
+        headshot: hsIn.checked, targetKind: hsIn.checked ? kindIn.value || null : null, visor: hsIn.checked && visorIn.checked,
         shock: w.shock, traumaDie: w.trauma_die, traumaMult: w.trauma_mult, traumaTarget: tt }, Dice.cryptoRng);
     });
   }
@@ -173,12 +174,21 @@
     return parts.join(" \u00b7 ");
   }
 
+  var portraits = {};   // id -> {path, caption} from data/portraits.json
+
   function showSheet(c, ward, day) {
     var s = document.getElementById("sheet");
     s.textContent = "";
     s.appendChild(h("h2", "", c.name));
     var ident = identityLine(c);
     if (ident) s.appendChild(h("p", "lead identity", ident));
+    if (portraits[c.id]) {
+      var fig = h("figure", "portrait");
+      fig.appendChild(Portrait.element(portraits[c.id], "", "", c.name));
+      fig.appendChild(h("figcaption", "", portraits[c.id].caption));
+      fig.addEventListener("click", function () { Portrait.lightbox(portraits[c.id], "", c.name); });
+      s.appendChild(fig);
+    }
     s.appendChild(h("p", "lead", "Level " + c.level + " " + c.background + " / " + c.occupation_text + ", age " + c.age +
       (c.player ? " (played by " + c.player + ")" : " (available to choose)") + " - XP " + c.xp));
     s.appendChild(h("p", "lead", "Day " + day + " - " + locationText(c.location, ward)));
@@ -241,14 +251,14 @@
     ["Weapon", "Attack", "Damage", "Shock", "Trauma"].forEach(function (x, i) { wh.appendChild(h("th", i ? "n" : "", x)); });
     wt.appendChild(wh);
     if (rollsOn) wh.appendChild(h("th", "n", "Roll"));
-    var acIn, ttIn, autoIn, lethalIn;
+    var acIn, ttIn, autoIn, lethalIn, hsIn, kindIn, visorIn;
     c.weapons.forEach(function (w) {
       var r = h("tr");
       r.appendChild(h("td", "", w.name + (w.range ? " (" + w.range + ")" : "") + (w.ammo ? " ammo " + w.ammo : "")));
       [signed(w.attack_bonus), w.damage, w.shock, w.trauma_die + " x" + w.trauma_mult].forEach(function (x) { r.appendChild(h("td", "n", x)); });
       if (rollsOn) {
         var td = h("td", "n");
-        td.appendChild(rollButton("Attack", function () { rollAttack(c, w, acIn, ttIn, autoIn, lethalIn); }));
+        td.appendChild(rollButton("Attack", function () { rollAttack(c, w, acIn, ttIn, autoIn, lethalIn, hsIn, kindIn, visorIn); }));
         r.appendChild(td);
       }
       wt.appendChild(r);
@@ -270,6 +280,16 @@
       lethalIn = h("input"); lethalIn.type = "checkbox"; lethalIn.setAttribute("aria-label", "Lethal attack: roll the Trauma Die");
       opts.lastChild.appendChild(lethalIn);
       opts.appendChild(h("span", "hint", "(unarmed and clubs are non-lethal and roll no Trauma Die unless ticked, bk 45, 79)"));
+      opts.appendChild(h("label", "hs", " Headshot (\u22124) "));
+      hsIn = h("input"); hsIn.type = "checkbox"; hsIn.id = "headshot-toggle"; hsIn.setAttribute("aria-label", "Headshot: called shot to the head, minus 4 to hit");
+      opts.lastChild.appendChild(hsIn);
+      opts.appendChild(h("label", "", " Target is "));
+      kindIn = select([["zombie", "Zombie"], ["armored", "Armored zombie (helmet)"]], "pick target type...", "Headshot target type");
+      opts.lastChild.appendChild(kindIn);
+      opts.appendChild(h("label", "", " Through the visor "));
+      visorIn = h("input"); visorIn.type = "checkbox"; visorIn.setAttribute("aria-label", "Shot goes through the visor");
+      opts.lastChild.appendChild(visorIn);
+      opts.appendChild(h("span", "hint", "(house rule: a hit kills a zombie; a helmet needs a natural 20 or a visor shot. Declare before rolling.)"));
       s.appendChild(opts);
     }
     s.appendChild(wt);
@@ -301,6 +321,7 @@
     d.characters.forEach(function (c) {
       var b = h("button", "card");
       b.type = "button";
+      if (portraits[c.id]) b.appendChild(Portrait.element(portraits[c.id], "", "thumb", c.name));
       b.appendChild(h("span", "nm", c.name));
       b.appendChild(h("span", "sub", c.occupation_text));
       b.appendChild(h("span", "tag " + c.status, c.status === "pc" ? c.player : "available"));
@@ -330,8 +351,9 @@
   if (rollsOn) DiceUI.mountTray();
   var name = new URLSearchParams(location.search).get("data") || "characters";
   if (!NAME_RE.test(name)) { fail("invalid ?data= name"); return; }
-  Promise.all([getJSON("data/" + name + ".json"), getJSON("data/interiors/index.json")])
+  Promise.all([getJSON("data/" + name + ".json"), getJSON("data/interiors/index.json"), Portrait.load("data/portraits.json")])
     .then(function (r) {
+      portraits = r[2];
       validate(r[0]);
       var idx = r[1];
       need(idx.schema === "inside695.site.interiors/1" && isInt(idx.day) && Array.isArray(idx.places), "interiors/index.json: missing schema, day or places");

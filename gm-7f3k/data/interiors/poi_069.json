@@ -1,0 +1,785 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_069",
+  "title": "East 33rd Street corner cafe, Charles Village (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_069",
+    "title": "East 33rd Street corner cafe, Charles Village (interior)",
+    "zones": [
+      {
+        "id": "shop",
+        "name": "Shop",
+        "scene_feature": "Counter, shelves, a security gate and a shop window facing the street.",
+        "layout": {
+          "x": 1330,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "back_yard",
+        "name": "Back yard",
+        "scene_feature": "Walled yard with a shed, a back gate and a fire-escape ladder.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "storeroom",
+        "name": "Storeroom",
+        "scene_feature": "Stock, a sink and a back door to the yard.",
+        "layout": {
+          "x": 480,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_entry",
+        "name": "Flat entry and stair foot",
+        "scene_feature": "Narrow hall with mailboxes and the stair up to the flat.",
+        "layout": {
+          "x": 905,
+          "y": 90,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_bath",
+        "name": "Bathroom",
+        "scene_feature": "Clawfoot tub, mildewed tile and a small window.",
+        "layout": {
+          "x": 55,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_bedroom",
+        "name": "Bedroom",
+        "scene_feature": "Iron bed, a closet and a window over the yard.",
+        "layout": {
+          "x": 480,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_landing",
+        "name": "Flat landing",
+        "scene_feature": "Top of the stairs, coats on hooks and a door to the flat.",
+        "layout": {
+          "x": 905,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "flat_living",
+        "name": "Living room and kitchenette",
+        "scene_feature": "Sofa, a small kitchen and a bay window over the street.",
+        "layout": {
+          "x": 1330,
+          "y": 605,
+          "w": 410,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "rowhouse_commercial template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "shop",
+        "flat_entry"
+      ],
+      [
+        "shop",
+        "storeroom"
+      ],
+      [
+        "storeroom",
+        "back_yard"
+      ],
+      [
+        "storeroom",
+        "flat_entry"
+      ],
+      [
+        "flat_entry",
+        "flat_landing"
+      ],
+      [
+        "flat_landing",
+        "flat_living"
+      ],
+      [
+        "flat_landing",
+        "flat_bath"
+      ],
+      [
+        "flat_living",
+        "flat_bedroom"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_069",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_069",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_069",
+    "title": "East 33rd Street corner cafe, Charles Village (interior)",
+    "zones": [
+      {
+        "id": "shop",
+        "name": "Shop",
+        "walk_order": 1,
+        "scene_feature": "Counter, shelves, a security gate and a shop window facing the street.",
+        "read_aloud": "A narrow cafe on a rowhouse corner, with a bell on the door that clacks dully as you push in. The front window is fogged and streaked, with a hand-painted sign reading SOUP AND SANDWICHES in curling letters. Four small tables stand among overturned chairs, and the espresso machine sits dead on the counter. The smell is sour milk, coffee grounds and old bread. A chalkboard menu still lists the specials in a cheerful hand, with the last item crossed out.",
+        "look_closer": [
+          {
+            "text": "The chalkboard has a second message in a different hand: WE ARE UPSTAIRS. KNOCK THREE.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Cups, plates and a half-eaten sandwich lie on a corner table under a skin of mould.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The tip jar is empty and a hammer lies beside it.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "A faint creak somewhere in the dark."
+          },
+          {
+            "zone_id": "storeroom",
+            "zone": "Storeroom",
+            "text": "A faint creak somewhere in the dark."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "Through to Flat entry and stair"
+          },
+          {
+            "zone_id": "storeroom",
+            "zone": "Storeroom",
+            "text": "Through to Storeroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The door bell is Noticeable."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant bodies may lie here (GM to seed); a disturbance here is Noticeable."
+          ],
+          "complication": "Something shifts and goes quiet again.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "storeroom",
+        "name": "Storeroom",
+        "walk_order": 2,
+        "scene_feature": "Stock, a sink and a back door to the yard.",
+        "read_aloud": "A cramped kitchen and stockroom, close and airless. Shelves hold flats of canned tomatoes, a sack of flour, jars of pickles and a case of dishes. A sink drips slowly into a basin. A chest freezer hums no more, and its warm sour breath lingers at the lid. A back door to the yard is bolted. Someone has written a list of rations on a paper plate and pinned it above the stove. The cast iron pans are stacked ready.",
+        "look_closer": [
+          {
+            "text": "A big pot on the stove still holds a congealed stew; the burner has been out for days.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The pantry shelf behind a hanging apron hides a tin of coffee and a few tins of sardines.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "shop",
+            "zone": "Shop",
+            "text": "A faint creak somewhere in the dark."
+          },
+          {
+            "zone_id": "back_yard",
+            "zone": "Back yard",
+            "text": "A faint creak somewhere in the dark."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "shop",
+            "zone": "Shop",
+            "text": "Through to Shop"
+          },
+          {
+            "zone_id": "back_yard",
+            "zone": "Back yard",
+            "text": "Through to Back yard"
+          },
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "Through to Flat entry and stair"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Pans clattering are Loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant bodies may lie here (GM to seed); a disturbance here is Noticeable."
+          ],
+          "complication": "Something shifts and goes quiet again.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "back_yard",
+        "name": "Back yard",
+        "walk_order": 3,
+        "scene_feature": "Walled yard with a shed, a back gate and a fire-escape ladder.",
+        "read_aloud": "A walled brick yard no bigger than a parking space, with a sagging shed, a back gate and a fire-escape ladder bolted to the wall. A tangle of tomato vines has gone wild over a folding table and the soil in the planters is cracked and dry. Rain barrels sit under the downspout, one full of green water. Crates and a dumpster stand against the fence, lids flung back. The air smells of garbage and warm earth, and over the wall you hear the alley, empty.",
+        "look_closer": [
+          {
+            "text": "The rain barrel holds a few days of clean water if boiled; a bucket sits beside it.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The shed holds a rake, a bag of charcoal and a camp stove.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "storeroom",
+            "zone": "Storeroom",
+            "text": "A faint creak somewhere in the dark."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "storeroom",
+            "zone": "Storeroom",
+            "text": "Through to Storeroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The gate hinge is Noticeable."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant bodies may lie here (GM to seed); a disturbance here is Noticeable."
+          ],
+          "complication": "Something shifts and goes quiet again.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_entry",
+        "name": "Flat entry and stair foot",
+        "walk_order": 4,
+        "scene_feature": "Narrow hall with mailboxes and the stair up to the flat.",
+        "read_aloud": "A narrow hall beside the shop, with a row of dented mailboxes and a steep staircase rising into shadow. The wallpaper is peeling and the runner on the stairs is pushed into a ridge. A bicycle leans against the wall with a flat tire. The air is cooler and smells of old cooking and damp. A tied bundle of newspapers sits on the lowest step, the headline about the quarantine already brown. Up the stairs, a thin line of light shows under a door.",
+        "look_closer": [
+          {
+            "text": "The mailboxes are labelled in marker; one is stuffed with flyers and a utility notice.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A child's drawing of a house with a smiling sun is taped to the banister.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "A faint creak somewhere in the dark."
+          },
+          {
+            "zone_id": "shop",
+            "zone": "Shop",
+            "text": "A faint creak somewhere in the dark."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "Through to Flat landing"
+          },
+          {
+            "zone_id": "shop",
+            "zone": "Shop",
+            "text": "Through to Shop"
+          },
+          {
+            "zone_id": "storeroom",
+            "zone": "Storeroom",
+            "text": "Through to Storeroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The stairs creak and are Noticeable."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant bodies may lie here (GM to seed); a disturbance here is Noticeable."
+          ],
+          "complication": "Something shifts and goes quiet again.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_landing",
+        "name": "Flat landing",
+        "walk_order": 5,
+        "scene_feature": "Top of the stairs, coats on hooks and a door to the flat.",
+        "read_aloud": "At the top of the stairs a small landing smells of mothballs and old sweat. Coats hang on hooks, and a pair of boots sits neatly under them. A door to the flat stands ajar and a pale square of daylight lies across the carpet. The doorframe is scored with fresh gouges at about hip height. A wooden bar leans against the wall by the door, as if it were used to brace it. Beyond is silence, and then a creak of floor.",
+        "look_closer": [
+          {
+            "text": "Pencil marks on the doorframe chart a child's growth, the last one dated spring.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The bar is a closet rod with fresh dents.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "A faint creak somewhere in the dark."
+          },
+          {
+            "zone_id": "flat_bath",
+            "zone": "Bathroom",
+            "text": "A faint creak somewhere in the dark."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_entry",
+            "zone": "Flat entry and stair foot",
+            "text": "Through to Flat entry and stair"
+          },
+          {
+            "zone_id": "flat_bath",
+            "zone": "Bathroom",
+            "text": "Through to Bathroom"
+          },
+          {
+            "zone_id": "flat_living",
+            "zone": "Living room and kitchenette",
+            "text": "Through to Living room and kitchenette"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The door creaking is Noticeable."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant bodies may lie here (GM to seed); a disturbance here is Noticeable."
+          ],
+          "complication": "Something shifts and goes quiet again.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_living",
+        "name": "Living room and kitchenette",
+        "walk_order": 6,
+        "scene_feature": "Sofa, a small kitchen and a bay window over the street.",
+        "read_aloud": "A small sunlit room with a bay window over the street, thick with dust. A sofa, a bookshelf and a tiny kitchenette fill the space. A camping lantern stands dead on the coffee table, next to a game of cards laid out for two. The window is covered with a quilt tacked up to the frame, and the light that leaks around it is yellow-grey. Dishes sit stacked in the sink. On the sofa lies a blanket in the shape of someone who is no longer there.",
+        "look_closer": [
+          {
+            "text": "Behind the sofa is a backpack packed with a few tins and a folded map of the city.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A kettle on the stove still holds water.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "A faint creak somewhere in the dark."
+          },
+          {
+            "zone_id": "flat_bedroom",
+            "zone": "Bedroom",
+            "text": "A faint creak somewhere in the dark."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "Through to Flat landing"
+          },
+          {
+            "zone_id": "flat_bedroom",
+            "zone": "Bedroom",
+            "text": "Through to Bedroom"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Floorboards are Noticeable."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Someone lived here until recently (GM: tie to the cafe NPC)."
+          ],
+          "complication": "Something shifts and goes quiet again.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_bedroom",
+        "name": "Bedroom",
+        "walk_order": 7,
+        "scene_feature": "Iron bed, a closet and a window over the yard.",
+        "read_aloud": "A small bedroom under the eaves with an iron bed pushed hard against the door, and a window over the yard. The sheets are twisted and the pillow has a dark stain. A closet door hangs open on a rail of clothes and a few shoeboxes. A radio sits on the sill, its dial dead. A child's stuffed rabbit lies on the floor beside a shoe. The room smells close and sad, and a fly drones against the glass.",
+        "look_closer": [
+          {
+            "text": "Under the bed is a shoebox of letters and a small jar of coins.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The window opens onto the fire escape, and the latch is oiled.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_living",
+            "zone": "Living room and kitchenette",
+            "text": "A faint creak somewhere in the dark."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_living",
+            "zone": "Living room and kitchenette",
+            "text": "Through to Living room and kitchenette"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The bed scraping is Loud."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant bodies may lie here (GM to seed); a disturbance here is Noticeable."
+          ],
+          "complication": "Something shifts and goes quiet again.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "flat_bath",
+        "name": "Bathroom",
+        "walk_order": 8,
+        "scene_feature": "Clawfoot tub, mildewed tile and a small window.",
+        "read_aloud": "A tiny bathroom with a clawfoot tub, its enamel stained and its curtain torn half off the rail. The tub holds a few inches of water gone cloudy, and a bucket stands beside it. Mildew flowers in the tile. A tiny window gives a grey stripe of light onto the cracked mirror. Pill bottles and a toothbrush stand lined along the shelf, and a towel hangs wet on a hook. The faucet drips, then stops.",
+        "look_closer": [
+          {
+            "text": "The pill bottles are for heart medication; two are nearly full.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Scratched into the mirror's silver: MAMA, WE WENT TO MR. P'S.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "A faint creak somewhere in the dark."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "flat_landing",
+            "zone": "Flat landing",
+            "text": "Through to Flat landing"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Dripping is quiet."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Dormant bodies may lie here (GM to seed); a disturbance here is Noticeable."
+          ],
+          "complication": "Something shifts and goes quiet again.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Shop below",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 500,
+        "zones": [
+          "back_yard",
+          "storeroom",
+          "flat_entry",
+          "shop"
+        ]
+      },
+      {
+        "id": "s2",
+        "label": "Flat above",
+        "x": 40,
+        "y": 555,
+        "w": 1720,
+        "h": 500,
+        "zones": [
+          "flat_bath",
+          "flat_bedroom",
+          "flat_landing",
+          "flat_living"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

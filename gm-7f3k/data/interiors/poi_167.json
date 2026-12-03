@@ -1,0 +1,434 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_167",
+  "title": "Tylers Firearms (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_167",
+    "title": "Tylers Firearms (interior)",
+    "zones": [
+      {
+        "id": "sales_floor",
+        "name": "Showroom",
+        "scene_feature": "Rifle racks, a glass counter of pistols, an ammunition wall and a lone bell on the counter.",
+        "layout": {
+          "x": 1185,
+          "y": 90,
+          "w": 550,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "corner_store template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "back_yard",
+        "name": "Back lot",
+        "scene_feature": "Gravel lot, a dumpster and a steel back door.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 550,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "corner_store template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "stockroom",
+        "name": "Back room and safe",
+        "scene_feature": "Reloading bench, case-stacked ammunition and a floor safe.",
+        "layout": {
+          "x": 620,
+          "y": 90,
+          "w": 550,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "corner_store template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "cellar",
+        "name": "Cellar",
+        "scene_feature": "Low brick cellar with crates, a water heater and a hand-lettered \"private\" sign.",
+        "layout": {
+          "x": 55,
+          "y": 605,
+          "w": 1690,
+          "h": 435
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "corner_store template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "sales_floor",
+        "stockroom"
+      ],
+      [
+        "stockroom",
+        "back_yard"
+      ],
+      [
+        "stockroom",
+        "cellar"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_167",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_167",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_167",
+    "title": "Tylers Firearms (interior)",
+    "zones": [
+      {
+        "id": "sales_floor",
+        "name": "Showroom",
+        "walk_order": 1,
+        "scene_feature": "Rifle racks, a glass counter of pistols, an ammunition wall and a lone bell on the counter.",
+        "read_aloud": "The front door is locked and the glass beside it is starred but unbroken. Through the dusty window the sunlight falls across long wooden racks, mostly empty, their pegs and brackets bare. A glass counter has been smashed from the outside in and then, strangely, swept clean. A hand-lettered sign still hangs above the till: ALL SALES FINAL. The air inside is cold and smells of gun oil, old carpet and brass. A single ceiling fan hangs motionless over a mounted deer head.",
+        "look_closer": [
+          {
+            "text": "A cash-drawer note, dated Day 6: 'Gone to get the family. Back by dark.'",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Behind the counter, a hand-drawn list of customers who owe money.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Boot prints in the dust lead toward the back room and out again.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "stockroom",
+            "zone": "Back room and safe",
+            "text": "A faint dry sound carries from back room and safe."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "stockroom",
+            "zone": "Back room and safe",
+            "text": "Back room and safe"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "stockroom",
+        "name": "Back room and safe",
+        "walk_order": 2,
+        "scene_feature": "Reloading bench, case-stacked ammunition and a floor safe.",
+        "read_aloud": "A close, windowless back room, lit by a thin line of daylight under the door. Steel shelves hold stacked cardboard cases, most torn open and gutted. A reloading bench stands against one wall, its press still bolted down, scales and powder measures neat as a surgeon's tray. A heavy floor safe crouches in the corner, its door hanging crooked. On the wall, a hand-drawn schedule of deliveries is crossed out in red. The air is thick with the smell of solvent and burnt powder.",
+        "look_closer": [
+          {
+            "text": "The reloading bench holds dies, primers and a tray of half-finished rounds.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A scorched patch of wall beside the safe shows someone tried to cut it open.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A cot and a thermos suggest the owner slept here for days.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "sales_floor",
+            "zone": "Showroom",
+            "text": "A faint dry sound carries from showroom."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "sales_floor",
+            "zone": "Showroom",
+            "text": "Through to Showroom"
+          },
+          {
+            "zone_id": "back_yard",
+            "zone": "Back lot",
+            "text": "Through to Back lot"
+          },
+          {
+            "zone_id": "cellar",
+            "zone": "Cellar",
+            "text": "Through to Cellar"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "back_yard",
+        "name": "Back lot",
+        "walk_order": 3,
+        "scene_feature": "Gravel lot, a dumpster and a steel back door.",
+        "read_aloud": "A gravel lot behind the shop, fenced with chain-link topped with wire. A dumpster, a rusting pickup on flat tyres and a pile of pallets fill the corner. The steel back door is dented and streaked with something dark. Beyond the fence a sound wall muffles the distant motorway, and the sky is huge and indifferent. Crows pick over something near the gate. The gravel crunches loud under your boots.",
+        "look_closer": [
+          {
+            "text": "Streaks on the back door suggest something was beaten against it.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The pickup's cab has a gun rack and an empty cooler.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A gap cut in the fence leads toward Hollins Ferry Road.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "stockroom",
+            "zone": "Back room and safe",
+            "text": "A faint dry sound carries from back room and safe."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "stockroom",
+            "zone": "Back room and safe",
+            "text": "Back room and safe"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "cellar",
+        "name": "Cellar",
+        "walk_order": 4,
+        "scene_feature": "Low brick cellar with crates, a water heater and a hand-lettered \"private\" sign.",
+        "read_aloud": "The cellar stairs are steep and the dark below is complete. Down them, a cold brick room smells of damp, oil and cardboard. Rows of wooden crates stand on pallets above the damp floor, some stencilled with manufacturers' names. A water heater ticks as it cools, long after it should have. A hand-lettered sign on the wall reads PRIVATE and below it, in a different hand, SORRY. A single bunk and a dead lantern sit in the far corner, as if someone meant to wait it out.",
+        "look_closer": [
+          {
+            "text": "Crates on the pallets hold ammunition, sealed and heavy.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The bunk has a rifle-length bundle wrapped in a blanket.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fresh scratches inside the cellar hatch show it was fought over.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "stockroom",
+            "zone": "Back room and safe",
+            "text": "A faint dry sound carries from back room and safe."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "stockroom",
+            "zone": "Back room and safe",
+            "text": "Back room and safe"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Forcing doors or knocking over stock is noticeable and carries to adjoining rooms."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "See the run sheet for loot, threats and people here."
+          ],
+          "complication": "Something loose rattles or falls at the worst moment.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Shop and storeroom",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 500,
+        "zones": [
+          "back_yard",
+          "stockroom",
+          "sales_floor"
+        ]
+      },
+      {
+        "id": "s0",
+        "label": "Cellar",
+        "x": 40,
+        "y": 555,
+        "w": 1720,
+        "h": 500,
+        "zones": [
+          "cellar"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

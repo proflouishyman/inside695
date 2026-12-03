@@ -1,0 +1,786 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-03T01:47:18+00:00",
+  "site_id": "poi_098",
+  "title": "Strength to Love II Farm, West Baltimore (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_098",
+    "title": "Strength to Love II Farm, West Baltimore (interior)",
+    "zones": [
+      {
+        "id": "main_gate",
+        "name": "Farm gate and sign",
+        "scene_feature": "A steel farm gate, the farm's painted sign and a bulletin board of volunteer days.",
+        "layout": {
+          "x": 1315,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "woods_edge",
+        "name": "Back lot and bee yard",
+        "scene_feature": "Overgrown vacant lot behind the beds, beehives humming low and a collapsed fence.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "playground",
+        "name": "Hoop house",
+        "scene_feature": "A plastic-sheeted hoop house, hot and stinking, seedlings dead on the benches.",
+        "layout": {
+          "x": 265,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "ball_field",
+        "name": "Production beds",
+        "scene_feature": "Long rows of crops gone to seed, drip tape snaking through the weeds.",
+        "layout": {
+          "x": 475,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "picnic_grove",
+        "name": "Orchard and chicken run",
+        "scene_feature": "Fruit saplings, a wire coop with a few survivors and scattered feathers.",
+        "layout": {
+          "x": 685,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "park_path",
+        "name": "Center aisle",
+        "scene_feature": "Gravel aisle with crates, a wheelbarrow and a cold-frame table.",
+        "layout": {
+          "x": 895,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "maintenance_building",
+        "name": "Tool barn and wash station",
+        "scene_feature": "Shipping-container barn: tools, a wash station, sacks of amendments and a locked cage.",
+        "layout": {
+          "x": 1105,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "pavilion",
+        "name": "Market tent",
+        "scene_feature": "A pop-up market tent over tables, hand-lettered signs and a cash box.",
+        "layout": {
+          "x": 1525,
+          "y": 90,
+          "w": 195,
+          "h": 955
+        },
+        "discoverables": [],
+        "inventory": [],
+        "gm_notes": "park_site template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
+        "hazards": [],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "park_path",
+        "playground"
+      ],
+      [
+        "park_path",
+        "ball_field"
+      ],
+      [
+        "park_path",
+        "picnic_grove"
+      ],
+      [
+        "park_path",
+        "main_gate"
+      ],
+      [
+        "park_path",
+        "pavilion"
+      ],
+      [
+        "park_path",
+        "maintenance_building"
+      ],
+      [
+        "woods_edge",
+        "ball_field"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_098",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_098",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-03T01:47:18+00:00",
+    "site_id": "poi_098",
+    "title": "Strength to Love II Farm, West Baltimore (interior)",
+    "zones": [
+      {
+        "id": "main_gate",
+        "name": "Farm gate and sign",
+        "walk_order": 1,
+        "scene_feature": "A steel farm gate, the farm's painted sign and a bulletin board of volunteer days.",
+        "read_aloud": "A steel farm gate across a gravel drive stands partly rolled back, with the farm's name painted in green on a wooden sign above it. A bulletin board holds volunteer days, a CSA pickup list and a laminated map of the beds. Past it the lot opens into a squared-off green space, a city block that was once rowhouses, now fenced and planted. The street beyond is dead quiet. Without engines or a single radio you can hear bees, a long way off, and the soft knock of something against the gate's rail.",
+        "look_closer": [
+          {
+            "text": "The CSA pickup list has a column for Day 4 that is half filled in.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The map of the beds marks the hoop house, bee yard and tool barn, and a note: key on the nail in barn.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Center aisle",
+            "text": "Boots crunching on gravel somewhere inside."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Center aisle",
+            "text": "Toward the center aisle"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "A rolling gate is Loud on its steel track; lifting it is Quiet."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Sandtown's streets give clear views down to Lorman Street."
+          ],
+          "complication": "A sudden sound in the dark draws every ear, and nobody can tell where it came from.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "park_path",
+        "name": "Center aisle",
+        "walk_order": 2,
+        "scene_feature": "Gravel aisle with crates, a wheelbarrow and a cold-frame table.",
+        "read_aloud": "A gravel aisle runs the length of the farm between long production beds, lined with wooden crates, upturned buckets and a cold-frame table of tin trays. A wheelbarrow is parked at the end with a pitchfork still stuck in a heap of compost. Bright flags on stakes mark rows of crops that have run to seed, collards gone to yellow flower, peppers dropping fruit. The gravel is scattered with feathers and a broken egg. A line of dark spots, long dried, leads from the hoop house door across the aisle and into the beds.",
+        "look_closer": [
+          {
+            "text": "Feathers from the chicken run show something got in, and it was not a fox.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The dark line of spots leads to the production beds.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Crates stacked at the head of the aisle hold an old harvest, cabbages gone liquid.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "ball_field",
+            "zone": "Production beds",
+            "text": "Stalks and vines rustling in the rows."
+          },
+          {
+            "zone_id": "main_gate",
+            "zone": "Farm gate and sign",
+            "text": "A steel gate shifting on its track."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "ball_field",
+            "zone": "Production beds",
+            "text": "Toward the production beds"
+          },
+          {
+            "zone_id": "main_gate",
+            "zone": "Farm gate and sign",
+            "text": "Toward the farm gate"
+          },
+          {
+            "zone_id": "maintenance_building",
+            "zone": "Tool barn and wash station",
+            "text": "Toward the tool barn"
+          },
+          {
+            "zone_id": "pavilion",
+            "zone": "Market tent",
+            "text": "Toward the market tent"
+          },
+          {
+            "zone_id": "picnic_grove",
+            "zone": "Orchard and chicken run",
+            "text": "Toward the orchard and coop"
+          },
+          {
+            "zone_id": "playground",
+            "zone": "Hoop house",
+            "text": "Toward the hoop house"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Gravel is Noticeable underfoot at any speed."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The aisle is the route to everything, and it is open."
+          ],
+          "complication": "A sudden sound in the dark draws every ear, and nobody can tell where it came from.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "ball_field",
+        "name": "Production beds",
+        "walk_order": 3,
+        "scene_feature": "Long rows of crops gone to seed, drip tape snaking through the weeds.",
+        "read_aloud": "Long beds of collards, okra, sweet potato and peppers run the length of the lot, tied off with twine and weighed with old tires. Drip tape snakes through the weeds, cut in places, and a blue rain tank at the end stands cracked. The crops have gone to seed in two weeks without hands. Okra pods are as long as fingers and as hard as wood, sweet potato vines have crossed the aisles. In the third bed, among the leaves, someone in a farm apron kneels motionless in the row, forehead to the dirt, as though still picking.",
+        "look_closer": [
+          {
+            "text": "Okra and peppers can be gathered by the handful; they are still fresh enough.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The kneeling figure wears a faded apron with the farm's logo, and hands that are in the soil.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Sweet potatoes under the vines are ripe and enormous; the haul is real food.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Center aisle",
+            "text": "Boots crunching on gravel somewhere inside."
+          },
+          {
+            "zone_id": "woods_edge",
+            "zone": "Back lot and bee yard",
+            "text": "Low humming from the bee yard."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Center aisle",
+            "text": "Toward the center aisle"
+          },
+          {
+            "zone_id": "woods_edge",
+            "zone": "Back lot and bee yard",
+            "text": "Toward the back lot"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Pulling crops is Quiet; crossing the beds is Noticeable."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The kneeling figure is Dormant and will not rise unless the row is disturbed."
+          ],
+          "complication": "A sudden sound in the dark draws every ear, and nobody can tell where it came from.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "playground",
+        "name": "Hoop house",
+        "walk_order": 4,
+        "scene_feature": "A plastic-sheeted hoop house, hot and stinking, seedlings dead on the benches.",
+        "read_aloud": "A long hoop house of wood and plastic stands against the west fence, its ribs showing through yellowed sheeting. Inside the air is hot and wet and smells like a swamp. Seedling trays line the benches, black and slumped, and the drip lines have dried. A table in the center holds a thermometer stuck at ninety-three, a clipboard of seeding dates and a half-eaten lunch under a swarm of flies. At the far end a plastic door flaps, and the sheeting around it has a long rip, made from outside, at the height of a person's reach.",
+        "look_closer": [
+          {
+            "text": "The clipboard lists seeding dates up to Day 2, each initialed by a different volunteer.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A shelf of seed envelopes is labeled with names of crops and their growers.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The sheeting's long rip is the way in that the dead used.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Center aisle",
+            "text": "Boots crunching on gravel somewhere inside."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Center aisle",
+            "text": "Toward the center aisle"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The plastic snapping in the wind is Noticeable."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The heat makes anyone inside sweat and tire faster."
+          ],
+          "complication": "A sudden sound in the dark draws every ear, and nobody can tell where it came from.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "picnic_grove",
+        "name": "Orchard and chicken run",
+        "walk_order": 5,
+        "scene_feature": "Fruit saplings, a wire coop with a few survivors and scattered feathers.",
+        "read_aloud": "At the north end, a small orchard of apple and peach saplings stands behind a wire fence, staked and tied with strips of old shirt. Beyond it a plywood coop and wire run hold what is left of the chickens: three birds, ragged and silent, huddled in a corner. Feed sacks lean against the coop, torn open, and the ground is a mat of feathers. A gap in the wire has been bent out, and a streak of rust-colored smear leads off through the grass. A small chalkboard on the coop reads EGGS IN THE BUCKET, DONATION OPTIONAL.",
+        "look_closer": [
+          {
+            "text": "Three hens are alive and could be kept; their eggs are real food.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Sacks of feed and grit can be carried and would feed a coop elsewhere.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The bent wire shows how the dead reached the birds.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Center aisle",
+            "text": "Boots crunching on gravel somewhere inside."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Center aisle",
+            "text": "Toward the center aisle"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Chickens scream if disturbed: Loud for a few seconds."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The run is a dead end with the gap as its only exit."
+          ],
+          "complication": "A sudden sound in the dark draws every ear, and nobody can tell where it came from.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "woods_edge",
+        "name": "Back lot and bee yard",
+        "walk_order": 6,
+        "scene_feature": "Overgrown vacant lot behind the beds, beehives humming low and a collapsed fence.",
+        "read_aloud": "Behind the beds the lot runs back into a wilderness of mugwort and sumac, an old vacant lot the farm never reclaimed, with a sagging fence and a pair of beehives standing on cinder blocks in a clearing. The hives hum, low and steady, and bees drift in the air. Behind them the fence has collapsed into an alley. A stripped car sits on rims in the weeds. Between the hives and the car, a shape lies half under a blue tarp, and the bees are paying it no attention. The air is thick with honey and decay.",
+        "look_closer": [
+          {
+            "text": "The hives hold honey, plenty, if the party can take frames without a veil.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The car's trunk has a toolbox and a jack handle.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The tarp covers a volunteer in a farm T-shirt, bitten, with a radio in a pocket.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "ball_field",
+            "zone": "Production beds",
+            "text": "Stalks and vines rustling in the rows."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "ball_field",
+            "zone": "Production beds",
+            "text": "Toward the production beds"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Disturbing the hives sends bees at everyone nearby: a hazard, not noise."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The collapsed fence gives a quick way out to the alley."
+          ],
+          "complication": "A sudden sound in the dark draws every ear, and nobody can tell where it came from.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "maintenance_building",
+        "name": "Tool barn and wash station",
+        "walk_order": 7,
+        "scene_feature": "Shipping-container barn: tools, a wash station, sacks of amendments and a locked cage.",
+        "read_aloud": "A steel shipping container serves as the tool barn, its door open a hand's width, painted green and scrawled with the date of the farm's founding. Inside it is dim and orderly: shovels, rakes and wheelbarrows on hooks; a wash station with a rusted sink; sacks of lime and compost along the wall. A locked cage at the back holds fuel and a generator, and a cot with a quilt sits in the corner beside a battered radio. On the nail inside the door hangs a ring with a note on it: SPARE KEYS. DON'T LEND THEM OUT. DON'T LOSE THEM.",
+        "look_closer": [
+          {
+            "text": "The generator is empty but the fuel cans nearby hold a few gallons.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The radio has no power, but its batteries sit in a coffee tin.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The locked cage holds hand tools sharper than any garden needs, and a set of machetes.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Center aisle",
+            "text": "Boots crunching on gravel somewhere inside."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Center aisle",
+            "text": "Toward the center aisle"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The container door groans: Noticeable."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The cot suggests someone sheltered here recently."
+          ],
+          "complication": "A sudden sound in the dark draws every ear, and nobody can tell where it came from.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      },
+      {
+        "id": "pavilion",
+        "name": "Market tent",
+        "walk_order": 8,
+        "scene_feature": "A pop-up market tent over tables, hand-lettered signs and a cash box.",
+        "read_aloud": "A white pop-up tent stands over folding tables at the front of the farm, its canvas sagging with rain. Hand-lettered signs advertise collards by the bunch, eggs by the dozen and honey by the jar. Crates are stacked behind the tables, most of them empty, and a cash box sits under a cloth. A rack of reusable bags is toppled. The tent legs are tied with rope and a pair of sandbags, and a sign taped to a leg reads: MARKET DAY CANCELED. WE'RE ALL OKAY. COME TO THE CHURCH ON FULTON. The ink has run.",
+        "look_closer": [
+          {
+            "text": "The sign points to the church on Fulton Avenue, where neighbors went.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The cash box has a few dollars and an index card with a prayer written on it.",
+            "discoverable": null,
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "park_path",
+            "zone": "Center aisle",
+            "text": "Boots crunching on gravel somewhere inside."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "park_path",
+            "zone": "Center aisle",
+            "text": "Toward the center aisle"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The flapping canvas is Noticeable."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The tent gives the street a clear view of anyone working inside."
+          ],
+          "complication": "A sudden sound in the dark draws every ear, and nobody can tell where it came from.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": []
+        }
+      }
+    ]
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Park grounds",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "woods_edge",
+          "playground",
+          "ball_field",
+          "picnic_grove",
+          "park_path",
+          "maintenance_building",
+          "main_gate",
+          "pavilion"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

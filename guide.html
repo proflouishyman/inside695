@@ -39,6 +39,7 @@
   <a class="sub" href="#p-adv">Advancement</a>
   <a class="sub" href="#p-unlearn">Unlearn from D&amp;D</a>
   <a href="#card">4 Quick reference</a>
+  <a href="#house">5 House rules</a>
 </nav>
 
 <main>
@@ -306,10 +307,31 @@
 <p class="cite">Sources: Kevin Crawford, <em>Ashes Without Number</em>, Deluxe edition. Every rule on this page is checked against the book; page numbers are printed book pages.</p>
 </section>
 
+<section id="house">
+<h2>5. House rules</h2>
+<p>Table rulings for this campaign. Where they differ from the book, they win.</p>
+<ul id="house-rules"><li>Loading house rules...</li></ul>
+</section>
+
 </main>
 </div>
 <footer>Inside 695 &middot; Player Guide. This is a fan-made table aid for a private game; it is not a substitute for the rulebook.</footer>
 
+<script>
+/* House rules come from data/house_rules.json (published from gm/rules_config.json); a failed load is shown, never hidden. */
+(function () {
+  var ul = document.getElementById('house-rules');
+  fetch('data/house_rules.json').then(function (r) {
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }).then(function (d) {
+    if (d.schema !== 'inside695.house_rules/1' || !Array.isArray(d.rules)) throw new Error('unexpected house_rules.json shape');
+    ul.textContent = '';
+    if (!d.rules.length) { var e = document.createElement('li'); e.textContent = 'No house rules.'; ul.appendChild(e); }
+    d.rules.forEach(function (r) { var li = document.createElement('li'); li.textContent = r.rule; ul.appendChild(li); });
+  }).catch(function (e) { ul.textContent = ''; var li = document.createElement('li'); li.style.color = '#b00020'; li.textContent = 'FAILED to load house rules: ' + e.message; ul.appendChild(li); });
+})();
+</script>
 <script>
 /* Highlight the TOC entry for the section being read. Progressive enhancement only; the page works without it. */
 (function () {
