@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inside 695 Maps for Owlbear Rodeo</title>
+<style>
+  body { font: 14px/1.4 system-ui, sans-serif; margin: 0; padding: 12px; background: #1c1c22; color: #e8e8ee; }
+  h1 { font-size: 17px; margin: 0 0 6px; } h2 { font-size: 14px; margin: 14px 0 6px; color: #b8b8c4; }
+  #error { background: #7a1f1f; color: #fff; padding: 8px; border-radius: 4px; margin: 8px 0; white-space: pre-wrap; }
+  #status { color: #9fd49f; min-height: 1.2em; } #who { color: #8a8a96; font-size: 12px; }
+  input { width: 100%; box-sizing: border-box; padding: 6px; margin: 6px 0; }
+  details { border-bottom: 1px solid #33333d; padding: 4px 0; } summary { cursor: pointer; }
+  button.sheet { display: block; width: 100%; text-align: left; margin: 4px 0 4px 12px; padding: 6px; max-width: calc(100% - 12px); cursor: pointer; }
+  a { color: #8cb8ff; } code { background: #2c2c36; padding: 1px 4px; border-radius: 3px; user-select: all; }
+</style>
+</head>
+<body>
+<h1>Inside 695 Maps</h1>
+<div id="who"></div>
+<div id="error" role="alert" hidden></div>
+<div id="status" aria-live="polite"></div>
+<div id="standalone" hidden>
+  <p>This page runs inside Owlbear Rodeo. To install it, open Owlbear Rodeo, then <b>Profile menu &rarr; Extensions &rarr; Add Extension</b>, paste this address and accept:</p>
+  <p><code>https://proflouishyman.github.io/inside695/obr/manifest.json</code></p>
+  <p>Then, in a room, click the <b>Inside 695 Maps</b> button at the top left, pick a place and a floor, and a scene with the map (70 px squares, 5 ft grid) is sent to your Owlbear library.</p>
+</div>
+<input id="filter" type="search" placeholder="Filter places" aria-label="Filter places">
+<div id="lists"></div>
+<script type="application/json" id="cfg">{"lists":[{"label":"Player maps","url":"../assets/maps/index.json","gmOnly":false}]}</script>
+<script type="module" src="obr.js"></script>
+</body>
+</html>
