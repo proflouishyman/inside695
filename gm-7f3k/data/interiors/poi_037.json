@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_037",
   "title": "National Aquarium (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "National Aquarium (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Entrance, ticketing and Info Desk",
         "scene_feature": "Revolving doors, ticket kiosks, a harbor-view atrium and the Info Desk.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "childrens_gallery",
+        "id": "CG",
         "name": "Children's Discovery Gallery",
         "scene_feature": "Low tanks, climb-through tunnels and a toddler touch pool gone to scum.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "classrooms",
+        "id": "CLA",
         "name": "Classrooms",
         "scene_feature": "Folding tables, microscopes and kids' drawings of sharks still taped to the glass.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "jellies_invasion",
+        "id": "JI",
         "name": "Jellies Invasion: Oceans Out of Balance",
         "scene_feature": "Round drifting-jelly tanks, dark now; the pumps are silent and the water is cloudy.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "canteen",
+        "id": "CAN",
         "name": "Canteen",
         "scene_feature": "Steel counters, a dead soda fountain and a freezer that stinks.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "dolphin_discovery",
+        "id": "DD",
         "name": "Dolphin Discovery and Pier 4 viewing",
         "scene_feature": "A huge pool under a high roof, underwater viewing glass, green-black water.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "life_support",
+        "id": "LS",
         "name": "Life support and animal care (staff only)",
         "scene_feature": "Pump rooms, filter banks, chemical drums and flooded floors.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "australia",
+        "id": "AUS",
         "name": "Australia: Wild Extremes",
         "scene_feature": "Red-rock cliffs, a gorge and billabong pools under the glass pavilion; the air is thick and wet.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "harbor_wetland",
+        "id": "HW",
         "name": "Harbor Wetland",
         "scene_feature": "Marsh pools and a boardwalk under the glass pavilion roof.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "blacktip_reef",
+        "id": "BR",
         "name": "Blacktip Reef",
         "scene_feature": "A huge round tank with a tunnel; sharks and rays move in the dark glass.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "atlantic_coral_reef",
+        "id": "ACR",
         "name": "Atlantic Coral Reef and Shark Alley",
         "scene_feature": "The tall ring tank and the ramp that spirals down around it.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "gift_shop",
+        "id": "GS",
         "name": "Gift shop",
         "scene_feature": "Plush sharks, tote bags and a looted till.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "pier3_cafe",
+        "id": "PC",
         "name": "Pier 3 Cafe",
         "scene_feature": "Metal chairs, a pastry case gone to mould.",
         "layout": {
@@ -230,7 +230,7 @@
         "exits": []
       },
       {
-        "id": "harbor_overlook",
+        "id": "HO",
         "name": "Harbor Overlook and Guest Services",
         "scene_feature": "Glass wall facing the harbor; guest services desk and first aid.",
         "layout": {
@@ -247,7 +247,7 @@
         "exits": []
       },
       {
-        "id": "blue_wonders",
+        "id": "BW",
         "name": "Blue Wonders tower, levels 1-5",
         "scene_feature": "Stacked levels reached by escalators and stairs: Maryland mountains to the sea, Living Seashore, North Atlantic to the Pacific, Amazon River Forest, Upland Tropical Rain Forest.",
         "layout": {
@@ -266,76 +266,76 @@
     ],
     "edges": [
       [
-        "lobby",
-        "gift_shop"
+        "LOB",
+        "GS"
       ],
       [
-        "lobby",
-        "pier3_cafe"
+        "LOB",
+        "PC"
       ],
       [
-        "pier3_cafe",
-        "harbor_overlook"
+        "PC",
+        "HO"
       ],
       [
-        "lobby",
-        "australia"
+        "LOB",
+        "AUS"
       ],
       [
-        "pier3_cafe",
-        "harbor_wetland"
+        "PC",
+        "HW"
       ],
       [
-        "australia",
-        "harbor_wetland"
+        "AUS",
+        "HW"
       ],
       [
-        "harbor_wetland",
-        "blacktip_reef"
+        "HW",
+        "BR"
       ],
       [
-        "blacktip_reef",
-        "atlantic_coral_reef"
+        "BR",
+        "ACR"
       ],
       [
-        "harbor_overlook",
-        "blue_wonders"
+        "HO",
+        "BW"
       ],
       [
-        "blue_wonders",
-        "atlantic_coral_reef"
+        "BW",
+        "ACR"
       ],
       [
-        "australia",
-        "childrens_gallery"
+        "AUS",
+        "CG"
       ],
       [
-        "harbor_wetland",
-        "jellies_invasion"
+        "HW",
+        "JI"
       ],
       [
-        "childrens_gallery",
-        "classrooms"
+        "CG",
+        "CLA"
       ],
       [
-        "classrooms",
-        "jellies_invasion"
+        "CLA",
+        "JI"
       ],
       [
-        "jellies_invasion",
-        "canteen"
+        "JI",
+        "CAN"
       ],
       [
-        "canteen",
-        "dolphin_discovery"
+        "CAN",
+        "DD"
       ],
       [
-        "dolphin_discovery",
-        "life_support"
+        "DD",
+        "LS"
       ],
       [
-        "atlantic_coral_reef",
-        "dolphin_discovery"
+        "ACR",
+        "DD"
       ]
     ],
     "clocks": {
@@ -371,12 +371,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_037",
     "title": "National Aquarium (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Entrance, ticketing and Info Desk",
         "walk_order": 1,
         "scene_feature": "Revolving doors, ticket kiosks, a harbor-view atrium and the Info Desk.",
@@ -409,24 +409,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "australia",
+            "zone_id": "AUS",
             "zone": "Australia: Wild Extremes",
             "text": "Dripping water echoes from every direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "australia",
+            "zone_id": "AUS",
             "zone": "Australia: Wild Extremes",
             "text": "Through to Australia"
           },
           {
-            "zone_id": "gift_shop",
+            "zone_id": "GS",
             "zone": "Gift shop",
             "text": "Through to Gift shop"
           },
           {
-            "zone_id": "pier3_cafe",
+            "zone_id": "PC",
             "zone": "Pier 3 Cafe",
             "text": "Through to Pier 3 Cafe"
           }
@@ -451,7 +451,7 @@
         }
       },
       {
-        "id": "gift_shop",
+        "id": "GS",
         "name": "Gift shop",
         "walk_order": 2,
         "scene_feature": "Plush sharks, tote bags and a looted till.",
@@ -484,14 +484,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Entrance, ticketing and Info Desk",
             "text": "A bag rustles somewhere behind the counter."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Entrance, ticketing and Info Desk",
             "text": "Through to Entrance"
           }
@@ -516,7 +516,7 @@
         }
       },
       {
-        "id": "pier3_cafe",
+        "id": "PC",
         "name": "Pier 3 Cafe",
         "walk_order": 3,
         "scene_feature": "Metal chairs, a pastry case gone to mould.",
@@ -549,24 +549,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "harbor_overlook",
+            "zone_id": "HO",
             "zone": "Harbor Overlook and Guest Services",
             "text": "A fridge door bumps softly in a draught."
           }
         ],
         "exits": [
           {
-            "zone_id": "harbor_overlook",
+            "zone_id": "HO",
             "zone": "Harbor Overlook and Guest Services",
             "text": "Through to Harbor Overlook and"
           },
           {
-            "zone_id": "harbor_wetland",
+            "zone_id": "HW",
             "zone": "Harbor Wetland",
             "text": "Through to Harbor Wetland"
           },
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Entrance, ticketing and Info Desk",
             "text": "Through to Entrance"
           }
@@ -591,7 +591,7 @@
         }
       },
       {
-        "id": "harbor_overlook",
+        "id": "HO",
         "name": "Harbor Overlook and Guest Services",
         "walk_order": 4,
         "scene_feature": "Glass wall facing the harbor; guest services desk and first aid.",
@@ -624,19 +624,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "blue_wonders",
+            "zone_id": "BW",
             "zone": "Blue Wonders tower, levels 1-5",
             "text": "Wind hisses faintly through a crack in the glass."
           }
         ],
         "exits": [
           {
-            "zone_id": "blue_wonders",
+            "zone_id": "BW",
             "zone": "Blue Wonders tower, levels 1-5",
             "text": "Through to Blue Wonders tower"
           },
           {
-            "zone_id": "pier3_cafe",
+            "zone_id": "PC",
             "zone": "Pier 3 Cafe",
             "text": "Through to Pier 3 Cafe"
           }
@@ -661,7 +661,7 @@
         }
       },
       {
-        "id": "australia",
+        "id": "AUS",
         "name": "Australia: Wild Extremes",
         "walk_order": 5,
         "scene_feature": "Red-rock cliffs, a gorge and billabong pools under the glass pavilion; the air is thick and wet.",
@@ -694,24 +694,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "childrens_gallery",
+            "zone_id": "CG",
             "zone": "Children's Discovery Gallery",
             "text": "Water laps against stone, slowly and irregularly."
           }
         ],
         "exits": [
           {
-            "zone_id": "childrens_gallery",
+            "zone_id": "CG",
             "zone": "Children's Discovery Gallery",
             "text": "Through to Children's Discovery Gallery"
           },
           {
-            "zone_id": "harbor_wetland",
+            "zone_id": "HW",
             "zone": "Harbor Wetland",
             "text": "Through to Harbor Wetland"
           },
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Entrance, ticketing and Info Desk",
             "text": "Through to Entrance"
           }
@@ -736,7 +736,7 @@
         }
       },
       {
-        "id": "harbor_wetland",
+        "id": "HW",
         "name": "Harbor Wetland",
         "walk_order": 6,
         "scene_feature": "Marsh pools and a boardwalk under the glass pavilion roof.",
@@ -769,29 +769,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "australia",
+            "zone_id": "AUS",
             "zone": "Australia: Wild Extremes",
             "text": "Insects whine, rising and falling."
           }
         ],
         "exits": [
           {
-            "zone_id": "australia",
+            "zone_id": "AUS",
             "zone": "Australia: Wild Extremes",
             "text": "Through to Australia"
           },
           {
-            "zone_id": "blacktip_reef",
+            "zone_id": "BR",
             "zone": "Blacktip Reef",
             "text": "Through to Blacktip Reef"
           },
           {
-            "zone_id": "jellies_invasion",
+            "zone_id": "JI",
             "zone": "Jellies Invasion: Oceans Out of Balance",
             "text": "Through to Jellies Invasion"
           },
           {
-            "zone_id": "pier3_cafe",
+            "zone_id": "PC",
             "zone": "Pier 3 Cafe",
             "text": "Through to Pier 3 Cafe"
           }
@@ -816,7 +816,7 @@
         }
       },
       {
-        "id": "blacktip_reef",
+        "id": "BR",
         "name": "Blacktip Reef",
         "walk_order": 7,
         "scene_feature": "A huge round tank with a tunnel; sharks and rays move in the dark glass.",
@@ -849,19 +849,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "atlantic_coral_reef",
+            "zone_id": "ACR",
             "zone": "Atlantic Coral Reef and Shark Alley",
             "text": "A heavy swirl of water as something large turns in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "atlantic_coral_reef",
+            "zone_id": "ACR",
             "zone": "Atlantic Coral Reef and Shark Alley",
             "text": "Through to Atlantic Coral Reef"
           },
           {
-            "zone_id": "harbor_wetland",
+            "zone_id": "HW",
             "zone": "Harbor Wetland",
             "text": "Through to Harbor Wetland"
           }
@@ -886,7 +886,7 @@
         }
       },
       {
-        "id": "atlantic_coral_reef",
+        "id": "ACR",
         "name": "Atlantic Coral Reef and Shark Alley",
         "walk_order": 8,
         "scene_feature": "The tall ring tank and the ramp that spirals down around it.",
@@ -919,24 +919,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "blacktip_reef",
+            "zone_id": "BR",
             "zone": "Blacktip Reef",
             "text": "A low thump against the glass, then silence."
           }
         ],
         "exits": [
           {
-            "zone_id": "blacktip_reef",
+            "zone_id": "BR",
             "zone": "Blacktip Reef",
             "text": "Through to Blacktip Reef"
           },
           {
-            "zone_id": "blue_wonders",
+            "zone_id": "BW",
             "zone": "Blue Wonders tower, levels 1-5",
             "text": "Through to Blue Wonders tower"
           },
           {
-            "zone_id": "dolphin_discovery",
+            "zone_id": "DD",
             "zone": "Dolphin Discovery and Pier 4 viewing",
             "text": "Through to Dolphin Discovery and"
           }
@@ -961,7 +961,7 @@
         }
       },
       {
-        "id": "blue_wonders",
+        "id": "BW",
         "name": "Blue Wonders tower, levels 1-5",
         "walk_order": 9,
         "scene_feature": "Stacked levels reached by escalators and stairs: Maryland mountains to the sea, Living Seashore, North Atlantic to the Pacific, Amazon River Forest, Upland Tropical Rain Forest.",
@@ -994,19 +994,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "atlantic_coral_reef",
+            "zone_id": "ACR",
             "zone": "Atlantic Coral Reef and Shark Alley",
             "text": "Dripping, and a low far murmur from above."
           }
         ],
         "exits": [
           {
-            "zone_id": "atlantic_coral_reef",
+            "zone_id": "ACR",
             "zone": "Atlantic Coral Reef and Shark Alley",
             "text": "Through to Atlantic Coral Reef"
           },
           {
-            "zone_id": "harbor_overlook",
+            "zone_id": "HO",
             "zone": "Harbor Overlook and Guest Services",
             "text": "Through to Harbor Overlook and"
           }
@@ -1031,7 +1031,7 @@
         }
       },
       {
-        "id": "childrens_gallery",
+        "id": "CG",
         "name": "Children's Discovery Gallery",
         "walk_order": 10,
         "scene_feature": "Low tanks, climb-through tunnels and a toddler touch pool gone to scum.",
@@ -1064,19 +1064,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "australia",
+            "zone_id": "AUS",
             "zone": "Australia: Wild Extremes",
             "text": "A faint scuffling inside the tunnels."
           }
         ],
         "exits": [
           {
-            "zone_id": "australia",
+            "zone_id": "AUS",
             "zone": "Australia: Wild Extremes",
             "text": "Through to Australia"
           },
           {
-            "zone_id": "classrooms",
+            "zone_id": "CLA",
             "zone": "Classrooms",
             "text": "Through to Classrooms"
           }
@@ -1101,7 +1101,7 @@
         }
       },
       {
-        "id": "classrooms",
+        "id": "CLA",
         "name": "Classrooms",
         "walk_order": 11,
         "scene_feature": "Folding tables, microscopes and kids' drawings of sharks still taped to the glass.",
@@ -1134,19 +1134,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "childrens_gallery",
+            "zone_id": "CG",
             "zone": "Children's Discovery Gallery",
             "text": "Something thumps against the blinds."
           }
         ],
         "exits": [
           {
-            "zone_id": "childrens_gallery",
+            "zone_id": "CG",
             "zone": "Children's Discovery Gallery",
             "text": "Through to Children's Discovery Gallery"
           },
           {
-            "zone_id": "jellies_invasion",
+            "zone_id": "JI",
             "zone": "Jellies Invasion: Oceans Out of Balance",
             "text": "Through to Jellies Invasion"
           }
@@ -1171,7 +1171,7 @@
         }
       },
       {
-        "id": "jellies_invasion",
+        "id": "JI",
         "name": "Jellies Invasion: Oceans Out of Balance",
         "walk_order": 12,
         "scene_feature": "Round drifting-jelly tanks, dark now; the pumps are silent and the water is cloudy.",
@@ -1204,24 +1204,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "canteen",
+            "zone_id": "CAN",
             "zone": "Canteen",
             "text": "A soft, irregular drip, like fingertips on a drum."
           }
         ],
         "exits": [
           {
-            "zone_id": "canteen",
+            "zone_id": "CAN",
             "zone": "Canteen",
             "text": "Through to Canteen"
           },
           {
-            "zone_id": "classrooms",
+            "zone_id": "CLA",
             "zone": "Classrooms",
             "text": "Through to Classrooms"
           },
           {
-            "zone_id": "harbor_wetland",
+            "zone_id": "HW",
             "zone": "Harbor Wetland",
             "text": "Through to Harbor Wetland"
           }
@@ -1246,7 +1246,7 @@
         }
       },
       {
-        "id": "canteen",
+        "id": "CAN",
         "name": "Canteen",
         "walk_order": 13,
         "scene_feature": "Steel counters, a dead soda fountain and a freezer that stinks.",
@@ -1279,19 +1279,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "dolphin_discovery",
+            "zone_id": "DD",
             "zone": "Dolphin Discovery and Pier 4 viewing",
             "text": "A fridge compressor ticks as it cools in the dead room."
           }
         ],
         "exits": [
           {
-            "zone_id": "dolphin_discovery",
+            "zone_id": "DD",
             "zone": "Dolphin Discovery and Pier 4 viewing",
             "text": "Through to Dolphin Discovery and"
           },
           {
-            "zone_id": "jellies_invasion",
+            "zone_id": "JI",
             "zone": "Jellies Invasion: Oceans Out of Balance",
             "text": "Through to Jellies Invasion"
           }
@@ -1316,7 +1316,7 @@
         }
       },
       {
-        "id": "dolphin_discovery",
+        "id": "DD",
         "name": "Dolphin Discovery and Pier 4 viewing",
         "walk_order": 14,
         "scene_feature": "A huge pool under a high roof, underwater viewing glass, green-black water.",
@@ -1349,24 +1349,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "atlantic_coral_reef",
+            "zone_id": "ACR",
             "zone": "Atlantic Coral Reef and Shark Alley",
             "text": "Slow, heavy splashing from the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "atlantic_coral_reef",
+            "zone_id": "ACR",
             "zone": "Atlantic Coral Reef and Shark Alley",
             "text": "Through to Atlantic Coral Reef"
           },
           {
-            "zone_id": "canteen",
+            "zone_id": "CAN",
             "zone": "Canteen",
             "text": "Through to Canteen"
           },
           {
-            "zone_id": "life_support",
+            "zone_id": "LS",
             "zone": "Life support and animal care (staff only)",
             "text": "Through to Life support and"
           }
@@ -1391,7 +1391,7 @@
         }
       },
       {
-        "id": "life_support",
+        "id": "LS",
         "name": "Life support and animal care (staff only)",
         "walk_order": 15,
         "scene_feature": "Pump rooms, filter banks, chemical drums and flooded floors.",
@@ -1424,14 +1424,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "dolphin_discovery",
+            "zone_id": "DD",
             "zone": "Dolphin Discovery and Pier 4 viewing",
             "text": "Water sloshes in the pump pit below."
           }
         ],
         "exits": [
           {
-            "zone_id": "dolphin_discovery",
+            "zone_id": "DD",
             "zone": "Dolphin Discovery and Pier 4 viewing",
             "text": "Through to Dolphin Discovery and"
           }
@@ -1468,21 +1468,21 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "childrens_gallery",
-          "classrooms",
-          "jellies_invasion",
-          "canteen",
-          "dolphin_discovery",
-          "life_support",
-          "australia",
-          "harbor_wetland",
-          "blacktip_reef",
-          "atlantic_coral_reef",
-          "gift_shop",
-          "lobby",
-          "pier3_cafe",
-          "harbor_overlook",
-          "blue_wonders"
+          "CG",
+          "CLA",
+          "JI",
+          "CAN",
+          "DD",
+          "LS",
+          "AUS",
+          "HW",
+          "BR",
+          "ACR",
+          "GS",
+          "LOB",
+          "PC",
+          "HO",
+          "BW"
         ]
       }
     ],

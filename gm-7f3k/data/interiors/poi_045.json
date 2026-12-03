@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_045",
   "title": "Notre Dame of Maryland University area (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Notre Dame of Maryland University area (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Gibbons Hall entrance hall",
         "scene_feature": "Dark wood, a grand stair and a statue of a founder.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "boiler_room",
+        "id": "BR",
         "name": "Boiler room",
         "scene_feature": "Old cellar plant room, brick vaults, a cold iron boiler.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "classroom_1",
+        "id": "CLA1",
         "name": "Library reading room",
         "scene_feature": "High shelves, brass lamps, long tables of open books.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "classroom_2",
+        "id": "CLA2",
         "name": "Science lab",
         "scene_feature": "Black benches, skeleton model, jars on the shelves.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "classroom_3",
+        "id": "CLA3",
         "name": "Art studio",
         "scene_feature": "Tall windows, easels, clay pots and a kiln.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "corridor",
+        "id": "COR",
         "name": "Long corridor",
         "scene_feature": "Polished floorboards, portraits, tall doors both sides.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "main_office",
+        "id": "MO",
         "name": "Registrar's office",
         "scene_feature": "Wooden counter, filing cabinets, a safe, a kettle.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "custodian_closet",
+        "id": "CC",
         "name": "Housekeeping closet",
         "scene_feature": "Brooms, linen carts and a cupboard of candles.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "classroom_4",
+        "id": "CLA4",
         "name": "Marikle Chapel",
         "scene_feature": "Wooden pews, a tall altar, jewel-coloured windows and a hush.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "gym_cafeteria",
+        "id": "GC",
         "name": "Dining hall and gym",
         "scene_feature": "Long tables, a stage, a kitchen hatch and a small court.",
         "layout": {
@@ -181,40 +181,40 @@
     ],
     "edges": [
       [
-        "boiler_room",
-        "corridor"
+        "BR",
+        "COR"
       ],
       [
-        "classroom_1",
-        "corridor"
+        "CLA1",
+        "COR"
       ],
       [
-        "classroom_2",
-        "corridor"
+        "CLA2",
+        "COR"
       ],
       [
-        "classroom_3",
-        "corridor"
+        "CLA3",
+        "COR"
       ],
       [
-        "lobby",
-        "corridor"
+        "LOB",
+        "COR"
       ],
       [
-        "main_office",
-        "corridor"
+        "MO",
+        "COR"
       ],
       [
-        "custodian_closet",
-        "corridor"
+        "CC",
+        "COR"
       ],
       [
-        "classroom_4",
-        "corridor"
+        "CLA4",
+        "COR"
       ],
       [
-        "gym_cafeteria",
-        "corridor"
+        "GC",
+        "COR"
       ]
     ],
     "clocks": {
@@ -250,12 +250,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_045",
     "title": "Notre Dame of Maryland University area (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Gibbons Hall entrance hall",
         "walk_order": 1,
         "scene_feature": "Dark wood, a grand stair and a statue of a founder.",
@@ -280,14 +280,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "The corridor floor creaks under a weight."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "Door to Long corridor"
           }
@@ -312,7 +312,7 @@
         }
       },
       {
-        "id": "boiler_room",
+        "id": "BR",
         "name": "Boiler room",
         "walk_order": 2,
         "scene_feature": "Old cellar plant room, brick vaults, a cold iron boiler.",
@@ -337,14 +337,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "The corridor floor creaks under a weight."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "Door to Long corridor"
           }
@@ -369,7 +369,7 @@
         }
       },
       {
-        "id": "classroom_1",
+        "id": "CLA1",
         "name": "Library reading room",
         "walk_order": 3,
         "scene_feature": "High shelves, brass lamps, long tables of open books.",
@@ -394,14 +394,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "The corridor floor creaks under a weight."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "Door to Long corridor"
           }
@@ -426,7 +426,7 @@
         }
       },
       {
-        "id": "classroom_2",
+        "id": "CLA2",
         "name": "Science lab",
         "walk_order": 4,
         "scene_feature": "Black benches, skeleton model, jars on the shelves.",
@@ -451,14 +451,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "The corridor floor creaks under a weight."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "Door to Long corridor"
           }
@@ -483,7 +483,7 @@
         }
       },
       {
-        "id": "classroom_3",
+        "id": "CLA3",
         "name": "Art studio",
         "walk_order": 5,
         "scene_feature": "Tall windows, easels, clay pots and a kiln.",
@@ -508,14 +508,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "The corridor floor creaks under a weight."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "Door to Long corridor"
           }
@@ -540,7 +540,7 @@
         }
       },
       {
-        "id": "corridor",
+        "id": "COR",
         "name": "Long corridor",
         "walk_order": 6,
         "scene_feature": "Polished floorboards, portraits, tall doors both sides.",
@@ -565,59 +565,59 @@
         ],
         "sounds": [
           {
-            "zone_id": "boiler_room",
+            "zone_id": "BR",
             "zone": "Boiler room",
             "text": "A faint drip echoes in the vaults."
           },
           {
-            "zone_id": "classroom_1",
+            "zone_id": "CLA1",
             "zone": "Library reading room",
             "text": "Pages rustle somewhere in the stacks."
           }
         ],
         "exits": [
           {
-            "zone_id": "boiler_room",
+            "zone_id": "BR",
             "zone": "Boiler room",
             "text": "Door to Boiler room"
           },
           {
-            "zone_id": "classroom_1",
+            "zone_id": "CLA1",
             "zone": "Library reading room",
             "text": "Door to Library reading room"
           },
           {
-            "zone_id": "classroom_2",
+            "zone_id": "CLA2",
             "zone": "Science lab",
             "text": "Door to Science lab"
           },
           {
-            "zone_id": "classroom_3",
+            "zone_id": "CLA3",
             "zone": "Art studio",
             "text": "Door to Art studio"
           },
           {
-            "zone_id": "classroom_4",
+            "zone_id": "CLA4",
             "zone": "Marikle Chapel",
             "text": "Door to Marikle Chapel"
           },
           {
-            "zone_id": "custodian_closet",
+            "zone_id": "CC",
             "zone": "Housekeeping closet",
             "text": "Door to Housekeeping closet"
           },
           {
-            "zone_id": "gym_cafeteria",
+            "zone_id": "GC",
             "zone": "Dining hall and gym",
             "text": "Door to Dining hall and gym"
           },
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Gibbons Hall entrance hall",
             "text": "Door to Gibbons Hall entrance hall"
           },
           {
-            "zone_id": "main_office",
+            "zone_id": "MO",
             "zone": "Registrar's office",
             "text": "Door to Registrar's office"
           }
@@ -642,7 +642,7 @@
         }
       },
       {
-        "id": "main_office",
+        "id": "MO",
         "name": "Registrar's office",
         "walk_order": 7,
         "scene_feature": "Wooden counter, filing cabinets, a safe, a kettle.",
@@ -667,14 +667,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "The corridor floor creaks under a weight."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "Door to Long corridor"
           }
@@ -699,7 +699,7 @@
         }
       },
       {
-        "id": "custodian_closet",
+        "id": "CC",
         "name": "Housekeeping closet",
         "walk_order": 8,
         "scene_feature": "Brooms, linen carts and a cupboard of candles.",
@@ -724,14 +724,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "The corridor floor creaks under a weight."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "Door to Long corridor"
           }
@@ -756,7 +756,7 @@
         }
       },
       {
-        "id": "classroom_4",
+        "id": "CLA4",
         "name": "Marikle Chapel",
         "walk_order": 9,
         "scene_feature": "Wooden pews, a tall altar, jewel-coloured windows and a hush.",
@@ -781,14 +781,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "The corridor floor creaks under a weight."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "Door to Long corridor"
           }
@@ -813,7 +813,7 @@
         }
       },
       {
-        "id": "gym_cafeteria",
+        "id": "GC",
         "name": "Dining hall and gym",
         "walk_order": 10,
         "scene_feature": "Long tables, a stage, a kitchen hatch and a small court.",
@@ -838,14 +838,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "The corridor floor creaks under a weight."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Long corridor",
             "text": "Door to Long corridor"
           }
@@ -882,16 +882,16 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "boiler_room",
-          "classroom_1",
-          "classroom_2",
-          "classroom_3",
-          "gym_cafeteria",
-          "corridor",
-          "lobby",
-          "main_office",
-          "custodian_closet",
-          "classroom_4"
+          "BR",
+          "CLA1",
+          "CLA2",
+          "CLA3",
+          "GC",
+          "COR",
+          "LOB",
+          "MO",
+          "CC",
+          "CLA4"
         ]
       }
     ],

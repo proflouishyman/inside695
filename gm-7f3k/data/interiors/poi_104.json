@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_104",
   "title": "Fort Armistead (Hawkins Point) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Fort Armistead (Hawkins Point) (interior)",
     "zones": [
       {
-        "id": "park_gate",
+        "id": "PG",
         "name": "Park gate",
         "scene_feature": "Bollards and a chain across the old road, a faded park sign and a gravel pull-off.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "wooded_ravine",
+        "id": "WR",
         "name": "Wooded ravine",
         "scene_feature": "Steep wooded draw down toward the refinery fence; poison ivy and a muddy trail.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "shore_pier",
+        "id": "SP",
         "name": "Shoreline and fishing pier",
         "scene_feature": "Rip-rap shore and a short fishing pier looking at the dead Key Bridge.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "gun_battery",
+        "id": "GB",
         "name": "Gun battery plateau",
         "scene_feature": "Massive concrete gun emplacements on the bluff, grass-topped and open to the wind.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "picnic_shelter",
+        "id": "PS",
         "name": "Picnic shelter",
         "scene_feature": "Open shelter, tables and grills under oaks; a good lookout, a bad hiding place.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "park_road",
+        "id": "PR",
         "name": "Park road",
         "scene_feature": "Cracked loop road up the bluff, weeds in every seam, benches and a few fishermen's cars.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "magazine_bunker",
+        "id": "MB",
         "name": "Magazine bunker",
         "scene_feature": "Dark concrete bunker with iron doors, cool and dry, passages running back into the hill.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "fire_control_tower",
+        "id": "FCT",
         "name": "Fire-control tower",
         "scene_feature": "Concrete observation tower with narrow slits and a dark stair to the roof.",
         "layout": {
@@ -147,32 +147,32 @@
     ],
     "edges": [
       [
-        "park_road",
-        "shore_pier"
+        "PR",
+        "SP"
       ],
       [
-        "park_road",
-        "gun_battery"
+        "PR",
+        "GB"
       ],
       [
-        "park_road",
-        "picnic_shelter"
+        "PR",
+        "PS"
       ],
       [
-        "park_road",
-        "park_gate"
+        "PR",
+        "PG"
       ],
       [
-        "park_road",
-        "fire_control_tower"
+        "PR",
+        "FCT"
       ],
       [
-        "park_road",
-        "magazine_bunker"
+        "PR",
+        "MB"
       ],
       [
-        "wooded_ravine",
-        "gun_battery"
+        "WR",
+        "GB"
       ]
     ],
     "clocks": {
@@ -208,12 +208,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_104",
     "title": "Fort Armistead (Hawkins Point) (interior)",
     "zones": [
       {
-        "id": "park_gate",
+        "id": "PG",
         "name": "Park gate",
         "walk_order": 1,
         "scene_feature": "Bollards and a chain across the old road, a faded park sign and a gravel pull-off.",
@@ -238,14 +238,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_road",
+            "zone_id": "PR",
             "zone": "Park road",
             "text": "Wind in the oaks and a distant metallic clink."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_road",
+            "zone_id": "PR",
             "zone": "Park road",
             "text": "Toward the park road"
           }
@@ -270,7 +270,7 @@
         }
       },
       {
-        "id": "park_road",
+        "id": "PR",
         "name": "Park road",
         "walk_order": 2,
         "scene_feature": "Cracked loop road up the bluff, weeds in every seam, benches and a few fishermen's cars.",
@@ -295,39 +295,39 @@
         ],
         "sounds": [
           {
-            "zone_id": "gun_battery",
+            "zone_id": "GB",
             "zone": "Gun battery plateau",
             "text": "Wind over open concrete, and a voice, very faint, singing."
           }
         ],
         "exits": [
           {
-            "zone_id": "shore_pier",
+            "zone_id": "SP",
             "zone": "Shoreline and fishing pier",
             "text": "Toward shoreline and fishing pier"
           },
           {
-            "zone_id": "gun_battery",
+            "zone_id": "GB",
             "zone": "Gun battery plateau",
             "text": "Toward the gun battery plateau"
           },
           {
-            "zone_id": "picnic_shelter",
+            "zone_id": "PS",
             "zone": "Picnic shelter",
             "text": "Toward the picnic shelter"
           },
           {
-            "zone_id": "park_gate",
+            "zone_id": "PG",
             "zone": "Park gate",
             "text": "Toward the park gate"
           },
           {
-            "zone_id": "fire_control_tower",
+            "zone_id": "FCT",
             "zone": "Fire-control tower",
             "text": "Toward the fire-control tower"
           },
           {
-            "zone_id": "magazine_bunker",
+            "zone_id": "MB",
             "zone": "Magazine bunker",
             "text": "Toward the magazine bunker"
           }
@@ -352,7 +352,7 @@
         }
       },
       {
-        "id": "gun_battery",
+        "id": "GB",
         "name": "Gun battery plateau",
         "walk_order": 3,
         "scene_feature": "Massive concrete gun emplacements on the bluff, grass-topped and open to the wind.",
@@ -377,19 +377,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_road",
+            "zone_id": "PR",
             "zone": "Park road",
             "text": "A dull clang from inside the hill, like a door."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_road",
+            "zone_id": "PR",
             "zone": "Park road",
             "text": "Toward the park road"
           },
           {
-            "zone_id": "wooded_ravine",
+            "zone_id": "WR",
             "zone": "Wooded ravine",
             "text": "Toward the wooded ravine"
           }
@@ -414,7 +414,7 @@
         }
       },
       {
-        "id": "magazine_bunker",
+        "id": "MB",
         "name": "Magazine bunker",
         "walk_order": 4,
         "scene_feature": "Dark concrete bunker with iron doors, cool and dry, passages running back into the hill.",
@@ -439,14 +439,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_road",
+            "zone_id": "PR",
             "zone": "Park road",
             "text": "Wind howling in the passage mouth."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_road",
+            "zone_id": "PR",
             "zone": "Park road",
             "text": "Toward the park road"
           }
@@ -471,7 +471,7 @@
         }
       },
       {
-        "id": "picnic_shelter",
+        "id": "PS",
         "name": "Picnic shelter",
         "walk_order": 5,
         "scene_feature": "Open shelter, tables and grills under oaks; a good lookout, a bad hiding place.",
@@ -496,14 +496,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_road",
+            "zone_id": "PR",
             "zone": "Park road",
             "text": "Footsteps scuffing leaves, near and then far."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_road",
+            "zone_id": "PR",
             "zone": "Park road",
             "text": "Toward the park road"
           }
@@ -528,7 +528,7 @@
         }
       },
       {
-        "id": "fire_control_tower",
+        "id": "FCT",
         "name": "Fire-control tower",
         "walk_order": 6,
         "scene_feature": "Concrete observation tower with narrow slits and a dark stair to the roof.",
@@ -553,14 +553,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_road",
+            "zone_id": "PR",
             "zone": "Park road",
             "text": "Wind in the slits and the whistle of a bird."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_road",
+            "zone_id": "PR",
             "zone": "Park road",
             "text": "Toward the park road"
           }
@@ -585,7 +585,7 @@
         }
       },
       {
-        "id": "shore_pier",
+        "id": "SP",
         "name": "Shoreline and fishing pier",
         "walk_order": 7,
         "scene_feature": "Rip-rap shore and a short fishing pier looking at the dead Key Bridge.",
@@ -610,14 +610,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_road",
+            "zone_id": "PR",
             "zone": "Park road",
             "text": "Wind and the clack of the pier planks."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_road",
+            "zone_id": "PR",
             "zone": "Park road",
             "text": "Toward the park road"
           }
@@ -642,7 +642,7 @@
         }
       },
       {
-        "id": "wooded_ravine",
+        "id": "WR",
         "name": "Wooded ravine",
         "walk_order": 8,
         "scene_feature": "Steep wooded draw down toward the refinery fence; poison ivy and a muddy trail.",
@@ -667,14 +667,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "gun_battery",
+            "zone_id": "GB",
             "zone": "Gun battery plateau",
             "text": "Branches clacking and a slow dragging sound in the brush."
           }
         ],
         "exits": [
           {
-            "zone_id": "gun_battery",
+            "zone_id": "GB",
             "zone": "Gun battery plateau",
             "text": "Toward the gun battery plateau"
           }
@@ -711,14 +711,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "wooded_ravine",
-          "shore_pier",
-          "gun_battery",
-          "picnic_shelter",
-          "park_road",
-          "magazine_bunker",
-          "park_gate",
-          "fire_control_tower"
+          "WR",
+          "SP",
+          "GB",
+          "PS",
+          "PR",
+          "MB",
+          "PG",
+          "FCT"
         ]
       }
     ],

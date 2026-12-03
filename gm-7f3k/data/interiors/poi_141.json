@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_141",
   "title": "Chick Webb Recreation Center (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Chick Webb Recreation Center (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby and front desk",
         "scene_feature": "Front desk, bulletin boards and the main doors.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "locker_rooms",
+        "id": "LR",
         "name": "Locker rooms",
         "scene_feature": "Benches, steel lockers and a damp tile floor.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "equipment_storage",
+        "id": "ES",
         "name": "Equipment storage",
         "scene_feature": "Cages of balls, mats, folding tables and a trophy case.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "rec_offices",
+        "id": "RO",
         "name": "Offices",
         "scene_feature": "Program schedules, a first-aid kit and a petty-cash box.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "main_gym",
+        "id": "MG",
         "name": "Main gym",
         "scene_feature": "Basketball court, folding bleachers and a scoreboard stuck at 0-0.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "multipurpose_room",
+        "id": "MR",
         "name": "Pool hall",
         "scene_feature": "Memorial pool: still cloudy water, folding cots on the deck, tiled walls, a lifeguard chair.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "snack_bar",
+        "id": "SB",
         "name": "Snack bar and kitchen",
         "scene_feature": "Counter, a dead fridge and a soda machine.",
         "layout": {
@@ -130,28 +130,28 @@
     ],
     "edges": [
       [
-        "lobby",
-        "main_gym"
+        "LOB",
+        "MG"
       ],
       [
-        "lobby",
-        "multipurpose_room"
+        "LOB",
+        "MR"
       ],
       [
-        "lobby",
-        "snack_bar"
+        "LOB",
+        "SB"
       ],
       [
-        "main_gym",
-        "locker_rooms"
+        "MG",
+        "LR"
       ],
       [
-        "main_gym",
-        "equipment_storage"
+        "MG",
+        "ES"
       ],
       [
-        "main_gym",
-        "rec_offices"
+        "MG",
+        "RO"
       ]
     ],
     "clocks": {
@@ -187,12 +187,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_141",
     "title": "Chick Webb Recreation Center (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby and front desk",
         "walk_order": 1,
         "scene_feature": "Front desk, bulletin boards and the main doors.",
@@ -225,24 +225,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "A slow thump from the gym, like a ball bouncing once."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "Through to main gym"
           },
           {
-            "zone_id": "multipurpose_room",
+            "zone_id": "MR",
             "zone": "Pool hall",
             "text": "Through to pool hall"
           },
           {
-            "zone_id": "snack_bar",
+            "zone_id": "SB",
             "zone": "Snack bar and kitchen",
             "text": "Through to snack bar"
           }
@@ -267,7 +267,7 @@
         }
       },
       {
-        "id": "main_gym",
+        "id": "MG",
         "name": "Main gym",
         "walk_order": 2,
         "scene_feature": "Basketball court, folding bleachers and a scoreboard stuck at 0-0.",
@@ -300,29 +300,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and front desk",
             "text": "The pool hall's door lets out a damp, hollow echo."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and front desk",
             "text": "Through to lobby"
           },
           {
-            "zone_id": "equipment_storage",
+            "zone_id": "ES",
             "zone": "Equipment storage",
             "text": "Through to equipment storage"
           },
           {
-            "zone_id": "locker_rooms",
+            "zone_id": "LR",
             "zone": "Locker rooms",
             "text": "Through to locker rooms"
           },
           {
-            "zone_id": "rec_offices",
+            "zone_id": "RO",
             "zone": "Offices",
             "text": "Through to offices"
           }
@@ -347,7 +347,7 @@
         }
       },
       {
-        "id": "locker_rooms",
+        "id": "LR",
         "name": "Locker rooms",
         "walk_order": 3,
         "scene_feature": "Benches, steel lockers and a damp tile floor.",
@@ -372,14 +372,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "Dripping water and a slow gurgle."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "Through to main gym"
           }
@@ -404,7 +404,7 @@
         }
       },
       {
-        "id": "equipment_storage",
+        "id": "ES",
         "name": "Equipment storage",
         "walk_order": 4,
         "scene_feature": "Cages of balls, mats, folding tables and a trophy case.",
@@ -429,14 +429,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "A mouse-like skittering in the shelves."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "Through to main gym"
           }
@@ -461,7 +461,7 @@
         }
       },
       {
-        "id": "rec_offices",
+        "id": "RO",
         "name": "Offices",
         "walk_order": 5,
         "scene_feature": "Program schedules, a first-aid kit and a petty-cash box.",
@@ -486,14 +486,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "Quiet. A clock is stopped on the wall."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "Through to main gym"
           }
@@ -518,7 +518,7 @@
         }
       },
       {
-        "id": "multipurpose_room",
+        "id": "MR",
         "name": "Pool hall",
         "walk_order": 6,
         "scene_feature": "Memorial pool: still cloudy water, folding cots on the deck, tiled walls, a lifeguard chair.",
@@ -551,14 +551,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and front desk",
             "text": "Water lapping softly against the tile."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and front desk",
             "text": "Through to lobby"
           }
@@ -583,7 +583,7 @@
         }
       },
       {
-        "id": "snack_bar",
+        "id": "SB",
         "name": "Snack bar and kitchen",
         "walk_order": 7,
         "scene_feature": "Counter, a dead fridge and a soda machine.",
@@ -608,14 +608,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and front desk",
             "text": "Flies buzzing at the fridge."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and front desk",
             "text": "Through to lobby"
           }
@@ -652,13 +652,13 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "locker_rooms",
-          "equipment_storage",
-          "rec_offices",
-          "main_gym",
-          "multipurpose_room",
-          "lobby",
-          "snack_bar"
+          "LR",
+          "ES",
+          "RO",
+          "MG",
+          "MR",
+          "LOB",
+          "SB"
         ]
       }
     ],

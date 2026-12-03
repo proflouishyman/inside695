@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_168",
   "title": "LTC Melvin H. Cade Armory (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "LTC Melvin H. Cade Armory (interior)",
     "zones": [
       {
-        "id": "yard",
+        "id": "YAR",
         "name": "Motor pool yard",
         "scene_feature": "Fenced gravel motor pool behind a chain-link gate, a guard hut, trucks on blocks and a stack of sandbags.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Vehicle bay",
         "scene_feature": "Roll-up vehicle doors, a deuce-and-a-half and two Humvees (or their empty stalls), tool chests and a fuel point.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "records_room",
+        "id": "RR",
         "name": "Arms room",
         "scene_feature": "Steel cage door, rifle racks, a sign-out ledger and a wall of ammunition cans (what is left of them).",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "office_closet",
+        "id": "OC",
         "name": "Supply cage",
         "scene_feature": "Wire cage of cots, helmets, field gear, MRE cases and cleaning kits.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "front_office",
+        "id": "FO",
         "name": "Orderly room",
         "scene_feature": "Desks, a flag, a duty roster and an unit crest above a dead radio.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "warehouse_floor",
+        "id": "WF",
         "name": "Drill hall",
         "scene_feature": "Vast drill hall with a high arched roof, a basketball hoop, folding cots in rows and long shadows.",
         "layout": {
@@ -113,28 +113,28 @@
     ],
     "edges": [
       [
-        "yard",
-        "front_office"
+        "YAR",
+        "FO"
       ],
       [
-        "yard",
-        "warehouse_floor"
+        "YAR",
+        "WF"
       ],
       [
-        "front_office",
-        "office_closet"
+        "FO",
+        "OC"
       ],
       [
-        "office_closet",
-        "records_room"
+        "OC",
+        "RR"
       ],
       [
-        "loading_dock",
-        "warehouse_floor"
+        "LD",
+        "WF"
       ],
       [
-        "loading_dock",
-        "records_room"
+        "LD",
+        "RR"
       ]
     ],
     "clocks": {
@@ -170,12 +170,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_168",
     "title": "LTC Melvin H. Cade Armory (interior)",
     "zones": [
       {
-        "id": "yard",
+        "id": "YAR",
         "name": "Motor pool yard",
         "walk_order": 1,
         "scene_feature": "Fenced gravel motor pool behind a chain-link gate, a guard hut, trucks on blocks and a stack of sandbags.",
@@ -208,19 +208,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Orderly room",
             "text": "A faint dry sound carries from orderly room."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Orderly room",
             "text": "Through to Orderly room"
           },
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "Drill hall",
             "text": "Through to Drill hall"
           }
@@ -245,7 +245,7 @@
         }
       },
       {
-        "id": "front_office",
+        "id": "FO",
         "name": "Orderly room",
         "walk_order": 2,
         "scene_feature": "Desks, a flag, a duty roster and an unit crest above a dead radio.",
@@ -278,19 +278,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "office_closet",
+            "zone_id": "OC",
             "zone": "Supply cage",
             "text": "A faint dry sound carries from supply cage."
           }
         ],
         "exits": [
           {
-            "zone_id": "office_closet",
+            "zone_id": "OC",
             "zone": "Supply cage",
             "text": "Through to Supply cage"
           },
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Motor pool yard",
             "text": "Motor pool yard"
           }
@@ -315,7 +315,7 @@
         }
       },
       {
-        "id": "office_closet",
+        "id": "OC",
         "name": "Supply cage",
         "walk_order": 3,
         "scene_feature": "Wire cage of cots, helmets, field gear, MRE cases and cleaning kits.",
@@ -348,19 +348,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Orderly room",
             "text": "A faint dry sound carries from orderly room."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Orderly room",
             "text": "Through to Orderly room"
           },
           {
-            "zone_id": "records_room",
+            "zone_id": "RR",
             "zone": "Arms room",
             "text": "Through to Arms room"
           }
@@ -385,7 +385,7 @@
         }
       },
       {
-        "id": "records_room",
+        "id": "RR",
         "name": "Arms room",
         "walk_order": 4,
         "scene_feature": "Steel cage door, rifle racks, a sign-out ledger and a wall of ammunition cans (what is left of them).",
@@ -418,19 +418,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Vehicle bay",
             "text": "A faint dry sound carries from vehicle bay."
           }
         ],
         "exits": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Vehicle bay",
             "text": "Through to Vehicle bay"
           },
           {
-            "zone_id": "office_closet",
+            "zone_id": "OC",
             "zone": "Supply cage",
             "text": "Through to Supply cage"
           }
@@ -455,7 +455,7 @@
         }
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Vehicle bay",
         "walk_order": 5,
         "scene_feature": "Roll-up vehicle doors, a deuce-and-a-half and two Humvees (or their empty stalls), tool chests and a fuel point.",
@@ -488,19 +488,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "records_room",
+            "zone_id": "RR",
             "zone": "Arms room",
             "text": "A faint dry sound carries from arms room."
           }
         ],
         "exits": [
           {
-            "zone_id": "records_room",
+            "zone_id": "RR",
             "zone": "Arms room",
             "text": "Through to Arms room"
           },
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "Drill hall",
             "text": "Through to Drill hall"
           }
@@ -525,7 +525,7 @@
         }
       },
       {
-        "id": "warehouse_floor",
+        "id": "WF",
         "name": "Drill hall",
         "walk_order": 6,
         "scene_feature": "Vast drill hall with a high arched roof, a basketball hoop, folding cots in rows and long shadows.",
@@ -558,19 +558,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Vehicle bay",
             "text": "A faint dry sound carries from vehicle bay."
           }
         ],
         "exits": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Vehicle bay",
             "text": "Through to Vehicle bay"
           },
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Motor pool yard",
             "text": "Motor pool yard"
           }
@@ -607,12 +607,12 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "loading_dock",
-          "records_room",
-          "warehouse_floor",
-          "office_closet",
-          "front_office",
-          "yard"
+          "LD",
+          "RR",
+          "WF",
+          "OC",
+          "FO",
+          "YAR"
         ]
       }
     ],

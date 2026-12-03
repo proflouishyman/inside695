@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_146",
   "title": "Bayview rail yard (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Bayview rail yard (interior)",
     "zones": [
       {
-        "id": "yard_lot",
+        "id": "YL",
         "name": "Gate and lot",
         "scene_feature": "Fenced lot with a sliding gate, a few cars and floodlights.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "waterside",
+        "id": "WAT",
         "name": "Waterside edge",
         "scene_feature": "Bulkhead, mooring bollards and black water; a drifting crate.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "shed_a",
+        "id": "SHE",
         "name": "Shed A",
         "scene_feature": "Corrugated shed: pallets, hand trucks and a rusted forklift.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "loading_apron",
+        "id": "LA",
         "name": "Loading apron",
         "scene_feature": "Concrete apron with a gantry crane rail, containers and bollards.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "shed_b",
+        "id": "SB",
         "name": "Shed B",
         "scene_feature": "Long shed with stacked crates and a rotting tarp.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "signal_cabin",
+        "id": "SC",
         "name": "Signal cabin",
         "scene_feature": "Tiny cabin with a lever frame, a stove and a log book.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "yard_tracks",
+        "id": "YT",
         "name": "Track lanes",
         "scene_feature": "Parallel tracks, switches, parked wagons and cinders.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "gatehouse",
+        "id": "GAT",
         "name": "Gatehouse",
         "scene_feature": "Guard desk, a gate controller, a kettle and a time clock.",
         "layout": {
@@ -147,40 +147,40 @@
     ],
     "edges": [
       [
-        "yard_lot",
-        "gatehouse"
+        "YL",
+        "GAT"
       ],
       [
-        "yard_lot",
-        "yard_tracks"
+        "YL",
+        "YT"
       ],
       [
-        "yard_tracks",
-        "loading_apron"
+        "YT",
+        "LA"
       ],
       [
-        "yard_tracks",
-        "shed_a"
+        "YT",
+        "SHE"
       ],
       [
-        "yard_tracks",
-        "shed_b"
+        "YT",
+        "SB"
       ],
       [
-        "yard_tracks",
-        "signal_cabin"
+        "YT",
+        "SC"
       ],
       [
-        "loading_apron",
-        "waterside"
+        "LA",
+        "WAT"
       ],
       [
-        "loading_apron",
-        "shed_a"
+        "LA",
+        "SHE"
       ],
       [
-        "loading_apron",
-        "shed_b"
+        "LA",
+        "SB"
       ]
     ],
     "clocks": {
@@ -216,12 +216,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_146",
     "title": "Bayview rail yard (interior)",
     "zones": [
       {
-        "id": "yard_lot",
+        "id": "YL",
         "name": "Gate and lot",
         "walk_order": 1,
         "scene_feature": "Fenced lot with a sliding gate, a few cars and floodlights.",
@@ -246,19 +246,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "gatehouse",
+            "zone_id": "GAT",
             "zone": "Gatehouse",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "gatehouse",
+            "zone_id": "GAT",
             "zone": "Gatehouse",
             "text": "Way to Gatehouse"
           },
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Track lanes",
             "text": "Way to Track lanes"
           }
@@ -283,7 +283,7 @@
         }
       },
       {
-        "id": "gatehouse",
+        "id": "GAT",
         "name": "Gatehouse",
         "walk_order": 2,
         "scene_feature": "Guard desk, a gate controller, a kettle and a time clock.",
@@ -308,14 +308,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_lot",
+            "zone_id": "YL",
             "zone": "Gate and lot",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_lot",
+            "zone_id": "YL",
             "zone": "Gate and lot",
             "text": "Way to Gate and lot"
           }
@@ -340,7 +340,7 @@
         }
       },
       {
-        "id": "yard_tracks",
+        "id": "YT",
         "name": "Track lanes",
         "walk_order": 3,
         "scene_feature": "Parallel tracks, switches, parked wagons and cinders.",
@@ -365,34 +365,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_lot",
+            "zone_id": "YL",
             "zone": "Gate and lot",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_lot",
+            "zone_id": "YL",
             "zone": "Gate and lot",
             "text": "Way to Gate and lot"
           },
           {
-            "zone_id": "loading_apron",
+            "zone_id": "LA",
             "zone": "Loading apron",
             "text": "Way to Loading apron"
           },
           {
-            "zone_id": "shed_a",
+            "zone_id": "SHE",
             "zone": "Shed A",
             "text": "Way to Shed A"
           },
           {
-            "zone_id": "shed_b",
+            "zone_id": "SB",
             "zone": "Shed B",
             "text": "Way to Shed B"
           },
           {
-            "zone_id": "signal_cabin",
+            "zone_id": "SC",
             "zone": "Signal cabin",
             "text": "Way to Signal cabin"
           }
@@ -417,7 +417,7 @@
         }
       },
       {
-        "id": "loading_apron",
+        "id": "LA",
         "name": "Loading apron",
         "walk_order": 4,
         "scene_feature": "Concrete apron with a gantry crane rail, containers and bollards.",
@@ -442,29 +442,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Track lanes",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Track lanes",
             "text": "Way to Track lanes"
           },
           {
-            "zone_id": "waterside",
+            "zone_id": "WAT",
             "zone": "Waterside edge",
             "text": "Way to Waterside edge"
           },
           {
-            "zone_id": "shed_a",
+            "zone_id": "SHE",
             "zone": "Shed A",
             "text": "Way to Shed A"
           },
           {
-            "zone_id": "shed_b",
+            "zone_id": "SB",
             "zone": "Shed B",
             "text": "Way to Shed B"
           }
@@ -489,7 +489,7 @@
         }
       },
       {
-        "id": "shed_a",
+        "id": "SHE",
         "name": "Shed A",
         "walk_order": 5,
         "scene_feature": "Corrugated shed: pallets, hand trucks and a rusted forklift.",
@@ -514,19 +514,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Track lanes",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Track lanes",
             "text": "Way to Track lanes"
           },
           {
-            "zone_id": "loading_apron",
+            "zone_id": "LA",
             "zone": "Loading apron",
             "text": "Way to Loading apron"
           }
@@ -551,7 +551,7 @@
         }
       },
       {
-        "id": "shed_b",
+        "id": "SB",
         "name": "Shed B",
         "walk_order": 6,
         "scene_feature": "Long shed with stacked crates and a rotting tarp.",
@@ -576,19 +576,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Track lanes",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Track lanes",
             "text": "Way to Track lanes"
           },
           {
-            "zone_id": "loading_apron",
+            "zone_id": "LA",
             "zone": "Loading apron",
             "text": "Way to Loading apron"
           }
@@ -613,7 +613,7 @@
         }
       },
       {
-        "id": "signal_cabin",
+        "id": "SC",
         "name": "Signal cabin",
         "walk_order": 7,
         "scene_feature": "Tiny cabin with a lever frame, a stove and a log book.",
@@ -638,14 +638,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Track lanes",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Track lanes",
             "text": "Way to Track lanes"
           }
@@ -670,7 +670,7 @@
         }
       },
       {
-        "id": "waterside",
+        "id": "WAT",
         "name": "Waterside edge",
         "walk_order": 8,
         "scene_feature": "Bulkhead, mooring bollards and black water; a drifting crate.",
@@ -695,14 +695,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "loading_apron",
+            "zone_id": "LA",
             "zone": "Loading apron",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "loading_apron",
+            "zone_id": "LA",
             "zone": "Loading apron",
             "text": "Way to Loading apron"
           }
@@ -739,14 +739,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "waterside",
-          "shed_a",
-          "loading_apron",
-          "shed_b",
-          "signal_cabin",
-          "yard_tracks",
-          "gatehouse",
-          "yard_lot"
+          "WAT",
+          "SHE",
+          "LA",
+          "SB",
+          "SC",
+          "YT",
+          "GAT",
+          "YL"
         ]
       }
     ],

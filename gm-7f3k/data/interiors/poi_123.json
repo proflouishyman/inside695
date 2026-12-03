@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_123",
   "title": "Target, Canton Crossing (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Target, Canton Crossing (interior)",
     "zones": [
       {
-        "id": "entrance",
+        "id": "ENT",
         "name": "Entrance",
         "scene_feature": "Carts, sliding doors and a smashed panel.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "scene_feature": "Restrooms on the west wall with a drinking fountain and a mop closet.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "apparel",
+        "id": "APP",
         "name": "Apparel",
         "scene_feature": "Racks of clothes, fitting rooms and shoes.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "home_goods",
+        "id": "HG",
         "name": "Home and decor",
         "scene_feature": "Bedding, kitchenware and furniture displays.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "toys",
+        "id": "TOY",
         "name": "Toys and sports",
         "scene_feature": "Brightly coloured aisles of toys, bikes and a seasonal endcap.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "pharmacy",
+        "id": "PHA",
         "name": "Pharmacy and clinic",
         "scene_feature": "Pharmacy counter behind a grille, photo kiosk and a small clinic.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "grocery",
+        "id": "GRO",
         "name": "Grocery",
         "scene_feature": "Long aisles, mostly looted; a few cans remain.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "frozen_dairy",
+        "id": "FD",
         "name": "Frozen and dairy",
         "scene_feature": "Dead cooler cases with a sour smell.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "electronics",
+        "id": "ELE",
         "name": "Electronics",
         "scene_feature": "Locked glass cases and dark TV walls.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "beauty_health",
+        "id": "BH",
         "name": "Beauty and health",
         "scene_feature": "Mirrored displays and picked-over shelves.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "stockroom",
+        "id": "STO",
         "name": "Stockroom",
         "scene_feature": "Tall steel shelving, pallets and a fixed ladder to the roof hatch.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "receiving_dock",
+        "id": "RD",
         "name": "Receiving dock",
         "scene_feature": "Roll-up docks, a compactor and pallet jacks.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "manager_office",
+        "id": "MO",
         "name": "Manager's office",
         "scene_feature": "Safe, CCTV monitors and a break room next door.",
         "layout": {
@@ -230,7 +230,7 @@
         "exits": []
       },
       {
-        "id": "exit",
+        "id": "EXI",
         "name": "Exit lane",
         "scene_feature": "Security gates and a service desk.",
         "layout": {
@@ -247,7 +247,7 @@
         "exits": []
       },
       {
-        "id": "checkouts",
+        "id": "CHE",
         "name": "Checkouts",
         "scene_feature": "Rows of registers and self-checkout.",
         "layout": {
@@ -264,7 +264,7 @@
         "exits": []
       },
       {
-        "id": "seasonal",
+        "id": "SEA",
         "name": "Garden and seasonal",
         "scene_feature": "Patio sets, soil bags and a fenced garden corner.",
         "layout": {
@@ -281,7 +281,7 @@
         "exits": []
       },
       {
-        "id": "roof_west",
+        "id": "RW",
         "name": "West roof",
         "scene_feature": "Gravel roof with vents and a parapet.",
         "layout": {
@@ -298,7 +298,7 @@
         "exits": []
       },
       {
-        "id": "roof_hvac",
+        "id": "RH",
         "name": "HVAC roof",
         "scene_feature": "Rooftop units, a roof hatch and a ladder down.",
         "layout": {
@@ -315,7 +315,7 @@
         "exits": []
       },
       {
-        "id": "roof_east",
+        "id": "RE",
         "name": "East roof",
         "scene_feature": "Gravel roof, skylights and a sign structure.",
         "layout": {
@@ -334,96 +334,96 @@
     ],
     "edges": [
       [
-        "restrooms",
-        "apparel"
+        "RES",
+        "APP"
       ],
       [
-        "apparel",
-        "home_goods"
+        "APP",
+        "HG"
       ],
       [
-        "home_goods",
-        "toys"
+        "HG",
+        "TOY"
       ],
       [
-        "toys",
-        "pharmacy"
+        "TOY",
+        "PHA"
       ],
       [
-        "grocery",
-        "frozen_dairy"
+        "GRO",
+        "FD"
       ],
       [
-        "frozen_dairy",
-        "electronics"
+        "FD",
+        "ELE"
       ],
       [
-        "electronics",
-        "beauty_health"
+        "ELE",
+        "BH"
       ],
       [
-        "pharmacy",
-        "beauty_health"
+        "PHA",
+        "BH"
       ],
       [
-        "apparel",
-        "grocery"
+        "APP",
+        "GRO"
       ],
       [
-        "exit",
-        "checkouts"
+        "EXI",
+        "CHE"
       ],
       [
-        "checkouts",
-        "entrance"
+        "CHE",
+        "ENT"
       ],
       [
-        "entrance",
-        "seasonal"
+        "ENT",
+        "SEA"
       ],
       [
-        "exit",
-        "grocery"
+        "EXI",
+        "GRO"
       ],
       [
-        "checkouts",
-        "frozen_dairy"
+        "CHE",
+        "FD"
       ],
       [
-        "entrance",
-        "electronics"
+        "ENT",
+        "ELE"
       ],
       [
-        "seasonal",
-        "beauty_health"
+        "SEA",
+        "BH"
       ],
       [
-        "pharmacy",
-        "stockroom"
+        "PHA",
+        "STO"
       ],
       [
-        "beauty_health",
-        "manager_office"
+        "BH",
+        "MO"
       ],
       [
-        "stockroom",
-        "receiving_dock"
+        "STO",
+        "RD"
       ],
       [
-        "receiving_dock",
-        "manager_office"
+        "RD",
+        "MO"
       ],
       [
-        "stockroom",
-        "roof_hvac"
+        "STO",
+        "RH"
       ],
       [
-        "roof_west",
-        "roof_hvac"
+        "RW",
+        "RH"
       ],
       [
-        "roof_hvac",
-        "roof_east"
+        "RH",
+        "RE"
       ]
     ],
     "clocks": {
@@ -459,12 +459,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_123",
     "title": "Target, Canton Crossing (interior)",
     "zones": [
       {
-        "id": "entrance",
+        "id": "ENT",
         "name": "Entrance",
         "walk_order": 1,
         "scene_feature": "Carts, sliding doors and a smashed panel.",
@@ -489,24 +489,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "Wind worrying a loose plastic bag."
           }
         ],
         "exits": [
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "Way to Checkouts"
           },
           {
-            "zone_id": "seasonal",
+            "zone_id": "SEA",
             "zone": "Garden and seasonal",
             "text": "Way to Garden and seasonal"
           },
           {
-            "zone_id": "electronics",
+            "zone_id": "ELE",
             "zone": "Electronics",
             "text": "Way to Electronics"
           }
@@ -532,7 +532,7 @@
         }
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "walk_order": 2,
         "scene_feature": "Restrooms on the west wall with a drinking fountain and a mop closet.",
@@ -557,14 +557,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "apparel",
+            "zone_id": "APP",
             "zone": "Apparel",
             "text": "A slow drip somewhere behind the wall."
           }
         ],
         "exits": [
           {
-            "zone_id": "apparel",
+            "zone_id": "APP",
             "zone": "Apparel",
             "text": "Way to Apparel"
           }
@@ -590,7 +590,7 @@
         }
       },
       {
-        "id": "apparel",
+        "id": "APP",
         "name": "Apparel",
         "walk_order": 3,
         "scene_feature": "Racks of clothes, fitting rooms and shoes.",
@@ -615,24 +615,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "restrooms",
+            "zone_id": "RES",
             "zone": "Restrooms",
             "text": "A hanger skittering on tile."
           }
         ],
         "exits": [
           {
-            "zone_id": "restrooms",
+            "zone_id": "RES",
             "zone": "Restrooms",
             "text": "Way to Restrooms"
           },
           {
-            "zone_id": "home_goods",
+            "zone_id": "HG",
             "zone": "Home and decor",
             "text": "Way to Home and decor"
           },
           {
-            "zone_id": "grocery",
+            "zone_id": "GRO",
             "zone": "Grocery",
             "text": "Way to Grocery"
           }
@@ -658,7 +658,7 @@
         }
       },
       {
-        "id": "home_goods",
+        "id": "HG",
         "name": "Home and decor",
         "walk_order": 4,
         "scene_feature": "Bedding, kitchenware and furniture displays.",
@@ -683,19 +683,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "apparel",
+            "zone_id": "APP",
             "zone": "Apparel",
             "text": "The ceiling ticking, tin on tin."
           }
         ],
         "exits": [
           {
-            "zone_id": "apparel",
+            "zone_id": "APP",
             "zone": "Apparel",
             "text": "Way to Apparel"
           },
           {
-            "zone_id": "toys",
+            "zone_id": "TOY",
             "zone": "Toys and sports",
             "text": "Way to Toys and sports"
           }
@@ -721,7 +721,7 @@
         }
       },
       {
-        "id": "toys",
+        "id": "TOY",
         "name": "Toys and sports",
         "walk_order": 5,
         "scene_feature": "Brightly coloured aisles of toys, bikes and a seasonal endcap.",
@@ -746,19 +746,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "home_goods",
+            "zone_id": "HG",
             "zone": "Home and decor",
             "text": "A toy chirping and stuttering as its battery fades."
           }
         ],
         "exits": [
           {
-            "zone_id": "home_goods",
+            "zone_id": "HG",
             "zone": "Home and decor",
             "text": "Way to Home and decor"
           },
           {
-            "zone_id": "pharmacy",
+            "zone_id": "PHA",
             "zone": "Pharmacy and clinic",
             "text": "Way to Pharmacy and clinic"
           }
@@ -784,7 +784,7 @@
         }
       },
       {
-        "id": "pharmacy",
+        "id": "PHA",
         "name": "Pharmacy and clinic",
         "walk_order": 6,
         "scene_feature": "Pharmacy counter behind a grille, photo kiosk and a small clinic.",
@@ -809,24 +809,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "toys",
+            "zone_id": "TOY",
             "zone": "Toys and sports",
             "text": "A faint rattle of pills in a bottle as the floor shifts."
           }
         ],
         "exits": [
           {
-            "zone_id": "toys",
+            "zone_id": "TOY",
             "zone": "Toys and sports",
             "text": "Way to Toys and sports"
           },
           {
-            "zone_id": "beauty_health",
+            "zone_id": "BH",
             "zone": "Beauty and health",
             "text": "Way to Beauty and health"
           },
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Stockroom",
             "text": "Way to Stockroom"
           }
@@ -852,7 +852,7 @@
         }
       },
       {
-        "id": "grocery",
+        "id": "GRO",
         "name": "Grocery",
         "walk_order": 7,
         "scene_feature": "Long aisles, mostly looted; a few cans remain.",
@@ -877,24 +877,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "frozen_dairy",
+            "zone_id": "FD",
             "zone": "Frozen and dairy",
             "text": "Slow, uneven shuffling from the next aisle."
           }
         ],
         "exits": [
           {
-            "zone_id": "frozen_dairy",
+            "zone_id": "FD",
             "zone": "Frozen and dairy",
             "text": "Way to Frozen and dairy"
           },
           {
-            "zone_id": "apparel",
+            "zone_id": "APP",
             "zone": "Apparel",
             "text": "Way to Apparel"
           },
           {
-            "zone_id": "exit",
+            "zone_id": "EXI",
             "zone": "Exit lane",
             "text": "Way to Exit lane"
           }
@@ -920,7 +920,7 @@
         }
       },
       {
-        "id": "frozen_dairy",
+        "id": "FD",
         "name": "Frozen and dairy",
         "walk_order": 8,
         "scene_feature": "Dead cooler cases with a sour smell.",
@@ -945,24 +945,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "grocery",
+            "zone_id": "GRO",
             "zone": "Grocery",
             "text": "Condensation dripping into a puddle."
           }
         ],
         "exits": [
           {
-            "zone_id": "grocery",
+            "zone_id": "GRO",
             "zone": "Grocery",
             "text": "Way to Grocery"
           },
           {
-            "zone_id": "electronics",
+            "zone_id": "ELE",
             "zone": "Electronics",
             "text": "Way to Electronics"
           },
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "Way to Checkouts"
           }
@@ -988,7 +988,7 @@
         }
       },
       {
-        "id": "electronics",
+        "id": "ELE",
         "name": "Electronics",
         "walk_order": 9,
         "scene_feature": "Locked glass cases and dark TV walls.",
@@ -1013,24 +1013,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "frozen_dairy",
+            "zone_id": "FD",
             "zone": "Frozen and dairy",
             "text": "Glass crunching softly under unseen weight."
           }
         ],
         "exits": [
           {
-            "zone_id": "frozen_dairy",
+            "zone_id": "FD",
             "zone": "Frozen and dairy",
             "text": "Way to Frozen and dairy"
           },
           {
-            "zone_id": "beauty_health",
+            "zone_id": "BH",
             "zone": "Beauty and health",
             "text": "Way to Beauty and health"
           },
           {
-            "zone_id": "entrance",
+            "zone_id": "ENT",
             "zone": "Entrance",
             "text": "Way to Entrance"
           }
@@ -1056,7 +1056,7 @@
         }
       },
       {
-        "id": "beauty_health",
+        "id": "BH",
         "name": "Beauty and health",
         "walk_order": 10,
         "scene_feature": "Mirrored displays and picked-over shelves.",
@@ -1081,29 +1081,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "electronics",
+            "zone_id": "ELE",
             "zone": "Electronics",
             "text": "A bottle rolling and clinking to a stop."
           }
         ],
         "exits": [
           {
-            "zone_id": "electronics",
+            "zone_id": "ELE",
             "zone": "Electronics",
             "text": "Way to Electronics"
           },
           {
-            "zone_id": "pharmacy",
+            "zone_id": "PHA",
             "zone": "Pharmacy and clinic",
             "text": "Way to Pharmacy and clinic"
           },
           {
-            "zone_id": "seasonal",
+            "zone_id": "SEA",
             "zone": "Garden and seasonal",
             "text": "Way to Garden and seasonal"
           },
           {
-            "zone_id": "manager_office",
+            "zone_id": "MO",
             "zone": "Manager's office",
             "text": "Way to Manager's office"
           }
@@ -1129,7 +1129,7 @@
         }
       },
       {
-        "id": "stockroom",
+        "id": "STO",
         "name": "Stockroom",
         "walk_order": 11,
         "scene_feature": "Tall steel shelving, pallets and a fixed ladder to the roof hatch.",
@@ -1154,24 +1154,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "pharmacy",
+            "zone_id": "PHA",
             "zone": "Pharmacy and clinic",
             "text": "A flashlight clicking off above."
           }
         ],
         "exits": [
           {
-            "zone_id": "pharmacy",
+            "zone_id": "PHA",
             "zone": "Pharmacy and clinic",
             "text": "Way to Pharmacy and clinic"
           },
           {
-            "zone_id": "receiving_dock",
+            "zone_id": "RD",
             "zone": "Receiving dock",
             "text": "Way to Receiving dock"
           },
           {
-            "zone_id": "roof_hvac",
+            "zone_id": "RH",
             "zone": "HVAC roof",
             "text": "Way to HVAC roof"
           }
@@ -1197,7 +1197,7 @@
         }
       },
       {
-        "id": "receiving_dock",
+        "id": "RD",
         "name": "Receiving dock",
         "walk_order": 12,
         "scene_feature": "Roll-up docks, a compactor and pallet jacks.",
@@ -1222,19 +1222,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Stockroom",
             "text": "Wind whistling through the door seams."
           }
         ],
         "exits": [
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Stockroom",
             "text": "Way to Stockroom"
           },
           {
-            "zone_id": "manager_office",
+            "zone_id": "MO",
             "zone": "Manager's office",
             "text": "Way to Manager's office"
           }
@@ -1260,7 +1260,7 @@
         }
       },
       {
-        "id": "manager_office",
+        "id": "MO",
         "name": "Manager's office",
         "walk_order": 13,
         "scene_feature": "Safe, CCTV monitors and a break room next door.",
@@ -1285,19 +1285,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "beauty_health",
+            "zone_id": "BH",
             "zone": "Beauty and health",
             "text": "Nothing, just the hum of your own pulse."
           }
         ],
         "exits": [
           {
-            "zone_id": "beauty_health",
+            "zone_id": "BH",
             "zone": "Beauty and health",
             "text": "Way to Beauty and health"
           },
           {
-            "zone_id": "receiving_dock",
+            "zone_id": "RD",
             "zone": "Receiving dock",
             "text": "Way to Receiving dock"
           }
@@ -1323,7 +1323,7 @@
         }
       },
       {
-        "id": "exit",
+        "id": "EXI",
         "name": "Exit lane",
         "walk_order": 14,
         "scene_feature": "Security gates and a service desk.",
@@ -1348,19 +1348,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "Receipts whispering across the floor."
           }
         ],
         "exits": [
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "Way to Checkouts"
           },
           {
-            "zone_id": "grocery",
+            "zone_id": "GRO",
             "zone": "Grocery",
             "text": "Way to Grocery"
           }
@@ -1386,7 +1386,7 @@
         }
       },
       {
-        "id": "checkouts",
+        "id": "CHE",
         "name": "Checkouts",
         "walk_order": 15,
         "scene_feature": "Rows of registers and self-checkout.",
@@ -1411,24 +1411,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "exit",
+            "zone_id": "EXI",
             "zone": "Exit lane",
             "text": "A faint wet shifting under a belt."
           }
         ],
         "exits": [
           {
-            "zone_id": "exit",
+            "zone_id": "EXI",
             "zone": "Exit lane",
             "text": "Way to Exit lane"
           },
           {
-            "zone_id": "entrance",
+            "zone_id": "ENT",
             "zone": "Entrance",
             "text": "Way to Entrance"
           },
           {
-            "zone_id": "frozen_dairy",
+            "zone_id": "FD",
             "zone": "Frozen and dairy",
             "text": "Way to Frozen and dairy"
           }
@@ -1454,7 +1454,7 @@
         }
       },
       {
-        "id": "seasonal",
+        "id": "SEA",
         "name": "Garden and seasonal",
         "walk_order": 16,
         "scene_feature": "Patio sets, soil bags and a fenced garden corner.",
@@ -1479,19 +1479,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "entrance",
+            "zone_id": "ENT",
             "zone": "Entrance",
             "text": "Distant traffic of nothing, a hiss of wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "entrance",
+            "zone_id": "ENT",
             "zone": "Entrance",
             "text": "Way to Entrance"
           },
           {
-            "zone_id": "beauty_health",
+            "zone_id": "BH",
             "zone": "Beauty and health",
             "text": "Way to Beauty and health"
           }
@@ -1517,7 +1517,7 @@
         }
       },
       {
-        "id": "roof_west",
+        "id": "RW",
         "name": "West roof",
         "walk_order": 17,
         "scene_feature": "Gravel roof with vents and a parapet.",
@@ -1542,14 +1542,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "roof_hvac",
+            "zone_id": "RH",
             "zone": "HVAC roof",
             "text": "Wind, gulls, nothing else."
           }
         ],
         "exits": [
           {
-            "zone_id": "roof_hvac",
+            "zone_id": "RH",
             "zone": "HVAC roof",
             "text": "Way to HVAC roof"
           }
@@ -1575,7 +1575,7 @@
         }
       },
       {
-        "id": "roof_hvac",
+        "id": "RH",
         "name": "HVAC roof",
         "walk_order": 18,
         "scene_feature": "Rooftop units, a roof hatch and a ladder down.",
@@ -1600,24 +1600,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Stockroom",
             "text": "Metal ticking in the heat."
           }
         ],
         "exits": [
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Stockroom",
             "text": "Way to Stockroom"
           },
           {
-            "zone_id": "roof_west",
+            "zone_id": "RW",
             "zone": "West roof",
             "text": "Way to West roof"
           },
           {
-            "zone_id": "roof_east",
+            "zone_id": "RE",
             "zone": "East roof",
             "text": "Way to East roof"
           }
@@ -1643,7 +1643,7 @@
         }
       },
       {
-        "id": "roof_east",
+        "id": "RE",
         "name": "East roof",
         "walk_order": 19,
         "scene_feature": "Gravel roof, skylights and a sign structure.",
@@ -1668,14 +1668,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "roof_hvac",
+            "zone_id": "RH",
             "zone": "HVAC roof",
             "text": "Birds flushing in the wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "roof_hvac",
+            "zone_id": "RH",
             "zone": "HVAC roof",
             "text": "Way to HVAC roof"
           }
@@ -1713,22 +1713,22 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "restrooms",
-          "apparel",
-          "home_goods",
-          "toys",
-          "pharmacy",
-          "stockroom",
-          "receiving_dock",
-          "grocery",
-          "frozen_dairy",
-          "electronics",
-          "beauty_health",
-          "manager_office",
-          "exit",
-          "checkouts",
-          "entrance",
-          "seasonal"
+          "RES",
+          "APP",
+          "HG",
+          "TOY",
+          "PHA",
+          "STO",
+          "RD",
+          "GRO",
+          "FD",
+          "ELE",
+          "BH",
+          "MO",
+          "EXI",
+          "CHE",
+          "ENT",
+          "SEA"
         ]
       },
       {
@@ -1739,9 +1739,9 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "roof_west",
-          "roof_hvac",
-          "roof_east"
+          "RW",
+          "RH",
+          "RE"
         ]
       }
     ],

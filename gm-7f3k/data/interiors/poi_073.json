@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_073",
   "title": "Canton neighborhood restaurant (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Canton neighborhood restaurant (interior)",
     "zones": [
       {
-        "id": "shop",
+        "id": "SHO",
         "name": "Dining room and bar",
         "scene_feature": "Six small tables, a bar, a pass-through to the kitchen and a street window.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "back_yard",
+        "id": "BY",
         "name": "Back yard",
         "scene_feature": "Walled yard with a shed, a back gate and a fire-escape ladder.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "storeroom",
+        "id": "STO",
         "name": "Kitchen and walk-in cooler",
         "scene_feature": "Narrow line kitchen, a dry store, the walk-in cooler and the back door to the yard.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "flat_entry",
+        "id": "FE",
         "name": "Flat entry and stair foot",
         "scene_feature": "Narrow hall with mailboxes and the stair up to the flat.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "flat_bath",
+        "id": "FB",
         "name": "Bathroom",
         "scene_feature": "Clawfoot tub, mildewed tile and a small window.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "flat_bedroom",
+        "id": "FLB",
         "name": "Bedroom",
         "scene_feature": "Iron bed, a closet and a window over the yard.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "flat_landing",
+        "id": "FL",
         "name": "Flat landing",
         "scene_feature": "Top of the stairs, coats on hooks and a door to the flat.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "flat_living",
+        "id": "FLL",
         "name": "Living room and kitchenette",
         "scene_feature": "Sofa, a small kitchen and a bay window over the street.",
         "layout": {
@@ -147,36 +147,36 @@
     ],
     "edges": [
       [
-        "shop",
-        "flat_entry"
+        "SHO",
+        "FE"
       ],
       [
-        "shop",
-        "storeroom"
+        "SHO",
+        "STO"
       ],
       [
-        "storeroom",
-        "back_yard"
+        "STO",
+        "BY"
       ],
       [
-        "storeroom",
-        "flat_entry"
+        "STO",
+        "FE"
       ],
       [
-        "flat_entry",
-        "flat_landing"
+        "FE",
+        "FL"
       ],
       [
-        "flat_landing",
-        "flat_living"
+        "FL",
+        "FLL"
       ],
       [
-        "flat_landing",
-        "flat_bath"
+        "FL",
+        "FB"
       ],
       [
-        "flat_living",
-        "flat_bedroom"
+        "FLL",
+        "FLB"
       ]
     ],
     "clocks": {
@@ -212,12 +212,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_073",
     "title": "Canton neighborhood restaurant (interior)",
     "zones": [
       {
-        "id": "shop",
+        "id": "SHO",
         "name": "Dining room and bar",
         "walk_order": 1,
         "scene_feature": "Six small tables, a bar, a pass-through to the kitchen and a street window.",
@@ -242,19 +242,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "flat_entry",
+            "zone_id": "FE",
             "zone": "Flat entry and stair foot",
             "text": "Slow shuffling and the clink of a plate from the kitchen."
           }
         ],
         "exits": [
           {
-            "zone_id": "flat_entry",
+            "zone_id": "FE",
             "zone": "Flat entry and stair foot",
             "text": "To Flat entry and stair foot"
           },
           {
-            "zone_id": "storeroom",
+            "zone_id": "STO",
             "zone": "Kitchen and walk-in cooler",
             "text": "To the Kitchen and walk-in cooler"
           }
@@ -279,7 +279,7 @@
         }
       },
       {
-        "id": "back_yard",
+        "id": "BY",
         "name": "Back yard",
         "walk_order": 2,
         "scene_feature": "Walled yard with a shed, a back gate and a fire-escape ladder.",
@@ -304,14 +304,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "storeroom",
+            "zone_id": "STO",
             "zone": "Kitchen and walk-in cooler",
             "text": "From the alley, a quick footstep that stops."
           }
         ],
         "exits": [
           {
-            "zone_id": "storeroom",
+            "zone_id": "STO",
             "zone": "Kitchen and walk-in cooler",
             "text": "To the Kitchen and walk-in cooler"
           }
@@ -336,7 +336,7 @@
         }
       },
       {
-        "id": "storeroom",
+        "id": "STO",
         "name": "Kitchen and walk-in cooler",
         "walk_order": 3,
         "scene_feature": "Narrow line kitchen, a dry store, the walk-in cooler and the back door to the yard.",
@@ -361,24 +361,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "shop",
+            "zone_id": "SHO",
             "zone": "Dining room and bar",
             "text": "From inside the cooler, a dull knock, then another."
           }
         ],
         "exits": [
           {
-            "zone_id": "shop",
+            "zone_id": "SHO",
             "zone": "Dining room and bar",
             "text": "To the Dining room and bar"
           },
           {
-            "zone_id": "back_yard",
+            "zone_id": "BY",
             "zone": "Back yard",
             "text": "Door to the Back yard"
           },
           {
-            "zone_id": "flat_entry",
+            "zone_id": "FE",
             "zone": "Flat entry and stair foot",
             "text": "To Flat entry and stair foot"
           }
@@ -403,7 +403,7 @@
         }
       },
       {
-        "id": "flat_entry",
+        "id": "FE",
         "name": "Flat entry and stair foot",
         "walk_order": 4,
         "scene_feature": "Narrow hall with mailboxes and the stair up to the flat.",
@@ -428,24 +428,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "flat_landing",
+            "zone_id": "FL",
             "zone": "Flat landing",
             "text": "A board creaking somewhere above."
           }
         ],
         "exits": [
           {
-            "zone_id": "flat_landing",
+            "zone_id": "FL",
             "zone": "Flat landing",
             "text": "Door to the Flat landing"
           },
           {
-            "zone_id": "shop",
+            "zone_id": "SHO",
             "zone": "Dining room and bar",
             "text": "To the Dining room and bar"
           },
           {
-            "zone_id": "storeroom",
+            "zone_id": "STO",
             "zone": "Kitchen and walk-in cooler",
             "text": "To the Kitchen and walk-in cooler"
           }
@@ -470,7 +470,7 @@
         }
       },
       {
-        "id": "flat_bath",
+        "id": "FB",
         "name": "Bathroom",
         "walk_order": 5,
         "scene_feature": "Clawfoot tub, mildewed tile and a small window.",
@@ -495,14 +495,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "flat_landing",
+            "zone_id": "FL",
             "zone": "Flat landing",
             "text": "A drip, slow and steady, into the tub."
           }
         ],
         "exits": [
           {
-            "zone_id": "flat_landing",
+            "zone_id": "FL",
             "zone": "Flat landing",
             "text": "Door to the Flat landing"
           }
@@ -527,7 +527,7 @@
         }
       },
       {
-        "id": "flat_bedroom",
+        "id": "FLB",
         "name": "Bedroom",
         "walk_order": 6,
         "scene_feature": "Iron bed, a closet and a window over the yard.",
@@ -552,14 +552,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "flat_living",
+            "zone_id": "FLL",
             "zone": "Living room and kitchenette",
             "text": "Beneath the bed, a soft shifting."
           }
         ],
         "exits": [
           {
-            "zone_id": "flat_living",
+            "zone_id": "FLL",
             "zone": "Living room and kitchenette",
             "text": "To the Living room and kitchenette"
           }
@@ -584,7 +584,7 @@
         }
       },
       {
-        "id": "flat_landing",
+        "id": "FL",
         "name": "Flat landing",
         "walk_order": 7,
         "scene_feature": "Top of the stairs, coats on hooks and a door to the flat.",
@@ -609,24 +609,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "flat_entry",
+            "zone_id": "FE",
             "zone": "Flat entry and stair foot",
             "text": "A slow, uneven drip somewhere in the bathroom."
           }
         ],
         "exits": [
           {
-            "zone_id": "flat_entry",
+            "zone_id": "FE",
             "zone": "Flat entry and stair foot",
             "text": "To Flat entry and stair foot"
           },
           {
-            "zone_id": "flat_bath",
+            "zone_id": "FB",
             "zone": "Bathroom",
             "text": "Door to the Bathroom"
           },
           {
-            "zone_id": "flat_living",
+            "zone_id": "FLL",
             "zone": "Living room and kitchenette",
             "text": "To the Living room and kitchenette"
           }
@@ -651,7 +651,7 @@
         }
       },
       {
-        "id": "flat_living",
+        "id": "FLL",
         "name": "Living room and kitchenette",
         "walk_order": 8,
         "scene_feature": "Sofa, a small kitchen and a bay window over the street.",
@@ -676,19 +676,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "flat_landing",
+            "zone_id": "FL",
             "zone": "Flat landing",
             "text": "Through the floor, the clink of a plate in the restaurant below."
           }
         ],
         "exits": [
           {
-            "zone_id": "flat_landing",
+            "zone_id": "FL",
             "zone": "Flat landing",
             "text": "Door to the Flat landing"
           },
           {
-            "zone_id": "flat_bedroom",
+            "zone_id": "FLB",
             "zone": "Bedroom",
             "text": "Door to the Bedroom"
           }
@@ -725,10 +725,10 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "back_yard",
-          "storeroom",
-          "flat_entry",
-          "shop"
+          "BY",
+          "STO",
+          "FE",
+          "SHO"
         ]
       },
       {
@@ -739,10 +739,10 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "flat_bath",
-          "flat_bedroom",
-          "flat_landing",
-          "flat_living"
+          "FB",
+          "FLB",
+          "FL",
+          "FLL"
         ]
       }
     ],

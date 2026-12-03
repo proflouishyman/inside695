@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_004",
   "title": "M&T Bank Stadium (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "M&T Bank Stadium (interior)",
     "zones": [
       {
-        "id": "ticket_gates",
+        "id": "TG",
         "name": "Ticket gates",
         "scene_feature": "Turnstiles, a security checkpoint and the street-side plaza.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "admin_offices",
+        "id": "AO",
         "name": "Admin offices",
         "scene_feature": "Team and venue offices, framed jerseys and a locked trophy room.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "concourse_north",
+        "id": "CN",
         "name": "North concourse",
         "scene_feature": "Wide concrete concourse, concession stands and a dead scoreboard feed.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "press_box",
+        "id": "PB",
         "name": "Press box",
         "scene_feature": "Glass booth over the field, headsets and a bank of dark monitors.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "concourse_west",
+        "id": "CW",
         "name": "West concourse",
         "scene_feature": "Concourse with shuttered concession stands and an overturned cart.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "tunnel_west",
+        "id": "TW",
         "name": "Home tunnel",
         "scene_feature": "Rubber-floored tunnel from the dressing rooms to the field.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "stands_north",
+        "id": "SN",
         "name": "North stands",
         "scene_feature": "Banked seating, litter and old banners.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "field",
+        "id": "FIE",
         "name": "Field",
         "scene_feature": "The playing field: grass or turf, goalposts or bases, and a long open sightline.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "stands_south",
+        "id": "SS",
         "name": "South stands",
         "scene_feature": "Banked seating and a suite level above.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "tunnel_east",
+        "id": "TE",
         "name": "Visitors' tunnel",
         "scene_feature": "Narrow tunnel to the field with a locked gate.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "concourse_east",
+        "id": "CE",
         "name": "East concourse",
         "scene_feature": "Concourse with a first-aid post and a ramp to the upper deck.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "locker_rooms",
+        "id": "LR",
         "name": "Locker rooms",
         "scene_feature": "Lockers, ice baths, a training table and a whiteboard of plays.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "concourse_south",
+        "id": "CS",
         "name": "South concourse",
         "scene_feature": "Concourse, souvenir stands and a bank of turnstiles.",
         "layout": {
@@ -232,64 +232,64 @@
     ],
     "edges": [
       [
-        "ticket_gates",
-        "concourse_south"
+        "TG",
+        "CS"
       ],
       [
-        "concourse_south",
-        "locker_rooms"
+        "CS",
+        "LR"
       ],
       [
-        "locker_rooms",
-        "concourse_west"
+        "LR",
+        "CW"
       ],
       [
-        "ticket_gates",
-        "concourse_east"
+        "TG",
+        "CE"
       ],
       [
-        "admin_offices",
-        "concourse_west"
+        "AO",
+        "CW"
       ],
       [
-        "press_box",
-        "concourse_east"
+        "PB",
+        "CE"
       ],
       [
-        "concourse_north",
-        "admin_offices"
+        "CN",
+        "AO"
       ],
       [
-        "concourse_north",
-        "press_box"
+        "CN",
+        "PB"
       ],
       [
-        "concourse_west",
-        "tunnel_west"
+        "CW",
+        "TW"
       ],
       [
-        "concourse_east",
-        "tunnel_east"
+        "CE",
+        "TE"
       ],
       [
-        "tunnel_west",
-        "field"
+        "TW",
+        "FIE"
       ],
       [
-        "tunnel_east",
-        "field"
+        "TE",
+        "FIE"
       ],
       [
-        "field",
-        "stands_north"
+        "FIE",
+        "SN"
       ],
       [
-        "field",
-        "stands_south"
+        "FIE",
+        "SS"
       ],
       [
-        "locker_rooms",
-        "tunnel_west"
+        "LR",
+        "TW"
       ]
     ],
     "clocks": {
@@ -325,12 +325,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_004",
     "title": "M&T Bank Stadium (interior)",
     "zones": [
       {
-        "id": "ticket_gates",
+        "id": "TG",
         "name": "Ticket gates",
         "walk_order": 1,
         "scene_feature": "Turnstiles, a security checkpoint and the street-side plaza.",
@@ -355,19 +355,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "concourse_south",
+            "zone_id": "CS",
             "zone": "South concourse",
             "text": "Footsteps, one pair, quick, then stopping."
           }
         ],
         "exits": [
           {
-            "zone_id": "concourse_south",
+            "zone_id": "CS",
             "zone": "South concourse",
             "text": "To the south concourse"
           },
           {
-            "zone_id": "concourse_east",
+            "zone_id": "CE",
             "zone": "East concourse",
             "text": "To the east concourse"
           }
@@ -393,7 +393,7 @@
         }
       },
       {
-        "id": "admin_offices",
+        "id": "AO",
         "name": "Admin offices",
         "walk_order": 2,
         "scene_feature": "Team and venue offices, framed jerseys and a locked trophy room.",
@@ -418,19 +418,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "concourse_west",
+            "zone_id": "CW",
             "zone": "West concourse",
             "text": "A shopping cart rattling slowly."
           }
         ],
         "exits": [
           {
-            "zone_id": "concourse_west",
+            "zone_id": "CW",
             "zone": "West concourse",
             "text": "To the west concourse"
           },
           {
-            "zone_id": "concourse_north",
+            "zone_id": "CN",
             "zone": "North concourse",
             "text": "To the north concourse"
           }
@@ -456,7 +456,7 @@
         }
       },
       {
-        "id": "concourse_north",
+        "id": "CN",
         "name": "North concourse",
         "walk_order": 3,
         "scene_feature": "Wide concrete concourse, concession stands and a dead scoreboard feed.",
@@ -481,19 +481,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "press_box",
+            "zone_id": "PB",
             "zone": "Press box",
             "text": "A steady hollow knocking above."
           }
         ],
         "exits": [
           {
-            "zone_id": "admin_offices",
+            "zone_id": "AO",
             "zone": "Admin offices",
             "text": "To the offices"
           },
           {
-            "zone_id": "press_box",
+            "zone_id": "PB",
             "zone": "Press box",
             "text": "To the press box"
           }
@@ -519,7 +519,7 @@
         }
       },
       {
-        "id": "press_box",
+        "id": "PB",
         "name": "Press box",
         "walk_order": 4,
         "scene_feature": "Glass booth over the field, headsets and a bank of dark monitors.",
@@ -544,19 +544,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "concourse_north",
+            "zone_id": "CN",
             "zone": "North concourse",
             "text": "A faint dragging sound below."
           }
         ],
         "exits": [
           {
-            "zone_id": "concourse_east",
+            "zone_id": "CE",
             "zone": "East concourse",
             "text": "To the east concourse"
           },
           {
-            "zone_id": "concourse_north",
+            "zone_id": "CN",
             "zone": "North concourse",
             "text": "To the north concourse"
           }
@@ -582,7 +582,7 @@
         }
       },
       {
-        "id": "concourse_west",
+        "id": "CW",
         "name": "West concourse",
         "walk_order": 5,
         "scene_feature": "Concourse with shuttered concession stands and an overturned cart.",
@@ -607,24 +607,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "tunnel_west",
+            "zone_id": "TW",
             "zone": "Home tunnel",
             "text": "A low echo from the tunnel."
           }
         ],
         "exits": [
           {
-            "zone_id": "locker_rooms",
+            "zone_id": "LR",
             "zone": "Locker rooms",
             "text": "To the locker rooms"
           },
           {
-            "zone_id": "admin_offices",
+            "zone_id": "AO",
             "zone": "Admin offices",
             "text": "To the offices"
           },
           {
-            "zone_id": "tunnel_west",
+            "zone_id": "TW",
             "zone": "Home tunnel",
             "text": "To the home tunnel"
           }
@@ -650,7 +650,7 @@
         }
       },
       {
-        "id": "tunnel_west",
+        "id": "TW",
         "name": "Home tunnel",
         "walk_order": 6,
         "scene_feature": "Rubber-floored tunnel from the dressing rooms to the field.",
@@ -675,24 +675,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "field",
+            "zone_id": "FIE",
             "zone": "Field",
             "text": "A low moan that rises and drops."
           }
         ],
         "exits": [
           {
-            "zone_id": "concourse_west",
+            "zone_id": "CW",
             "zone": "West concourse",
             "text": "To the west concourse"
           },
           {
-            "zone_id": "field",
+            "zone_id": "FIE",
             "zone": "Field",
             "text": "To the playing field"
           },
           {
-            "zone_id": "locker_rooms",
+            "zone_id": "LR",
             "zone": "Locker rooms",
             "text": "To the locker rooms"
           }
@@ -718,7 +718,7 @@
         }
       },
       {
-        "id": "stands_north",
+        "id": "SN",
         "name": "North stands",
         "walk_order": 7,
         "scene_feature": "Banked seating, litter and old banners.",
@@ -743,14 +743,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "field",
+            "zone_id": "FIE",
             "zone": "Field",
             "text": "Wind moving through a goalpost."
           }
         ],
         "exits": [
           {
-            "zone_id": "field",
+            "zone_id": "FIE",
             "zone": "Field",
             "text": "To the playing field"
           }
@@ -776,7 +776,7 @@
         }
       },
       {
-        "id": "field",
+        "id": "FIE",
         "name": "Field",
         "walk_order": 8,
         "scene_feature": "The playing field: grass or turf, goalposts or bases, and a long open sightline.",
@@ -801,29 +801,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "tunnel_east",
+            "zone_id": "TE",
             "zone": "Visitors' tunnel",
             "text": "A distant, rhythmic clanking."
           }
         ],
         "exits": [
           {
-            "zone_id": "tunnel_west",
+            "zone_id": "TW",
             "zone": "Home tunnel",
             "text": "To the home tunnel"
           },
           {
-            "zone_id": "tunnel_east",
+            "zone_id": "TE",
             "zone": "Visitors' tunnel",
             "text": "To the visitors' tunnel"
           },
           {
-            "zone_id": "stands_north",
+            "zone_id": "SN",
             "zone": "North stands",
             "text": "To the north stands"
           },
           {
-            "zone_id": "stands_south",
+            "zone_id": "SS",
             "zone": "South stands",
             "text": "To the south stands"
           }
@@ -849,7 +849,7 @@
         }
       },
       {
-        "id": "stands_south",
+        "id": "SS",
         "name": "South stands",
         "walk_order": 9,
         "scene_feature": "Banked seating and a suite level above.",
@@ -874,14 +874,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "field",
+            "zone_id": "FIE",
             "zone": "Field",
             "text": "Something metal scraping."
           }
         ],
         "exits": [
           {
-            "zone_id": "field",
+            "zone_id": "FIE",
             "zone": "Field",
             "text": "To the playing field"
           }
@@ -907,7 +907,7 @@
         }
       },
       {
-        "id": "tunnel_east",
+        "id": "TE",
         "name": "Visitors' tunnel",
         "walk_order": 10,
         "scene_feature": "Narrow tunnel to the field with a locked gate.",
@@ -932,19 +932,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "concourse_east",
+            "zone_id": "CE",
             "zone": "East concourse",
             "text": "Drip, drip, drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "concourse_east",
+            "zone_id": "CE",
             "zone": "East concourse",
             "text": "To the east concourse"
           },
           {
-            "zone_id": "field",
+            "zone_id": "FIE",
             "zone": "Field",
             "text": "To the playing field"
           }
@@ -970,7 +970,7 @@
         }
       },
       {
-        "id": "concourse_east",
+        "id": "CE",
         "name": "East concourse",
         "walk_order": 11,
         "scene_feature": "Concourse with a first-aid post and a ramp to the upper deck.",
@@ -995,24 +995,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "tunnel_east",
+            "zone_id": "TE",
             "zone": "Visitors' tunnel",
             "text": "A distant, slow clanging."
           }
         ],
         "exits": [
           {
-            "zone_id": "ticket_gates",
+            "zone_id": "TG",
             "zone": "Ticket gates",
             "text": "To the ticket gates"
           },
           {
-            "zone_id": "press_box",
+            "zone_id": "PB",
             "zone": "Press box",
             "text": "To the press box"
           },
           {
-            "zone_id": "tunnel_east",
+            "zone_id": "TE",
             "zone": "Visitors' tunnel",
             "text": "To the visitors' tunnel"
           }
@@ -1038,7 +1038,7 @@
         }
       },
       {
-        "id": "locker_rooms",
+        "id": "LR",
         "name": "Locker rooms",
         "walk_order": 12,
         "scene_feature": "Lockers, ice baths, a training table and a whiteboard of plays.",
@@ -1063,24 +1063,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "concourse_west",
+            "zone_id": "CW",
             "zone": "West concourse",
             "text": "Echoes of dripping."
           }
         ],
         "exits": [
           {
-            "zone_id": "concourse_south",
+            "zone_id": "CS",
             "zone": "South concourse",
             "text": "To the south concourse"
           },
           {
-            "zone_id": "concourse_west",
+            "zone_id": "CW",
             "zone": "West concourse",
             "text": "To the west concourse"
           },
           {
-            "zone_id": "tunnel_west",
+            "zone_id": "TW",
             "zone": "Home tunnel",
             "text": "To the home tunnel"
           }
@@ -1106,7 +1106,7 @@
         }
       },
       {
-        "id": "concourse_south",
+        "id": "CS",
         "name": "South concourse",
         "walk_order": 13,
         "scene_feature": "Concourse, souvenir stands and a bank of turnstiles.",
@@ -1131,19 +1131,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "ticket_gates",
+            "zone_id": "TG",
             "zone": "Ticket gates",
             "text": "Faint wind in the turnstiles."
           }
         ],
         "exits": [
           {
-            "zone_id": "ticket_gates",
+            "zone_id": "TG",
             "zone": "Ticket gates",
             "text": "To the ticket gates"
           },
           {
-            "zone_id": "locker_rooms",
+            "zone_id": "LR",
             "zone": "Locker rooms",
             "text": "To the locker rooms"
           }
@@ -1181,19 +1181,19 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "admin_offices",
-          "concourse_north",
-          "press_box",
-          "concourse_west",
-          "tunnel_west",
-          "stands_north",
-          "tunnel_east",
-          "concourse_east",
-          "field",
-          "stands_south",
-          "locker_rooms",
-          "concourse_south",
-          "ticket_gates"
+          "AO",
+          "CN",
+          "PB",
+          "CW",
+          "TW",
+          "SN",
+          "TE",
+          "CE",
+          "FIE",
+          "SS",
+          "LR",
+          "CS",
+          "TG"
         ]
       }
     ],

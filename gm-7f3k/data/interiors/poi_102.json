@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_102",
   "title": "Fort McHenry (Locust Point) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Fort McHenry (Locust Point) (interior)",
     "zones": [
       {
-        "id": "park_entrance",
+        "id": "PE",
         "name": "Park entrance and lot",
         "scene_feature": "Fort Avenue gate, a bus stop, a shuttered booth and cars left in the lot.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "sea_wall",
+        "id": "SW",
         "name": "Sea wall and wetlands",
         "scene_feature": "Stone sea wall, reeds, brackish pools and the Patapsco beyond.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "star_fort",
+        "id": "SF",
         "name": "Star Fort",
         "scene_feature": "Five-pointed brick fort: sally port, parade ground, barracks rooms, powder magazine and ramparts.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "east_lawn",
+        "id": "EL",
         "name": "East Lawn",
         "scene_feature": "Open grass running to the water, ravelin earthworks and the Armistead statue.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "powder_magazine",
+        "id": "PM",
         "name": "Civil War powder magazine",
         "scene_feature": "Squat brick magazine near the west wall, iron door, cool and dry inside.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "west_lawn",
+        "id": "WL",
         "name": "West Lawn",
         "scene_feature": "Open grass under the star fort walls, the Orpheus statue and paths in each direction.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "visitor_center",
+        "id": "VC",
         "name": "Sarbanes Visitor Center",
         "scene_feature": "Glass lobby, exhibit hall, bookstore, restrooms and a film theatre; rangers' offices behind.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "water_battery",
+        "id": "WB",
         "name": "Water battery and cherry grove",
         "scene_feature": "Low gun platform by the river with picnic tables and a cherry grove.",
         "layout": {
@@ -147,32 +147,32 @@
     ],
     "edges": [
       [
-        "west_lawn",
-        "star_fort"
+        "WL",
+        "SF"
       ],
       [
-        "west_lawn",
-        "east_lawn"
+        "WL",
+        "EL"
       ],
       [
-        "west_lawn",
-        "powder_magazine"
+        "WL",
+        "PM"
       ],
       [
-        "west_lawn",
-        "park_entrance"
+        "WL",
+        "PE"
       ],
       [
-        "west_lawn",
-        "water_battery"
+        "WL",
+        "WB"
       ],
       [
-        "west_lawn",
-        "visitor_center"
+        "WL",
+        "VC"
       ],
       [
-        "sea_wall",
-        "east_lawn"
+        "SW",
+        "EL"
       ]
     ],
     "clocks": {
@@ -208,12 +208,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_102",
     "title": "Fort McHenry (Locust Point) (interior)",
     "zones": [
       {
-        "id": "park_entrance",
+        "id": "PE",
         "name": "Park entrance and lot",
         "walk_order": 1,
         "scene_feature": "Fort Avenue gate, a bus stop, a shuttered booth and cars left in the lot.",
@@ -238,14 +238,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "west_lawn",
+            "zone_id": "WL",
             "zone": "West Lawn",
             "text": "Wind in the trees and a flag rope tapping on a pole."
           }
         ],
         "exits": [
           {
-            "zone_id": "west_lawn",
+            "zone_id": "WL",
             "zone": "West Lawn",
             "text": "Toward the west lawn"
           }
@@ -270,7 +270,7 @@
         }
       },
       {
-        "id": "west_lawn",
+        "id": "WL",
         "name": "West Lawn",
         "walk_order": 2,
         "scene_feature": "Open grass under the star fort walls, the Orpheus statue and paths in each direction.",
@@ -295,39 +295,39 @@
         ],
         "sounds": [
           {
-            "zone_id": "star_fort",
+            "zone_id": "SF",
             "zone": "Star Fort",
             "text": "A hollow boom as something knocks against an old iron door."
           }
         ],
         "exits": [
           {
-            "zone_id": "star_fort",
+            "zone_id": "SF",
             "zone": "Star Fort",
             "text": "Toward the star fort"
           },
           {
-            "zone_id": "east_lawn",
+            "zone_id": "EL",
             "zone": "East Lawn",
             "text": "Toward the east lawn"
           },
           {
-            "zone_id": "powder_magazine",
+            "zone_id": "PM",
             "zone": "Civil War powder magazine",
             "text": "Toward civil war powder magazine"
           },
           {
-            "zone_id": "park_entrance",
+            "zone_id": "PE",
             "zone": "Park entrance and lot",
             "text": "Toward park entrance and lot"
           },
           {
-            "zone_id": "water_battery",
+            "zone_id": "WB",
             "zone": "Water battery and cherry grove",
             "text": "Toward water battery and cherry grove"
           },
           {
-            "zone_id": "visitor_center",
+            "zone_id": "VC",
             "zone": "Sarbanes Visitor Center",
             "text": "Toward the sarbanes visitor center"
           }
@@ -352,7 +352,7 @@
         }
       },
       {
-        "id": "star_fort",
+        "id": "SF",
         "name": "Star Fort",
         "walk_order": 3,
         "scene_feature": "Five-pointed brick fort: sally port, parade ground, barracks rooms, powder magazine and ramparts.",
@@ -377,14 +377,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "west_lawn",
+            "zone_id": "WL",
             "zone": "West Lawn",
             "text": "Wind and wings from the lawn outside the wall."
           }
         ],
         "exits": [
           {
-            "zone_id": "west_lawn",
+            "zone_id": "WL",
             "zone": "West Lawn",
             "text": "Toward the west lawn"
           }
@@ -409,7 +409,7 @@
         }
       },
       {
-        "id": "visitor_center",
+        "id": "VC",
         "name": "Sarbanes Visitor Center",
         "walk_order": 4,
         "scene_feature": "Glass lobby, exhibit hall, bookstore, restrooms and a film theatre; rangers' offices behind.",
@@ -434,14 +434,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "west_lawn",
+            "zone_id": "WL",
             "zone": "West Lawn",
             "text": "The faint tick of something against the broken glass."
           }
         ],
         "exits": [
           {
-            "zone_id": "west_lawn",
+            "zone_id": "WL",
             "zone": "West Lawn",
             "text": "Toward the west lawn"
           }
@@ -466,7 +466,7 @@
         }
       },
       {
-        "id": "east_lawn",
+        "id": "EL",
         "name": "East Lawn",
         "walk_order": 5,
         "scene_feature": "Open grass running to the water, ravelin earthworks and the Armistead statue.",
@@ -491,19 +491,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "west_lawn",
+            "zone_id": "WL",
             "zone": "West Lawn",
             "text": "Waves slapping stone and a rope knocking on a post."
           }
         ],
         "exits": [
           {
-            "zone_id": "west_lawn",
+            "zone_id": "WL",
             "zone": "West Lawn",
             "text": "Toward the west lawn"
           },
           {
-            "zone_id": "sea_wall",
+            "zone_id": "SW",
             "zone": "Sea wall and wetlands",
             "text": "Toward sea wall and wetlands"
           }
@@ -528,7 +528,7 @@
         }
       },
       {
-        "id": "water_battery",
+        "id": "WB",
         "name": "Water battery and cherry grove",
         "walk_order": 6,
         "scene_feature": "Low gun platform by the river with picnic tables and a cherry grove.",
@@ -553,14 +553,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "west_lawn",
+            "zone_id": "WL",
             "zone": "West Lawn",
             "text": "Wind in the bare cherry branches and the rattle of the tin-can line."
           }
         ],
         "exits": [
           {
-            "zone_id": "west_lawn",
+            "zone_id": "WL",
             "zone": "West Lawn",
             "text": "Toward the west lawn"
           }
@@ -585,7 +585,7 @@
         }
       },
       {
-        "id": "powder_magazine",
+        "id": "PM",
         "name": "Civil War powder magazine",
         "walk_order": 7,
         "scene_feature": "Squat brick magazine near the west wall, iron door, cool and dry inside.",
@@ -610,14 +610,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "west_lawn",
+            "zone_id": "WL",
             "zone": "West Lawn",
             "text": "Wind whistling across the open grass outside the door."
           }
         ],
         "exits": [
           {
-            "zone_id": "west_lawn",
+            "zone_id": "WL",
             "zone": "West Lawn",
             "text": "Toward the west lawn"
           }
@@ -642,7 +642,7 @@
         }
       },
       {
-        "id": "sea_wall",
+        "id": "SW",
         "name": "Sea wall and wetlands",
         "walk_order": 8,
         "scene_feature": "Stone sea wall, reeds, brackish pools and the Patapsco beyond.",
@@ -667,14 +667,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "east_lawn",
+            "zone_id": "EL",
             "zone": "East Lawn",
             "text": "Wind in the tall reeds and the slap of water."
           }
         ],
         "exits": [
           {
-            "zone_id": "east_lawn",
+            "zone_id": "EL",
             "zone": "East Lawn",
             "text": "Toward the east lawn"
           }
@@ -711,14 +711,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "sea_wall",
-          "star_fort",
-          "east_lawn",
-          "powder_magazine",
-          "west_lawn",
-          "visitor_center",
-          "park_entrance",
-          "water_battery"
+          "SW",
+          "SF",
+          "EL",
+          "PM",
+          "WL",
+          "VC",
+          "PE",
+          "WB"
         ]
       }
     ],

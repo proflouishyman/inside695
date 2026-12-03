@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_094",
   "title": "Bolton Street Synagogue (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Bolton Street Synagogue (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby and entrance",
         "scene_feature": "Glass vestibule, a security intercom, a table of pamphlets and the heavy front doors.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "rabbi_study",
+        "id": "RS",
         "name": "Rabbi's study",
         "scene_feature": "Shelves of books, a desk, a kettle and a framed ketubah on the wall.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "bimah",
+        "id": "BIM",
         "name": "Bimah and ark",
         "scene_feature": "Raised platform, the ark with its curtain, the eternal light and the reader's table.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "archive",
+        "id": "ARC",
         "name": "Library and archive room",
         "scene_feature": "Prayer books, congregational records, old photographs and a locked cabinet.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "west_chapel",
+        "id": "WC",
         "name": "Weekday chapel",
         "scene_feature": "A small side chapel with a dozen chairs, a memorial wall of plaques and a candle rack.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "sanctuary",
+        "id": "SAN",
         "name": "Sanctuary",
         "scene_feature": "Rows of pews facing the bimah under tall windows; prayer books in every rack.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "east_aisle",
+        "id": "EA",
         "name": "East aisle",
         "scene_feature": "Side aisle with a coat rack, donation box and a window onto the street.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Stairwell",
         "scene_feature": "Concrete stair down to the social hall, with a noticeboard.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "office",
+        "id": "OFF",
         "name": "Synagogue office",
         "scene_feature": "Desk, filing cabinets, a copier and a wall calendar of holidays.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "boiler_room",
+        "id": "BR",
         "name": "Boiler room",
         "scene_feature": "Old boiler, pipes and a workbench.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "social_hall",
+        "id": "SH",
         "name": "Social hall",
         "scene_feature": "Folding tables, stacked chairs, a stage and a mural of the Baltimore skyline.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "kitchen",
+        "id": "KIT",
         "name": "Kitchen",
         "scene_feature": "Two sets of sinks and ovens, big pots and a walk-in pantry.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "stair_foot",
+        "id": "SF",
         "name": "Stair foot",
         "scene_feature": "Concrete landing with coat hooks.",
         "layout": {
@@ -230,7 +230,7 @@
         "exits": []
       },
       {
-        "id": "hall_lobby",
+        "id": "HL",
         "name": "Hall lobby",
         "scene_feature": "Coat hooks, a donations table and restroom doors.",
         "layout": {
@@ -247,7 +247,7 @@
         "exits": []
       },
       {
-        "id": "school_rooms",
+        "id": "SR",
         "name": "Religious school classrooms",
         "scene_feature": "Small desks, alef-bet posters and cubbies of crayons.",
         "layout": {
@@ -266,60 +266,60 @@
     ],
     "edges": [
       [
-        "lobby",
-        "sanctuary"
+        "LOB",
+        "SAN"
       ],
       [
-        "west_chapel",
-        "sanctuary"
+        "WC",
+        "SAN"
       ],
       [
-        "sanctuary",
-        "east_aisle"
+        "SAN",
+        "EA"
       ],
       [
-        "sanctuary",
-        "bimah"
+        "SAN",
+        "BIM"
       ],
       [
-        "bimah",
-        "rabbi_study"
+        "BIM",
+        "RS"
       ],
       [
-        "bimah",
-        "archive"
+        "BIM",
+        "ARC"
       ],
       [
-        "lobby",
-        "office"
+        "LOB",
+        "OFF"
       ],
       [
-        "lobby",
-        "stairs"
+        "LOB",
+        "STA"
       ],
       [
-        "stairs",
-        "stair_foot"
+        "STA",
+        "SF"
       ],
       [
-        "stair_foot",
-        "hall_lobby"
+        "SF",
+        "HL"
       ],
       [
-        "hall_lobby",
-        "social_hall"
+        "HL",
+        "SH"
       ],
       [
-        "social_hall",
-        "kitchen"
+        "SH",
+        "KIT"
       ],
       [
-        "social_hall",
-        "boiler_room"
+        "SH",
+        "BR"
       ],
       [
-        "hall_lobby",
-        "school_rooms"
+        "HL",
+        "SR"
       ]
     ],
     "clocks": {
@@ -355,12 +355,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_094",
     "title": "Bolton Street Synagogue (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby and entrance",
         "walk_order": 1,
         "scene_feature": "Glass vestibule, a security intercom, a table of pamphlets and the heavy front doors.",
@@ -385,29 +385,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "office",
+            "zone_id": "OFF",
             "zone": "Synagogue office",
             "text": "Faint movement and muffled sound from synagogue office."
           },
           {
-            "zone_id": "sanctuary",
+            "zone_id": "SAN",
             "zone": "Sanctuary",
             "text": "Faint movement and muffled sound from sanctuary."
           }
         ],
         "exits": [
           {
-            "zone_id": "office",
+            "zone_id": "OFF",
             "zone": "Synagogue office",
             "text": "Through to Synagogue office"
           },
           {
-            "zone_id": "sanctuary",
+            "zone_id": "SAN",
             "zone": "Sanctuary",
             "text": "Through to Sanctuary"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Stairwell",
             "text": "Through to Stairwell"
           }
@@ -432,7 +432,7 @@
         }
       },
       {
-        "id": "rabbi_study",
+        "id": "RS",
         "name": "Rabbi's study",
         "walk_order": 2,
         "scene_feature": "Shelves of books, a desk, a kettle and a framed ketubah on the wall.",
@@ -457,14 +457,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "bimah",
+            "zone_id": "BIM",
             "zone": "Bimah and ark",
             "text": "Faint movement and muffled sound from bimah and ark."
           }
         ],
         "exits": [
           {
-            "zone_id": "bimah",
+            "zone_id": "BIM",
             "zone": "Bimah and ark",
             "text": "Through to Bimah and ark"
           }
@@ -489,7 +489,7 @@
         }
       },
       {
-        "id": "bimah",
+        "id": "BIM",
         "name": "Bimah and ark",
         "walk_order": 3,
         "scene_feature": "Raised platform, the ark with its curtain, the eternal light and the reader's table.",
@@ -514,29 +514,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "archive",
+            "zone_id": "ARC",
             "zone": "Library and archive room",
             "text": "Faint movement and muffled sound from library and archive room."
           },
           {
-            "zone_id": "rabbi_study",
+            "zone_id": "RS",
             "zone": "Rabbi's study",
             "text": "Faint movement and muffled sound from rabbi's study."
           }
         ],
         "exits": [
           {
-            "zone_id": "archive",
+            "zone_id": "ARC",
             "zone": "Library and archive room",
             "text": "Through to Library and archive room"
           },
           {
-            "zone_id": "rabbi_study",
+            "zone_id": "RS",
             "zone": "Rabbi's study",
             "text": "Through to Rabbi's study"
           },
           {
-            "zone_id": "sanctuary",
+            "zone_id": "SAN",
             "zone": "Sanctuary",
             "text": "Through to Sanctuary"
           }
@@ -561,7 +561,7 @@
         }
       },
       {
-        "id": "archive",
+        "id": "ARC",
         "name": "Library and archive room",
         "walk_order": 4,
         "scene_feature": "Prayer books, congregational records, old photographs and a locked cabinet.",
@@ -586,14 +586,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "bimah",
+            "zone_id": "BIM",
             "zone": "Bimah and ark",
             "text": "Faint movement and muffled sound from bimah and ark."
           }
         ],
         "exits": [
           {
-            "zone_id": "bimah",
+            "zone_id": "BIM",
             "zone": "Bimah and ark",
             "text": "Through to Bimah and ark"
           }
@@ -618,7 +618,7 @@
         }
       },
       {
-        "id": "west_chapel",
+        "id": "WC",
         "name": "Weekday chapel",
         "walk_order": 5,
         "scene_feature": "A small side chapel with a dozen chairs, a memorial wall of plaques and a candle rack.",
@@ -643,14 +643,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "sanctuary",
+            "zone_id": "SAN",
             "zone": "Sanctuary",
             "text": "Faint movement and muffled sound from sanctuary."
           }
         ],
         "exits": [
           {
-            "zone_id": "sanctuary",
+            "zone_id": "SAN",
             "zone": "Sanctuary",
             "text": "Through to Sanctuary"
           }
@@ -675,7 +675,7 @@
         }
       },
       {
-        "id": "sanctuary",
+        "id": "SAN",
         "name": "Sanctuary",
         "walk_order": 6,
         "scene_feature": "Rows of pews facing the bimah under tall windows; prayer books in every rack.",
@@ -708,34 +708,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and entrance",
             "text": "Faint movement and muffled sound from lobby and entrance."
           },
           {
-            "zone_id": "bimah",
+            "zone_id": "BIM",
             "zone": "Bimah and ark",
             "text": "Faint movement and muffled sound from bimah and ark."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and entrance",
             "text": "Through to Lobby and entrance"
           },
           {
-            "zone_id": "bimah",
+            "zone_id": "BIM",
             "zone": "Bimah and ark",
             "text": "Through to Bimah and ark"
           },
           {
-            "zone_id": "east_aisle",
+            "zone_id": "EA",
             "zone": "East aisle",
             "text": "Through to East aisle"
           },
           {
-            "zone_id": "west_chapel",
+            "zone_id": "WC",
             "zone": "Weekday chapel",
             "text": "Through to Weekday chapel"
           }
@@ -760,7 +760,7 @@
         }
       },
       {
-        "id": "east_aisle",
+        "id": "EA",
         "name": "East aisle",
         "walk_order": 7,
         "scene_feature": "Side aisle with a coat rack, donation box and a window onto the street.",
@@ -785,14 +785,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "sanctuary",
+            "zone_id": "SAN",
             "zone": "Sanctuary",
             "text": "Faint movement and muffled sound from sanctuary."
           }
         ],
         "exits": [
           {
-            "zone_id": "sanctuary",
+            "zone_id": "SAN",
             "zone": "Sanctuary",
             "text": "Through to Sanctuary"
           }
@@ -817,7 +817,7 @@
         }
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Stairwell",
         "walk_order": 8,
         "scene_feature": "Concrete stair down to the social hall, with a noticeboard.",
@@ -842,24 +842,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and entrance",
             "text": "Faint movement and muffled sound from lobby and entrance."
           },
           {
-            "zone_id": "stair_foot",
+            "zone_id": "SF",
             "zone": "Stair foot",
             "text": "Faint movement and muffled sound from stair foot."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and entrance",
             "text": "Through to Lobby and entrance"
           },
           {
-            "zone_id": "stair_foot",
+            "zone_id": "SF",
             "zone": "Stair foot",
             "text": "Through to Stair foot"
           }
@@ -884,7 +884,7 @@
         }
       },
       {
-        "id": "office",
+        "id": "OFF",
         "name": "Synagogue office",
         "walk_order": 9,
         "scene_feature": "Desk, filing cabinets, a copier and a wall calendar of holidays.",
@@ -909,14 +909,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and entrance",
             "text": "Faint movement and muffled sound from lobby and entrance."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and entrance",
             "text": "Through to Lobby and entrance"
           }
@@ -941,7 +941,7 @@
         }
       },
       {
-        "id": "boiler_room",
+        "id": "BR",
         "name": "Boiler room",
         "walk_order": 10,
         "scene_feature": "Old boiler, pipes and a workbench.",
@@ -966,14 +966,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "social_hall",
+            "zone_id": "SH",
             "zone": "Social hall",
             "text": "Faint movement and muffled sound from social hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "social_hall",
+            "zone_id": "SH",
             "zone": "Social hall",
             "text": "Through to Social hall"
           }
@@ -998,7 +998,7 @@
         }
       },
       {
-        "id": "social_hall",
+        "id": "SH",
         "name": "Social hall",
         "walk_order": 11,
         "scene_feature": "Folding tables, stacked chairs, a stage and a mural of the Baltimore skyline.",
@@ -1031,29 +1031,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "hall_lobby",
+            "zone_id": "HL",
             "zone": "Hall lobby",
             "text": "Faint movement and muffled sound from hall lobby."
           },
           {
-            "zone_id": "boiler_room",
+            "zone_id": "BR",
             "zone": "Boiler room",
             "text": "Faint movement and muffled sound from boiler room."
           }
         ],
         "exits": [
           {
-            "zone_id": "hall_lobby",
+            "zone_id": "HL",
             "zone": "Hall lobby",
             "text": "Through to Hall lobby"
           },
           {
-            "zone_id": "boiler_room",
+            "zone_id": "BR",
             "zone": "Boiler room",
             "text": "Through to Boiler room"
           },
           {
-            "zone_id": "kitchen",
+            "zone_id": "KIT",
             "zone": "Kitchen",
             "text": "Through to Kitchen"
           }
@@ -1078,7 +1078,7 @@
         }
       },
       {
-        "id": "kitchen",
+        "id": "KIT",
         "name": "Kitchen",
         "walk_order": 12,
         "scene_feature": "Two sets of sinks and ovens, big pots and a walk-in pantry.",
@@ -1103,14 +1103,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "social_hall",
+            "zone_id": "SH",
             "zone": "Social hall",
             "text": "Faint movement and muffled sound from social hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "social_hall",
+            "zone_id": "SH",
             "zone": "Social hall",
             "text": "Through to Social hall"
           }
@@ -1135,7 +1135,7 @@
         }
       },
       {
-        "id": "stair_foot",
+        "id": "SF",
         "name": "Stair foot",
         "walk_order": 13,
         "scene_feature": "Concrete landing with coat hooks.",
@@ -1160,24 +1160,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "hall_lobby",
+            "zone_id": "HL",
             "zone": "Hall lobby",
             "text": "Faint movement and muffled sound from hall lobby."
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Stairwell",
             "text": "Faint movement and muffled sound from stairwell."
           }
         ],
         "exits": [
           {
-            "zone_id": "hall_lobby",
+            "zone_id": "HL",
             "zone": "Hall lobby",
             "text": "Through to Hall lobby"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Stairwell",
             "text": "Through to Stairwell"
           }
@@ -1202,7 +1202,7 @@
         }
       },
       {
-        "id": "hall_lobby",
+        "id": "HL",
         "name": "Hall lobby",
         "walk_order": 14,
         "scene_feature": "Coat hooks, a donations table and restroom doors.",
@@ -1227,29 +1227,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "school_rooms",
+            "zone_id": "SR",
             "zone": "Religious school classrooms",
             "text": "Faint movement and muffled sound from religious school classrooms."
           },
           {
-            "zone_id": "social_hall",
+            "zone_id": "SH",
             "zone": "Social hall",
             "text": "Faint movement and muffled sound from social hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "school_rooms",
+            "zone_id": "SR",
             "zone": "Religious school classrooms",
             "text": "Through to Religious school classrooms"
           },
           {
-            "zone_id": "social_hall",
+            "zone_id": "SH",
             "zone": "Social hall",
             "text": "Through to Social hall"
           },
           {
-            "zone_id": "stair_foot",
+            "zone_id": "SF",
             "zone": "Stair foot",
             "text": "Through to Stair foot"
           }
@@ -1274,7 +1274,7 @@
         }
       },
       {
-        "id": "school_rooms",
+        "id": "SR",
         "name": "Religious school classrooms",
         "walk_order": 15,
         "scene_feature": "Small desks, alef-bet posters and cubbies of crayons.",
@@ -1299,14 +1299,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "hall_lobby",
+            "zone_id": "HL",
             "zone": "Hall lobby",
             "text": "Faint movement and muffled sound from hall lobby."
           }
         ],
         "exits": [
           {
-            "zone_id": "hall_lobby",
+            "zone_id": "HL",
             "zone": "Hall lobby",
             "text": "Through to Hall lobby"
           }
@@ -1343,15 +1343,15 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "rabbi_study",
-          "bimah",
-          "archive",
-          "west_chapel",
-          "sanctuary",
-          "east_aisle",
-          "stairs",
-          "lobby",
-          "office"
+          "RS",
+          "BIM",
+          "ARC",
+          "WC",
+          "SAN",
+          "EA",
+          "STA",
+          "LOB",
+          "OFF"
         ]
       },
       {
@@ -1362,12 +1362,12 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "boiler_room",
-          "social_hall",
-          "kitchen",
-          "stair_foot",
-          "hall_lobby",
-          "school_rooms"
+          "BR",
+          "SH",
+          "KIT",
+          "SF",
+          "HL",
+          "SR"
         ]
       }
     ],

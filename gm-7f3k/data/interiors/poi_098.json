@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_098",
   "title": "Strength to Love II Farm, West Baltimore (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Strength to Love II Farm, West Baltimore (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Farm gate and sign",
         "scene_feature": "A steel farm gate, the farm's painted sign and a bulletin board of volunteer days.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Back lot and bee yard",
         "scene_feature": "Overgrown vacant lot behind the beds, beehives humming low and a collapsed fence.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Hoop house",
         "scene_feature": "A plastic-sheeted hoop house, hot and stinking, seedlings dead on the benches.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Production beds",
         "scene_feature": "Long rows of crops gone to seed, drip tape snaking through the weeds.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Orchard and chicken run",
         "scene_feature": "Fruit saplings, a wire coop with a few survivors and scattered feathers.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Center aisle",
         "scene_feature": "Gravel aisle with crates, a wheelbarrow and a cold-frame table.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Tool barn and wash station",
         "scene_feature": "Shipping-container barn: tools, a wash station, sacks of amendments and a locked cage.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "Market tent",
         "scene_feature": "A pop-up market tent over tables, hand-lettered signs and a cash box.",
         "layout": {
@@ -147,32 +147,32 @@
     ],
     "edges": [
       [
-        "park_path",
-        "playground"
+        "PP",
+        "PLA"
       ],
       [
-        "park_path",
-        "ball_field"
+        "PP",
+        "BF"
       ],
       [
-        "park_path",
-        "picnic_grove"
+        "PP",
+        "PG"
       ],
       [
-        "park_path",
-        "main_gate"
+        "PP",
+        "MG"
       ],
       [
-        "park_path",
-        "pavilion"
+        "PP",
+        "PAV"
       ],
       [
-        "park_path",
-        "maintenance_building"
+        "PP",
+        "MB"
       ],
       [
-        "woods_edge",
-        "ball_field"
+        "WE",
+        "BF"
       ]
     ],
     "clocks": {
@@ -208,12 +208,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_098",
     "title": "Strength to Love II Farm, West Baltimore (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Farm gate and sign",
         "walk_order": 1,
         "scene_feature": "A steel farm gate, the farm's painted sign and a bulletin board of volunteer days.",
@@ -238,14 +238,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center aisle",
             "text": "Boots crunching on gravel somewhere inside."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center aisle",
             "text": "Toward the center aisle"
           }
@@ -270,7 +270,7 @@
         }
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Center aisle",
         "walk_order": 2,
         "scene_feature": "Gravel aisle with crates, a wheelbarrow and a cold-frame table.",
@@ -303,44 +303,44 @@
         ],
         "sounds": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Production beds",
             "text": "Stalks and vines rustling in the rows."
           },
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Farm gate and sign",
             "text": "A steel gate shifting on its track."
           }
         ],
         "exits": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Production beds",
             "text": "Toward the production beds"
           },
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Farm gate and sign",
             "text": "Toward the farm gate"
           },
           {
-            "zone_id": "maintenance_building",
+            "zone_id": "MB",
             "zone": "Tool barn and wash station",
             "text": "Toward the tool barn"
           },
           {
-            "zone_id": "pavilion",
+            "zone_id": "PAV",
             "zone": "Market tent",
             "text": "Toward the market tent"
           },
           {
-            "zone_id": "picnic_grove",
+            "zone_id": "PG",
             "zone": "Orchard and chicken run",
             "text": "Toward the orchard and coop"
           },
           {
-            "zone_id": "playground",
+            "zone_id": "PLA",
             "zone": "Hoop house",
             "text": "Toward the hoop house"
           }
@@ -365,7 +365,7 @@
         }
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Production beds",
         "walk_order": 3,
         "scene_feature": "Long rows of crops gone to seed, drip tape snaking through the weeds.",
@@ -398,24 +398,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center aisle",
             "text": "Boots crunching on gravel somewhere inside."
           },
           {
-            "zone_id": "woods_edge",
+            "zone_id": "WE",
             "zone": "Back lot and bee yard",
             "text": "Low humming from the bee yard."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center aisle",
             "text": "Toward the center aisle"
           },
           {
-            "zone_id": "woods_edge",
+            "zone_id": "WE",
             "zone": "Back lot and bee yard",
             "text": "Toward the back lot"
           }
@@ -440,7 +440,7 @@
         }
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Hoop house",
         "walk_order": 4,
         "scene_feature": "A plastic-sheeted hoop house, hot and stinking, seedlings dead on the benches.",
@@ -473,14 +473,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center aisle",
             "text": "Boots crunching on gravel somewhere inside."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center aisle",
             "text": "Toward the center aisle"
           }
@@ -505,7 +505,7 @@
         }
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Orchard and chicken run",
         "walk_order": 5,
         "scene_feature": "Fruit saplings, a wire coop with a few survivors and scattered feathers.",
@@ -538,14 +538,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center aisle",
             "text": "Boots crunching on gravel somewhere inside."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center aisle",
             "text": "Toward the center aisle"
           }
@@ -570,7 +570,7 @@
         }
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Back lot and bee yard",
         "walk_order": 6,
         "scene_feature": "Overgrown vacant lot behind the beds, beehives humming low and a collapsed fence.",
@@ -603,14 +603,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Production beds",
             "text": "Stalks and vines rustling in the rows."
           }
         ],
         "exits": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Production beds",
             "text": "Toward the production beds"
           }
@@ -635,7 +635,7 @@
         }
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Tool barn and wash station",
         "walk_order": 7,
         "scene_feature": "Shipping-container barn: tools, a wash station, sacks of amendments and a locked cage.",
@@ -668,14 +668,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center aisle",
             "text": "Boots crunching on gravel somewhere inside."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center aisle",
             "text": "Toward the center aisle"
           }
@@ -700,7 +700,7 @@
         }
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "Market tent",
         "walk_order": 8,
         "scene_feature": "A pop-up market tent over tables, hand-lettered signs and a cash box.",
@@ -725,14 +725,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center aisle",
             "text": "Boots crunching on gravel somewhere inside."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center aisle",
             "text": "Toward the center aisle"
           }
@@ -769,14 +769,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "woods_edge",
-          "playground",
-          "ball_field",
-          "picnic_grove",
-          "park_path",
-          "maintenance_building",
-          "main_gate",
-          "pavilion"
+          "WE",
+          "PLA",
+          "BF",
+          "PG",
+          "PP",
+          "MB",
+          "MG",
+          "PAV"
         ]
       }
     ],

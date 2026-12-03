@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_161",
   "title": "10 Light Street (Baltimore Trust tower) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "10 Light Street (Baltimore Trust tower) (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Grand lobby",
         "scene_feature": "Double-height art-deco lobby, marble, bronze and a dead directory board.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "mailroom",
+        "id": "MAI",
         "name": "Mailroom and loading",
         "scene_feature": "Sorting racks, carts, a service door to the alley.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "elevator_bank",
+        "id": "EB",
         "name": "Elevator bank",
         "scene_feature": "Brass doors, jammed half open, a dead dial above each.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "security_office",
+        "id": "SO",
         "name": "Security desk and office",
         "scene_feature": "Banks of dead monitors, a key cabinet, a cot.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Main stairs",
         "scene_feature": "Wide stair and a steel fire door at the lobby's back.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "retail_corner",
+        "id": "RC",
         "name": "Corner shop",
         "scene_feature": "A coffee counter and newsstand, shelves emptied.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "vault_antechamber",
+        "id": "VA",
         "name": "Vault antechamber",
         "scene_feature": "Steel gate, a guard desk and a time-lock clock gone silent.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "vault",
+        "id": "VAU",
         "name": "Bank vault",
         "scene_feature": "Massive round door, rows of deep boxes and an echo.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "safe_deposit",
+        "id": "SD",
         "name": "Safe-deposit boxes",
         "scene_feature": "Steel-walled room, numbered boxes, drill marks.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "basement_stair",
+        "id": "BS",
         "name": "Basement stair foot",
         "scene_feature": "Concrete stair landing, black as a well.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "mechanical_basement",
+        "id": "MB",
         "name": "Boiler and mechanical room",
         "scene_feature": "Pumps, a coal-era boiler and standing water.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "tenant_storage",
+        "id": "TS",
         "name": "Tenant storage cages",
         "scene_feature": "Wire cages of old files and Christmas decorations.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "f2_rooms_north",
+        "id": "F2RN",
         "name": "Office suites, floor 2, north side",
         "scene_feature": "Glass-fronted suites, desks, cubicles, dead monitors and a cold coffee smell.",
         "layout": {
@@ -230,7 +230,7 @@
         "exits": []
       },
       {
-        "id": "f2_stairs",
+        "id": "F2STA",
         "name": "Stairwell, floor 2",
         "scene_feature": "Concrete stairwell, a steel handrail and a landing that smells of damp.",
         "layout": {
@@ -247,7 +247,7 @@
         "exits": []
       },
       {
-        "id": "f2_corridor",
+        "id": "F2COR",
         "name": "Corridor, floor 2",
         "scene_feature": "Long dark corridor, doors ajar, carpet scuffed and stained; emergency lights dead.",
         "layout": {
@@ -264,7 +264,7 @@
         "exits": []
       },
       {
-        "id": "f2_rooms_south",
+        "id": "F2RS",
         "name": "Office suites, floor 2, south side",
         "scene_feature": "Glass-fronted suites, desks, cubicles, dead monitors and a cold coffee smell.",
         "layout": {
@@ -281,7 +281,7 @@
         "exits": []
       },
       {
-        "id": "roof_plant",
+        "id": "RP",
         "name": "Roof machinery",
         "scene_feature": "Elevator motors, a water tank and an access hatch.",
         "layout": {
@@ -298,7 +298,7 @@
         "exits": []
       },
       {
-        "id": "roof_terrace",
+        "id": "RT",
         "name": "Roof and crown",
         "scene_feature": "Setback terraces, the old beacon and the whole harbour below.",
         "layout": {
@@ -317,72 +317,72 @@
     ],
     "edges": [
       [
-        "lobby",
-        "stairs"
+        "LOB",
+        "STA"
       ],
       [
-        "lobby",
-        "elevator_bank"
+        "LOB",
+        "EB"
       ],
       [
-        "lobby",
-        "retail_corner"
+        "LOB",
+        "RC"
       ],
       [
-        "elevator_bank",
-        "mailroom"
+        "EB",
+        "MAI"
       ],
       [
-        "elevator_bank",
-        "security_office"
+        "EB",
+        "SO"
       ],
       [
-        "stairs",
-        "basement_stair"
+        "STA",
+        "BS"
       ],
       [
-        "basement_stair",
-        "mechanical_basement"
+        "BS",
+        "MB"
       ],
       [
-        "mechanical_basement",
-        "tenant_storage"
+        "MB",
+        "TS"
       ],
       [
-        "mechanical_basement",
-        "vault_antechamber"
+        "MB",
+        "VA"
       ],
       [
-        "vault_antechamber",
-        "vault"
+        "VA",
+        "VAU"
       ],
       [
-        "vault",
-        "safe_deposit"
+        "VAU",
+        "SD"
       ],
       [
-        "f2_stairs",
-        "f2_corridor"
+        "F2STA",
+        "F2COR"
       ],
       [
-        "f2_corridor",
-        "f2_rooms_north"
+        "F2COR",
+        "F2RN"
       ],
       [
-        "f2_corridor",
-        "f2_rooms_south"
+        "F2COR",
+        "F2RS"
       ],
       [
-        "stairs",
-        "f2_stairs"
+        "STA",
+        "F2STA"
       ],
       [
-        "f2_stairs",
-        "roof_plant"
+        "F2STA",
+        "RP"
       ],
       [
-        "roof_plant",
-        "roof_terrace"
+        "RP",
+        "RT"
       ]
     ],
     "clocks": {
@@ -418,12 +418,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_161",
     "title": "10 Light Street (Baltimore Trust tower) (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Grand lobby",
         "walk_order": 1,
         "scene_feature": "Double-height art-deco lobby, marble, bronze and a dead directory board.",
@@ -448,24 +448,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "elevator_bank",
+            "zone_id": "EB",
             "zone": "Elevator bank",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "elevator_bank",
+            "zone_id": "EB",
             "zone": "Elevator bank",
             "text": "Through to Elevator bank"
           },
           {
-            "zone_id": "retail_corner",
+            "zone_id": "RC",
             "zone": "Corner shop",
             "text": "Through to Corner shop"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Main stairs",
             "text": "Through to Main stairs"
           }
@@ -490,7 +490,7 @@
         }
       },
       {
-        "id": "mailroom",
+        "id": "MAI",
         "name": "Mailroom and loading",
         "walk_order": 2,
         "scene_feature": "Sorting racks, carts, a service door to the alley.",
@@ -515,14 +515,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "elevator_bank",
+            "zone_id": "EB",
             "zone": "Elevator bank",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "elevator_bank",
+            "zone_id": "EB",
             "zone": "Elevator bank",
             "text": "Through to Elevator bank"
           }
@@ -547,7 +547,7 @@
         }
       },
       {
-        "id": "elevator_bank",
+        "id": "EB",
         "name": "Elevator bank",
         "walk_order": 3,
         "scene_feature": "Brass doors, jammed half open, a dead dial above each.",
@@ -572,24 +572,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Grand lobby",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Grand lobby",
             "text": "Through to Grand lobby"
           },
           {
-            "zone_id": "mailroom",
+            "zone_id": "MAI",
             "zone": "Mailroom and loading",
             "text": "Through to Mailroom and loading"
           },
           {
-            "zone_id": "security_office",
+            "zone_id": "SO",
             "zone": "Security desk and office",
             "text": "Through to Security desk and"
           }
@@ -614,7 +614,7 @@
         }
       },
       {
-        "id": "security_office",
+        "id": "SO",
         "name": "Security desk and office",
         "walk_order": 4,
         "scene_feature": "Banks of dead monitors, a key cabinet, a cot.",
@@ -639,14 +639,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "elevator_bank",
+            "zone_id": "EB",
             "zone": "Elevator bank",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "elevator_bank",
+            "zone_id": "EB",
             "zone": "Elevator bank",
             "text": "Through to Elevator bank"
           }
@@ -671,7 +671,7 @@
         }
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Main stairs",
         "walk_order": 5,
         "scene_feature": "Wide stair and a steel fire door at the lobby's back.",
@@ -696,24 +696,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "basement_stair",
+            "zone_id": "BS",
             "zone": "Basement stair foot",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "basement_stair",
+            "zone_id": "BS",
             "zone": "Basement stair foot",
             "text": "Through to Basement stair foot"
           },
           {
-            "zone_id": "f2_stairs",
+            "zone_id": "F2STA",
             "zone": "Stairwell, floor 2",
             "text": "Through to Stairwell floor 2"
           },
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Grand lobby",
             "text": "Through to Grand lobby"
           }
@@ -738,7 +738,7 @@
         }
       },
       {
-        "id": "retail_corner",
+        "id": "RC",
         "name": "Corner shop",
         "walk_order": 6,
         "scene_feature": "A coffee counter and newsstand, shelves emptied.",
@@ -763,14 +763,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Grand lobby",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Grand lobby",
             "text": "Through to Grand lobby"
           }
@@ -795,7 +795,7 @@
         }
       },
       {
-        "id": "vault_antechamber",
+        "id": "VA",
         "name": "Vault antechamber",
         "walk_order": 7,
         "scene_feature": "Steel gate, a guard desk and a time-lock clock gone silent.",
@@ -820,19 +820,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "mechanical_basement",
+            "zone_id": "MB",
             "zone": "Boiler and mechanical room",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "mechanical_basement",
+            "zone_id": "MB",
             "zone": "Boiler and mechanical room",
             "text": "Through to Boiler and mechanical"
           },
           {
-            "zone_id": "vault",
+            "zone_id": "VAU",
             "zone": "Bank vault",
             "text": "Through to Bank vault"
           }
@@ -857,7 +857,7 @@
         }
       },
       {
-        "id": "vault",
+        "id": "VAU",
         "name": "Bank vault",
         "walk_order": 8,
         "scene_feature": "Massive round door, rows of deep boxes and an echo.",
@@ -882,19 +882,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "safe_deposit",
+            "zone_id": "SD",
             "zone": "Safe-deposit boxes",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "safe_deposit",
+            "zone_id": "SD",
             "zone": "Safe-deposit boxes",
             "text": "Through to Safe-deposit boxes"
           },
           {
-            "zone_id": "vault_antechamber",
+            "zone_id": "VA",
             "zone": "Vault antechamber",
             "text": "Through to Vault antechamber"
           }
@@ -919,7 +919,7 @@
         }
       },
       {
-        "id": "safe_deposit",
+        "id": "SD",
         "name": "Safe-deposit boxes",
         "walk_order": 9,
         "scene_feature": "Steel-walled room, numbered boxes, drill marks.",
@@ -944,14 +944,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "vault",
+            "zone_id": "VAU",
             "zone": "Bank vault",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "vault",
+            "zone_id": "VAU",
             "zone": "Bank vault",
             "text": "Through to Bank vault"
           }
@@ -976,7 +976,7 @@
         }
       },
       {
-        "id": "basement_stair",
+        "id": "BS",
         "name": "Basement stair foot",
         "walk_order": 10,
         "scene_feature": "Concrete stair landing, black as a well.",
@@ -1001,19 +1001,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "mechanical_basement",
+            "zone_id": "MB",
             "zone": "Boiler and mechanical room",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "mechanical_basement",
+            "zone_id": "MB",
             "zone": "Boiler and mechanical room",
             "text": "Through to Boiler and mechanical"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Main stairs",
             "text": "Through to Main stairs"
           }
@@ -1038,7 +1038,7 @@
         }
       },
       {
-        "id": "mechanical_basement",
+        "id": "MB",
         "name": "Boiler and mechanical room",
         "walk_order": 11,
         "scene_feature": "Pumps, a coal-era boiler and standing water.",
@@ -1063,24 +1063,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "basement_stair",
+            "zone_id": "BS",
             "zone": "Basement stair foot",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "basement_stair",
+            "zone_id": "BS",
             "zone": "Basement stair foot",
             "text": "Through to Basement stair foot"
           },
           {
-            "zone_id": "tenant_storage",
+            "zone_id": "TS",
             "zone": "Tenant storage cages",
             "text": "Through to Tenant storage cages"
           },
           {
-            "zone_id": "vault_antechamber",
+            "zone_id": "VA",
             "zone": "Vault antechamber",
             "text": "Through to Vault antechamber"
           }
@@ -1105,7 +1105,7 @@
         }
       },
       {
-        "id": "tenant_storage",
+        "id": "TS",
         "name": "Tenant storage cages",
         "walk_order": 12,
         "scene_feature": "Wire cages of old files and Christmas decorations.",
@@ -1130,14 +1130,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "mechanical_basement",
+            "zone_id": "MB",
             "zone": "Boiler and mechanical room",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "mechanical_basement",
+            "zone_id": "MB",
             "zone": "Boiler and mechanical room",
             "text": "Through to Boiler and mechanical"
           }
@@ -1162,7 +1162,7 @@
         }
       },
       {
-        "id": "f2_rooms_north",
+        "id": "F2RN",
         "name": "Office suites, floor 2, north side",
         "walk_order": 13,
         "scene_feature": "Glass-fronted suites, desks, cubicles, dead monitors and a cold coffee smell.",
@@ -1187,14 +1187,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Through to Corridor floor 2"
           }
@@ -1219,7 +1219,7 @@
         }
       },
       {
-        "id": "f2_stairs",
+        "id": "F2STA",
         "name": "Stairwell, floor 2",
         "walk_order": 14,
         "scene_feature": "Concrete stairwell, a steel handrail and a landing that smells of damp.",
@@ -1244,24 +1244,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Through to Corridor floor 2"
           },
           {
-            "zone_id": "roof_plant",
+            "zone_id": "RP",
             "zone": "Roof machinery",
             "text": "Through to Roof machinery"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Main stairs",
             "text": "Through to Main stairs"
           }
@@ -1286,7 +1286,7 @@
         }
       },
       {
-        "id": "f2_corridor",
+        "id": "F2COR",
         "name": "Corridor, floor 2",
         "walk_order": 15,
         "scene_feature": "Long dark corridor, doors ajar, carpet scuffed and stained; emergency lights dead.",
@@ -1311,24 +1311,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_rooms_north",
+            "zone_id": "F2RN",
             "zone": "Office suites, floor 2, north side",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_rooms_north",
+            "zone_id": "F2RN",
             "zone": "Office suites, floor 2, north side",
             "text": "Through to Office suites floor"
           },
           {
-            "zone_id": "f2_rooms_south",
+            "zone_id": "F2RS",
             "zone": "Office suites, floor 2, south side",
             "text": "Through to Office suites floor"
           },
           {
-            "zone_id": "f2_stairs",
+            "zone_id": "F2STA",
             "zone": "Stairwell, floor 2",
             "text": "Through to Stairwell floor 2"
           }
@@ -1353,7 +1353,7 @@
         }
       },
       {
-        "id": "f2_rooms_south",
+        "id": "F2RS",
         "name": "Office suites, floor 2, south side",
         "walk_order": 16,
         "scene_feature": "Glass-fronted suites, desks, cubicles, dead monitors and a cold coffee smell.",
@@ -1378,14 +1378,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Through to Corridor floor 2"
           }
@@ -1410,7 +1410,7 @@
         }
       },
       {
-        "id": "roof_plant",
+        "id": "RP",
         "name": "Roof machinery",
         "walk_order": 17,
         "scene_feature": "Elevator motors, a water tank and an access hatch.",
@@ -1435,19 +1435,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_stairs",
+            "zone_id": "F2STA",
             "zone": "Stairwell, floor 2",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_stairs",
+            "zone_id": "F2STA",
             "zone": "Stairwell, floor 2",
             "text": "Through to Stairwell floor 2"
           },
           {
-            "zone_id": "roof_terrace",
+            "zone_id": "RT",
             "zone": "Roof and crown",
             "text": "Through to Roof and crown"
           }
@@ -1472,7 +1472,7 @@
         }
       },
       {
-        "id": "roof_terrace",
+        "id": "RT",
         "name": "Roof and crown",
         "walk_order": 18,
         "scene_feature": "Setback terraces, the old beacon and the whole harbour below.",
@@ -1497,14 +1497,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "roof_plant",
+            "zone_id": "RP",
             "zone": "Roof machinery",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "roof_plant",
+            "zone_id": "RP",
             "zone": "Roof machinery",
             "text": "Through to Roof machinery"
           }
@@ -1541,12 +1541,12 @@
         "w": 1720,
         "h": 240,
         "zones": [
-          "mailroom",
-          "elevator_bank",
-          "security_office",
-          "stairs",
-          "lobby",
-          "retail_corner"
+          "MAI",
+          "EB",
+          "SO",
+          "STA",
+          "LOB",
+          "RC"
         ]
       },
       {
@@ -1557,12 +1557,12 @@
         "w": 1720,
         "h": 240,
         "zones": [
-          "vault_antechamber",
-          "vault",
-          "safe_deposit",
-          "basement_stair",
-          "mechanical_basement",
-          "tenant_storage"
+          "VA",
+          "VAU",
+          "SD",
+          "BS",
+          "MB",
+          "TS"
         ]
       },
       {
@@ -1573,10 +1573,10 @@
         "w": 1720,
         "h": 240,
         "zones": [
-          "f2_rooms_north",
-          "f2_stairs",
-          "f2_corridor",
-          "f2_rooms_south"
+          "F2RN",
+          "F2STA",
+          "F2COR",
+          "F2RS"
         ]
       },
       {
@@ -1587,8 +1587,8 @@
         "w": 1720,
         "h": 240,
         "zones": [
-          "roof_plant",
-          "roof_terrace"
+          "RP",
+          "RT"
         ]
       }
     ],

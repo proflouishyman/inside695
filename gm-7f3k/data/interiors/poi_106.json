@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_106",
   "title": "Baltimore County Circuit Court / courthouse complex (Towson) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Baltimore County Circuit Court / courthouse complex (Towson) (interior)",
     "zones": [
       {
-        "id": "security_lobby",
+        "id": "SL",
         "name": "Security lobby",
         "scene_feature": "Dead metal detectors and an x-ray belt behind a marble counter; the main doors face Bosley Avenue.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "mechanical_room",
+        "id": "MR",
         "name": "Basement mechanical room",
         "scene_feature": "Pipes, a dead boiler and a steel door to the loading yard.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "courtroom_1",
+        "id": "COU1",
         "name": "Courtroom 1",
         "scene_feature": "Wood-paneled courtroom: bench, jury box, counsel tables and an American flag.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "courtroom_2",
+        "id": "COU2",
         "name": "Courtroom 2",
         "scene_feature": "Smaller courtroom, pews, a witness stand and a sealed evidence cart.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "courtroom_3",
+        "id": "COU3",
         "name": "Courtroom 3",
         "scene_feature": "Courtroom with a judge's chambers door behind the bench.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "main_corridor",
+        "id": "MC",
         "name": "Main corridor",
         "scene_feature": "Long marble corridor lined with courtroom doors, benches and notice boards.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "clerks_office",
+        "id": "CO",
         "name": "Clerk's office",
         "scene_feature": "Counter windows, filing racks, docket books and a locked records cabinet.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "holding_cells",
+        "id": "HC",
         "name": "Holding cells",
         "scene_feature": "Two bare cells behind the courtrooms, a bench and a drain.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "law_library",
+        "id": "LL",
         "name": "Law library",
         "scene_feature": "Shelves of reporters and statutes, reading tables, a copier.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "jury_room",
+        "id": "JR",
         "name": "Jury assembly room",
         "scene_feature": "Rows of chairs, a vending alcove and a wall of notices; the largest open space.",
         "layout": {
@@ -181,40 +181,40 @@
     ],
     "edges": [
       [
-        "mechanical_room",
-        "main_corridor"
+        "MR",
+        "MC"
       ],
       [
-        "courtroom_1",
-        "main_corridor"
+        "COU1",
+        "MC"
       ],
       [
-        "courtroom_2",
-        "main_corridor"
+        "COU2",
+        "MC"
       ],
       [
-        "courtroom_3",
-        "main_corridor"
+        "COU3",
+        "MC"
       ],
       [
-        "security_lobby",
-        "main_corridor"
+        "SL",
+        "MC"
       ],
       [
-        "clerks_office",
-        "main_corridor"
+        "CO",
+        "MC"
       ],
       [
-        "holding_cells",
-        "main_corridor"
+        "HC",
+        "MC"
       ],
       [
-        "law_library",
-        "main_corridor"
+        "LL",
+        "MC"
       ],
       [
-        "jury_room",
-        "main_corridor"
+        "JR",
+        "MC"
       ]
     ],
     "clocks": {
@@ -250,12 +250,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_106",
     "title": "Baltimore County Circuit Court / courthouse complex (Towson) (interior)",
     "zones": [
       {
-        "id": "security_lobby",
+        "id": "SL",
         "name": "Security lobby",
         "walk_order": 1,
         "scene_feature": "Dead metal detectors and an x-ray belt behind a marble counter; the main doors face Bosley Avenue.",
@@ -288,14 +288,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "A faint scrape."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "Door to Main corridor"
           }
@@ -320,7 +320,7 @@
         }
       },
       {
-        "id": "main_corridor",
+        "id": "MC",
         "name": "Main corridor",
         "walk_order": 2,
         "scene_feature": "Long marble corridor lined with courtroom doors, benches and notice boards.",
@@ -353,54 +353,54 @@
         ],
         "sounds": [
           {
-            "zone_id": "mechanical_room",
+            "zone_id": "MR",
             "zone": "Basement mechanical room",
             "text": "A slow, hollow knock."
           }
         ],
         "exits": [
           {
-            "zone_id": "mechanical_room",
+            "zone_id": "MR",
             "zone": "Basement mechanical room",
             "text": "Door to Basement mechanical room"
           },
           {
-            "zone_id": "courtroom_1",
+            "zone_id": "COU1",
             "zone": "Courtroom 1",
             "text": "Door to Courtroom 1"
           },
           {
-            "zone_id": "courtroom_2",
+            "zone_id": "COU2",
             "zone": "Courtroom 2",
             "text": "Door to Courtroom 2"
           },
           {
-            "zone_id": "courtroom_3",
+            "zone_id": "COU3",
             "zone": "Courtroom 3",
             "text": "Door to Courtroom 3"
           },
           {
-            "zone_id": "security_lobby",
+            "zone_id": "SL",
             "zone": "Security lobby",
             "text": "Door to Security lobby"
           },
           {
-            "zone_id": "clerks_office",
+            "zone_id": "CO",
             "zone": "Clerk's office",
             "text": "Door to Clerk's office"
           },
           {
-            "zone_id": "holding_cells",
+            "zone_id": "HC",
             "zone": "Holding cells",
             "text": "Door to Holding cells"
           },
           {
-            "zone_id": "law_library",
+            "zone_id": "LL",
             "zone": "Law library",
             "text": "Door to Law library"
           },
           {
-            "zone_id": "jury_room",
+            "zone_id": "JR",
             "zone": "Jury assembly room",
             "text": "Door to Jury assembly room"
           }
@@ -425,7 +425,7 @@
         }
       },
       {
-        "id": "courtroom_1",
+        "id": "COU1",
         "name": "Courtroom 1",
         "walk_order": 3,
         "scene_feature": "Wood-paneled courtroom: bench, jury box, counsel tables and an American flag.",
@@ -458,14 +458,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "Something shifts, then stills."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "Door to Main corridor"
           }
@@ -490,7 +490,7 @@
         }
       },
       {
-        "id": "clerks_office",
+        "id": "CO",
         "name": "Clerk's office",
         "walk_order": 4,
         "scene_feature": "Counter windows, filing racks, docket books and a locked records cabinet.",
@@ -523,14 +523,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "A drip, steady and patient."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "Door to Main corridor"
           }
@@ -555,7 +555,7 @@
         }
       },
       {
-        "id": "holding_cells",
+        "id": "HC",
         "name": "Holding cells",
         "walk_order": 5,
         "scene_feature": "Two bare cells behind the courtrooms, a bench and a drain.",
@@ -588,14 +588,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "A faint scrape."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "Door to Main corridor"
           }
@@ -620,7 +620,7 @@
         }
       },
       {
-        "id": "mechanical_room",
+        "id": "MR",
         "name": "Basement mechanical room",
         "walk_order": 6,
         "scene_feature": "Pipes, a dead boiler and a steel door to the loading yard.",
@@ -645,14 +645,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "A slow, hollow knock."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "Door to Main corridor"
           }
@@ -677,7 +677,7 @@
         }
       },
       {
-        "id": "courtroom_2",
+        "id": "COU2",
         "name": "Courtroom 2",
         "walk_order": 7,
         "scene_feature": "Smaller courtroom, pews, a witness stand and a sealed evidence cart.",
@@ -702,14 +702,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "Something shifts, then stills."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "Door to Main corridor"
           }
@@ -734,7 +734,7 @@
         }
       },
       {
-        "id": "courtroom_3",
+        "id": "COU3",
         "name": "Courtroom 3",
         "walk_order": 8,
         "scene_feature": "Courtroom with a judge's chambers door behind the bench.",
@@ -759,14 +759,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "A drip, steady and patient."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "Door to Main corridor"
           }
@@ -791,7 +791,7 @@
         }
       },
       {
-        "id": "law_library",
+        "id": "LL",
         "name": "Law library",
         "walk_order": 9,
         "scene_feature": "Shelves of reporters and statutes, reading tables, a copier.",
@@ -816,14 +816,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "A faint scrape."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "Door to Main corridor"
           }
@@ -848,7 +848,7 @@
         }
       },
       {
-        "id": "jury_room",
+        "id": "JR",
         "name": "Jury assembly room",
         "walk_order": 10,
         "scene_feature": "Rows of chairs, a vending alcove and a wall of notices; the largest open space.",
@@ -873,14 +873,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "A slow, hollow knock."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_corridor",
+            "zone_id": "MC",
             "zone": "Main corridor",
             "text": "Door to Main corridor"
           }
@@ -917,16 +917,16 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "mechanical_room",
-          "courtroom_1",
-          "courtroom_2",
-          "courtroom_3",
-          "jury_room",
-          "main_corridor",
-          "security_lobby",
-          "clerks_office",
-          "holding_cells",
-          "law_library"
+          "MR",
+          "COU1",
+          "COU2",
+          "COU3",
+          "JR",
+          "MC",
+          "SL",
+          "CO",
+          "HC",
+          "LL"
         ]
       }
     ],

@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_124",
   "title": "BJ's Wholesale Club, O'Donnell Street (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "BJ's Wholesale Club, O'Donnell Street (interior)",
     "zones": [
       {
-        "id": "entrance",
+        "id": "ENT",
         "name": "Entrance and membership desk",
         "scene_feature": "Membership desk, carts and sliding doors.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "scene_feature": "Restrooms on the west wall with a drinking fountain and a mop closet.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "bulk_grocery",
+        "id": "BG",
         "name": "Bulk grocery",
         "scene_feature": "Pallets of cases and giant packs on steel racks.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "freezer_dairy",
+        "id": "FD",
         "name": "Freezers and dairy",
         "scene_feature": "Walk-in freezer cases and big dairy coolers.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "meat_produce",
+        "id": "MP",
         "name": "Meat and produce",
         "scene_feature": "Refrigerated meat cases and produce crates.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "tires_auto",
+        "id": "TA",
         "name": "Tire and auto centre",
         "scene_feature": "Tire racks, a service counter and lifts.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "household",
+        "id": "HOU",
         "name": "Household and paper goods",
         "scene_feature": "Towers of paper towels and cleaning supplies.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "electronics",
+        "id": "ELE",
         "name": "Electronics",
         "scene_feature": "Caged TVs and a locked laptop rack.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "seasonal_bulk",
+        "id": "SB",
         "name": "Seasonal and outdoor",
         "scene_feature": "Patio sets, coolers and holiday stock.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "clothing",
+        "id": "CLO",
         "name": "Clothing and general",
         "scene_feature": "Tables of clothes, towels and luggage.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "receiving_dock",
+        "id": "RD",
         "name": "Receiving dock",
         "scene_feature": "Big roll-up docks and a compactor.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "cold_storage",
+        "id": "CS",
         "name": "Cold storage",
         "scene_feature": "Walk-in cold rooms, warm now.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "manager_office",
+        "id": "MO",
         "name": "Office",
         "scene_feature": "Safe, monitors and a break room.",
         "layout": {
@@ -230,7 +230,7 @@
         "exits": []
       },
       {
-        "id": "exit",
+        "id": "EXI",
         "name": "Exit and receipt check",
         "scene_feature": "Receipt-check lane with a security desk.",
         "layout": {
@@ -247,7 +247,7 @@
         "exits": []
       },
       {
-        "id": "checkouts",
+        "id": "CHE",
         "name": "Checkouts",
         "scene_feature": "Wide registers for loaded carts.",
         "layout": {
@@ -264,7 +264,7 @@
         "exits": []
       },
       {
-        "id": "food_court",
+        "id": "FC",
         "name": "Food court and optical",
         "scene_feature": "Pizza counter, tables and an optical desk.",
         "layout": {
@@ -281,7 +281,7 @@
         "exits": []
       },
       {
-        "id": "roof_west",
+        "id": "RW",
         "name": "West roof",
         "scene_feature": "Gravel roof with vents and a parapet.",
         "layout": {
@@ -298,7 +298,7 @@
         "exits": []
       },
       {
-        "id": "roof_hvac",
+        "id": "RH",
         "name": "HVAC roof",
         "scene_feature": "Rooftop units, a roof hatch and a ladder down.",
         "layout": {
@@ -315,7 +315,7 @@
         "exits": []
       },
       {
-        "id": "roof_east",
+        "id": "RE",
         "name": "East roof",
         "scene_feature": "Gravel roof, skylights and a sign structure.",
         "layout": {
@@ -334,96 +334,96 @@
     ],
     "edges": [
       [
-        "restrooms",
-        "bulk_grocery"
+        "RES",
+        "BG"
       ],
       [
-        "bulk_grocery",
-        "freezer_dairy"
+        "BG",
+        "FD"
       ],
       [
-        "freezer_dairy",
-        "meat_produce"
+        "FD",
+        "MP"
       ],
       [
-        "meat_produce",
-        "tires_auto"
+        "MP",
+        "TA"
       ],
       [
-        "household",
-        "electronics"
+        "HOU",
+        "ELE"
       ],
       [
-        "electronics",
-        "seasonal_bulk"
+        "ELE",
+        "SB"
       ],
       [
-        "seasonal_bulk",
-        "clothing"
+        "SB",
+        "CLO"
       ],
       [
-        "tires_auto",
-        "clothing"
+        "TA",
+        "CLO"
       ],
       [
-        "bulk_grocery",
-        "household"
+        "BG",
+        "HOU"
       ],
       [
-        "exit",
-        "checkouts"
+        "EXI",
+        "CHE"
       ],
       [
-        "checkouts",
-        "entrance"
+        "CHE",
+        "ENT"
       ],
       [
-        "entrance",
-        "food_court"
+        "ENT",
+        "FC"
       ],
       [
-        "exit",
-        "household"
+        "EXI",
+        "HOU"
       ],
       [
-        "checkouts",
-        "electronics"
+        "CHE",
+        "ELE"
       ],
       [
-        "entrance",
-        "seasonal_bulk"
+        "ENT",
+        "SB"
       ],
       [
-        "food_court",
-        "clothing"
+        "FC",
+        "CLO"
       ],
       [
-        "tires_auto",
-        "receiving_dock"
+        "TA",
+        "RD"
       ],
       [
-        "clothing",
-        "manager_office"
+        "CLO",
+        "MO"
       ],
       [
-        "receiving_dock",
-        "cold_storage"
+        "RD",
+        "CS"
       ],
       [
-        "cold_storage",
-        "manager_office"
+        "CS",
+        "MO"
       ],
       [
-        "receiving_dock",
-        "roof_hvac"
+        "RD",
+        "RH"
       ],
       [
-        "roof_west",
-        "roof_hvac"
+        "RW",
+        "RH"
       ],
       [
-        "roof_hvac",
-        "roof_east"
+        "RH",
+        "RE"
       ]
     ],
     "clocks": {
@@ -459,12 +459,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_124",
     "title": "BJ's Wholesale Club, O'Donnell Street (interior)",
     "zones": [
       {
-        "id": "entrance",
+        "id": "ENT",
         "name": "Entrance and membership desk",
         "walk_order": 1,
         "scene_feature": "Membership desk, carts and sliding doors.",
@@ -489,24 +489,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "A dry rasp of cloth on concrete."
           }
         ],
         "exits": [
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "Way to Checkouts"
           },
           {
-            "zone_id": "food_court",
+            "zone_id": "FC",
             "zone": "Food court and optical",
             "text": "Way to Food court and optical"
           },
           {
-            "zone_id": "seasonal_bulk",
+            "zone_id": "SB",
             "zone": "Seasonal and outdoor",
             "text": "Way to Seasonal and outdoor"
           }
@@ -532,7 +532,7 @@
         }
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "walk_order": 2,
         "scene_feature": "Restrooms on the west wall with a drinking fountain and a mop closet.",
@@ -557,14 +557,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "bulk_grocery",
+            "zone_id": "BG",
             "zone": "Bulk grocery",
             "text": "Water dripping into the full bucket."
           }
         ],
         "exits": [
           {
-            "zone_id": "bulk_grocery",
+            "zone_id": "BG",
             "zone": "Bulk grocery",
             "text": "Way to Bulk grocery"
           }
@@ -590,7 +590,7 @@
         }
       },
       {
-        "id": "bulk_grocery",
+        "id": "BG",
         "name": "Bulk grocery",
         "walk_order": 3,
         "scene_feature": "Pallets of cases and giant packs on steel racks.",
@@ -615,24 +615,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "restrooms",
+            "zone_id": "RES",
             "zone": "Restrooms",
             "text": "A sack settling, then silence."
           }
         ],
         "exits": [
           {
-            "zone_id": "restrooms",
+            "zone_id": "RES",
             "zone": "Restrooms",
             "text": "Way to Restrooms"
           },
           {
-            "zone_id": "freezer_dairy",
+            "zone_id": "FD",
             "zone": "Freezers and dairy",
             "text": "Way to Freezers and dairy"
           },
           {
-            "zone_id": "household",
+            "zone_id": "HOU",
             "zone": "Household and paper goods",
             "text": "Way to Household and paper goods"
           }
@@ -658,7 +658,7 @@
         }
       },
       {
-        "id": "freezer_dairy",
+        "id": "FD",
         "name": "Freezers and dairy",
         "walk_order": 4,
         "scene_feature": "Walk-in freezer cases and big dairy coolers.",
@@ -683,19 +683,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "bulk_grocery",
+            "zone_id": "BG",
             "zone": "Bulk grocery",
             "text": "Water falling, hiding other noise."
           }
         ],
         "exits": [
           {
-            "zone_id": "bulk_grocery",
+            "zone_id": "BG",
             "zone": "Bulk grocery",
             "text": "Way to Bulk grocery"
           },
           {
-            "zone_id": "meat_produce",
+            "zone_id": "MP",
             "zone": "Meat and produce",
             "text": "Way to Meat and produce"
           }
@@ -721,7 +721,7 @@
         }
       },
       {
-        "id": "meat_produce",
+        "id": "MP",
         "name": "Meat and produce",
         "walk_order": 5,
         "scene_feature": "Refrigerated meat cases and produce crates.",
@@ -746,19 +746,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "freezer_dairy",
+            "zone_id": "FD",
             "zone": "Freezers and dairy",
             "text": "Flies droning in thick clouds."
           }
         ],
         "exits": [
           {
-            "zone_id": "freezer_dairy",
+            "zone_id": "FD",
             "zone": "Freezers and dairy",
             "text": "Way to Freezers and dairy"
           },
           {
-            "zone_id": "tires_auto",
+            "zone_id": "TA",
             "zone": "Tire and auto centre",
             "text": "Way to Tire and auto centre"
           }
@@ -784,7 +784,7 @@
         }
       },
       {
-        "id": "tires_auto",
+        "id": "TA",
         "name": "Tire and auto centre",
         "walk_order": 6,
         "scene_feature": "Tire racks, a service counter and lifts.",
@@ -809,24 +809,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "meat_produce",
+            "zone_id": "MP",
             "zone": "Meat and produce",
             "text": "Rubber creaking as the tyre walls settle."
           }
         ],
         "exits": [
           {
-            "zone_id": "meat_produce",
+            "zone_id": "MP",
             "zone": "Meat and produce",
             "text": "Way to Meat and produce"
           },
           {
-            "zone_id": "clothing",
+            "zone_id": "CLO",
             "zone": "Clothing and general",
             "text": "Way to Clothing and general"
           },
           {
-            "zone_id": "receiving_dock",
+            "zone_id": "RD",
             "zone": "Receiving dock",
             "text": "Way to Receiving dock"
           }
@@ -852,7 +852,7 @@
         }
       },
       {
-        "id": "household",
+        "id": "HOU",
         "name": "Household and paper goods",
         "walk_order": 7,
         "scene_feature": "Towers of paper towels and cleaning supplies.",
@@ -877,24 +877,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "electronics",
+            "zone_id": "ELE",
             "zone": "Electronics",
             "text": "A box shifting on its own weight."
           }
         ],
         "exits": [
           {
-            "zone_id": "electronics",
+            "zone_id": "ELE",
             "zone": "Electronics",
             "text": "Way to Electronics"
           },
           {
-            "zone_id": "bulk_grocery",
+            "zone_id": "BG",
             "zone": "Bulk grocery",
             "text": "Way to Bulk grocery"
           },
           {
-            "zone_id": "exit",
+            "zone_id": "EXI",
             "zone": "Exit and receipt check",
             "text": "Way to Exit and receipt check"
           }
@@ -920,7 +920,7 @@
         }
       },
       {
-        "id": "electronics",
+        "id": "ELE",
         "name": "Electronics",
         "walk_order": 8,
         "scene_feature": "Caged TVs and a locked laptop rack.",
@@ -945,24 +945,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "household",
+            "zone_id": "HOU",
             "zone": "Household and paper goods",
             "text": "Plastic creaking as it contracts."
           }
         ],
         "exits": [
           {
-            "zone_id": "household",
+            "zone_id": "HOU",
             "zone": "Household and paper goods",
             "text": "Way to Household and paper goods"
           },
           {
-            "zone_id": "seasonal_bulk",
+            "zone_id": "SB",
             "zone": "Seasonal and outdoor",
             "text": "Way to Seasonal and outdoor"
           },
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "Way to Checkouts"
           }
@@ -988,7 +988,7 @@
         }
       },
       {
-        "id": "seasonal_bulk",
+        "id": "SB",
         "name": "Seasonal and outdoor",
         "walk_order": 9,
         "scene_feature": "Patio sets, coolers and holiday stock.",
@@ -1013,24 +1013,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "electronics",
+            "zone_id": "ELE",
             "zone": "Electronics",
             "text": "Vinyl creaking in the heat."
           }
         ],
         "exits": [
           {
-            "zone_id": "electronics",
+            "zone_id": "ELE",
             "zone": "Electronics",
             "text": "Way to Electronics"
           },
           {
-            "zone_id": "clothing",
+            "zone_id": "CLO",
             "zone": "Clothing and general",
             "text": "Way to Clothing and general"
           },
           {
-            "zone_id": "entrance",
+            "zone_id": "ENT",
             "zone": "Entrance and membership desk",
             "text": "Way to Entrance and membership desk"
           }
@@ -1056,7 +1056,7 @@
         }
       },
       {
-        "id": "clothing",
+        "id": "CLO",
         "name": "Clothing and general",
         "walk_order": 10,
         "scene_feature": "Tables of clothes, towels and luggage.",
@@ -1081,29 +1081,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "seasonal_bulk",
+            "zone_id": "SB",
             "zone": "Seasonal and outdoor",
             "text": "Fabric sliding as a pile settles."
           }
         ],
         "exits": [
           {
-            "zone_id": "seasonal_bulk",
+            "zone_id": "SB",
             "zone": "Seasonal and outdoor",
             "text": "Way to Seasonal and outdoor"
           },
           {
-            "zone_id": "tires_auto",
+            "zone_id": "TA",
             "zone": "Tire and auto centre",
             "text": "Way to Tire and auto centre"
           },
           {
-            "zone_id": "food_court",
+            "zone_id": "FC",
             "zone": "Food court and optical",
             "text": "Way to Food court and optical"
           },
           {
-            "zone_id": "manager_office",
+            "zone_id": "MO",
             "zone": "Office",
             "text": "Way to Office"
           }
@@ -1129,7 +1129,7 @@
         }
       },
       {
-        "id": "receiving_dock",
+        "id": "RD",
         "name": "Receiving dock",
         "walk_order": 11,
         "scene_feature": "Big roll-up docks and a compactor.",
@@ -1154,24 +1154,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "tires_auto",
+            "zone_id": "TA",
             "zone": "Tire and auto centre",
             "text": "Wind pushing a dock door."
           }
         ],
         "exits": [
           {
-            "zone_id": "tires_auto",
+            "zone_id": "TA",
             "zone": "Tire and auto centre",
             "text": "Way to Tire and auto centre"
           },
           {
-            "zone_id": "cold_storage",
+            "zone_id": "CS",
             "zone": "Cold storage",
             "text": "Way to Cold storage"
           },
           {
-            "zone_id": "roof_hvac",
+            "zone_id": "RH",
             "zone": "HVAC roof",
             "text": "Way to HVAC roof"
           }
@@ -1197,7 +1197,7 @@
         }
       },
       {
-        "id": "cold_storage",
+        "id": "CS",
         "name": "Cold storage",
         "walk_order": 12,
         "scene_feature": "Walk-in cold rooms, warm now.",
@@ -1222,19 +1222,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "receiving_dock",
+            "zone_id": "RD",
             "zone": "Receiving dock",
             "text": "A soft shuffle behind plastic strips."
           }
         ],
         "exits": [
           {
-            "zone_id": "receiving_dock",
+            "zone_id": "RD",
             "zone": "Receiving dock",
             "text": "Way to Receiving dock"
           },
           {
-            "zone_id": "manager_office",
+            "zone_id": "MO",
             "zone": "Office",
             "text": "Way to Office"
           }
@@ -1260,7 +1260,7 @@
         }
       },
       {
-        "id": "manager_office",
+        "id": "MO",
         "name": "Office",
         "walk_order": 13,
         "scene_feature": "Safe, monitors and a break room.",
@@ -1285,19 +1285,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "clothing",
+            "zone_id": "CLO",
             "zone": "Clothing and general",
             "text": "The monitors ticking as they cool."
           }
         ],
         "exits": [
           {
-            "zone_id": "clothing",
+            "zone_id": "CLO",
             "zone": "Clothing and general",
             "text": "Way to Clothing and general"
           },
           {
-            "zone_id": "cold_storage",
+            "zone_id": "CS",
             "zone": "Cold storage",
             "text": "Way to Cold storage"
           }
@@ -1323,7 +1323,7 @@
         }
       },
       {
-        "id": "exit",
+        "id": "EXI",
         "name": "Exit and receipt check",
         "walk_order": 14,
         "scene_feature": "Receipt-check lane with a security desk.",
@@ -1348,19 +1348,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "A cart wheel squeaking in the lot."
           }
         ],
         "exits": [
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "Way to Checkouts"
           },
           {
-            "zone_id": "household",
+            "zone_id": "HOU",
             "zone": "Household and paper goods",
             "text": "Way to Household and paper goods"
           }
@@ -1386,7 +1386,7 @@
         }
       },
       {
-        "id": "checkouts",
+        "id": "CHE",
         "name": "Checkouts",
         "walk_order": 15,
         "scene_feature": "Wide registers for loaded carts.",
@@ -1411,24 +1411,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "exit",
+            "zone_id": "EXI",
             "zone": "Exit and receipt check",
             "text": "A long, slow sigh of air through teeth."
           }
         ],
         "exits": [
           {
-            "zone_id": "exit",
+            "zone_id": "EXI",
             "zone": "Exit and receipt check",
             "text": "Way to Exit and receipt check"
           },
           {
-            "zone_id": "entrance",
+            "zone_id": "ENT",
             "zone": "Entrance and membership desk",
             "text": "Way to Entrance and membership desk"
           },
           {
-            "zone_id": "electronics",
+            "zone_id": "ELE",
             "zone": "Electronics",
             "text": "Way to Electronics"
           }
@@ -1454,7 +1454,7 @@
         }
       },
       {
-        "id": "food_court",
+        "id": "FC",
         "name": "Food court and optical",
         "walk_order": 16,
         "scene_feature": "Pizza counter, tables and an optical desk.",
@@ -1479,19 +1479,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "entrance",
+            "zone_id": "ENT",
             "zone": "Entrance and membership desk",
             "text": "A chair leg scraping, once."
           }
         ],
         "exits": [
           {
-            "zone_id": "entrance",
+            "zone_id": "ENT",
             "zone": "Entrance and membership desk",
             "text": "Way to Entrance and membership desk"
           },
           {
-            "zone_id": "clothing",
+            "zone_id": "CLO",
             "zone": "Clothing and general",
             "text": "Way to Clothing and general"
           }
@@ -1517,7 +1517,7 @@
         }
       },
       {
-        "id": "roof_west",
+        "id": "RW",
         "name": "West roof",
         "walk_order": 17,
         "scene_feature": "Gravel roof with vents and a parapet.",
@@ -1542,14 +1542,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "roof_hvac",
+            "zone_id": "RH",
             "zone": "HVAC roof",
             "text": "Pigeons cooing on the vent."
           }
         ],
         "exits": [
           {
-            "zone_id": "roof_hvac",
+            "zone_id": "RH",
             "zone": "HVAC roof",
             "text": "Way to HVAC roof"
           }
@@ -1575,7 +1575,7 @@
         }
       },
       {
-        "id": "roof_hvac",
+        "id": "RH",
         "name": "HVAC roof",
         "walk_order": 18,
         "scene_feature": "Rooftop units, a roof hatch and a ladder down.",
@@ -1600,24 +1600,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "receiving_dock",
+            "zone_id": "RD",
             "zone": "Receiving dock",
             "text": "Metal ticking in the heat."
           }
         ],
         "exits": [
           {
-            "zone_id": "receiving_dock",
+            "zone_id": "RD",
             "zone": "Receiving dock",
             "text": "Way to Receiving dock"
           },
           {
-            "zone_id": "roof_west",
+            "zone_id": "RW",
             "zone": "West roof",
             "text": "Way to West roof"
           },
           {
-            "zone_id": "roof_east",
+            "zone_id": "RE",
             "zone": "East roof",
             "text": "Way to East roof"
           }
@@ -1643,7 +1643,7 @@
         }
       },
       {
-        "id": "roof_east",
+        "id": "RE",
         "name": "East roof",
         "walk_order": 19,
         "scene_feature": "Gravel roof, skylights and a sign structure.",
@@ -1668,14 +1668,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "roof_hvac",
+            "zone_id": "RH",
             "zone": "HVAC roof",
             "text": "Gulls shifting on the parapet."
           }
         ],
         "exits": [
           {
-            "zone_id": "roof_hvac",
+            "zone_id": "RH",
             "zone": "HVAC roof",
             "text": "Way to HVAC roof"
           }
@@ -1713,22 +1713,22 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "restrooms",
-          "bulk_grocery",
-          "freezer_dairy",
-          "meat_produce",
-          "tires_auto",
-          "receiving_dock",
-          "cold_storage",
-          "household",
-          "electronics",
-          "seasonal_bulk",
-          "clothing",
-          "manager_office",
-          "exit",
-          "checkouts",
-          "entrance",
-          "food_court"
+          "RES",
+          "BG",
+          "FD",
+          "MP",
+          "TA",
+          "RD",
+          "CS",
+          "HOU",
+          "ELE",
+          "SB",
+          "CLO",
+          "MO",
+          "EXI",
+          "CHE",
+          "ENT",
+          "FC"
         ]
       },
       {
@@ -1739,9 +1739,9 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "roof_west",
-          "roof_hvac",
-          "roof_east"
+          "RW",
+          "RH",
+          "RE"
         ]
       }
     ],

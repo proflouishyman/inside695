@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_088",
   "title": "Cylburn Arboretum (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Cylburn Arboretum (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Main gate and plaza",
         "scene_feature": "Stone gateposts, a map board and a paved plaza at the street.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Woods and stream edge",
         "scene_feature": "Tree line, a muddy stream bank and a trampled path.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Playground",
         "scene_feature": "Swings, a slide and sand with a lost shoe.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Field",
         "scene_feature": "Open grass with a backstop, goalposts and long weeds.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Picnic grove",
         "scene_feature": "Tables, grills and tall shade trees.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Main path",
         "scene_feature": "Paved loop path with benches and lamp posts.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Maintenance building",
         "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "Pavilion",
         "scene_feature": "Open roof on posts, picnic tables and a grill.",
         "layout": {
@@ -147,32 +147,32 @@
     ],
     "edges": [
       [
-        "park_path",
-        "playground"
+        "PP",
+        "PLA"
       ],
       [
-        "park_path",
-        "ball_field"
+        "PP",
+        "BF"
       ],
       [
-        "park_path",
-        "picnic_grove"
+        "PP",
+        "PG"
       ],
       [
-        "park_path",
-        "main_gate"
+        "PP",
+        "MG"
       ],
       [
-        "park_path",
-        "pavilion"
+        "PP",
+        "PAV"
       ],
       [
-        "park_path",
-        "maintenance_building"
+        "PP",
+        "MB"
       ],
       [
-        "woods_edge",
-        "ball_field"
+        "WE",
+        "BF"
       ]
     ],
     "clocks": {
@@ -208,12 +208,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_088",
     "title": "Cylburn Arboretum (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Main gate and plaza",
         "walk_order": 1,
         "scene_feature": "Stone gateposts, a map board and a paved plaza at the street.",
@@ -238,14 +238,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Crows arguing in the canopy."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Go to the main path"
           }
@@ -270,7 +270,7 @@
         }
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Main path",
         "walk_order": 2,
         "scene_feature": "Paved loop path with benches and lamp posts.",
@@ -295,39 +295,39 @@
         ],
         "sounds": [
           {
-            "zone_id": "playground",
+            "zone_id": "PLA",
             "zone": "Playground",
             "text": "A wheelbarrow wheel creaking."
           }
         ],
         "exits": [
           {
-            "zone_id": "playground",
+            "zone_id": "PLA",
             "zone": "Playground",
             "text": "Go to the playground"
           },
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Field",
             "text": "Go to the field"
           },
           {
-            "zone_id": "picnic_grove",
+            "zone_id": "PG",
             "zone": "Picnic grove",
             "text": "Go to the picnic grove"
           },
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Main gate and plaza",
             "text": "Go to the main gate and"
           },
           {
-            "zone_id": "pavilion",
+            "zone_id": "PAV",
             "zone": "Pavilion",
             "text": "Go to the pavilion"
           },
           {
-            "zone_id": "maintenance_building",
+            "zone_id": "MB",
             "zone": "Maintenance building",
             "text": "Go to the maintenance building"
           }
@@ -352,7 +352,7 @@
         }
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Playground",
         "walk_order": 3,
         "scene_feature": "Swings, a slide and sand with a lost shoe.",
@@ -377,14 +377,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "A dull bump from the log cabin."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Go to the main path"
           }
@@ -409,7 +409,7 @@
         }
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Field",
         "walk_order": 4,
         "scene_feature": "Open grass with a backstop, goalposts and long weeds.",
@@ -434,19 +434,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "The whistle rattling in the wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Go to the main path"
           },
           {
-            "zone_id": "woods_edge",
+            "zone_id": "WE",
             "zone": "Woods and stream edge",
             "text": "Go to the woods and stream"
           }
@@ -471,7 +471,7 @@
         }
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Picnic grove",
         "walk_order": 5,
         "scene_feature": "Tables, grills and tall shade trees.",
@@ -496,14 +496,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Flies and a creeping, steady rustle."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Go to the main path"
           }
@@ -528,7 +528,7 @@
         }
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Maintenance building",
         "walk_order": 6,
         "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
@@ -553,14 +553,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Roll-up door rattling in the wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Go to the main path"
           }
@@ -585,7 +585,7 @@
         }
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "Pavilion",
         "walk_order": 7,
         "scene_feature": "Open roof on posts, picnic tables and a grill.",
@@ -610,14 +610,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Curtains snapping in the wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Go to the main path"
           }
@@ -642,7 +642,7 @@
         }
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Woods and stream edge",
         "walk_order": 8,
         "scene_feature": "Tree line, a muddy stream bank and a trampled path.",
@@ -667,14 +667,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Field",
             "text": "The stream chattering over stones."
           }
         ],
         "exits": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Field",
             "text": "Go to the field"
           }
@@ -711,14 +711,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "woods_edge",
-          "playground",
-          "ball_field",
-          "picnic_grove",
-          "park_path",
-          "maintenance_building",
-          "main_gate",
-          "pavilion"
+          "WE",
+          "PLA",
+          "BF",
+          "PG",
+          "PP",
+          "MB",
+          "MG",
+          "PAV"
         ]
       }
     ],

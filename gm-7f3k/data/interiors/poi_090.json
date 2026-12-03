@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_090",
   "title": "Roosevelt Park Pool, Hampden (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Roosevelt Park Pool, Hampden (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby and front desk",
         "scene_feature": "Front desk, bulletin boards and the main doors.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "locker_rooms",
+        "id": "LR",
         "name": "Locker rooms",
         "scene_feature": "Benches, steel lockers and a damp tile floor.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "equipment_storage",
+        "id": "ES",
         "name": "Equipment storage",
         "scene_feature": "Cages of balls, mats, folding tables and a trophy case.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "rec_offices",
+        "id": "RO",
         "name": "Offices",
         "scene_feature": "Program schedules, a first-aid kit and a petty-cash box.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "main_gym",
+        "id": "MG",
         "name": "Main gym",
         "scene_feature": "Basketball court, folding bleachers and a scoreboard stuck at 0-0.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "multipurpose_room",
+        "id": "MR",
         "name": "Multipurpose room",
         "scene_feature": "Stacked chairs, a mirror wall and a stack of mats.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "snack_bar",
+        "id": "SB",
         "name": "Snack bar and kitchen",
         "scene_feature": "Counter, a dead fridge and a soda machine.",
         "layout": {
@@ -130,28 +130,28 @@
     ],
     "edges": [
       [
-        "lobby",
-        "main_gym"
+        "LOB",
+        "MG"
       ],
       [
-        "lobby",
-        "multipurpose_room"
+        "LOB",
+        "MR"
       ],
       [
-        "lobby",
-        "snack_bar"
+        "LOB",
+        "SB"
       ],
       [
-        "main_gym",
-        "locker_rooms"
+        "MG",
+        "LR"
       ],
       [
-        "main_gym",
-        "equipment_storage"
+        "MG",
+        "ES"
       ],
       [
-        "main_gym",
-        "rec_offices"
+        "MG",
+        "RO"
       ]
     ],
     "clocks": {
@@ -187,12 +187,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_090",
     "title": "Roosevelt Park Pool, Hampden (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby and front desk",
         "walk_order": 1,
         "scene_feature": "Front desk, bulletin boards and the main doors.",
@@ -217,24 +217,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "Slow water slapping."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "Go to the main gym"
           },
           {
-            "zone_id": "multipurpose_room",
+            "zone_id": "MR",
             "zone": "Multipurpose room",
             "text": "Go to the multipurpose room"
           },
           {
-            "zone_id": "snack_bar",
+            "zone_id": "SB",
             "zone": "Snack bar and kitchen",
             "text": "Go to the snack bar and"
           }
@@ -259,7 +259,7 @@
         }
       },
       {
-        "id": "main_gym",
+        "id": "MG",
         "name": "Main gym",
         "walk_order": 2,
         "scene_feature": "Basketball court, folding bleachers and a scoreboard stuck at 0-0.",
@@ -284,29 +284,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and front desk",
             "text": "Water slapping in the deep end."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and front desk",
             "text": "Go to the lobby and front"
           },
           {
-            "zone_id": "locker_rooms",
+            "zone_id": "LR",
             "zone": "Locker rooms",
             "text": "Go to the locker rooms"
           },
           {
-            "zone_id": "equipment_storage",
+            "zone_id": "ES",
             "zone": "Equipment storage",
             "text": "Go to the equipment storage"
           },
           {
-            "zone_id": "rec_offices",
+            "zone_id": "RO",
             "zone": "Offices",
             "text": "Go to the offices"
           }
@@ -331,7 +331,7 @@
         }
       },
       {
-        "id": "locker_rooms",
+        "id": "LR",
         "name": "Locker rooms",
         "walk_order": 3,
         "scene_feature": "Benches, steel lockers and a damp tile floor.",
@@ -356,14 +356,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "A drip, drip from the showers."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "Go to the main gym"
           }
@@ -388,7 +388,7 @@
         }
       },
       {
-        "id": "equipment_storage",
+        "id": "ES",
         "name": "Equipment storage",
         "walk_order": 4,
         "scene_feature": "Cages of balls, mats, folding tables and a trophy case.",
@@ -413,14 +413,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "A hissing from the spilled drum."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "Go to the main gym"
           }
@@ -445,7 +445,7 @@
         }
       },
       {
-        "id": "rec_offices",
+        "id": "RO",
         "name": "Offices",
         "walk_order": 5,
         "scene_feature": "Program schedules, a first-aid kit and a petty-cash box.",
@@ -470,14 +470,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "The stopped clock ticking nothing."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_gym",
+            "zone_id": "MG",
             "zone": "Main gym",
             "text": "Go to the main gym"
           }
@@ -502,7 +502,7 @@
         }
       },
       {
-        "id": "multipurpose_room",
+        "id": "MR",
         "name": "Multipurpose room",
         "walk_order": 6,
         "scene_feature": "Stacked chairs, a mirror wall and a stack of mats.",
@@ -527,14 +527,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and front desk",
             "text": "A balloon bumping the rafters."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and front desk",
             "text": "Go to the lobby and front"
           }
@@ -559,7 +559,7 @@
         }
       },
       {
-        "id": "snack_bar",
+        "id": "SB",
         "name": "Snack bar and kitchen",
         "walk_order": 7,
         "scene_feature": "Counter, a dead fridge and a soda machine.",
@@ -584,14 +584,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and front desk",
             "text": "Rats in the walls."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and front desk",
             "text": "Go to the lobby and front"
           }
@@ -628,13 +628,13 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "locker_rooms",
-          "equipment_storage",
-          "rec_offices",
-          "main_gym",
-          "multipurpose_room",
-          "lobby",
-          "snack_bar"
+          "LR",
+          "ES",
+          "RO",
+          "MG",
+          "MR",
+          "LOB",
+          "SB"
         ]
       }
     ],

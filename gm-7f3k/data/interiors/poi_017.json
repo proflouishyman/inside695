@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_017",
   "title": "Meadow Mill / Whitehall Mill (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Meadow Mill / Whitehall Mill (interior)",
     "zones": [
       {
-        "id": "yard",
+        "id": "YAR",
         "name": "Mill yard",
         "scene_feature": "Cobbled yard between the mill and the road, loading platform, a smokestack above.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "mill_race",
+        "id": "MR",
         "name": "Mill race and wheel pit",
         "scene_feature": "Stone channel of the Jones Falls diverted under the mill; black water and a rusted gate.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "boiler_house",
+        "id": "BH",
         "name": "Boiler house",
         "scene_feature": "Brick boiler room with cold iron boilers and a coal chute.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "engine_room",
+        "id": "ER",
         "name": "Engine room",
         "scene_feature": "Heavy flywheel pit, belt guards and an old control board.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "ground_weave_hall",
+        "id": "GWH",
         "name": "Ground-floor mill hall",
         "scene_feature": "Huge open floor of cast-iron columns and timber beams, shuttered stalls and pallets.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "stair_tower",
+        "id": "ST",
         "name": "Stair tower",
         "scene_feature": "Brick stair tower with iron rails and dead freight lift.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "tenant_lobby",
+        "id": "TL",
         "name": "Tenant lobby",
         "scene_feature": "Directory board of small businesses, mail slots and a dead keypad.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "studio_hall",
+        "id": "SH",
         "name": "Second-floor studio hall",
         "scene_feature": "Long hall of makers' studios behind plywood partitions: kilns, benches, canvases.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "stair_landing_2",
+        "id": "SL2",
         "name": "Second landing",
         "scene_feature": "Landing with a fire door and a painted sign.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "office_suites",
+        "id": "OS",
         "name": "Office suites",
         "scene_feature": "Small suites: desks, a server cupboard and a wall map of Baltimore.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "loft_hall",
+        "id": "LH",
         "name": "Top-floor loft hall",
         "scene_feature": "Roof trusses and tall windows over the Jones Falls valley; stacked event chairs.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "stair_landing_3",
+        "id": "SL3",
         "name": "Top landing",
         "scene_feature": "Landing and a ladder hatch to the roof.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "roof_clocktower",
+        "id": "RC",
         "name": "Roof and clock cupola",
         "scene_feature": "Flat roof with a cupola and a view of Hampden and the valley.",
         "layout": {
@@ -232,60 +232,60 @@
     ],
     "edges": [
       [
-        "yard",
-        "ground_weave_hall"
+        "YAR",
+        "GWH"
       ],
       [
-        "yard",
-        "tenant_lobby"
+        "YAR",
+        "TL"
       ],
       [
-        "ground_weave_hall",
-        "stair_tower"
+        "GWH",
+        "ST"
       ],
       [
-        "tenant_lobby",
-        "stair_tower"
+        "TL",
+        "ST"
       ],
       [
-        "ground_weave_hall",
-        "boiler_house"
+        "GWH",
+        "BH"
       ],
       [
-        "boiler_house",
-        "engine_room"
+        "BH",
+        "ER"
       ],
       [
-        "mill_race",
-        "boiler_house"
+        "MR",
+        "BH"
       ],
       [
-        "engine_room",
-        "stair_tower"
+        "ER",
+        "ST"
       ],
       [
-        "stair_tower",
-        "stair_landing_2"
+        "ST",
+        "SL2"
       ],
       [
-        "stair_landing_2",
-        "studio_hall"
+        "SL2",
+        "SH"
       ],
       [
-        "stair_landing_2",
-        "office_suites"
+        "SL2",
+        "OS"
       ],
       [
-        "stair_landing_2",
-        "stair_landing_3"
+        "SL2",
+        "SL3"
       ],
       [
-        "stair_landing_3",
-        "loft_hall"
+        "SL3",
+        "LH"
       ],
       [
-        "stair_landing_3",
-        "roof_clocktower"
+        "SL3",
+        "RC"
       ]
     ],
     "clocks": {
@@ -321,12 +321,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_017",
     "title": "Meadow Mill / Whitehall Mill (interior)",
     "zones": [
       {
-        "id": "yard",
+        "id": "YAR",
         "name": "Mill yard",
         "walk_order": 1,
         "scene_feature": "Cobbled yard between the mill and the road, loading platform, a smokestack above.",
@@ -351,19 +351,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "ground_weave_hall",
+            "zone_id": "GWH",
             "zone": "Ground-floor mill hall",
             "text": "Brick and timber tick and settle in the cold."
           }
         ],
         "exits": [
           {
-            "zone_id": "ground_weave_hall",
+            "zone_id": "GWH",
             "zone": "Ground-floor mill hall",
             "text": "To Ground-floor mill hall"
           },
           {
-            "zone_id": "tenant_lobby",
+            "zone_id": "TL",
             "zone": "Tenant lobby",
             "text": "To Tenant lobby"
           }
@@ -388,7 +388,7 @@
         }
       },
       {
-        "id": "tenant_lobby",
+        "id": "TL",
         "name": "Tenant lobby",
         "walk_order": 2,
         "scene_feature": "Directory board of small businesses, mail slots and a dead keypad.",
@@ -413,19 +413,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "stair_tower",
+            "zone_id": "ST",
             "zone": "Stair tower",
             "text": "Brick and timber tick and settle in the cold."
           }
         ],
         "exits": [
           {
-            "zone_id": "stair_tower",
+            "zone_id": "ST",
             "zone": "Stair tower",
             "text": "To Stair tower"
           },
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Mill yard",
             "text": "To Mill yard"
           }
@@ -450,7 +450,7 @@
         }
       },
       {
-        "id": "ground_weave_hall",
+        "id": "GWH",
         "name": "Ground-floor mill hall",
         "walk_order": 3,
         "scene_feature": "Huge open floor of cast-iron columns and timber beams, shuttered stalls and pallets.",
@@ -475,24 +475,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "boiler_house",
+            "zone_id": "BH",
             "zone": "Boiler house",
             "text": "Brick and timber tick and settle in the cold."
           }
         ],
         "exits": [
           {
-            "zone_id": "boiler_house",
+            "zone_id": "BH",
             "zone": "Boiler house",
             "text": "To Boiler house"
           },
           {
-            "zone_id": "stair_tower",
+            "zone_id": "ST",
             "zone": "Stair tower",
             "text": "To Stair tower"
           },
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Mill yard",
             "text": "To Mill yard"
           }
@@ -517,7 +517,7 @@
         }
       },
       {
-        "id": "stair_tower",
+        "id": "ST",
         "name": "Stair tower",
         "walk_order": 4,
         "scene_feature": "Brick stair tower with iron rails and dead freight lift.",
@@ -542,29 +542,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "engine_room",
+            "zone_id": "ER",
             "zone": "Engine room",
             "text": "Brick and timber tick and settle in the cold."
           }
         ],
         "exits": [
           {
-            "zone_id": "engine_room",
+            "zone_id": "ER",
             "zone": "Engine room",
             "text": "To Engine room"
           },
           {
-            "zone_id": "ground_weave_hall",
+            "zone_id": "GWH",
             "zone": "Ground-floor mill hall",
             "text": "To Ground-floor mill hall"
           },
           {
-            "zone_id": "stair_landing_2",
+            "zone_id": "SL2",
             "zone": "Second landing",
             "text": "To Second landing"
           },
           {
-            "zone_id": "tenant_lobby",
+            "zone_id": "TL",
             "zone": "Tenant lobby",
             "text": "To Tenant lobby"
           }
@@ -589,7 +589,7 @@
         }
       },
       {
-        "id": "boiler_house",
+        "id": "BH",
         "name": "Boiler house",
         "walk_order": 5,
         "scene_feature": "Brick boiler room with cold iron boilers and a coal chute.",
@@ -614,24 +614,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "engine_room",
+            "zone_id": "ER",
             "zone": "Engine room",
             "text": "Brick and timber tick and settle in the cold."
           }
         ],
         "exits": [
           {
-            "zone_id": "engine_room",
+            "zone_id": "ER",
             "zone": "Engine room",
             "text": "To Engine room"
           },
           {
-            "zone_id": "ground_weave_hall",
+            "zone_id": "GWH",
             "zone": "Ground-floor mill hall",
             "text": "To Ground-floor mill hall"
           },
           {
-            "zone_id": "mill_race",
+            "zone_id": "MR",
             "zone": "Mill race and wheel pit",
             "text": "To Mill race and wheel pit"
           }
@@ -656,7 +656,7 @@
         }
       },
       {
-        "id": "engine_room",
+        "id": "ER",
         "name": "Engine room",
         "walk_order": 6,
         "scene_feature": "Heavy flywheel pit, belt guards and an old control board.",
@@ -681,19 +681,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "boiler_house",
+            "zone_id": "BH",
             "zone": "Boiler house",
             "text": "Brick and timber tick and settle in the cold."
           }
         ],
         "exits": [
           {
-            "zone_id": "boiler_house",
+            "zone_id": "BH",
             "zone": "Boiler house",
             "text": "To Boiler house"
           },
           {
-            "zone_id": "stair_tower",
+            "zone_id": "ST",
             "zone": "Stair tower",
             "text": "To Stair tower"
           }
@@ -718,7 +718,7 @@
         }
       },
       {
-        "id": "mill_race",
+        "id": "MR",
         "name": "Mill race and wheel pit",
         "walk_order": 7,
         "scene_feature": "Stone channel of the Jones Falls diverted under the mill; black water and a rusted gate.",
@@ -743,14 +743,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "boiler_house",
+            "zone_id": "BH",
             "zone": "Boiler house",
             "text": "Brick and timber tick and settle in the cold."
           }
         ],
         "exits": [
           {
-            "zone_id": "boiler_house",
+            "zone_id": "BH",
             "zone": "Boiler house",
             "text": "To Boiler house"
           }
@@ -775,7 +775,7 @@
         }
       },
       {
-        "id": "studio_hall",
+        "id": "SH",
         "name": "Second-floor studio hall",
         "walk_order": 8,
         "scene_feature": "Long hall of makers' studios behind plywood partitions: kilns, benches, canvases.",
@@ -800,14 +800,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "stair_landing_2",
+            "zone_id": "SL2",
             "zone": "Second landing",
             "text": "Brick and timber tick and settle in the cold."
           }
         ],
         "exits": [
           {
-            "zone_id": "stair_landing_2",
+            "zone_id": "SL2",
             "zone": "Second landing",
             "text": "To Second landing"
           }
@@ -832,7 +832,7 @@
         }
       },
       {
-        "id": "stair_landing_2",
+        "id": "SL2",
         "name": "Second landing",
         "walk_order": 9,
         "scene_feature": "Landing with a fire door and a painted sign.",
@@ -857,29 +857,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "office_suites",
+            "zone_id": "OS",
             "zone": "Office suites",
             "text": "Brick and timber tick and settle in the cold."
           }
         ],
         "exits": [
           {
-            "zone_id": "office_suites",
+            "zone_id": "OS",
             "zone": "Office suites",
             "text": "To Office suites"
           },
           {
-            "zone_id": "stair_landing_3",
+            "zone_id": "SL3",
             "zone": "Top landing",
             "text": "To Top landing"
           },
           {
-            "zone_id": "studio_hall",
+            "zone_id": "SH",
             "zone": "Second-floor studio hall",
             "text": "To Second-floor studio hall"
           },
           {
-            "zone_id": "stair_tower",
+            "zone_id": "ST",
             "zone": "Stair tower",
             "text": "To Stair tower"
           }
@@ -904,7 +904,7 @@
         }
       },
       {
-        "id": "office_suites",
+        "id": "OS",
         "name": "Office suites",
         "walk_order": 10,
         "scene_feature": "Small suites: desks, a server cupboard and a wall map of Baltimore.",
@@ -929,14 +929,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "stair_landing_2",
+            "zone_id": "SL2",
             "zone": "Second landing",
             "text": "Brick and timber tick and settle in the cold."
           }
         ],
         "exits": [
           {
-            "zone_id": "stair_landing_2",
+            "zone_id": "SL2",
             "zone": "Second landing",
             "text": "To Second landing"
           }
@@ -961,7 +961,7 @@
         }
       },
       {
-        "id": "loft_hall",
+        "id": "LH",
         "name": "Top-floor loft hall",
         "walk_order": 11,
         "scene_feature": "Roof trusses and tall windows over the Jones Falls valley; stacked event chairs.",
@@ -986,14 +986,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "stair_landing_3",
+            "zone_id": "SL3",
             "zone": "Top landing",
             "text": "Brick and timber tick and settle in the cold."
           }
         ],
         "exits": [
           {
-            "zone_id": "stair_landing_3",
+            "zone_id": "SL3",
             "zone": "Top landing",
             "text": "To Top landing"
           }
@@ -1018,7 +1018,7 @@
         }
       },
       {
-        "id": "stair_landing_3",
+        "id": "SL3",
         "name": "Top landing",
         "walk_order": 12,
         "scene_feature": "Landing and a ladder hatch to the roof.",
@@ -1043,24 +1043,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "stair_landing_2",
+            "zone_id": "SL2",
             "zone": "Second landing",
             "text": "Brick and timber tick and settle in the cold."
           }
         ],
         "exits": [
           {
-            "zone_id": "stair_landing_2",
+            "zone_id": "SL2",
             "zone": "Second landing",
             "text": "To Second landing"
           },
           {
-            "zone_id": "loft_hall",
+            "zone_id": "LH",
             "zone": "Top-floor loft hall",
             "text": "To Top-floor loft hall"
           },
           {
-            "zone_id": "roof_clocktower",
+            "zone_id": "RC",
             "zone": "Roof and clock cupola",
             "text": "To Roof and clock cupola"
           }
@@ -1085,7 +1085,7 @@
         }
       },
       {
-        "id": "roof_clocktower",
+        "id": "RC",
         "name": "Roof and clock cupola",
         "walk_order": 13,
         "scene_feature": "Flat roof with a cupola and a view of Hampden and the valley.",
@@ -1110,14 +1110,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "stair_landing_3",
+            "zone_id": "SL3",
             "zone": "Top landing",
             "text": "Brick and timber tick and settle in the cold."
           }
         ],
         "exits": [
           {
-            "zone_id": "stair_landing_3",
+            "zone_id": "SL3",
             "zone": "Top landing",
             "text": "To Top landing"
           }
@@ -1154,13 +1154,13 @@
         "w": 1720,
         "h": 330,
         "zones": [
-          "mill_race",
-          "boiler_house",
-          "engine_room",
-          "ground_weave_hall",
-          "stair_tower",
-          "tenant_lobby",
-          "yard"
+          "MR",
+          "BH",
+          "ER",
+          "GWH",
+          "ST",
+          "TL",
+          "YAR"
         ]
       },
       {
@@ -1171,9 +1171,9 @@
         "w": 1720,
         "h": 330,
         "zones": [
-          "studio_hall",
-          "stair_landing_2",
-          "office_suites"
+          "SH",
+          "SL2",
+          "OS"
         ]
       },
       {
@@ -1184,9 +1184,9 @@
         "w": 1720,
         "h": 330,
         "zones": [
-          "loft_hall",
-          "stair_landing_3",
-          "roof_clocktower"
+          "LH",
+          "SL3",
+          "RC"
         ]
       }
     ],

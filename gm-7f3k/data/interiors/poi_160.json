@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_160",
   "title": "Savings Bank of Baltimore (Charles and Baltimore Sts) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Savings Bank of Baltimore (Charles and Baltimore Sts) (interior)",
     "zones": [
       {
-        "id": "vestibule",
+        "id": "VES",
         "name": "Vestibule and doors",
         "scene_feature": "Bronze doors, a coat of grime on the glass and a night-deposit slot.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "cash_room",
+        "id": "CR",
         "name": "Counting room",
         "scene_feature": "Counting tables, strapped bundles and a cage door.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "vault",
+        "id": "VAU",
         "name": "Main vault",
         "scene_feature": "Round steel door on a time lock, deep boxes, the real prize.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "safe_deposit",
+        "id": "SD",
         "name": "Safe-deposit room",
         "scene_feature": "Walls of numbered steel boxes, a few drilled open already.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "teller_line",
+        "id": "TL",
         "name": "Teller line",
         "scene_feature": "Marble counter, brass grilles, dead terminals and spilled pens.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "banking_hall",
+        "id": "BH",
         "name": "Banking hall",
         "scene_feature": "Soaring hall under a dome, marble floor, brass lamps and dust.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "officers_platform",
+        "id": "OP",
         "name": "Officers' platform",
         "scene_feature": "Desks behind a rail, loan files and a locked cabinet.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Main stairs",
         "scene_feature": "Marble stair up to the mezzanine and down to the vault level.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "manager_office",
+        "id": "MO",
         "name": "Manager's office",
         "scene_feature": "Panelled office, a safe and a framed photo of the founding day.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "f2_board_room",
+        "id": "F2BR",
         "name": "Board room",
         "scene_feature": "Long table, leather chairs and portraits of old directors.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "f2_records",
+        "id": "F2REC",
         "name": "Records room",
         "scene_feature": "Ledgers and deed boxes in steel cabinets.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "f2_stairs",
+        "id": "F2STA",
         "name": "Mezzanine stair",
         "scene_feature": "Marble landing and a balustrade over the hall.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "f2_gallery",
+        "id": "F2GAL",
         "name": "Gallery above the hall",
         "scene_feature": "Rail overlooking the dome and the hall below.",
         "layout": {
@@ -232,60 +232,60 @@
     ],
     "edges": [
       [
-        "vestibule",
-        "banking_hall"
+        "VES",
+        "BH"
       ],
       [
-        "vestibule",
-        "stairs"
+        "VES",
+        "STA"
       ],
       [
-        "vestibule",
-        "manager_office"
+        "VES",
+        "MO"
       ],
       [
-        "banking_hall",
-        "teller_line"
+        "BH",
+        "TL"
       ],
       [
-        "banking_hall",
-        "officers_platform"
+        "BH",
+        "OP"
       ],
       [
-        "teller_line",
-        "stairs"
+        "TL",
+        "STA"
       ],
       [
-        "teller_line",
-        "cash_room"
+        "TL",
+        "CR"
       ],
       [
-        "cash_room",
-        "vault"
+        "CR",
+        "VAU"
       ],
       [
-        "vault",
-        "safe_deposit"
+        "VAU",
+        "SD"
       ],
       [
-        "officers_platform",
-        "manager_office"
+        "OP",
+        "MO"
       ],
       [
-        "stairs",
-        "f2_stairs"
+        "STA",
+        "F2STA"
       ],
       [
-        "f2_stairs",
-        "f2_gallery"
+        "F2STA",
+        "F2GAL"
       ],
       [
-        "f2_gallery",
-        "f2_board_room"
+        "F2GAL",
+        "F2BR"
       ],
       [
-        "f2_gallery",
-        "f2_records"
+        "F2GAL",
+        "F2REC"
       ]
     ],
     "clocks": {
@@ -321,12 +321,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_160",
     "title": "Savings Bank of Baltimore (Charles and Baltimore Sts) (interior)",
     "zones": [
       {
-        "id": "vestibule",
+        "id": "VES",
         "name": "Vestibule and doors",
         "walk_order": 1,
         "scene_feature": "Bronze doors, a coat of grime on the glass and a night-deposit slot.",
@@ -351,24 +351,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "banking_hall",
+            "zone_id": "BH",
             "zone": "Banking hall",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "banking_hall",
+            "zone_id": "BH",
             "zone": "Banking hall",
             "text": "Through to Banking hall"
           },
           {
-            "zone_id": "manager_office",
+            "zone_id": "MO",
             "zone": "Manager's office",
             "text": "Through to Manager's office"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Main stairs",
             "text": "Through to Main stairs"
           }
@@ -393,7 +393,7 @@
         }
       },
       {
-        "id": "cash_room",
+        "id": "CR",
         "name": "Counting room",
         "walk_order": 2,
         "scene_feature": "Counting tables, strapped bundles and a cage door.",
@@ -418,19 +418,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "teller_line",
+            "zone_id": "TL",
             "zone": "Teller line",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "teller_line",
+            "zone_id": "TL",
             "zone": "Teller line",
             "text": "Through to Teller line"
           },
           {
-            "zone_id": "vault",
+            "zone_id": "VAU",
             "zone": "Main vault",
             "text": "Through to Main vault"
           }
@@ -455,7 +455,7 @@
         }
       },
       {
-        "id": "vault",
+        "id": "VAU",
         "name": "Main vault",
         "walk_order": 3,
         "scene_feature": "Round steel door on a time lock, deep boxes, the real prize.",
@@ -480,19 +480,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "cash_room",
+            "zone_id": "CR",
             "zone": "Counting room",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "cash_room",
+            "zone_id": "CR",
             "zone": "Counting room",
             "text": "Through to Counting room"
           },
           {
-            "zone_id": "safe_deposit",
+            "zone_id": "SD",
             "zone": "Safe-deposit room",
             "text": "Through to Safe-deposit room"
           }
@@ -517,7 +517,7 @@
         }
       },
       {
-        "id": "safe_deposit",
+        "id": "SD",
         "name": "Safe-deposit room",
         "walk_order": 4,
         "scene_feature": "Walls of numbered steel boxes, a few drilled open already.",
@@ -542,14 +542,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "vault",
+            "zone_id": "VAU",
             "zone": "Main vault",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "vault",
+            "zone_id": "VAU",
             "zone": "Main vault",
             "text": "Through to Main vault"
           }
@@ -574,7 +574,7 @@
         }
       },
       {
-        "id": "teller_line",
+        "id": "TL",
         "name": "Teller line",
         "walk_order": 5,
         "scene_feature": "Marble counter, brass grilles, dead terminals and spilled pens.",
@@ -599,24 +599,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "banking_hall",
+            "zone_id": "BH",
             "zone": "Banking hall",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "banking_hall",
+            "zone_id": "BH",
             "zone": "Banking hall",
             "text": "Through to Banking hall"
           },
           {
-            "zone_id": "cash_room",
+            "zone_id": "CR",
             "zone": "Counting room",
             "text": "Through to Counting room"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Main stairs",
             "text": "Through to Main stairs"
           }
@@ -641,7 +641,7 @@
         }
       },
       {
-        "id": "banking_hall",
+        "id": "BH",
         "name": "Banking hall",
         "walk_order": 6,
         "scene_feature": "Soaring hall under a dome, marble floor, brass lamps and dust.",
@@ -666,24 +666,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "officers_platform",
+            "zone_id": "OP",
             "zone": "Officers' platform",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "officers_platform",
+            "zone_id": "OP",
             "zone": "Officers' platform",
             "text": "Through to Officers' platform"
           },
           {
-            "zone_id": "teller_line",
+            "zone_id": "TL",
             "zone": "Teller line",
             "text": "Through to Teller line"
           },
           {
-            "zone_id": "vestibule",
+            "zone_id": "VES",
             "zone": "Vestibule and doors",
             "text": "Through to Vestibule and doors"
           }
@@ -708,7 +708,7 @@
         }
       },
       {
-        "id": "officers_platform",
+        "id": "OP",
         "name": "Officers' platform",
         "walk_order": 7,
         "scene_feature": "Desks behind a rail, loan files and a locked cabinet.",
@@ -733,19 +733,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "banking_hall",
+            "zone_id": "BH",
             "zone": "Banking hall",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "banking_hall",
+            "zone_id": "BH",
             "zone": "Banking hall",
             "text": "Through to Banking hall"
           },
           {
-            "zone_id": "manager_office",
+            "zone_id": "MO",
             "zone": "Manager's office",
             "text": "Through to Manager's office"
           }
@@ -770,7 +770,7 @@
         }
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Main stairs",
         "walk_order": 8,
         "scene_feature": "Marble stair up to the mezzanine and down to the vault level.",
@@ -795,24 +795,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_stairs",
+            "zone_id": "F2STA",
             "zone": "Mezzanine stair",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_stairs",
+            "zone_id": "F2STA",
             "zone": "Mezzanine stair",
             "text": "Through to Mezzanine stair"
           },
           {
-            "zone_id": "teller_line",
+            "zone_id": "TL",
             "zone": "Teller line",
             "text": "Through to Teller line"
           },
           {
-            "zone_id": "vestibule",
+            "zone_id": "VES",
             "zone": "Vestibule and doors",
             "text": "Through to Vestibule and doors"
           }
@@ -837,7 +837,7 @@
         }
       },
       {
-        "id": "manager_office",
+        "id": "MO",
         "name": "Manager's office",
         "walk_order": 9,
         "scene_feature": "Panelled office, a safe and a framed photo of the founding day.",
@@ -862,19 +862,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "officers_platform",
+            "zone_id": "OP",
             "zone": "Officers' platform",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "officers_platform",
+            "zone_id": "OP",
             "zone": "Officers' platform",
             "text": "Through to Officers' platform"
           },
           {
-            "zone_id": "vestibule",
+            "zone_id": "VES",
             "zone": "Vestibule and doors",
             "text": "Through to Vestibule and doors"
           }
@@ -899,7 +899,7 @@
         }
       },
       {
-        "id": "f2_board_room",
+        "id": "F2BR",
         "name": "Board room",
         "walk_order": 10,
         "scene_feature": "Long table, leather chairs and portraits of old directors.",
@@ -924,14 +924,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_gallery",
+            "zone_id": "F2GAL",
             "zone": "Gallery above the hall",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_gallery",
+            "zone_id": "F2GAL",
             "zone": "Gallery above the hall",
             "text": "Through to Gallery above the"
           }
@@ -956,7 +956,7 @@
         }
       },
       {
-        "id": "f2_records",
+        "id": "F2REC",
         "name": "Records room",
         "walk_order": 11,
         "scene_feature": "Ledgers and deed boxes in steel cabinets.",
@@ -981,14 +981,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_gallery",
+            "zone_id": "F2GAL",
             "zone": "Gallery above the hall",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_gallery",
+            "zone_id": "F2GAL",
             "zone": "Gallery above the hall",
             "text": "Through to Gallery above the"
           }
@@ -1013,7 +1013,7 @@
         }
       },
       {
-        "id": "f2_stairs",
+        "id": "F2STA",
         "name": "Mezzanine stair",
         "walk_order": 12,
         "scene_feature": "Marble landing and a balustrade over the hall.",
@@ -1038,19 +1038,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_gallery",
+            "zone_id": "F2GAL",
             "zone": "Gallery above the hall",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_gallery",
+            "zone_id": "F2GAL",
             "zone": "Gallery above the hall",
             "text": "Through to Gallery above the"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Main stairs",
             "text": "Through to Main stairs"
           }
@@ -1075,7 +1075,7 @@
         }
       },
       {
-        "id": "f2_gallery",
+        "id": "F2GAL",
         "name": "Gallery above the hall",
         "walk_order": 13,
         "scene_feature": "Rail overlooking the dome and the hall below.",
@@ -1100,24 +1100,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_board_room",
+            "zone_id": "F2BR",
             "zone": "Board room",
             "text": "A faint scrape and a drip, carried through the dead quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_board_room",
+            "zone_id": "F2BR",
             "zone": "Board room",
             "text": "Through to Board room"
           },
           {
-            "zone_id": "f2_records",
+            "zone_id": "F2REC",
             "zone": "Records room",
             "text": "Through to Records room"
           },
           {
-            "zone_id": "f2_stairs",
+            "zone_id": "F2STA",
             "zone": "Mezzanine stair",
             "text": "Through to Mezzanine stair"
           }
@@ -1154,15 +1154,15 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "cash_room",
-          "vault",
-          "safe_deposit",
-          "teller_line",
-          "banking_hall",
-          "officers_platform",
-          "stairs",
-          "vestibule",
-          "manager_office"
+          "CR",
+          "VAU",
+          "SD",
+          "TL",
+          "BH",
+          "OP",
+          "STA",
+          "VES",
+          "MO"
         ]
       },
       {
@@ -1173,10 +1173,10 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "f2_board_room",
-          "f2_records",
-          "f2_stairs",
-          "f2_gallery"
+          "F2BR",
+          "F2REC",
+          "F2STA",
+          "F2GAL"
         ]
       }
     ],

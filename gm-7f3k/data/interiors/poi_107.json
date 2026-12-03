@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_107",
   "title": "Federal Reserve Bank of Richmond, Baltimore Branch (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Federal Reserve Bank of Richmond, Baltimore Branch (interior)",
     "zones": [
       {
-        "id": "public_lobby",
+        "id": "PL",
         "name": "Public lobby",
         "scene_feature": "Marble lobby with a visitor counter behind glass, a bench and the main doors.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "cash_vault",
+        "id": "CV",
         "name": "Cash vault",
         "scene_feature": "Round-door vault, steel cages and pallet racks of bundled currency.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "staff_lockers",
+        "id": "SL",
         "name": "Staff locker room",
         "scene_feature": "Rows of lockers, benches and a shower stall.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "security_control",
+        "id": "SC",
         "name": "Security control room",
         "scene_feature": "Dead camera monitors, alarm panels and a dead radio set.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "operations_floor",
+        "id": "OF",
         "name": "Cash operations floor",
         "scene_feature": "Counting machines, sorting tables and shredders behind glass.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "supply_room",
+        "id": "SR",
         "name": "Supply room",
         "scene_feature": "Strap bands, bags, forms and spare uniforms.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "executive_office",
+        "id": "EO",
         "name": "Executive offices",
         "scene_feature": "Desks, a flag, framed charts and a key cabinet.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "vehicle_dock",
+        "id": "VD",
         "name": "Armored vehicle dock",
         "scene_feature": "Enclosed dock with a roll-up door, an armored truck and a loading ramp.",
         "layout": {
@@ -147,40 +147,40 @@
     ],
     "edges": [
       [
-        "public_lobby",
-        "executive_office"
+        "PL",
+        "EO"
       ],
       [
-        "public_lobby",
-        "vehicle_dock"
+        "PL",
+        "VD"
       ],
       [
-        "vehicle_dock",
-        "operations_floor"
+        "VD",
+        "OF"
       ],
       [
-        "operations_floor",
-        "cash_vault"
+        "OF",
+        "CV"
       ],
       [
-        "operations_floor",
-        "staff_lockers"
+        "OF",
+        "SL"
       ],
       [
-        "operations_floor",
-        "supply_room"
+        "OF",
+        "SR"
       ],
       [
-        "executive_office",
-        "supply_room"
+        "EO",
+        "SR"
       ],
       [
-        "executive_office",
-        "security_control"
+        "EO",
+        "SC"
       ],
       [
-        "security_control",
-        "staff_lockers"
+        "SC",
+        "SL"
       ]
     ],
     "clocks": {
@@ -216,12 +216,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_107",
     "title": "Federal Reserve Bank of Richmond, Baltimore Branch (interior)",
     "zones": [
       {
-        "id": "public_lobby",
+        "id": "PL",
         "name": "Public lobby",
         "walk_order": 1,
         "scene_feature": "Marble lobby with a visitor counter behind glass, a bench and the main doors.",
@@ -254,19 +254,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "executive_office",
+            "zone_id": "EO",
             "zone": "Executive offices",
             "text": "A faint scrape."
           }
         ],
         "exits": [
           {
-            "zone_id": "executive_office",
+            "zone_id": "EO",
             "zone": "Executive offices",
             "text": "Door to Executive offices"
           },
           {
-            "zone_id": "vehicle_dock",
+            "zone_id": "VD",
             "zone": "Armored vehicle dock",
             "text": "Door to Armored vehicle dock"
           }
@@ -291,7 +291,7 @@
         }
       },
       {
-        "id": "operations_floor",
+        "id": "OF",
         "name": "Cash operations floor",
         "walk_order": 2,
         "scene_feature": "Counting machines, sorting tables and shredders behind glass.",
@@ -324,29 +324,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "vehicle_dock",
+            "zone_id": "VD",
             "zone": "Armored vehicle dock",
             "text": "A slow, hollow knock."
           }
         ],
         "exits": [
           {
-            "zone_id": "vehicle_dock",
+            "zone_id": "VD",
             "zone": "Armored vehicle dock",
             "text": "Door to Armored vehicle dock"
           },
           {
-            "zone_id": "cash_vault",
+            "zone_id": "CV",
             "zone": "Cash vault",
             "text": "Door to Cash vault"
           },
           {
-            "zone_id": "staff_lockers",
+            "zone_id": "SL",
             "zone": "Staff locker room",
             "text": "Door to Staff locker room"
           },
           {
-            "zone_id": "supply_room",
+            "zone_id": "SR",
             "zone": "Supply room",
             "text": "Door to Supply room"
           }
@@ -371,7 +371,7 @@
         }
       },
       {
-        "id": "security_control",
+        "id": "SC",
         "name": "Security control room",
         "walk_order": 3,
         "scene_feature": "Dead camera monitors, alarm panels and a dead radio set.",
@@ -404,19 +404,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "executive_office",
+            "zone_id": "EO",
             "zone": "Executive offices",
             "text": "Something shifts, then stills."
           }
         ],
         "exits": [
           {
-            "zone_id": "executive_office",
+            "zone_id": "EO",
             "zone": "Executive offices",
             "text": "Door to Executive offices"
           },
           {
-            "zone_id": "staff_lockers",
+            "zone_id": "SL",
             "zone": "Staff locker room",
             "text": "Door to Staff locker room"
           }
@@ -441,7 +441,7 @@
         }
       },
       {
-        "id": "cash_vault",
+        "id": "CV",
         "name": "Cash vault",
         "walk_order": 4,
         "scene_feature": "Round-door vault, steel cages and pallet racks of bundled currency.",
@@ -474,14 +474,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "operations_floor",
+            "zone_id": "OF",
             "zone": "Cash operations floor",
             "text": "A drip, steady and patient."
           }
         ],
         "exits": [
           {
-            "zone_id": "operations_floor",
+            "zone_id": "OF",
             "zone": "Cash operations floor",
             "text": "Door to Cash operations floor"
           }
@@ -506,7 +506,7 @@
         }
       },
       {
-        "id": "vehicle_dock",
+        "id": "VD",
         "name": "Armored vehicle dock",
         "walk_order": 5,
         "scene_feature": "Enclosed dock with a roll-up door, an armored truck and a loading ramp.",
@@ -539,19 +539,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "public_lobby",
+            "zone_id": "PL",
             "zone": "Public lobby",
             "text": "A faint scrape."
           }
         ],
         "exits": [
           {
-            "zone_id": "public_lobby",
+            "zone_id": "PL",
             "zone": "Public lobby",
             "text": "Door to Public lobby"
           },
           {
-            "zone_id": "operations_floor",
+            "zone_id": "OF",
             "zone": "Cash operations floor",
             "text": "Door to Cash operations floor"
           }
@@ -576,7 +576,7 @@
         }
       },
       {
-        "id": "staff_lockers",
+        "id": "SL",
         "name": "Staff locker room",
         "walk_order": 6,
         "scene_feature": "Rows of lockers, benches and a shower stall.",
@@ -601,19 +601,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "operations_floor",
+            "zone_id": "OF",
             "zone": "Cash operations floor",
             "text": "A slow, hollow knock."
           }
         ],
         "exits": [
           {
-            "zone_id": "operations_floor",
+            "zone_id": "OF",
             "zone": "Cash operations floor",
             "text": "Door to Cash operations floor"
           },
           {
-            "zone_id": "security_control",
+            "zone_id": "SC",
             "zone": "Security control room",
             "text": "Door to Security control room"
           }
@@ -638,7 +638,7 @@
         }
       },
       {
-        "id": "supply_room",
+        "id": "SR",
         "name": "Supply room",
         "walk_order": 7,
         "scene_feature": "Strap bands, bags, forms and spare uniforms.",
@@ -663,19 +663,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "operations_floor",
+            "zone_id": "OF",
             "zone": "Cash operations floor",
             "text": "Something shifts, then stills."
           }
         ],
         "exits": [
           {
-            "zone_id": "operations_floor",
+            "zone_id": "OF",
             "zone": "Cash operations floor",
             "text": "Door to Cash operations floor"
           },
           {
-            "zone_id": "executive_office",
+            "zone_id": "EO",
             "zone": "Executive offices",
             "text": "Door to Executive offices"
           }
@@ -700,7 +700,7 @@
         }
       },
       {
-        "id": "executive_office",
+        "id": "EO",
         "name": "Executive offices",
         "walk_order": 8,
         "scene_feature": "Desks, a flag, framed charts and a key cabinet.",
@@ -725,24 +725,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "public_lobby",
+            "zone_id": "PL",
             "zone": "Public lobby",
             "text": "A drip, steady and patient."
           }
         ],
         "exits": [
           {
-            "zone_id": "public_lobby",
+            "zone_id": "PL",
             "zone": "Public lobby",
             "text": "Door to Public lobby"
           },
           {
-            "zone_id": "supply_room",
+            "zone_id": "SR",
             "zone": "Supply room",
             "text": "Door to Supply room"
           },
           {
-            "zone_id": "security_control",
+            "zone_id": "SC",
             "zone": "Security control room",
             "text": "Door to Security control room"
           }
@@ -779,14 +779,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "cash_vault",
-          "staff_lockers",
-          "security_control",
-          "operations_floor",
-          "supply_room",
-          "executive_office",
-          "vehicle_dock",
-          "public_lobby"
+          "CV",
+          "SL",
+          "SC",
+          "OF",
+          "SR",
+          "EO",
+          "VD",
+          "PL"
         ]
       }
     ],

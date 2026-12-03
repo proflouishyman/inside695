@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_149",
   "title": "Clifton Park Valve House (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Clifton Park Valve House (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Park road lot",
         "scene_feature": "Stone gateposts, a map board and a paved plaza at the street.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Woods and stream",
         "scene_feature": "Tree line, a muddy stream bank and a trampled path.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Playground",
         "scene_feature": "Swings, a slide and sand with a lost shoe.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Open field",
         "scene_feature": "Open grass with a backstop, goalposts and long weeds.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Picnic grove",
         "scene_feature": "Tables, grills and tall shade trees.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Main path",
         "scene_feature": "Paved loop path with benches and lamp posts.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Stone valve house",
         "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "Open pavilion",
         "scene_feature": "Open roof on posts, picnic tables and a grill.",
         "layout": {
@@ -147,32 +147,32 @@
     ],
     "edges": [
       [
-        "park_path",
-        "playground"
+        "PP",
+        "PLA"
       ],
       [
-        "park_path",
-        "ball_field"
+        "PP",
+        "BF"
       ],
       [
-        "park_path",
-        "picnic_grove"
+        "PP",
+        "PG"
       ],
       [
-        "park_path",
-        "main_gate"
+        "PP",
+        "MG"
       ],
       [
-        "park_path",
-        "pavilion"
+        "PP",
+        "PAV"
       ],
       [
-        "park_path",
-        "maintenance_building"
+        "PP",
+        "MB"
       ],
       [
-        "woods_edge",
-        "ball_field"
+        "WE",
+        "BF"
       ]
     ],
     "clocks": {
@@ -208,12 +208,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_149",
     "title": "Clifton Park Valve House (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Park road lot",
         "walk_order": 1,
         "scene_feature": "Stone gateposts, a map board and a paved plaza at the street.",
@@ -238,14 +238,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Wind in the trees and a faraway knock."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Head to Main path"
           }
@@ -270,7 +270,7 @@
         }
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Woods and stream",
         "walk_order": 2,
         "scene_feature": "Tree line, a muddy stream bank and a trampled path.",
@@ -295,14 +295,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Open field",
             "text": "The grass swishes as the wind moves across it."
           }
         ],
         "exits": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Open field",
             "text": "Head to Open field"
           }
@@ -327,7 +327,7 @@
         }
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Playground",
         "walk_order": 3,
         "scene_feature": "Swings, a slide and sand with a lost shoe.",
@@ -352,14 +352,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "A faint voice carried from the path, or the wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Head to Main path"
           }
@@ -384,7 +384,7 @@
         }
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Open field",
         "walk_order": 4,
         "scene_feature": "Open grass with a backstop, goalposts and long weeds.",
@@ -409,19 +409,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Distant sounds of the school, a bang and then a pause."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Head to Main path"
           },
           {
-            "zone_id": "woods_edge",
+            "zone_id": "WE",
             "zone": "Woods and stream",
             "text": "Head to Woods and stream"
           }
@@ -446,7 +446,7 @@
         }
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Picnic grove",
         "walk_order": 5,
         "scene_feature": "Tables, grills and tall shade trees.",
@@ -471,14 +471,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "A rustle of dry leaves."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Head to Main path"
           }
@@ -503,7 +503,7 @@
         }
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Main path",
         "walk_order": 6,
         "scene_feature": "Paved loop path with benches and lamp posts.",
@@ -528,39 +528,39 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Park road lot",
             "text": "A thin metallic rattle, the gate chain."
           }
         ],
         "exits": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Open field",
             "text": "Head to Open field"
           },
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Park road lot",
             "text": "Head to Park road lot"
           },
           {
-            "zone_id": "maintenance_building",
+            "zone_id": "MB",
             "zone": "Stone valve house",
             "text": "Head to Stone valve house"
           },
           {
-            "zone_id": "pavilion",
+            "zone_id": "PAV",
             "zone": "Open pavilion",
             "text": "Head to Open pavilion"
           },
           {
-            "zone_id": "picnic_grove",
+            "zone_id": "PG",
             "zone": "Picnic grove",
             "text": "Head to Picnic grove"
           },
           {
-            "zone_id": "playground",
+            "zone_id": "PLA",
             "zone": "Playground",
             "text": "Head to Playground"
           }
@@ -585,7 +585,7 @@
         }
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Stone valve house",
         "walk_order": 7,
         "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
@@ -610,14 +610,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "The wind moves the louvres in the turret, a slow rattle."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Head to Main path"
           }
@@ -642,7 +642,7 @@
         }
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "Open pavilion",
         "walk_order": 8,
         "scene_feature": "Open roof on posts, picnic tables and a grill.",
@@ -667,14 +667,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "A thin whine of wind through the rafters."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Head to Main path"
           }
@@ -711,14 +711,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "woods_edge",
-          "playground",
-          "ball_field",
-          "picnic_grove",
-          "park_path",
-          "maintenance_building",
-          "main_gate",
-          "pavilion"
+          "WE",
+          "PLA",
+          "BF",
+          "PG",
+          "PP",
+          "MB",
+          "MG",
+          "PAV"
         ]
       }
     ],

@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_148",
   "title": "Colgate elevated water tank (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Colgate elevated water tank (interior)",
     "zones": [
       {
-        "id": "fenced_yard",
+        "id": "FY",
         "name": "Fenced tank apron",
         "scene_feature": "Chain-link fence, a gate, a pump shed and weeds.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "tower_base",
+        "id": "TB",
         "name": "Pedestal base",
         "scene_feature": "Concrete footing, a steel door, pipes and a stair or ladder cage going up.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "landing_1",
+        "id": "LAN1",
         "name": "Lower landing",
         "scene_feature": "Narrow steel landing; the wind hums in the rails.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "landing_2",
+        "id": "LAN2",
         "name": "Upper landing",
         "scene_feature": "Narrow steel landing; the wind hums in the rails.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "platform",
+        "id": "PLA",
         "name": "Summit platform",
         "scene_feature": "Open steel platform with a rail, a hatch and a view for miles.",
         "layout": {
@@ -96,20 +96,20 @@
     ],
     "edges": [
       [
-        "fenced_yard",
-        "tower_base"
+        "FY",
+        "TB"
       ],
       [
-        "tower_base",
-        "landing_1"
+        "TB",
+        "LAN1"
       ],
       [
-        "landing_1",
-        "landing_2"
+        "LAN1",
+        "LAN2"
       ],
       [
-        "landing_2",
-        "platform"
+        "LAN2",
+        "PLA"
       ]
     ],
     "clocks": {
@@ -145,12 +145,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_148",
     "title": "Colgate elevated water tank (interior)",
     "zones": [
       {
-        "id": "fenced_yard",
+        "id": "FY",
         "name": "Fenced tank apron",
         "walk_order": 1,
         "scene_feature": "Chain-link fence, a gate, a pump shed and weeds.",
@@ -175,14 +175,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "tower_base",
+            "zone_id": "TB",
             "zone": "Pedestal base",
             "text": "A slow drip and a faint metallic ring."
           }
         ],
         "exits": [
           {
-            "zone_id": "tower_base",
+            "zone_id": "TB",
             "zone": "Pedestal base",
             "text": "Head to Pedestal base"
           }
@@ -207,7 +207,7 @@
         }
       },
       {
-        "id": "tower_base",
+        "id": "TB",
         "name": "Pedestal base",
         "walk_order": 2,
         "scene_feature": "Concrete footing, a steel door, pipes and a stair or ladder cage going up.",
@@ -232,19 +232,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "fenced_yard",
+            "zone_id": "FY",
             "zone": "Fenced tank apron",
             "text": "Voices from the camp, low, then quiet."
           }
         ],
         "exits": [
           {
-            "zone_id": "fenced_yard",
+            "zone_id": "FY",
             "zone": "Fenced tank apron",
             "text": "Head to Fenced tank apron"
           },
           {
-            "zone_id": "landing_1",
+            "zone_id": "LAN1",
             "zone": "Lower landing",
             "text": "Head to Lower landing"
           }
@@ -269,7 +269,7 @@
         }
       },
       {
-        "id": "landing_1",
+        "id": "LAN1",
         "name": "Lower landing",
         "walk_order": 3,
         "scene_feature": "Narrow steel landing; the wind hums in the rails.",
@@ -294,19 +294,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "tower_base",
+            "zone_id": "TB",
             "zone": "Pedestal base",
             "text": "The camp's voices rise up the pedestal like a pipe."
           }
         ],
         "exits": [
           {
-            "zone_id": "landing_2",
+            "zone_id": "LAN2",
             "zone": "Upper landing",
             "text": "Head to Upper landing"
           },
           {
-            "zone_id": "tower_base",
+            "zone_id": "TB",
             "zone": "Pedestal base",
             "text": "Head to Pedestal base"
           }
@@ -331,7 +331,7 @@
         }
       },
       {
-        "id": "landing_2",
+        "id": "LAN2",
         "name": "Upper landing",
         "walk_order": 4,
         "scene_feature": "Narrow steel landing; the wind hums in the rails.",
@@ -356,19 +356,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "landing_1",
+            "zone_id": "LAN1",
             "zone": "Lower landing",
             "text": "A rung ticks as the wind moves it."
           }
         ],
         "exits": [
           {
-            "zone_id": "landing_1",
+            "zone_id": "LAN1",
             "zone": "Lower landing",
             "text": "Head to Lower landing"
           },
           {
-            "zone_id": "platform",
+            "zone_id": "PLA",
             "zone": "Summit platform",
             "text": "Head to Summit platform"
           }
@@ -393,7 +393,7 @@
         }
       },
       {
-        "id": "platform",
+        "id": "PLA",
         "name": "Summit platform",
         "walk_order": 5,
         "scene_feature": "Open steel platform with a rail, a hatch and a view for miles.",
@@ -418,14 +418,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "landing_2",
+            "zone_id": "LAN2",
             "zone": "Upper landing",
             "text": "The wind drops, then rises again."
           }
         ],
         "exits": [
           {
-            "zone_id": "landing_2",
+            "zone_id": "LAN2",
             "zone": "Upper landing",
             "text": "Head to Upper landing"
           }
@@ -462,8 +462,8 @@
         "w": 1720,
         "h": 240,
         "zones": [
-          "tower_base",
-          "fenced_yard"
+          "TB",
+          "FY"
         ]
       },
       {
@@ -474,7 +474,7 @@
         "w": 1720,
         "h": 240,
         "zones": [
-          "landing_1"
+          "LAN1"
         ]
       },
       {
@@ -485,7 +485,7 @@
         "w": 1720,
         "h": 240,
         "zones": [
-          "landing_2"
+          "LAN2"
         ]
       },
       {
@@ -496,7 +496,7 @@
         "w": 1720,
         "h": 240,
         "zones": [
-          "platform"
+          "PLA"
         ]
       }
     ],

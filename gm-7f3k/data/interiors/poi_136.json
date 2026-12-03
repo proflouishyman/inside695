@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_136",
   "title": "Southeast Anchor Library (Enoch Pratt) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Southeast Anchor Library (Enoch Pratt) (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby and circulation desk",
         "scene_feature": "Circulation desk, card catalogue and the main doors.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "staff_workroom",
+        "id": "SW",
         "name": "Staff workroom",
         "scene_feature": "Book carts, a cataloguing desk and a break-room fridge.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "stacks",
+        "id": "STA",
         "name": "The stacks",
         "scene_feature": "Tall shelves, a rolling ladder and a smell of paper.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "meeting_room",
+        "id": "MR",
         "name": "Meeting room",
         "scene_feature": "Folding tables and a whiteboard from a community talk.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "children_room",
+        "id": "CR",
         "name": "Children's room",
         "scene_feature": "Low shelves, beanbags and a mural of a dragon.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "reading_room",
+        "id": "RR",
         "name": "Reading room",
         "scene_feature": "Long tables, green lamps and big windows.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "stairs",
+        "id": "STAI",
         "name": "Main stairs",
         "scene_feature": "Stairwell with a steel handrail and a window on the landing.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "scene_feature": "Two restrooms and a drinking fountain.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "f2_study_room_1",
+        "id": "F2SR1",
         "name": "Study room 2.1",
         "scene_feature": "Carrels, a long table and a window on the street.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "f2_study_room_2",
+        "id": "F2SR2",
         "name": "Study room 2.2",
         "scene_feature": "Carrels, a long table and a window on the street.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "f2_study_room_3",
+        "id": "F2SR3",
         "name": "Study room 2.3",
         "scene_feature": "Carrels, a long table and a window on the street.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "f2_corridor",
+        "id": "F2COR",
         "name": "Corridor, floor 2",
         "scene_feature": "Upper corridor with a stair at one end.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "f2_stairs",
+        "id": "F2STA",
         "name": "Stairwell, floor 2",
         "scene_feature": "Stairwell with a steel handrail; the landing smells of damp concrete.",
         "layout": {
@@ -230,7 +230,7 @@
         "exits": []
       },
       {
-        "id": "f2_archive_room_4",
+        "id": "F2AR4",
         "name": "Local history room 2.4",
         "scene_feature": "Map cases, bound newspapers and a microfilm reader.",
         "layout": {
@@ -247,7 +247,7 @@
         "exits": []
       },
       {
-        "id": "f2_archive_room_5",
+        "id": "F2AR5",
         "name": "Local history room 2.5",
         "scene_feature": "Map cases, bound newspapers and a microfilm reader.",
         "layout": {
@@ -266,64 +266,64 @@
     ],
     "edges": [
       [
-        "lobby",
-        "reading_room"
+        "LOB",
+        "RR"
       ],
       [
-        "lobby",
-        "stairs"
+        "LOB",
+        "STAI"
       ],
       [
-        "lobby",
-        "restrooms"
+        "LOB",
+        "RES"
       ],
       [
-        "reading_room",
-        "children_room"
+        "RR",
+        "CR"
       ],
       [
-        "reading_room",
-        "stacks"
+        "RR",
+        "STA"
       ],
       [
-        "stacks",
-        "staff_workroom"
+        "STA",
+        "SW"
       ],
       [
-        "stacks",
-        "meeting_room"
+        "STA",
+        "MR"
       ],
       [
-        "staff_workroom",
-        "children_room"
+        "SW",
+        "CR"
       ],
       [
-        "f2_study_room_1",
-        "f2_corridor"
+        "F2SR1",
+        "F2COR"
       ],
       [
-        "f2_study_room_2",
-        "f2_corridor"
+        "F2SR2",
+        "F2COR"
       ],
       [
-        "f2_study_room_3",
-        "f2_corridor"
+        "F2SR3",
+        "F2COR"
       ],
       [
-        "f2_stairs",
-        "f2_corridor"
+        "F2STA",
+        "F2COR"
       ],
       [
-        "f2_archive_room_4",
-        "f2_corridor"
+        "F2AR4",
+        "F2COR"
       ],
       [
-        "f2_archive_room_5",
-        "f2_corridor"
+        "F2AR5",
+        "F2COR"
       ],
       [
-        "stairs",
-        "f2_stairs"
+        "STAI",
+        "F2STA"
       ]
     ],
     "clocks": {
@@ -359,12 +359,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_136",
     "title": "Southeast Anchor Library (Enoch Pratt) (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby and circulation desk",
         "walk_order": 1,
         "scene_feature": "Circulation desk, card catalogue and the main doors.",
@@ -397,24 +397,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "reading_room",
+            "zone_id": "RR",
             "zone": "Reading room",
             "text": "A faint, dry sound carries from nearby."
           }
         ],
         "exits": [
           {
-            "zone_id": "reading_room",
+            "zone_id": "RR",
             "zone": "Reading room",
             "text": "To Reading room"
           },
           {
-            "zone_id": "restrooms",
+            "zone_id": "RES",
             "zone": "Restrooms",
             "text": "Through to Restrooms"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STAI",
             "zone": "Main stairs",
             "text": "To Main stairs"
           }
@@ -439,7 +439,7 @@
         }
       },
       {
-        "id": "staff_workroom",
+        "id": "SW",
         "name": "Staff workroom",
         "walk_order": 2,
         "scene_feature": "Book carts, a cataloguing desk and a break-room fridge.",
@@ -464,19 +464,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "stacks",
+            "zone_id": "STA",
             "zone": "The stacks",
             "text": "A faint, dry sound carries from nearby."
           }
         ],
         "exits": [
           {
-            "zone_id": "stacks",
+            "zone_id": "STA",
             "zone": "The stacks",
             "text": "To The stacks"
           },
           {
-            "zone_id": "children_room",
+            "zone_id": "CR",
             "zone": "Children's room",
             "text": "To Children's room"
           }
@@ -501,7 +501,7 @@
         }
       },
       {
-        "id": "stacks",
+        "id": "STA",
         "name": "The stacks",
         "walk_order": 3,
         "scene_feature": "Tall shelves, a rolling ladder and a smell of paper.",
@@ -534,24 +534,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "reading_room",
+            "zone_id": "RR",
             "zone": "Reading room",
             "text": "A faint, dry sound carries from nearby."
           }
         ],
         "exits": [
           {
-            "zone_id": "reading_room",
+            "zone_id": "RR",
             "zone": "Reading room",
             "text": "To Reading room"
           },
           {
-            "zone_id": "meeting_room",
+            "zone_id": "MR",
             "zone": "Meeting room",
             "text": "To Meeting room"
           },
           {
-            "zone_id": "staff_workroom",
+            "zone_id": "SW",
             "zone": "Staff workroom",
             "text": "To Staff workroom"
           }
@@ -576,7 +576,7 @@
         }
       },
       {
-        "id": "meeting_room",
+        "id": "MR",
         "name": "Meeting room",
         "walk_order": 4,
         "scene_feature": "Folding tables and a whiteboard from a community talk.",
@@ -609,14 +609,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "stacks",
+            "zone_id": "STA",
             "zone": "The stacks",
             "text": "A faint, dry sound carries from nearby."
           }
         ],
         "exits": [
           {
-            "zone_id": "stacks",
+            "zone_id": "STA",
             "zone": "The stacks",
             "text": "To The stacks"
           }
@@ -641,7 +641,7 @@
         }
       },
       {
-        "id": "children_room",
+        "id": "CR",
         "name": "Children's room",
         "walk_order": 5,
         "scene_feature": "Low shelves, beanbags and a mural of a dragon.",
@@ -674,19 +674,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "reading_room",
+            "zone_id": "RR",
             "zone": "Reading room",
             "text": "A faint, dry sound carries from nearby."
           }
         ],
         "exits": [
           {
-            "zone_id": "reading_room",
+            "zone_id": "RR",
             "zone": "Reading room",
             "text": "To Reading room"
           },
           {
-            "zone_id": "staff_workroom",
+            "zone_id": "SW",
             "zone": "Staff workroom",
             "text": "To Staff workroom"
           }
@@ -711,7 +711,7 @@
         }
       },
       {
-        "id": "reading_room",
+        "id": "RR",
         "name": "Reading room",
         "walk_order": 6,
         "scene_feature": "Long tables, green lamps and big windows.",
@@ -744,24 +744,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and circulation desk",
             "text": "A faint, dry sound carries from nearby."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and circulation desk",
             "text": "To Lobby and circulation desk"
           },
           {
-            "zone_id": "children_room",
+            "zone_id": "CR",
             "zone": "Children's room",
             "text": "To Children's room"
           },
           {
-            "zone_id": "stacks",
+            "zone_id": "STA",
             "zone": "The stacks",
             "text": "To The stacks"
           }
@@ -786,7 +786,7 @@
         }
       },
       {
-        "id": "stairs",
+        "id": "STAI",
         "name": "Main stairs",
         "walk_order": 7,
         "scene_feature": "Stairwell with a steel handrail and a window on the landing.",
@@ -811,19 +811,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and circulation desk",
             "text": "A faint, dry sound carries from nearby."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and circulation desk",
             "text": "To Lobby and circulation desk"
           },
           {
-            "zone_id": "f2_stairs",
+            "zone_id": "F2STA",
             "zone": "Stairwell, floor 2",
             "text": "To Stairwell, floor 2"
           }
@@ -848,7 +848,7 @@
         }
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "walk_order": 8,
         "scene_feature": "Two restrooms and a drinking fountain.",
@@ -873,14 +873,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and circulation desk",
             "text": "A faint, dry sound carries from nearby."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and circulation desk",
             "text": "To Lobby and circulation desk"
           }
@@ -905,7 +905,7 @@
         }
       },
       {
-        "id": "f2_study_room_1",
+        "id": "F2SR1",
         "name": "Study room 2.1",
         "walk_order": 9,
         "scene_feature": "Carrels, a long table and a window on the street.",
@@ -930,14 +930,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint, dry sound carries from nearby."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "To Corridor, floor 2"
           }
@@ -962,7 +962,7 @@
         }
       },
       {
-        "id": "f2_study_room_2",
+        "id": "F2SR2",
         "name": "Study room 2.2",
         "walk_order": 10,
         "scene_feature": "Carrels, a long table and a window on the street.",
@@ -987,14 +987,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint, dry sound carries from nearby."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "To Corridor, floor 2"
           }
@@ -1019,7 +1019,7 @@
         }
       },
       {
-        "id": "f2_study_room_3",
+        "id": "F2SR3",
         "name": "Study room 2.3",
         "walk_order": 11,
         "scene_feature": "Carrels, a long table and a window on the street.",
@@ -1044,14 +1044,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint, dry sound carries from nearby."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "To Corridor, floor 2"
           }
@@ -1076,7 +1076,7 @@
         }
       },
       {
-        "id": "f2_corridor",
+        "id": "F2COR",
         "name": "Corridor, floor 2",
         "walk_order": 12,
         "scene_feature": "Upper corridor with a stair at one end.",
@@ -1101,39 +1101,39 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_archive_room_4",
+            "zone_id": "F2AR4",
             "zone": "Local history room 2.4",
             "text": "A faint, dry sound carries from nearby."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_archive_room_4",
+            "zone_id": "F2AR4",
             "zone": "Local history room 2.4",
             "text": "To Local history room 2.4"
           },
           {
-            "zone_id": "f2_archive_room_5",
+            "zone_id": "F2AR5",
             "zone": "Local history room 2.5",
             "text": "To Local history room 2.5"
           },
           {
-            "zone_id": "f2_stairs",
+            "zone_id": "F2STA",
             "zone": "Stairwell, floor 2",
             "text": "To Stairwell, floor 2"
           },
           {
-            "zone_id": "f2_study_room_1",
+            "zone_id": "F2SR1",
             "zone": "Study room 2.1",
             "text": "To Study room 2.1"
           },
           {
-            "zone_id": "f2_study_room_2",
+            "zone_id": "F2SR2",
             "zone": "Study room 2.2",
             "text": "To Study room 2.2"
           },
           {
-            "zone_id": "f2_study_room_3",
+            "zone_id": "F2SR3",
             "zone": "Study room 2.3",
             "text": "To Study room 2.3"
           }
@@ -1158,7 +1158,7 @@
         }
       },
       {
-        "id": "f2_stairs",
+        "id": "F2STA",
         "name": "Stairwell, floor 2",
         "walk_order": 13,
         "scene_feature": "Stairwell with a steel handrail; the landing smells of damp concrete.",
@@ -1183,19 +1183,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint, dry sound carries from nearby."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "To Corridor, floor 2"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STAI",
             "zone": "Main stairs",
             "text": "To Main stairs"
           }
@@ -1220,7 +1220,7 @@
         }
       },
       {
-        "id": "f2_archive_room_4",
+        "id": "F2AR4",
         "name": "Local history room 2.4",
         "walk_order": 14,
         "scene_feature": "Map cases, bound newspapers and a microfilm reader.",
@@ -1253,14 +1253,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint, dry sound carries from nearby."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "To Corridor, floor 2"
           }
@@ -1285,7 +1285,7 @@
         }
       },
       {
-        "id": "f2_archive_room_5",
+        "id": "F2AR5",
         "name": "Local history room 2.5",
         "walk_order": 15,
         "scene_feature": "Map cases, bound newspapers and a microfilm reader.",
@@ -1310,14 +1310,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint, dry sound carries from nearby."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "To Corridor, floor 2"
           }
@@ -1354,14 +1354,14 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "staff_workroom",
-          "stacks",
-          "meeting_room",
-          "children_room",
-          "reading_room",
-          "stairs",
-          "lobby",
-          "restrooms"
+          "SW",
+          "STA",
+          "MR",
+          "CR",
+          "RR",
+          "STAI",
+          "LOB",
+          "RES"
         ]
       },
       {
@@ -1372,13 +1372,13 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "f2_study_room_1",
-          "f2_study_room_2",
-          "f2_study_room_3",
-          "f2_corridor",
-          "f2_stairs",
-          "f2_archive_room_4",
-          "f2_archive_room_5"
+          "F2SR1",
+          "F2SR2",
+          "F2SR3",
+          "F2COR",
+          "F2STA",
+          "F2AR4",
+          "F2AR5"
         ]
       }
     ],

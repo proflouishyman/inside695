@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_082",
   "title": "Reservoir Hill apartment block, Eutaw Place (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Reservoir Hill apartment block, Eutaw Place (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Front lobby",
         "scene_feature": "Brass mailboxes, a buzzer panel, a dead intercom and a glass door facing the street.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "laundry",
+        "id": "LAU",
         "name": "Laundry and boiler room",
         "scene_feature": "Coin washers, a gas boiler, pipes and a steel door to the alley.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "flat_1a",
+        "id": "F1",
         "name": "Apartment 1A",
         "scene_feature": "Front door ajar or chained; a lived-in flat, Day 14 dust over everything.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "corridor",
+        "id": "COR",
         "name": "Corridor",
         "scene_feature": "Long corridor lined with doors, dust and old notices.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "supers_office",
+        "id": "SO",
         "name": "Super's office",
         "scene_feature": "Key board, tool cabinet, a desk calendar and a cot.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Main stairs",
         "scene_feature": "Stairwell with a steel handrail and a window on the landing.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "f2_apartment_1",
+        "id": "F2APA1",
         "name": "Apartment 2.1",
         "scene_feature": "A flat with the door open or forced; a lived-in kitchen and bedroom beyond.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "f2_apartment_2",
+        "id": "F2APA2",
         "name": "Apartment 2.2",
         "scene_feature": "A flat with the door open or forced; a lived-in kitchen and bedroom beyond.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "f2_apartment_3",
+        "id": "F2APA3",
         "name": "Apartment 2.3",
         "scene_feature": "A flat with the door open or forced; a lived-in kitchen and bedroom beyond.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "f2_corridor",
+        "id": "F2COR",
         "name": "Corridor, floor 2",
         "scene_feature": "Upper corridor with a stair at one end.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "f2_stairs",
+        "id": "F2STA",
         "name": "Stairwell, floor 2",
         "scene_feature": "Stairwell with a steel handrail; the landing smells of damp concrete.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "f2_apartment_4",
+        "id": "F2APA4",
         "name": "Apartment 2.4",
         "scene_feature": "A flat, door shut; a TV remote, shoes in the hall.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "f2_apartment_5",
+        "id": "F2APA5",
         "name": "Apartment 2.5",
         "scene_feature": "A flat, door shut; a TV remote, shoes in the hall.",
         "layout": {
@@ -232,52 +232,52 @@
     ],
     "edges": [
       [
-        "laundry",
-        "corridor"
+        "LAU",
+        "COR"
       ],
       [
-        "flat_1a",
-        "corridor"
+        "F1",
+        "COR"
       ],
       [
-        "lobby",
-        "corridor"
+        "LOB",
+        "COR"
       ],
       [
-        "supers_office",
-        "corridor"
+        "SO",
+        "COR"
       ],
       [
-        "stairs",
-        "corridor"
+        "STA",
+        "COR"
       ],
       [
-        "f2_apartment_1",
-        "f2_corridor"
+        "F2APA1",
+        "F2COR"
       ],
       [
-        "f2_apartment_2",
-        "f2_corridor"
+        "F2APA2",
+        "F2COR"
       ],
       [
-        "f2_apartment_3",
-        "f2_corridor"
+        "F2APA3",
+        "F2COR"
       ],
       [
-        "f2_stairs",
-        "f2_corridor"
+        "F2STA",
+        "F2COR"
       ],
       [
-        "f2_apartment_4",
-        "f2_corridor"
+        "F2APA4",
+        "F2COR"
       ],
       [
-        "f2_apartment_5",
-        "f2_corridor"
+        "F2APA5",
+        "F2COR"
       ],
       [
-        "stairs",
-        "f2_stairs"
+        "STA",
+        "F2STA"
       ]
     ],
     "clocks": {
@@ -313,12 +313,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_082",
     "title": "Reservoir Hill apartment block, Eutaw Place (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Front lobby",
         "walk_order": 1,
         "scene_feature": "Brass mailboxes, a buzzer panel, a dead intercom and a glass door facing the street.",
@@ -343,14 +343,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "A faint sound drifts in from corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "Through to Corridor"
           }
@@ -375,7 +375,7 @@
         }
       },
       {
-        "id": "laundry",
+        "id": "LAU",
         "name": "Laundry and boiler room",
         "walk_order": 2,
         "scene_feature": "Coin washers, a gas boiler, pipes and a steel door to the alley.",
@@ -400,14 +400,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "A faint sound drifts in from corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "Through to Corridor"
           }
@@ -432,7 +432,7 @@
         }
       },
       {
-        "id": "flat_1a",
+        "id": "F1",
         "name": "Apartment 1A",
         "walk_order": 3,
         "scene_feature": "Front door ajar or chained; a lived-in flat, Day 14 dust over everything.",
@@ -457,14 +457,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "A faint sound drifts in from corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "Through to Corridor"
           }
@@ -489,7 +489,7 @@
         }
       },
       {
-        "id": "corridor",
+        "id": "COR",
         "name": "Corridor",
         "walk_order": 4,
         "scene_feature": "Long corridor lined with doors, dust and old notices.",
@@ -514,34 +514,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "flat_1a",
+            "zone_id": "F1",
             "zone": "Apartment 1A",
             "text": "A faint sound drifts in from apartment 1a."
           }
         ],
         "exits": [
           {
-            "zone_id": "flat_1a",
+            "zone_id": "F1",
             "zone": "Apartment 1A",
             "text": "Through to Apartment 1A"
           },
           {
-            "zone_id": "laundry",
+            "zone_id": "LAU",
             "zone": "Laundry and boiler room",
             "text": "Through to Laundry and boiler room"
           },
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Front lobby",
             "text": "Through to Front lobby"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Main stairs",
             "text": "Through to Main stairs"
           },
           {
-            "zone_id": "supers_office",
+            "zone_id": "SO",
             "zone": "Super's office",
             "text": "Through to Super's office"
           }
@@ -566,7 +566,7 @@
         }
       },
       {
-        "id": "supers_office",
+        "id": "SO",
         "name": "Super's office",
         "walk_order": 5,
         "scene_feature": "Key board, tool cabinet, a desk calendar and a cot.",
@@ -591,14 +591,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "A faint sound drifts in from corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "Through to Corridor"
           }
@@ -623,7 +623,7 @@
         }
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Main stairs",
         "walk_order": 6,
         "scene_feature": "Stairwell with a steel handrail and a window on the landing.",
@@ -648,19 +648,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "A faint sound drifts in from corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "Through to Corridor"
           },
           {
-            "zone_id": "f2_stairs",
+            "zone_id": "F2STA",
             "zone": "Stairwell, floor 2",
             "text": "Through to Stairwell, floor 2"
           }
@@ -685,7 +685,7 @@
         }
       },
       {
-        "id": "f2_apartment_1",
+        "id": "F2APA1",
         "name": "Apartment 2.1",
         "walk_order": 7,
         "scene_feature": "A flat with the door open or forced; a lived-in kitchen and bedroom beyond.",
@@ -710,14 +710,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint sound drifts in from corridor, floor 2."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Through to Corridor, floor 2"
           }
@@ -742,7 +742,7 @@
         }
       },
       {
-        "id": "f2_apartment_2",
+        "id": "F2APA2",
         "name": "Apartment 2.2",
         "walk_order": 8,
         "scene_feature": "A flat with the door open or forced; a lived-in kitchen and bedroom beyond.",
@@ -767,14 +767,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint sound drifts in from corridor, floor 2."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Through to Corridor, floor 2"
           }
@@ -799,7 +799,7 @@
         }
       },
       {
-        "id": "f2_apartment_3",
+        "id": "F2APA3",
         "name": "Apartment 2.3",
         "walk_order": 9,
         "scene_feature": "A flat with the door open or forced; a lived-in kitchen and bedroom beyond.",
@@ -824,14 +824,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint sound drifts in from corridor, floor 2."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Through to Corridor, floor 2"
           }
@@ -856,7 +856,7 @@
         }
       },
       {
-        "id": "f2_corridor",
+        "id": "F2COR",
         "name": "Corridor, floor 2",
         "walk_order": 10,
         "scene_feature": "Upper corridor with a stair at one end.",
@@ -881,39 +881,39 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_apartment_1",
+            "zone_id": "F2APA1",
             "zone": "Apartment 2.1",
             "text": "A faint sound drifts in from apartment 2.1."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_apartment_1",
+            "zone_id": "F2APA1",
             "zone": "Apartment 2.1",
             "text": "Through to Apartment 2.1"
           },
           {
-            "zone_id": "f2_apartment_2",
+            "zone_id": "F2APA2",
             "zone": "Apartment 2.2",
             "text": "Through to Apartment 2.2"
           },
           {
-            "zone_id": "f2_apartment_3",
+            "zone_id": "F2APA3",
             "zone": "Apartment 2.3",
             "text": "Through to Apartment 2.3"
           },
           {
-            "zone_id": "f2_apartment_4",
+            "zone_id": "F2APA4",
             "zone": "Apartment 2.4",
             "text": "Through to Apartment 2.4"
           },
           {
-            "zone_id": "f2_apartment_5",
+            "zone_id": "F2APA5",
             "zone": "Apartment 2.5",
             "text": "Through to Apartment 2.5"
           },
           {
-            "zone_id": "f2_stairs",
+            "zone_id": "F2STA",
             "zone": "Stairwell, floor 2",
             "text": "Through to Stairwell, floor 2"
           }
@@ -938,7 +938,7 @@
         }
       },
       {
-        "id": "f2_stairs",
+        "id": "F2STA",
         "name": "Stairwell, floor 2",
         "walk_order": 11,
         "scene_feature": "Stairwell with a steel handrail; the landing smells of damp concrete.",
@@ -963,19 +963,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint sound drifts in from corridor, floor 2."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Through to Corridor, floor 2"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Main stairs",
             "text": "Through to Main stairs"
           }
@@ -1000,7 +1000,7 @@
         }
       },
       {
-        "id": "f2_apartment_4",
+        "id": "F2APA4",
         "name": "Apartment 2.4",
         "walk_order": 12,
         "scene_feature": "A flat, door shut; a TV remote, shoes in the hall.",
@@ -1025,14 +1025,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint sound drifts in from corridor, floor 2."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Through to Corridor, floor 2"
           }
@@ -1057,7 +1057,7 @@
         }
       },
       {
-        "id": "f2_apartment_5",
+        "id": "F2APA5",
         "name": "Apartment 2.5",
         "walk_order": 13,
         "scene_feature": "A flat, door shut; a TV remote, shoes in the hall.",
@@ -1082,14 +1082,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint sound drifts in from corridor, floor 2."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Through to Corridor, floor 2"
           }
@@ -1126,12 +1126,12 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "laundry",
-          "flat_1a",
-          "corridor",
-          "lobby",
-          "supers_office",
-          "stairs"
+          "LAU",
+          "F1",
+          "COR",
+          "LOB",
+          "SO",
+          "STA"
         ]
       },
       {
@@ -1142,13 +1142,13 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "f2_apartment_1",
-          "f2_apartment_2",
-          "f2_apartment_3",
-          "f2_corridor",
-          "f2_stairs",
-          "f2_apartment_4",
-          "f2_apartment_5"
+          "F2APA1",
+          "F2APA2",
+          "F2APA3",
+          "F2COR",
+          "F2STA",
+          "F2APA4",
+          "F2APA5"
         ]
       }
     ],

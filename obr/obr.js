@@ -2,7 +2,7 @@
 // Config comes from <script type="application/json" id="cfg"> in the page: {"lists":[{"label","url","gmOnly"}]}; each url is a map
 // index (schema inside695.obr_maps/1, docs/tools/owlbear.md) and the PNG names in it are relative to the index's own folder.
 // Loud failure: every failure shows a visible FAILED line naming what failed and is also logged to the console; nothing falls back.
-import OBR, { buildImageUpload, buildSceneUpload } from "https://cdn.jsdelivr.net/npm/@owlbear-rodeo/sdk@3.1.0/+esm";
+import OBR, { buildImage, buildImageUpload, buildSceneUpload, buildText } from "https://cdn.jsdelivr.net/npm/@owlbear-rodeo/sdk@3.1.0/+esm";
 
 const SCHEMA = "inside695.obr_maps/1";
 const $ = (id) => document.getElementById(id);
@@ -27,6 +27,12 @@ function validateIndex(idx, where) {
     for (const m of s.sheets) {
       if (!Number.isInteger(m.sheet) || !m.title || !/^[\w.-]+\.png$/.test(m.file || "")) bad(`site ${s.site_id}: bad sheet entry`);
       if (!(m.px_per_square > 0) || !(m.ft_per_square > 0)) bad(`${m.file}: px_per_square and ft_per_square must be positive`);
+      // Optional, GM index only (docs/tools/owlbear.md): the player-view image and the zombie groups of the sheet.
+      if (m.player_file !== undefined && !/^player\/[\w.-]+\.png$/.test(m.player_file)) bad(`${m.file}: bad player_file ${m.player_file}`);
+      if (m.zombies !== undefined && !Array.isArray(m.zombies)) bad(`${m.file}: zombies is not a list`);
+      for (const z of m.zombies || []) {
+        if (!z.zone || !Number.isInteger(z.count) || z.count < 1 || typeof z.x !== "number" || typeof z.y !== "number") bad(`${m.file}: bad zombie group ${JSON.stringify(z)}`);
+      }
     }
   }
   return idx;
@@ -39,17 +45,38 @@ async function loadList(list) {
   return { ...list, base: new URL(".", url), idx: validateIndex(await res.json(), url.href) };
 }
 
-// Upload one sheet as a new scene: PNG -> File -> image upload (dpi = px per square) -> scene (square grid, scale = ft per square).
-export async function uploadSheet(list, site, m) {
-  const url = new URL(m.file, list.base);
+const SCENE_DPI = 150;   // Owlbear scene units per grid square; an image's own grid dpi scales it to this
+
+async function pngFile(url, name) {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`${url} answered ${res.status}`);
   // Owlbear needs a File built in this page, not a handle from elsewhere (its documented browser-security workaround).
-  const file = new File([await res.arrayBuffer()], m.file, { type: "image/png" });
+  return new File([await res.arrayBuffer()], name, { type: "image/png" });
+}
+
+// Items placed over the base map, all hidden from players: the GM map (same size, dpi, offset and position as the base map, so it overlays
+// exactly; locked, MAP layer, above the base) and one "Z xN" text per zombie group at its zone, for the GM to unhide or drag.
+export function gmItems(list, m, label) {
+  const grid = { dpi: m.px_per_square, offset: { x: 0, y: 0 } };
+  const items = [buildImage({ width: m.width_px, height: m.height_px, url: new URL(m.file, list.base).href, mime: "image/png" }, grid)
+    .name(`GM map – ${label}`).position({ x: 0, y: 0 }).layer("MAP").zIndex(10).visible(false).locked(true).build()];
+  for (const z of m.zombies || []) {
+    items.push(buildText().plainText(`Z x${z.count}`).name(`Zombies x${z.count} – zone ${z.zone}`).width(300).height(100).fontSize(56)
+      .fillColor("#c0392b").strokeColor("#ffffff").strokeWidth(4).textAlign("CENTER").textAlignVertical("MIDDLE").layer("TEXT")
+      .position({ x: z.x * SCENE_DPI - 150, y: z.y * SCENE_DPI - 50 }).visible(false).build());
+  }
+  return items;
+}
+
+// Upload one sheet as a new scene: PNG -> File (named after the scene) -> image upload (dpi = px per square) -> scene (square grid, ft per
+// square). A GM-list sheet has a player_file: that image is the base map and the GM map (+ zombie markers) go in as hidden items.
+export async function uploadSheet(list, site, m) {
   const label = `${site.name} – ${m.title}`;
-  const image = buildImageUpload(file).name(label).dpi(m.px_per_square).build();
-  const scene = buildSceneUpload().name(label).baseMap(image).gridType("SQUARE").gridScale(`${m.ft_per_square}ft`).build();
-  await OBR.assets.uploadScenes([scene]);
+  const file = await pngFile(new URL(m.player_file || m.file, list.base), `${label}.png`);
+  const image = buildImageUpload(file).name(label).dpi(m.px_per_square).offset({ x: 0, y: 0 }).build();
+  const sb = buildSceneUpload().name(label).baseMap(image).gridType("SQUARE").gridScale(`${m.ft_per_square}ft`);
+  if (m.player_file) sb.items(gmItems(list, m, label));
+  await OBR.assets.uploadScenes([sb.build()]);
   return label;
 }
 

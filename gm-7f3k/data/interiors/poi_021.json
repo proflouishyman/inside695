@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_021",
   "title": "Inner Harbor / waterfront (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Inner Harbor / waterfront (interior)",
     "zones": [
       {
-        "id": "entrance_hall",
+        "id": "EH",
         "name": "Entrance hall",
         "scene_feature": "Main doors, a notice board and a stack of flyers.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "cold_storage",
+        "id": "CS",
         "name": "Cold storage",
         "scene_feature": "Walk-in coolers, now warm and sour.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "back_offices",
+        "id": "BO",
         "name": "Back offices",
         "scene_feature": "Market manager's desk, stall-rent ledgers and a cash box.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Loading dock",
         "scene_feature": "Roll-up doors, hand trucks and a stack of crates.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "west_stalls",
+        "id": "WS",
         "name": "West stalls",
         "scene_feature": "Butcher and fish counters, scales and hooks; stalls shuttered or ransacked.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "central_aisle",
+        "id": "CA",
         "name": "Central aisle",
         "scene_feature": "Wide concourse under a high roof, with a clock and a few stalls' signs.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "east_stalls",
+        "id": "ES",
         "name": "East stalls",
         "scene_feature": "Produce, bakery and spice stalls; stained crates and cloth awnings.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "cafe_corner",
+        "id": "CC",
         "name": "Cafe corner",
         "scene_feature": "Counter, stools and an espresso machine.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "flower_stall",
+        "id": "FS",
         "name": "Flower and gift stall",
         "scene_feature": "Dead flowers and trinkets.",
         "layout": {
@@ -164,40 +164,40 @@
     ],
     "edges": [
       [
-        "entrance_hall",
-        "central_aisle"
+        "EH",
+        "CA"
       ],
       [
-        "entrance_hall",
-        "cafe_corner"
+        "EH",
+        "CC"
       ],
       [
-        "entrance_hall",
-        "flower_stall"
+        "EH",
+        "FS"
       ],
       [
-        "central_aisle",
-        "west_stalls"
+        "CA",
+        "WS"
       ],
       [
-        "central_aisle",
-        "east_stalls"
+        "CA",
+        "ES"
       ],
       [
-        "central_aisle",
-        "back_offices"
+        "CA",
+        "BO"
       ],
       [
-        "west_stalls",
-        "cold_storage"
+        "WS",
+        "CS"
       ],
       [
-        "east_stalls",
-        "loading_dock"
+        "ES",
+        "LD"
       ],
       [
-        "cafe_corner",
-        "west_stalls"
+        "CC",
+        "WS"
       ]
     ],
     "clocks": {
@@ -233,12 +233,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_021",
     "title": "Inner Harbor / waterfront (interior)",
     "zones": [
       {
-        "id": "entrance_hall",
+        "id": "EH",
         "name": "Entrance hall",
         "walk_order": 1,
         "scene_feature": "Main doors, a notice board and a stack of flyers.",
@@ -263,34 +263,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "cafe_corner",
+            "zone_id": "CC",
             "zone": "Cafe corner",
             "text": "Faint noise or silence from Cafe corner."
           },
           {
-            "zone_id": "central_aisle",
+            "zone_id": "CA",
             "zone": "Central aisle",
             "text": "Faint noise or silence from Central aisle."
           },
           {
-            "zone_id": "flower_stall",
+            "zone_id": "FS",
             "zone": "Flower and gift stall",
             "text": "Faint noise or silence from Flower and gift stall."
           }
         ],
         "exits": [
           {
-            "zone_id": "cafe_corner",
+            "zone_id": "CC",
             "zone": "Cafe corner",
             "text": "To Cafe corner"
           },
           {
-            "zone_id": "central_aisle",
+            "zone_id": "CA",
             "zone": "Central aisle",
             "text": "To Central aisle"
           },
           {
-            "zone_id": "flower_stall",
+            "zone_id": "FS",
             "zone": "Flower and gift stall",
             "text": "To Flower and gift stall"
           }
@@ -315,7 +315,7 @@
         }
       },
       {
-        "id": "cold_storage",
+        "id": "CS",
         "name": "Cold storage",
         "walk_order": 2,
         "scene_feature": "Walk-in coolers, now warm and sour.",
@@ -340,14 +340,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "west_stalls",
+            "zone_id": "WS",
             "zone": "West stalls",
             "text": "Faint noise or silence from West stalls."
           }
         ],
         "exits": [
           {
-            "zone_id": "west_stalls",
+            "zone_id": "WS",
             "zone": "West stalls",
             "text": "To West stalls"
           }
@@ -372,7 +372,7 @@
         }
       },
       {
-        "id": "back_offices",
+        "id": "BO",
         "name": "Back offices",
         "walk_order": 3,
         "scene_feature": "Market manager's desk, stall-rent ledgers and a cash box.",
@@ -397,14 +397,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_aisle",
+            "zone_id": "CA",
             "zone": "Central aisle",
             "text": "Faint noise or silence from Central aisle."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_aisle",
+            "zone_id": "CA",
             "zone": "Central aisle",
             "text": "To Central aisle"
           }
@@ -429,7 +429,7 @@
         }
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Loading dock",
         "walk_order": 4,
         "scene_feature": "Roll-up doors, hand trucks and a stack of crates.",
@@ -454,14 +454,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "east_stalls",
+            "zone_id": "ES",
             "zone": "East stalls",
             "text": "Faint noise or silence from East stalls."
           }
         ],
         "exits": [
           {
-            "zone_id": "east_stalls",
+            "zone_id": "ES",
             "zone": "East stalls",
             "text": "To East stalls"
           }
@@ -486,7 +486,7 @@
         }
       },
       {
-        "id": "west_stalls",
+        "id": "WS",
         "name": "West stalls",
         "walk_order": 5,
         "scene_feature": "Butcher and fish counters, scales and hooks; stalls shuttered or ransacked.",
@@ -511,34 +511,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "cafe_corner",
+            "zone_id": "CC",
             "zone": "Cafe corner",
             "text": "Faint noise or silence from Cafe corner."
           },
           {
-            "zone_id": "central_aisle",
+            "zone_id": "CA",
             "zone": "Central aisle",
             "text": "Faint noise or silence from Central aisle."
           },
           {
-            "zone_id": "cold_storage",
+            "zone_id": "CS",
             "zone": "Cold storage",
             "text": "Faint noise or silence from Cold storage."
           }
         ],
         "exits": [
           {
-            "zone_id": "cafe_corner",
+            "zone_id": "CC",
             "zone": "Cafe corner",
             "text": "To Cafe corner"
           },
           {
-            "zone_id": "central_aisle",
+            "zone_id": "CA",
             "zone": "Central aisle",
             "text": "To Central aisle"
           },
           {
-            "zone_id": "cold_storage",
+            "zone_id": "CS",
             "zone": "Cold storage",
             "text": "To Cold storage"
           }
@@ -563,7 +563,7 @@
         }
       },
       {
-        "id": "central_aisle",
+        "id": "CA",
         "name": "Central aisle",
         "walk_order": 6,
         "scene_feature": "Wide concourse under a high roof, with a clock and a few stalls' signs.",
@@ -588,44 +588,44 @@
         ],
         "sounds": [
           {
-            "zone_id": "back_offices",
+            "zone_id": "BO",
             "zone": "Back offices",
             "text": "Faint noise or silence from Back offices."
           },
           {
-            "zone_id": "east_stalls",
+            "zone_id": "ES",
             "zone": "East stalls",
             "text": "Faint noise or silence from East stalls."
           },
           {
-            "zone_id": "entrance_hall",
+            "zone_id": "EH",
             "zone": "Entrance hall",
             "text": "Faint noise or silence from Entrance hall."
           },
           {
-            "zone_id": "west_stalls",
+            "zone_id": "WS",
             "zone": "West stalls",
             "text": "Faint noise or silence from West stalls."
           }
         ],
         "exits": [
           {
-            "zone_id": "back_offices",
+            "zone_id": "BO",
             "zone": "Back offices",
             "text": "To Back offices"
           },
           {
-            "zone_id": "east_stalls",
+            "zone_id": "ES",
             "zone": "East stalls",
             "text": "To East stalls"
           },
           {
-            "zone_id": "entrance_hall",
+            "zone_id": "EH",
             "zone": "Entrance hall",
             "text": "To Entrance hall"
           },
           {
-            "zone_id": "west_stalls",
+            "zone_id": "WS",
             "zone": "West stalls",
             "text": "To West stalls"
           }
@@ -650,7 +650,7 @@
         }
       },
       {
-        "id": "east_stalls",
+        "id": "ES",
         "name": "East stalls",
         "walk_order": 7,
         "scene_feature": "Produce, bakery and spice stalls; stained crates and cloth awnings.",
@@ -675,24 +675,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_aisle",
+            "zone_id": "CA",
             "zone": "Central aisle",
             "text": "Faint noise or silence from Central aisle."
           },
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Loading dock",
             "text": "Faint noise or silence from Loading dock."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_aisle",
+            "zone_id": "CA",
             "zone": "Central aisle",
             "text": "To Central aisle"
           },
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Loading dock",
             "text": "To Loading dock"
           }
@@ -717,7 +717,7 @@
         }
       },
       {
-        "id": "cafe_corner",
+        "id": "CC",
         "name": "Cafe corner",
         "walk_order": 8,
         "scene_feature": "Counter, stools and an espresso machine.",
@@ -742,24 +742,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "entrance_hall",
+            "zone_id": "EH",
             "zone": "Entrance hall",
             "text": "Faint noise or silence from Entrance hall."
           },
           {
-            "zone_id": "west_stalls",
+            "zone_id": "WS",
             "zone": "West stalls",
             "text": "Faint noise or silence from West stalls."
           }
         ],
         "exits": [
           {
-            "zone_id": "entrance_hall",
+            "zone_id": "EH",
             "zone": "Entrance hall",
             "text": "To Entrance hall"
           },
           {
-            "zone_id": "west_stalls",
+            "zone_id": "WS",
             "zone": "West stalls",
             "text": "To West stalls"
           }
@@ -784,7 +784,7 @@
         }
       },
       {
-        "id": "flower_stall",
+        "id": "FS",
         "name": "Flower and gift stall",
         "walk_order": 9,
         "scene_feature": "Dead flowers and trinkets.",
@@ -809,14 +809,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "entrance_hall",
+            "zone_id": "EH",
             "zone": "Entrance hall",
             "text": "Faint noise or silence from Entrance hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "entrance_hall",
+            "zone_id": "EH",
             "zone": "Entrance hall",
             "text": "To Entrance hall"
           }
@@ -853,15 +853,15 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "flower_stall",
-          "entrance_hall",
-          "cafe_corner",
-          "east_stalls",
-          "central_aisle",
-          "west_stalls",
-          "loading_dock",
-          "back_offices",
-          "cold_storage"
+          "FS",
+          "EH",
+          "CC",
+          "ES",
+          "CA",
+          "WS",
+          "LD",
+          "BO",
+          "CS"
         ]
       }
     ],

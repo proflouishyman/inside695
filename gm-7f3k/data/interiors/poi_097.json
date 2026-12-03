@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_097",
   "title": "Harwood Community Garden (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Harwood Community Garden (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Street gate and notice board",
         "scene_feature": "A chain-link gate on Whitridge Avenue, a hand-painted garden sign and a notice board of volunteer schedules.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Back fence and compost",
         "scene_feature": "Tall weeds over the back fence, three compost bays gone slimy, and a rain-barrel line.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Children's garden",
         "scene_feature": "Low raised beds with painted stakes, a tire planter and a faded scarecrow.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Main vegetable beds",
         "scene_feature": "Rows of raised beds gone wild: bolted greens, rotting squash, tomato cages leaning.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Orchard corner",
         "scene_feature": "A few fruit trees, a mulberry, picnic benches and wind-fall fruit crawling with wasps.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Center path",
         "scene_feature": "Wood-chip path between beds, a wheelbarrow tipped over, a hose coiled on a hook.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Tool shed",
         "scene_feature": "Plywood shed: shovels, rakes, seed packets, a padlocked chest and a cot.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "Market stand",
         "scene_feature": "A covered stand where neighbors bought produce on Saturdays; a cash tin, a chalkboard price list.",
         "layout": {
@@ -147,32 +147,32 @@
     ],
     "edges": [
       [
-        "park_path",
-        "playground"
+        "PP",
+        "PLA"
       ],
       [
-        "park_path",
-        "ball_field"
+        "PP",
+        "BF"
       ],
       [
-        "park_path",
-        "picnic_grove"
+        "PP",
+        "PG"
       ],
       [
-        "park_path",
-        "main_gate"
+        "PP",
+        "MG"
       ],
       [
-        "park_path",
-        "pavilion"
+        "PP",
+        "PAV"
       ],
       [
-        "park_path",
-        "maintenance_building"
+        "PP",
+        "MB"
       ],
       [
-        "woods_edge",
-        "ball_field"
+        "WE",
+        "BF"
       ]
     ],
     "clocks": {
@@ -208,12 +208,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_097",
     "title": "Harwood Community Garden (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Street gate and notice board",
         "walk_order": 1,
         "scene_feature": "A chain-link gate on Whitridge Avenue, a hand-painted garden sign and a notice board of volunteer schedules.",
@@ -238,14 +238,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center path",
             "text": "Boots-on-woodchip scuffing somewhere along the path."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center path",
             "text": "Toward the center path"
           }
@@ -270,7 +270,7 @@
         }
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Center path",
         "walk_order": 2,
         "scene_feature": "Wood-chip path between beds, a wheelbarrow tipped over, a hose coiled on a hook.",
@@ -295,44 +295,44 @@
         ],
         "sounds": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Main vegetable beds",
             "text": "Leaves and stems thrashing in the long beds."
           },
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Street gate and notice board",
             "text": "A chain-link gate ticking against its post in the wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Main vegetable beds",
             "text": "Toward the main beds"
           },
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Street gate and notice board",
             "text": "Toward the street gate"
           },
           {
-            "zone_id": "maintenance_building",
+            "zone_id": "MB",
             "zone": "Tool shed",
             "text": "Toward the tool shed"
           },
           {
-            "zone_id": "pavilion",
+            "zone_id": "PAV",
             "zone": "Market stand",
             "text": "Toward the market stand"
           },
           {
-            "zone_id": "picnic_grove",
+            "zone_id": "PG",
             "zone": "Orchard corner",
             "text": "Toward the orchard corner"
           },
           {
-            "zone_id": "playground",
+            "zone_id": "PLA",
             "zone": "Children's garden",
             "text": "Toward the children's garden"
           }
@@ -357,7 +357,7 @@
         }
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Main vegetable beds",
         "walk_order": 3,
         "scene_feature": "Rows of raised beds gone wild: bolted greens, rotting squash, tomato cages leaning.",
@@ -390,24 +390,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center path",
             "text": "Boots-on-woodchip scuffing somewhere along the path."
           },
           {
-            "zone_id": "woods_edge",
+            "zone_id": "WE",
             "zone": "Back fence and compost",
             "text": "Rain barrels drumming on a hollow bang."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center path",
             "text": "Toward the center path"
           },
           {
-            "zone_id": "woods_edge",
+            "zone_id": "WE",
             "zone": "Back fence and compost",
             "text": "Toward the back fence"
           }
@@ -432,7 +432,7 @@
         }
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Children's garden",
         "walk_order": 4,
         "scene_feature": "Low raised beds with painted stakes, a tire planter and a faded scarecrow.",
@@ -465,14 +465,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center path",
             "text": "Boots-on-woodchip scuffing somewhere along the path."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center path",
             "text": "Toward the center path"
           }
@@ -497,7 +497,7 @@
         }
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Orchard corner",
         "walk_order": 5,
         "scene_feature": "A few fruit trees, a mulberry, picnic benches and wind-fall fruit crawling with wasps.",
@@ -522,14 +522,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center path",
             "text": "Boots-on-woodchip scuffing somewhere along the path."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center path",
             "text": "Toward the center path"
           }
@@ -554,7 +554,7 @@
         }
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Back fence and compost",
         "walk_order": 6,
         "scene_feature": "Tall weeds over the back fence, three compost bays gone slimy, and a rain-barrel line.",
@@ -587,14 +587,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Main vegetable beds",
             "text": "Leaves and stems thrashing in the long beds."
           }
         ],
         "exits": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Main vegetable beds",
             "text": "Toward the main beds"
           }
@@ -619,7 +619,7 @@
         }
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Tool shed",
         "walk_order": 7,
         "scene_feature": "Plywood shed: shovels, rakes, seed packets, a padlocked chest and a cot.",
@@ -652,14 +652,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center path",
             "text": "Boots-on-woodchip scuffing somewhere along the path."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center path",
             "text": "Toward the center path"
           }
@@ -684,7 +684,7 @@
         }
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "Market stand",
         "walk_order": 8,
         "scene_feature": "A covered stand where neighbors bought produce on Saturdays; a cash tin, a chalkboard price list.",
@@ -717,14 +717,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center path",
             "text": "Boots-on-woodchip scuffing somewhere along the path."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Center path",
             "text": "Toward the center path"
           }
@@ -761,14 +761,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "woods_edge",
-          "playground",
-          "ball_field",
-          "picnic_grove",
-          "park_path",
-          "maintenance_building",
-          "main_gate",
-          "pavilion"
+          "WE",
+          "PLA",
+          "BF",
+          "PG",
+          "PP",
+          "MB",
+          "MG",
+          "PAV"
         ]
       }
     ],

@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_072",
   "title": "York Road bicycle shop, Govans (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "York Road bicycle shop, Govans (interior)",
     "zones": [
       {
-        "id": "shop_floor",
+        "id": "SF",
         "name": "Shop floor",
         "scene_feature": "Counter, display cases and a window full of dust.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "stockroom",
+        "id": "STO",
         "name": "Workshop and stockroom",
         "scene_feature": "Repair stand, wall of parts, stacked bike boxes and a back door.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "toilet",
+        "id": "TOI",
         "name": "Toilet",
         "scene_feature": "A cramped toilet and sink.",
         "layout": {
@@ -62,12 +62,12 @@
     ],
     "edges": [
       [
-        "shop_floor",
-        "stockroom"
+        "SF",
+        "STO"
       ],
       [
-        "stockroom",
-        "toilet"
+        "STO",
+        "TOI"
       ]
     ],
     "clocks": {
@@ -103,12 +103,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_072",
     "title": "York Road bicycle shop, Govans (interior)",
     "zones": [
       {
-        "id": "shop_floor",
+        "id": "SF",
         "name": "Shop floor",
         "walk_order": 1,
         "scene_feature": "Counter, display cases and a window full of dust.",
@@ -133,14 +133,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Workshop and stockroom",
             "text": "A tick of metal cooling or settling from the back room."
           }
         ],
         "exits": [
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Workshop and stockroom",
             "text": "Door to the Workshop and stockroom"
           }
@@ -165,7 +165,7 @@
         }
       },
       {
-        "id": "stockroom",
+        "id": "STO",
         "name": "Workshop and stockroom",
         "walk_order": 2,
         "scene_feature": "Repair stand, wall of parts, stacked bike boxes and a back door.",
@@ -190,19 +190,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "shop_floor",
+            "zone_id": "SF",
             "zone": "Shop floor",
             "text": "From the shop floor, the soft rattle of the front bell."
           }
         ],
         "exits": [
           {
-            "zone_id": "shop_floor",
+            "zone_id": "SF",
             "zone": "Shop floor",
             "text": "Door to the Shop floor"
           },
           {
-            "zone_id": "toilet",
+            "zone_id": "TOI",
             "zone": "Toilet",
             "text": "Door to the Toilet"
           }
@@ -227,7 +227,7 @@
         }
       },
       {
-        "id": "toilet",
+        "id": "TOI",
         "name": "Toilet",
         "walk_order": 3,
         "scene_feature": "A cramped toilet and sink.",
@@ -252,14 +252,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Workshop and stockroom",
             "text": "A faint scrape on the other side of the wall."
           }
         ],
         "exits": [
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Workshop and stockroom",
             "text": "Door to the Workshop and stockroom"
           }
@@ -296,9 +296,9 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "stockroom",
-          "toilet",
-          "shop_floor"
+          "STO",
+          "TOI",
+          "SF"
         ]
       }
     ],

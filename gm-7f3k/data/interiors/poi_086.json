@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_086",
   "title": "Herring Run Park (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Herring Run Park (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Harford Road trailhead",
         "scene_feature": "A trailhead sign, a gravel lot and a bus stop on Harford Road.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Herring Run stream bank",
         "scene_feature": "A muddy, trash-strewn stream bank under sycamores; the water is high and brown.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Playground and rec field",
         "scene_feature": "Swings, a slide and sand with a lost shoe.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Baseball diamonds",
         "scene_feature": "Open grass with backstops and long weeds.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Picnic grove",
         "scene_feature": "Tables, grills and tall shade trees.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Stream valley trail",
         "scene_feature": "Paved trail following the run, benches and mile markers.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Parks maintenance shed",
         "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "Picnic pavilion",
         "scene_feature": "Open roof on posts, picnic tables and a grill.",
         "layout": {
@@ -147,32 +147,32 @@
     ],
     "edges": [
       [
-        "park_path",
-        "playground"
+        "PP",
+        "PLA"
       ],
       [
-        "park_path",
-        "ball_field"
+        "PP",
+        "BF"
       ],
       [
-        "park_path",
-        "picnic_grove"
+        "PP",
+        "PG"
       ],
       [
-        "park_path",
-        "main_gate"
+        "PP",
+        "MG"
       ],
       [
-        "park_path",
-        "pavilion"
+        "PP",
+        "PAV"
       ],
       [
-        "park_path",
-        "maintenance_building"
+        "PP",
+        "MB"
       ],
       [
-        "woods_edge",
-        "ball_field"
+        "WE",
+        "BF"
       ]
     ],
     "clocks": {
@@ -208,12 +208,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_086",
     "title": "Herring Run Park (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Harford Road trailhead",
         "walk_order": 1,
         "scene_feature": "A trailhead sign, a gravel lot and a bus stop on Harford Road.",
@@ -238,14 +238,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Stream valley trail",
             "text": "A dog barking far off, once."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Stream valley trail",
             "text": "Go to the trail"
           }
@@ -270,7 +270,7 @@
         }
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Herring Run stream bank",
         "walk_order": 2,
         "scene_feature": "A muddy, trash-strewn stream bank under sycamores; the water is high and brown.",
@@ -295,14 +295,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Baseball diamonds",
             "text": "Rushing water that masks other noise."
           }
         ],
         "exits": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Baseball diamonds",
             "text": "Go to the diamonds"
           }
@@ -327,7 +327,7 @@
         }
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Playground and rec field",
         "walk_order": 3,
         "scene_feature": "Swings, a slide and sand with a lost shoe.",
@@ -352,14 +352,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Stream valley trail",
             "text": "A swing chain ticking in the wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Stream valley trail",
             "text": "Go to the trail"
           }
@@ -384,7 +384,7 @@
         }
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Baseball diamonds",
         "walk_order": 4,
         "scene_feature": "Open grass with backstops and long weeds.",
@@ -409,19 +409,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "woods_edge",
+            "zone_id": "WE",
             "zone": "Herring Run stream bank",
             "text": "A flag halyard clinking."
           }
         ],
         "exits": [
           {
-            "zone_id": "woods_edge",
+            "zone_id": "WE",
             "zone": "Herring Run stream bank",
             "text": "Go to the stream"
           },
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Stream valley trail",
             "text": "Go to the trail"
           }
@@ -446,7 +446,7 @@
         }
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Picnic grove",
         "walk_order": 5,
         "scene_feature": "Tables, grills and tall shade trees.",
@@ -471,14 +471,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Stream valley trail",
             "text": "Flies."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Stream valley trail",
             "text": "Go to the trail"
           }
@@ -503,7 +503,7 @@
         }
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Stream valley trail",
         "walk_order": 6,
         "scene_feature": "Paved trail following the run, benches and mile markers.",
@@ -528,39 +528,39 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Harford Road trailhead",
             "text": "The stream and nothing else."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Harford Road trailhead",
             "text": "Go to the trailhead"
           },
           {
-            "zone_id": "playground",
+            "zone_id": "PLA",
             "zone": "Playground and rec field",
             "text": "Go to the playground"
           },
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Baseball diamonds",
             "text": "Go to the diamonds"
           },
           {
-            "zone_id": "picnic_grove",
+            "zone_id": "PG",
             "zone": "Picnic grove",
             "text": "Go to the grove"
           },
           {
-            "zone_id": "maintenance_building",
+            "zone_id": "MB",
             "zone": "Parks maintenance shed",
             "text": "Go to the shed"
           },
           {
-            "zone_id": "pavilion",
+            "zone_id": "PAV",
             "zone": "Picnic pavilion",
             "text": "Go to the pavilion"
           }
@@ -585,7 +585,7 @@
         }
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Parks maintenance shed",
         "walk_order": 7,
         "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
@@ -610,14 +610,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Stream valley trail",
             "text": "A drip somewhere."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Stream valley trail",
             "text": "Go to the trail"
           }
@@ -642,7 +642,7 @@
         }
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "Picnic pavilion",
         "walk_order": 8,
         "scene_feature": "Open roof on posts, picnic tables and a grill.",
@@ -667,14 +667,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Stream valley trail",
             "text": "Rain dripping from the roof."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Stream valley trail",
             "text": "Go to the trail"
           }
@@ -711,14 +711,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "woods_edge",
-          "playground",
-          "ball_field",
-          "picnic_grove",
-          "park_path",
-          "maintenance_building",
-          "main_gate",
-          "pavilion"
+          "WE",
+          "PLA",
+          "BF",
+          "PG",
+          "PP",
+          "MB",
+          "MG",
+          "PAV"
         ]
       }
     ],

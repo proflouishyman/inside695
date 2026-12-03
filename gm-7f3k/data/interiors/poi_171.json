@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_171",
   "title": "President Street Station (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "President Street Station (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby and ticket desk",
         "scene_feature": "Ticket desk, a donor wall and the main doors.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "collections_storage",
+        "id": "CS",
         "name": "Collections storage",
         "scene_feature": "Rolling racks, crates and acid-free boxes; the real prizes.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "conservation_lab",
+        "id": "CL",
         "name": "Conservation lab",
         "scene_feature": "Bench lamps, solvents and half-restored pieces.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "staff_offices",
+        "id": "SO",
         "name": "Staff offices",
         "scene_feature": "Desks, grant paperwork and a locked safe.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "gallery_west",
+        "id": "GW",
         "name": "West gallery",
         "scene_feature": "Framed works, bench seating and spot lights.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "central_hall",
+        "id": "CH",
         "name": "Central hall",
         "scene_feature": "Tall hall with a sculpture, a skylight and a grand stair.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "gallery_east",
+        "id": "GE",
         "name": "East gallery",
         "scene_feature": "Display cases, a wall of labels and a roped-off installation.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "gift_shop",
+        "id": "GS",
         "name": "Gift shop",
         "scene_feature": "Postcards, tote bags, a till and a rack of catalogues.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "cloakroom",
+        "id": "CLO",
         "name": "Cloakroom",
         "scene_feature": "Coat racks, lockers and a lost-property box.",
         "layout": {
@@ -164,44 +164,44 @@
     ],
     "edges": [
       [
-        "lobby",
-        "central_hall"
+        "LOB",
+        "CH"
       ],
       [
-        "lobby",
-        "gift_shop"
+        "LOB",
+        "GS"
       ],
       [
-        "lobby",
-        "cloakroom"
+        "LOB",
+        "CLO"
       ],
       [
-        "central_hall",
-        "gallery_west"
+        "CH",
+        "GW"
       ],
       [
-        "central_hall",
-        "gallery_east"
+        "CH",
+        "GE"
       ],
       [
-        "central_hall",
-        "conservation_lab"
+        "CH",
+        "CL"
       ],
       [
-        "gallery_west",
-        "collections_storage"
+        "GW",
+        "CS"
       ],
       [
-        "gallery_east",
-        "staff_offices"
+        "GE",
+        "SO"
       ],
       [
-        "conservation_lab",
-        "collections_storage"
+        "CL",
+        "CS"
       ],
       [
-        "conservation_lab",
-        "staff_offices"
+        "CL",
+        "SO"
       ]
     ],
     "clocks": {
@@ -237,12 +237,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_171",
     "title": "President Street Station (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby and ticket desk",
         "walk_order": 1,
         "scene_feature": "Ticket desk, a donor wall and the main doors.",
@@ -267,24 +267,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Central hall",
             "text": "Loose tin tapping in the shed."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Central hall",
             "text": "To the central hall"
           },
           {
-            "zone_id": "cloakroom",
+            "zone_id": "CLO",
             "zone": "Cloakroom",
             "text": "To the cloakroom"
           },
           {
-            "zone_id": "gift_shop",
+            "zone_id": "GS",
             "zone": "Gift shop",
             "text": "To the gift shop"
           }
@@ -309,7 +309,7 @@
         }
       },
       {
-        "id": "collections_storage",
+        "id": "CS",
         "name": "Collections storage",
         "walk_order": 2,
         "scene_feature": "Rolling racks, crates and acid-free boxes; the real prizes.",
@@ -334,19 +334,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Conservation lab",
             "text": "Water dripping and lapping."
           }
         ],
         "exits": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Conservation lab",
             "text": "To the conservation lab"
           },
           {
-            "zone_id": "gallery_west",
+            "zone_id": "GW",
             "zone": "West gallery",
             "text": "To the west gallery"
           }
@@ -371,7 +371,7 @@
         }
       },
       {
-        "id": "conservation_lab",
+        "id": "CL",
         "name": "Conservation lab",
         "walk_order": 3,
         "scene_feature": "Bench lamps, solvents and half-restored pieces.",
@@ -396,24 +396,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Central hall",
             "text": "Scratching, slow, at the platform door."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Central hall",
             "text": "To the central hall"
           },
           {
-            "zone_id": "collections_storage",
+            "zone_id": "CS",
             "zone": "Collections storage",
             "text": "To the collections storage"
           },
           {
-            "zone_id": "staff_offices",
+            "zone_id": "SO",
             "zone": "Staff offices",
             "text": "To the staff offices"
           }
@@ -438,7 +438,7 @@
         }
       },
       {
-        "id": "staff_offices",
+        "id": "SO",
         "name": "Staff offices",
         "walk_order": 4,
         "scene_feature": "Desks, grant paperwork and a locked safe.",
@@ -463,19 +463,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Conservation lab",
             "text": "The window frame ticking in the wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Conservation lab",
             "text": "To the conservation lab"
           },
           {
-            "zone_id": "gallery_east",
+            "zone_id": "GE",
             "zone": "East gallery",
             "text": "To the east gallery"
           }
@@ -500,7 +500,7 @@
         }
       },
       {
-        "id": "gallery_west",
+        "id": "GW",
         "name": "West gallery",
         "walk_order": 5,
         "scene_feature": "Framed works, bench seating and spot lights.",
@@ -525,19 +525,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Central hall",
             "text": "A creak in the old floor."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Central hall",
             "text": "To the central hall"
           },
           {
-            "zone_id": "collections_storage",
+            "zone_id": "CS",
             "zone": "Collections storage",
             "text": "To the collections storage"
           }
@@ -562,7 +562,7 @@
         }
       },
       {
-        "id": "central_hall",
+        "id": "CH",
         "name": "Central hall",
         "walk_order": 6,
         "scene_feature": "Tall hall with a sculpture, a skylight and a grand stair.",
@@ -587,29 +587,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Conservation lab",
             "text": "Pigeons shifting in the trusses."
           }
         ],
         "exits": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Conservation lab",
             "text": "To the conservation lab"
           },
           {
-            "zone_id": "gallery_east",
+            "zone_id": "GE",
             "zone": "East gallery",
             "text": "To the east gallery"
           },
           {
-            "zone_id": "gallery_west",
+            "zone_id": "GW",
             "zone": "West gallery",
             "text": "To the west gallery"
           },
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and ticket desk",
             "text": "To the lobby and ticket desk"
           }
@@ -634,7 +634,7 @@
         }
       },
       {
-        "id": "gallery_east",
+        "id": "GE",
         "name": "East gallery",
         "walk_order": 7,
         "scene_feature": "Display cases, a wall of labels and a roped-off installation.",
@@ -659,19 +659,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Central hall",
             "text": "Soft, steady breathing from behind the wagon."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Central hall",
             "text": "To the central hall"
           },
           {
-            "zone_id": "staff_offices",
+            "zone_id": "SO",
             "zone": "Staff offices",
             "text": "To the staff offices"
           }
@@ -696,7 +696,7 @@
         }
       },
       {
-        "id": "gift_shop",
+        "id": "GS",
         "name": "Gift shop",
         "walk_order": 8,
         "scene_feature": "Postcards, tote bags, a till and a rack of catalogues.",
@@ -721,14 +721,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and ticket desk",
             "text": "The street wind rattling the door."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and ticket desk",
             "text": "To the lobby and ticket desk"
           }
@@ -753,7 +753,7 @@
         }
       },
       {
-        "id": "cloakroom",
+        "id": "CLO",
         "name": "Cloakroom",
         "walk_order": 9,
         "scene_feature": "Coat racks, lockers and a lost-property box.",
@@ -778,14 +778,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and ticket desk",
             "text": "Cloth moving slowly behind the half door."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and ticket desk",
             "text": "To the lobby and ticket desk"
           }
@@ -822,15 +822,15 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "collections_storage",
-          "conservation_lab",
-          "staff_offices",
-          "gallery_west",
-          "central_hall",
-          "gallery_east",
-          "gift_shop",
-          "lobby",
-          "cloakroom"
+          "CS",
+          "CL",
+          "SO",
+          "GW",
+          "CH",
+          "GE",
+          "GS",
+          "LOB",
+          "CLO"
         ]
       }
     ],

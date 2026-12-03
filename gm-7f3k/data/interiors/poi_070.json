@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_070",
   "title": "Walgreens, Liberty Heights Avenue (Park Heights area) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Walgreens, Liberty Heights Avenue (Park Heights area) (interior)",
     "zones": [
       {
-        "id": "waiting_room",
+        "id": "WR",
         "name": "Front store and registers",
         "scene_feature": "Rows of chairs, a TV on a bracket, a sign-in clipboard and the street doors.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "exam_room_1",
+        "id": "ER1",
         "name": "Cosmetics and cards aisles",
         "scene_feature": "Exam table, a sink, a scale and a poster about handwashing.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "exam_room_2",
+        "id": "ER2",
         "name": "Snacks and household aisles",
         "scene_feature": "Exam table, a sink, a scale and a poster about handwashing.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "dispensary",
+        "id": "DIS",
         "name": "Pharmacy",
         "scene_feature": "Locked medicine cabinets, a counter and a label printer.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "supply_room",
+        "id": "SR",
         "name": "Stockroom",
         "scene_feature": "Gauze, gloves, linens and sharps bins.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "corridor",
+        "id": "COR",
         "name": "Photo and seasonal aisle",
         "scene_feature": "Bright corridor with a nurse call board and a wall of leaflets.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "triage_desk",
+        "id": "TD",
         "name": "Pharmacy drop-off window",
         "scene_feature": "Sliding glass window, a computer and a rack of forms.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "staff_room",
+        "id": "STR",
         "name": "Break room",
         "scene_feature": "Lockers, a coffee maker and a whiteboard.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "scene_feature": "Two small restrooms.",
         "layout": {
@@ -164,36 +164,36 @@
     ],
     "edges": [
       [
-        "exam_room_1",
-        "corridor"
+        "ER1",
+        "COR"
       ],
       [
-        "exam_room_2",
-        "corridor"
+        "ER2",
+        "COR"
       ],
       [
-        "dispensary",
-        "corridor"
+        "DIS",
+        "COR"
       ],
       [
-        "supply_room",
-        "corridor"
+        "SR",
+        "COR"
       ],
       [
-        "waiting_room",
-        "corridor"
+        "WR",
+        "COR"
       ],
       [
-        "triage_desk",
-        "corridor"
+        "TD",
+        "COR"
       ],
       [
-        "staff_room",
-        "corridor"
+        "STR",
+        "COR"
       ],
       [
-        "restrooms",
-        "corridor"
+        "RES",
+        "COR"
       ]
     ],
     "clocks": {
@@ -229,12 +229,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_070",
     "title": "Walgreens, Liberty Heights Avenue (Park Heights area) (interior)",
     "zones": [
       {
-        "id": "waiting_room",
+        "id": "WR",
         "name": "Front store and registers",
         "walk_order": 1,
         "scene_feature": "Rows of chairs, a TV on a bracket, a sign-in clipboard and the street doors.",
@@ -259,14 +259,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "Through to Photo and seasonal aisle"
           }
@@ -291,7 +291,7 @@
         }
       },
       {
-        "id": "exam_room_1",
+        "id": "ER1",
         "name": "Cosmetics and cards aisles",
         "walk_order": 2,
         "scene_feature": "Exam table, a sink, a scale and a poster about handwashing.",
@@ -316,14 +316,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "Through to Photo and seasonal aisle"
           }
@@ -348,7 +348,7 @@
         }
       },
       {
-        "id": "exam_room_2",
+        "id": "ER2",
         "name": "Snacks and household aisles",
         "walk_order": 3,
         "scene_feature": "Exam table, a sink, a scale and a poster about handwashing.",
@@ -373,14 +373,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "Through to Photo and seasonal aisle"
           }
@@ -405,7 +405,7 @@
         }
       },
       {
-        "id": "corridor",
+        "id": "COR",
         "name": "Photo and seasonal aisle",
         "walk_order": 4,
         "scene_feature": "Bright corridor with a nurse call board and a wall of leaflets.",
@@ -430,54 +430,54 @@
         ],
         "sounds": [
           {
-            "zone_id": "dispensary",
+            "zone_id": "DIS",
             "zone": "Pharmacy",
             "text": "A faint creak somewhere in the dark."
           },
           {
-            "zone_id": "exam_room_1",
+            "zone_id": "ER1",
             "zone": "Cosmetics and cards aisles",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "dispensary",
+            "zone_id": "DIS",
             "zone": "Pharmacy",
             "text": "Through to Pharmacy"
           },
           {
-            "zone_id": "exam_room_1",
+            "zone_id": "ER1",
             "zone": "Cosmetics and cards aisles",
             "text": "Through to Cosmetics and cards aisles"
           },
           {
-            "zone_id": "exam_room_2",
+            "zone_id": "ER2",
             "zone": "Snacks and household aisles",
             "text": "Through to Snacks and household aisles"
           },
           {
-            "zone_id": "restrooms",
+            "zone_id": "RES",
             "zone": "Restrooms",
             "text": "Through to Restrooms"
           },
           {
-            "zone_id": "staff_room",
+            "zone_id": "STR",
             "zone": "Break room",
             "text": "Through to Break room"
           },
           {
-            "zone_id": "supply_room",
+            "zone_id": "SR",
             "zone": "Stockroom",
             "text": "Through to Stockroom"
           },
           {
-            "zone_id": "triage_desk",
+            "zone_id": "TD",
             "zone": "Pharmacy drop-off window",
             "text": "Through to Pharmacy drop-off window"
           },
           {
-            "zone_id": "waiting_room",
+            "zone_id": "WR",
             "zone": "Front store and registers",
             "text": "Through to Front store and registers"
           }
@@ -502,7 +502,7 @@
         }
       },
       {
-        "id": "triage_desk",
+        "id": "TD",
         "name": "Pharmacy drop-off window",
         "walk_order": 5,
         "scene_feature": "Sliding glass window, a computer and a rack of forms.",
@@ -527,14 +527,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "Through to Photo and seasonal aisle"
           }
@@ -559,7 +559,7 @@
         }
       },
       {
-        "id": "dispensary",
+        "id": "DIS",
         "name": "Pharmacy",
         "walk_order": 6,
         "scene_feature": "Locked medicine cabinets, a counter and a label printer.",
@@ -584,14 +584,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "Through to Photo and seasonal aisle"
           }
@@ -616,7 +616,7 @@
         }
       },
       {
-        "id": "supply_room",
+        "id": "SR",
         "name": "Stockroom",
         "walk_order": 7,
         "scene_feature": "Gauze, gloves, linens and sharps bins.",
@@ -641,14 +641,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "Through to Photo and seasonal aisle"
           }
@@ -673,7 +673,7 @@
         }
       },
       {
-        "id": "staff_room",
+        "id": "STR",
         "name": "Break room",
         "walk_order": 8,
         "scene_feature": "Lockers, a coffee maker and a whiteboard.",
@@ -698,14 +698,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "Through to Photo and seasonal aisle"
           }
@@ -730,7 +730,7 @@
         }
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "walk_order": 9,
         "scene_feature": "Two small restrooms.",
@@ -755,14 +755,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Photo and seasonal aisle",
             "text": "Through to Photo and seasonal aisle"
           }
@@ -799,15 +799,15 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "exam_room_1",
-          "exam_room_2",
-          "dispensary",
-          "supply_room",
-          "corridor",
-          "waiting_room",
-          "triage_desk",
-          "staff_room",
-          "restrooms"
+          "ER1",
+          "ER2",
+          "DIS",
+          "SR",
+          "COR",
+          "WR",
+          "TD",
+          "STR",
+          "RES"
         ]
       }
     ],

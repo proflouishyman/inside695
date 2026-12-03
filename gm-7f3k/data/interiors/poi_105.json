@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_105",
   "title": "Baltimore County Detention Center (Towson) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Baltimore County Detention Center (Towson) (interior)",
     "zones": [
       {
-        "id": "intake_lobby",
+        "id": "IL",
         "name": "Intake lobby",
         "scene_feature": "Public counter behind scratched glass, a row of bolted chairs, a visitor locker bank and the main doors onto Bosley Avenue.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "cell_block",
+        "id": "CB",
         "name": "Housing pods",
         "scene_feature": "Two-tier pods around a dayroom: steel doors, narrow windows, tables bolted to the floor.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "locker_room",
+        "id": "LR",
         "name": "Officers' locker room",
         "scene_feature": "Rows of lockers, benches and a shower stall; uniforms still hanging.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "control_room",
+        "id": "CR",
         "name": "Central control room",
         "scene_feature": "Glass-walled console room with dead monitors, door-release panels and a dead radio set.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "booking",
+        "id": "BOO",
         "name": "Booking and processing",
         "scene_feature": "Fingerprint station, property cages, a holding bench and the duty roster on the wall.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "property_store",
+        "id": "PS",
         "name": "Property and laundry store",
         "scene_feature": "Bagged civilian clothes, orange jumpsuits, bedding and cleaning chemicals.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "admin_office",
+        "id": "AO",
         "name": "Administration office",
         "scene_feature": "Desks, a wall map, filing cabinets and a locked key cabinet.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "sally_port",
+        "id": "SP",
         "name": "Sally port and transport bay",
         "scene_feature": "Two-gate vehicle lock with a transport van, a prisoner bus and a roll-up door.",
         "layout": {
@@ -147,40 +147,40 @@
     ],
     "edges": [
       [
-        "intake_lobby",
-        "admin_office"
+        "IL",
+        "AO"
       ],
       [
-        "intake_lobby",
-        "sally_port"
+        "IL",
+        "SP"
       ],
       [
-        "sally_port",
-        "booking"
+        "SP",
+        "BOO"
       ],
       [
-        "booking",
-        "cell_block"
+        "BOO",
+        "CB"
       ],
       [
-        "booking",
-        "locker_room"
+        "BOO",
+        "LR"
       ],
       [
-        "booking",
-        "property_store"
+        "BOO",
+        "PS"
       ],
       [
-        "admin_office",
-        "property_store"
+        "AO",
+        "PS"
       ],
       [
-        "admin_office",
-        "control_room"
+        "AO",
+        "CR"
       ],
       [
-        "control_room",
-        "locker_room"
+        "CR",
+        "LR"
       ]
     ],
     "clocks": {
@@ -216,12 +216,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_105",
     "title": "Baltimore County Detention Center (Towson) (interior)",
     "zones": [
       {
-        "id": "intake_lobby",
+        "id": "IL",
         "name": "Intake lobby",
         "walk_order": 1,
         "scene_feature": "Public counter behind scratched glass, a row of bolted chairs, a visitor locker bank and the main doors onto Bosley Avenue.",
@@ -254,19 +254,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "admin_office",
+            "zone_id": "AO",
             "zone": "Administration office",
             "text": "A faint scrape."
           }
         ],
         "exits": [
           {
-            "zone_id": "admin_office",
+            "zone_id": "AO",
             "zone": "Administration office",
             "text": "Door to Administration office"
           },
           {
-            "zone_id": "sally_port",
+            "zone_id": "SP",
             "zone": "Sally port and transport bay",
             "text": "Door to Sally port and transport"
           }
@@ -291,7 +291,7 @@
         }
       },
       {
-        "id": "booking",
+        "id": "BOO",
         "name": "Booking and processing",
         "walk_order": 2,
         "scene_feature": "Fingerprint station, property cages, a holding bench and the duty roster on the wall.",
@@ -324,29 +324,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "sally_port",
+            "zone_id": "SP",
             "zone": "Sally port and transport bay",
             "text": "A slow, hollow knock."
           }
         ],
         "exits": [
           {
-            "zone_id": "sally_port",
+            "zone_id": "SP",
             "zone": "Sally port and transport bay",
             "text": "Door to Sally port and transport"
           },
           {
-            "zone_id": "cell_block",
+            "zone_id": "CB",
             "zone": "Housing pods",
             "text": "Door to Housing pods"
           },
           {
-            "zone_id": "locker_room",
+            "zone_id": "LR",
             "zone": "Officers' locker room",
             "text": "Door to Officers' locker room"
           },
           {
-            "zone_id": "property_store",
+            "zone_id": "PS",
             "zone": "Property and laundry store",
             "text": "Door to Property and laundry store"
           }
@@ -371,7 +371,7 @@
         }
       },
       {
-        "id": "cell_block",
+        "id": "CB",
         "name": "Housing pods",
         "walk_order": 3,
         "scene_feature": "Two-tier pods around a dayroom: steel doors, narrow windows, tables bolted to the floor.",
@@ -404,14 +404,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "booking",
+            "zone_id": "BOO",
             "zone": "Booking and processing",
             "text": "Something shifts, then stills."
           }
         ],
         "exits": [
           {
-            "zone_id": "booking",
+            "zone_id": "BOO",
             "zone": "Booking and processing",
             "text": "Door to Booking and processing"
           }
@@ -436,7 +436,7 @@
         }
       },
       {
-        "id": "control_room",
+        "id": "CR",
         "name": "Central control room",
         "walk_order": 4,
         "scene_feature": "Glass-walled console room with dead monitors, door-release panels and a dead radio set.",
@@ -469,19 +469,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "admin_office",
+            "zone_id": "AO",
             "zone": "Administration office",
             "text": "A drip, steady and patient."
           }
         ],
         "exits": [
           {
-            "zone_id": "admin_office",
+            "zone_id": "AO",
             "zone": "Administration office",
             "text": "Door to Administration office"
           },
           {
-            "zone_id": "locker_room",
+            "zone_id": "LR",
             "zone": "Officers' locker room",
             "text": "Door to Officers' locker room"
           }
@@ -506,7 +506,7 @@
         }
       },
       {
-        "id": "sally_port",
+        "id": "SP",
         "name": "Sally port and transport bay",
         "walk_order": 5,
         "scene_feature": "Two-gate vehicle lock with a transport van, a prisoner bus and a roll-up door.",
@@ -539,19 +539,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "intake_lobby",
+            "zone_id": "IL",
             "zone": "Intake lobby",
             "text": "A faint scrape."
           }
         ],
         "exits": [
           {
-            "zone_id": "intake_lobby",
+            "zone_id": "IL",
             "zone": "Intake lobby",
             "text": "Door to Intake lobby"
           },
           {
-            "zone_id": "booking",
+            "zone_id": "BOO",
             "zone": "Booking and processing",
             "text": "Door to Booking and processing"
           }
@@ -576,7 +576,7 @@
         }
       },
       {
-        "id": "locker_room",
+        "id": "LR",
         "name": "Officers' locker room",
         "walk_order": 6,
         "scene_feature": "Rows of lockers, benches and a shower stall; uniforms still hanging.",
@@ -601,19 +601,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "booking",
+            "zone_id": "BOO",
             "zone": "Booking and processing",
             "text": "A slow, hollow knock."
           }
         ],
         "exits": [
           {
-            "zone_id": "booking",
+            "zone_id": "BOO",
             "zone": "Booking and processing",
             "text": "Door to Booking and processing"
           },
           {
-            "zone_id": "control_room",
+            "zone_id": "CR",
             "zone": "Central control room",
             "text": "Door to Central control room"
           }
@@ -638,7 +638,7 @@
         }
       },
       {
-        "id": "property_store",
+        "id": "PS",
         "name": "Property and laundry store",
         "walk_order": 7,
         "scene_feature": "Bagged civilian clothes, orange jumpsuits, bedding and cleaning chemicals.",
@@ -663,19 +663,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "booking",
+            "zone_id": "BOO",
             "zone": "Booking and processing",
             "text": "Something shifts, then stills."
           }
         ],
         "exits": [
           {
-            "zone_id": "booking",
+            "zone_id": "BOO",
             "zone": "Booking and processing",
             "text": "Door to Booking and processing"
           },
           {
-            "zone_id": "admin_office",
+            "zone_id": "AO",
             "zone": "Administration office",
             "text": "Door to Administration office"
           }
@@ -700,7 +700,7 @@
         }
       },
       {
-        "id": "admin_office",
+        "id": "AO",
         "name": "Administration office",
         "walk_order": 8,
         "scene_feature": "Desks, a wall map, filing cabinets and a locked key cabinet.",
@@ -725,24 +725,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "intake_lobby",
+            "zone_id": "IL",
             "zone": "Intake lobby",
             "text": "A drip, steady and patient."
           }
         ],
         "exits": [
           {
-            "zone_id": "intake_lobby",
+            "zone_id": "IL",
             "zone": "Intake lobby",
             "text": "Door to Intake lobby"
           },
           {
-            "zone_id": "property_store",
+            "zone_id": "PS",
             "zone": "Property and laundry store",
             "text": "Door to Property and laundry store"
           },
           {
-            "zone_id": "control_room",
+            "zone_id": "CR",
             "zone": "Central control room",
             "text": "Door to Central control room"
           }
@@ -779,14 +779,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "cell_block",
-          "locker_room",
-          "control_room",
-          "booking",
-          "property_store",
-          "admin_office",
-          "sally_port",
-          "intake_lobby"
+          "CB",
+          "LR",
+          "CR",
+          "BOO",
+          "PS",
+          "AO",
+          "SP",
+          "IL"
         ]
       }
     ],

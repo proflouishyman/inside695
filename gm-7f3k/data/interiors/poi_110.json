@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_110",
   "title": "Ashburton Filtration Plant (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Ashburton Filtration Plant (interior)",
     "zones": [
       {
-        "id": "yard",
+        "id": "YAR",
         "name": "Yard",
         "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Loading dock",
         "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "records_room",
+        "id": "RR",
         "name": "Records room",
         "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "office_closet",
+        "id": "OC",
         "name": "Supply closet",
         "scene_feature": "Cleaning gear and spare pallet wrap.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "front_office",
+        "id": "FO",
         "name": "Front office",
         "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "warehouse_floor",
+        "id": "WF",
         "name": "Warehouse floor",
         "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
         "layout": {
@@ -113,28 +113,28 @@
     ],
     "edges": [
       [
-        "yard",
-        "front_office"
+        "YAR",
+        "FO"
       ],
       [
-        "yard",
-        "warehouse_floor"
+        "YAR",
+        "WF"
       ],
       [
-        "front_office",
-        "office_closet"
+        "FO",
+        "OC"
       ],
       [
-        "office_closet",
-        "records_room"
+        "OC",
+        "RR"
       ],
       [
-        "loading_dock",
-        "warehouse_floor"
+        "LD",
+        "WF"
       ],
       [
-        "loading_dock",
-        "records_room"
+        "LD",
+        "RR"
       ]
     ],
     "clocks": {
@@ -170,12 +170,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_110",
     "title": "Ashburton Filtration Plant (interior)",
     "zones": [
       {
-        "id": "yard",
+        "id": "YAR",
         "name": "Yard",
         "walk_order": 1,
         "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
@@ -200,19 +200,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Front office",
             "text": "Drip, creak and echo from Front office."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Front office",
             "text": "Door through to Front office"
           },
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "Warehouse floor",
             "text": "Door through to Warehouse floor"
           }
@@ -237,7 +237,7 @@
         }
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Loading dock",
         "walk_order": 2,
         "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
@@ -262,19 +262,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "records_room",
+            "zone_id": "RR",
             "zone": "Records room",
             "text": "Drip, creak and echo from Records room."
           }
         ],
         "exits": [
           {
-            "zone_id": "records_room",
+            "zone_id": "RR",
             "zone": "Records room",
             "text": "Door through to Records room"
           },
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "Warehouse floor",
             "text": "Door through to Warehouse floor"
           }
@@ -299,7 +299,7 @@
         }
       },
       {
-        "id": "records_room",
+        "id": "RR",
         "name": "Records room",
         "walk_order": 3,
         "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
@@ -324,19 +324,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Loading dock",
             "text": "Drip, creak and echo from Loading dock."
           }
         ],
         "exits": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Loading dock",
             "text": "Door through to Loading dock"
           },
           {
-            "zone_id": "office_closet",
+            "zone_id": "OC",
             "zone": "Supply closet",
             "text": "Door through to Supply closet"
           }
@@ -361,7 +361,7 @@
         }
       },
       {
-        "id": "office_closet",
+        "id": "OC",
         "name": "Supply closet",
         "walk_order": 4,
         "scene_feature": "Cleaning gear and spare pallet wrap.",
@@ -386,19 +386,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Front office",
             "text": "Drip, creak and echo from Front office."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Front office",
             "text": "Door through to Front office"
           },
           {
-            "zone_id": "records_room",
+            "zone_id": "RR",
             "zone": "Records room",
             "text": "Door through to Records room"
           }
@@ -423,7 +423,7 @@
         }
       },
       {
-        "id": "front_office",
+        "id": "FO",
         "name": "Front office",
         "walk_order": 5,
         "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
@@ -448,19 +448,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "office_closet",
+            "zone_id": "OC",
             "zone": "Supply closet",
             "text": "Drip, creak and echo from Supply closet."
           }
         ],
         "exits": [
           {
-            "zone_id": "office_closet",
+            "zone_id": "OC",
             "zone": "Supply closet",
             "text": "Door through to Supply closet"
           },
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Yard",
             "text": "Door through to Yard"
           }
@@ -485,7 +485,7 @@
         }
       },
       {
-        "id": "warehouse_floor",
+        "id": "WF",
         "name": "Warehouse floor",
         "walk_order": 6,
         "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
@@ -510,19 +510,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Loading dock",
             "text": "Drip, creak and echo from Loading dock."
           }
         ],
         "exits": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Loading dock",
             "text": "Door through to Loading dock"
           },
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Yard",
             "text": "Door through to Yard"
           }
@@ -559,12 +559,12 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "loading_dock",
-          "records_room",
-          "warehouse_floor",
-          "office_closet",
-          "front_office",
-          "yard"
+          "LD",
+          "RR",
+          "WF",
+          "OC",
+          "FO",
+          "YAR"
         ]
       }
     ],

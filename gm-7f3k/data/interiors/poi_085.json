@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_085",
   "title": "Druid Hill Park (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Druid Hill Park (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Druid Lake Drive gate",
         "scene_feature": "Stone gateposts, a map board and the park loop road.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Jones Falls valley woods",
         "scene_feature": "Steep tree line, a muddy stream bank and a trampled path.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Zoo entrance plaza",
         "scene_feature": "Ticket kiosks, a gift shop front and a faded animal map.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Druid Lake rim and lawn",
         "scene_feature": "Wide grass sloping to the reservoir wall and green water.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Picnic grove",
         "scene_feature": "Tables, grills and old oaks.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Park loop road",
         "scene_feature": "Paved loop with benches, lamp posts and stalled cars.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Conservatory glasshouse",
         "scene_feature": "Victorian glass palm house, broken panes, warm stale air and overgrown plants.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "Mansion House",
         "scene_feature": "Old stone mansion used as a park hall, columned porch and shuttered rooms.",
         "layout": {
@@ -147,32 +147,32 @@
     ],
     "edges": [
       [
-        "park_path",
-        "playground"
+        "PP",
+        "PLA"
       ],
       [
-        "park_path",
-        "ball_field"
+        "PP",
+        "BF"
       ],
       [
-        "park_path",
-        "picnic_grove"
+        "PP",
+        "PG"
       ],
       [
-        "park_path",
-        "main_gate"
+        "PP",
+        "MG"
       ],
       [
-        "park_path",
-        "pavilion"
+        "PP",
+        "PAV"
       ],
       [
-        "park_path",
-        "maintenance_building"
+        "PP",
+        "MB"
       ],
       [
-        "woods_edge",
-        "ball_field"
+        "WE",
+        "BF"
       ]
     ],
     "clocks": {
@@ -208,12 +208,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_085",
     "title": "Druid Hill Park (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Druid Lake Drive gate",
         "walk_order": 1,
         "scene_feature": "Stone gateposts, a map board and the park loop road.",
@@ -238,14 +238,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Park loop road",
             "text": "Wind and the tick of a cooling engine that cannot still be hot."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Park loop road",
             "text": "Go to the loop road"
           }
@@ -270,7 +270,7 @@
         }
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Jones Falls valley woods",
         "walk_order": 2,
         "scene_feature": "Steep tree line, a muddy stream bank and a trampled path.",
@@ -295,14 +295,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Druid Lake rim and lawn",
             "text": "Running water below; a branch cracking."
           }
         ],
         "exits": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Druid Lake rim and lawn",
             "text": "Go to the lake rim"
           }
@@ -327,7 +327,7 @@
         }
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Zoo entrance plaza",
         "walk_order": 3,
         "scene_feature": "Ticket kiosks, a gift shop front and a faded animal map.",
@@ -352,14 +352,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Park loop road",
             "text": "An animal call from behind the fence."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Park loop road",
             "text": "Go to the loop road"
           }
@@ -384,7 +384,7 @@
         }
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Druid Lake rim and lawn",
         "walk_order": 4,
         "scene_feature": "Wide grass sloping to the reservoir wall and green water.",
@@ -409,19 +409,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "woods_edge",
+            "zone_id": "WE",
             "zone": "Jones Falls valley woods",
             "text": "Geese; waves slapping the wall."
           }
         ],
         "exits": [
           {
-            "zone_id": "woods_edge",
+            "zone_id": "WE",
             "zone": "Jones Falls valley woods",
             "text": "Go to the woods"
           },
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Park loop road",
             "text": "Go to the loop road"
           }
@@ -446,7 +446,7 @@
         }
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Picnic grove",
         "walk_order": 5,
         "scene_feature": "Tables, grills and old oaks.",
@@ -471,14 +471,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Park loop road",
             "text": "Static from a radio that should be dead."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Park loop road",
             "text": "Go to the loop road"
           }
@@ -503,7 +503,7 @@
         }
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Park loop road",
         "walk_order": 6,
         "scene_feature": "Paved loop with benches, lamp posts and stalled cars.",
@@ -528,39 +528,39 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Druid Lake Drive gate",
             "text": "A stroller wheel squeaking."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Druid Lake Drive gate",
             "text": "Go to the gate"
           },
           {
-            "zone_id": "playground",
+            "zone_id": "PLA",
             "zone": "Zoo entrance plaza",
             "text": "Go to the zoo plaza"
           },
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Druid Lake rim and lawn",
             "text": "Go to the lake rim"
           },
           {
-            "zone_id": "picnic_grove",
+            "zone_id": "PG",
             "zone": "Picnic grove",
             "text": "Go to the grove"
           },
           {
-            "zone_id": "maintenance_building",
+            "zone_id": "MB",
             "zone": "Conservatory glasshouse",
             "text": "Go to the glasshouse"
           },
           {
-            "zone_id": "pavilion",
+            "zone_id": "PAV",
             "zone": "Mansion House",
             "text": "Go to the mansion"
           }
@@ -585,7 +585,7 @@
         }
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Conservatory glasshouse",
         "walk_order": 7,
         "scene_feature": "Victorian glass palm house, broken panes, warm stale air and overgrown plants.",
@@ -610,14 +610,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Park loop road",
             "text": "Glass ticking as it cools; leaves rustling."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Park loop road",
             "text": "Go to the loop road"
           }
@@ -642,7 +642,7 @@
         }
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "Mansion House",
         "walk_order": 8,
         "scene_feature": "Old stone mansion used as a park hall, columned porch and shuttered rooms.",
@@ -667,14 +667,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Park loop road",
             "text": "A floorboard creaking above."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Park loop road",
             "text": "Go to the loop road"
           }
@@ -711,14 +711,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "woods_edge",
-          "playground",
-          "ball_field",
-          "picnic_grove",
-          "park_path",
-          "maintenance_building",
-          "main_gate",
-          "pavilion"
+          "WE",
+          "PLA",
+          "BF",
+          "PG",
+          "PP",
+          "MB",
+          "MG",
+          "PAV"
         ]
       }
     ],

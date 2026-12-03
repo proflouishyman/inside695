@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_138",
   "title": "Holy Rosary Catholic Church (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Holy Rosary Catholic Church (interior)",
     "zones": [
       {
-        "id": "narthex",
+        "id": "NAR",
         "name": "Narthex",
         "scene_feature": "Entrance lobby with holy-water stoup, pamphlet racks and the heavy main doors.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "sacristy",
+        "id": "SAC",
         "name": "Sacristy",
         "scene_feature": "Vestments, chalices and a locked cabinet; a door to the chancel.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "chancel",
+        "id": "CHA",
         "name": "Chancel and altar",
         "scene_feature": "Raised altar, pulpit and choir stalls; the best sightline in the building.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "vestry",
+        "id": "VES",
         "name": "Vestry",
         "scene_feature": "Small office: parish registers, a safe and a kettle.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "north_aisle",
+        "id": "NA",
         "name": "North aisle",
         "scene_feature": "Side aisle with pews, stained glass and a donations box.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "nave",
+        "id": "NAV",
         "name": "Nave",
         "scene_feature": "Rows of pews under a high vaulted ceiling; the main aisle runs to the altar.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "south_aisle",
+        "id": "SA",
         "name": "South aisle",
         "scene_feature": "Side aisle, votive candles, a confessional or prayer corner.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "bell_closet",
+        "id": "BC",
         "name": "Bell-rope closet",
         "scene_feature": "Dusty closet with bell ropes and a ladder.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "parish_office",
+        "id": "PO",
         "name": "Parish office",
         "scene_feature": "Desk, filing cabinets, a kettle and a notice board.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "boiler_room",
+        "id": "BR",
         "name": "Boiler room",
         "scene_feature": "Old boiler, pipes and a coal-stained floor.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "parish_hall",
+        "id": "PH",
         "name": "Parish hall",
         "scene_feature": "Folding tables, a stage, stacked chairs and a faded mural.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "church_kitchen",
+        "id": "CK",
         "name": "Church kitchen",
         "scene_feature": "Big pots, a pass-through hatch and a pantry shelf.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "basement_stair",
+        "id": "BS",
         "name": "Basement stair foot",
         "scene_feature": "Concrete stair landing under the tower.",
         "layout": {
@@ -230,7 +230,7 @@
         "exits": []
       },
       {
-        "id": "hall_lobby",
+        "id": "HL",
         "name": "Hall lobby",
         "scene_feature": "Coat hooks, a donations table and restroom doors.",
         "layout": {
@@ -247,7 +247,7 @@
         "exits": []
       },
       {
-        "id": "church_storage",
+        "id": "CS",
         "name": "Storage",
         "scene_feature": "Folding cots, Christmas pageant costumes and old hymnals.",
         "layout": {
@@ -266,60 +266,60 @@
     ],
     "edges": [
       [
-        "narthex",
-        "nave"
+        "NAR",
+        "NAV"
       ],
       [
-        "north_aisle",
-        "nave"
+        "NA",
+        "NAV"
       ],
       [
-        "nave",
-        "south_aisle"
+        "NAV",
+        "SA"
       ],
       [
-        "nave",
-        "chancel"
+        "NAV",
+        "CHA"
       ],
       [
-        "chancel",
-        "sacristy"
+        "CHA",
+        "SAC"
       ],
       [
-        "chancel",
-        "vestry"
+        "CHA",
+        "VES"
       ],
       [
-        "narthex",
-        "parish_office"
+        "NAR",
+        "PO"
       ],
       [
-        "narthex",
-        "bell_closet"
+        "NAR",
+        "BC"
       ],
       [
-        "bell_closet",
-        "basement_stair"
+        "BC",
+        "BS"
       ],
       [
-        "basement_stair",
-        "hall_lobby"
+        "BS",
+        "HL"
       ],
       [
-        "hall_lobby",
-        "parish_hall"
+        "HL",
+        "PH"
       ],
       [
-        "parish_hall",
-        "boiler_room"
+        "PH",
+        "BR"
       ],
       [
-        "parish_hall",
-        "church_kitchen"
+        "PH",
+        "CK"
       ],
       [
-        "hall_lobby",
-        "church_storage"
+        "HL",
+        "CS"
       ]
     ],
     "clocks": {
@@ -355,12 +355,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_138",
     "title": "Holy Rosary Catholic Church (interior)",
     "zones": [
       {
-        "id": "narthex",
+        "id": "NAR",
         "name": "Narthex",
         "walk_order": 1,
         "scene_feature": "Entrance lobby with holy-water stoup, pamphlet racks and the heavy main doors.",
@@ -385,24 +385,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "bell_closet",
+            "zone_id": "BC",
             "zone": "Bell-rope closet",
             "text": "A faint, dry shifting carries through from bell-rope closet."
           }
         ],
         "exits": [
           {
-            "zone_id": "bell_closet",
+            "zone_id": "BC",
             "zone": "Bell-rope closet",
             "text": "Through to Bell-rope closet"
           },
           {
-            "zone_id": "nave",
+            "zone_id": "NAV",
             "zone": "Nave",
             "text": "Through to Nave"
           },
           {
-            "zone_id": "parish_office",
+            "zone_id": "PO",
             "zone": "Parish office",
             "text": "Through to Parish office"
           }
@@ -427,7 +427,7 @@
         }
       },
       {
-        "id": "sacristy",
+        "id": "SAC",
         "name": "Sacristy",
         "walk_order": 2,
         "scene_feature": "Vestments, chalices and a locked cabinet; a door to the chancel.",
@@ -452,14 +452,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "chancel",
+            "zone_id": "CHA",
             "zone": "Chancel and altar",
             "text": "A faint, dry shifting carries through from chancel and altar."
           }
         ],
         "exits": [
           {
-            "zone_id": "chancel",
+            "zone_id": "CHA",
             "zone": "Chancel and altar",
             "text": "Through to Chancel and altar"
           }
@@ -484,7 +484,7 @@
         }
       },
       {
-        "id": "chancel",
+        "id": "CHA",
         "name": "Chancel and altar",
         "walk_order": 3,
         "scene_feature": "Raised altar, pulpit and choir stalls; the best sightline in the building.",
@@ -509,24 +509,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "sacristy",
+            "zone_id": "SAC",
             "zone": "Sacristy",
             "text": "A faint, dry shifting carries through from sacristy."
           }
         ],
         "exits": [
           {
-            "zone_id": "sacristy",
+            "zone_id": "SAC",
             "zone": "Sacristy",
             "text": "Through to Sacristy"
           },
           {
-            "zone_id": "vestry",
+            "zone_id": "VES",
             "zone": "Vestry",
             "text": "Through to Vestry"
           },
           {
-            "zone_id": "nave",
+            "zone_id": "NAV",
             "zone": "Nave",
             "text": "Through to Nave"
           }
@@ -551,7 +551,7 @@
         }
       },
       {
-        "id": "vestry",
+        "id": "VES",
         "name": "Vestry",
         "walk_order": 4,
         "scene_feature": "Small office: parish registers, a safe and a kettle.",
@@ -576,14 +576,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "chancel",
+            "zone_id": "CHA",
             "zone": "Chancel and altar",
             "text": "A faint, dry shifting carries through from chancel and altar."
           }
         ],
         "exits": [
           {
-            "zone_id": "chancel",
+            "zone_id": "CHA",
             "zone": "Chancel and altar",
             "text": "Through to Chancel and altar"
           }
@@ -608,7 +608,7 @@
         }
       },
       {
-        "id": "north_aisle",
+        "id": "NA",
         "name": "North aisle",
         "walk_order": 5,
         "scene_feature": "Side aisle with pews, stained glass and a donations box.",
@@ -633,14 +633,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "nave",
+            "zone_id": "NAV",
             "zone": "Nave",
             "text": "A faint, dry shifting carries through from nave."
           }
         ],
         "exits": [
           {
-            "zone_id": "nave",
+            "zone_id": "NAV",
             "zone": "Nave",
             "text": "Through to Nave"
           }
@@ -665,7 +665,7 @@
         }
       },
       {
-        "id": "nave",
+        "id": "NAV",
         "name": "Nave",
         "walk_order": 6,
         "scene_feature": "Rows of pews under a high vaulted ceiling; the main aisle runs to the altar.",
@@ -690,29 +690,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "narthex",
+            "zone_id": "NAR",
             "zone": "Narthex",
             "text": "A faint, dry shifting carries through from narthex."
           }
         ],
         "exits": [
           {
-            "zone_id": "narthex",
+            "zone_id": "NAR",
             "zone": "Narthex",
             "text": "Through to Narthex"
           },
           {
-            "zone_id": "chancel",
+            "zone_id": "CHA",
             "zone": "Chancel and altar",
             "text": "Through to Chancel and altar"
           },
           {
-            "zone_id": "south_aisle",
+            "zone_id": "SA",
             "zone": "South aisle",
             "text": "Through to South aisle"
           },
           {
-            "zone_id": "north_aisle",
+            "zone_id": "NA",
             "zone": "North aisle",
             "text": "Through to North aisle"
           }
@@ -737,7 +737,7 @@
         }
       },
       {
-        "id": "south_aisle",
+        "id": "SA",
         "name": "South aisle",
         "walk_order": 7,
         "scene_feature": "Side aisle, votive candles, a confessional or prayer corner.",
@@ -762,14 +762,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "nave",
+            "zone_id": "NAV",
             "zone": "Nave",
             "text": "A faint, dry shifting carries through from nave."
           }
         ],
         "exits": [
           {
-            "zone_id": "nave",
+            "zone_id": "NAV",
             "zone": "Nave",
             "text": "Through to Nave"
           }
@@ -794,7 +794,7 @@
         }
       },
       {
-        "id": "bell_closet",
+        "id": "BC",
         "name": "Bell-rope closet",
         "walk_order": 8,
         "scene_feature": "Dusty closet with bell ropes and a ladder.",
@@ -819,19 +819,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "basement_stair",
+            "zone_id": "BS",
             "zone": "Basement stair foot",
             "text": "A faint, dry shifting carries through from basement stair foot."
           }
         ],
         "exits": [
           {
-            "zone_id": "basement_stair",
+            "zone_id": "BS",
             "zone": "Basement stair foot",
             "text": "Through to Basement stair foot"
           },
           {
-            "zone_id": "narthex",
+            "zone_id": "NAR",
             "zone": "Narthex",
             "text": "Through to Narthex"
           }
@@ -856,7 +856,7 @@
         }
       },
       {
-        "id": "parish_office",
+        "id": "PO",
         "name": "Parish office",
         "walk_order": 9,
         "scene_feature": "Desk, filing cabinets, a kettle and a notice board.",
@@ -881,14 +881,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "narthex",
+            "zone_id": "NAR",
             "zone": "Narthex",
             "text": "A faint, dry shifting carries through from narthex."
           }
         ],
         "exits": [
           {
-            "zone_id": "narthex",
+            "zone_id": "NAR",
             "zone": "Narthex",
             "text": "Through to Narthex"
           }
@@ -913,7 +913,7 @@
         }
       },
       {
-        "id": "boiler_room",
+        "id": "BR",
         "name": "Boiler room",
         "walk_order": 10,
         "scene_feature": "Old boiler, pipes and a coal-stained floor.",
@@ -938,14 +938,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "parish_hall",
+            "zone_id": "PH",
             "zone": "Parish hall",
             "text": "A faint, dry shifting carries through from parish hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "parish_hall",
+            "zone_id": "PH",
             "zone": "Parish hall",
             "text": "Through to Parish hall"
           }
@@ -970,7 +970,7 @@
         }
       },
       {
-        "id": "parish_hall",
+        "id": "PH",
         "name": "Parish hall",
         "walk_order": 11,
         "scene_feature": "Folding tables, a stage, stacked chairs and a faded mural.",
@@ -995,24 +995,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "hall_lobby",
+            "zone_id": "HL",
             "zone": "Hall lobby",
             "text": "A faint, dry shifting carries through from hall lobby."
           }
         ],
         "exits": [
           {
-            "zone_id": "hall_lobby",
+            "zone_id": "HL",
             "zone": "Hall lobby",
             "text": "Through to Hall lobby"
           },
           {
-            "zone_id": "boiler_room",
+            "zone_id": "BR",
             "zone": "Boiler room",
             "text": "Through to Boiler room"
           },
           {
-            "zone_id": "church_kitchen",
+            "zone_id": "CK",
             "zone": "Church kitchen",
             "text": "Through to Church kitchen"
           }
@@ -1037,7 +1037,7 @@
         }
       },
       {
-        "id": "church_kitchen",
+        "id": "CK",
         "name": "Church kitchen",
         "walk_order": 12,
         "scene_feature": "Big pots, a pass-through hatch and a pantry shelf.",
@@ -1062,14 +1062,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "parish_hall",
+            "zone_id": "PH",
             "zone": "Parish hall",
             "text": "A faint, dry shifting carries through from parish hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "parish_hall",
+            "zone_id": "PH",
             "zone": "Parish hall",
             "text": "Through to Parish hall"
           }
@@ -1094,7 +1094,7 @@
         }
       },
       {
-        "id": "basement_stair",
+        "id": "BS",
         "name": "Basement stair foot",
         "walk_order": 13,
         "scene_feature": "Concrete stair landing under the tower.",
@@ -1119,19 +1119,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "hall_lobby",
+            "zone_id": "HL",
             "zone": "Hall lobby",
             "text": "A faint, dry shifting carries through from hall lobby."
           }
         ],
         "exits": [
           {
-            "zone_id": "hall_lobby",
+            "zone_id": "HL",
             "zone": "Hall lobby",
             "text": "Through to Hall lobby"
           },
           {
-            "zone_id": "bell_closet",
+            "zone_id": "BC",
             "zone": "Bell-rope closet",
             "text": "Through to Bell-rope closet"
           }
@@ -1156,7 +1156,7 @@
         }
       },
       {
-        "id": "hall_lobby",
+        "id": "HL",
         "name": "Hall lobby",
         "walk_order": 14,
         "scene_feature": "Coat hooks, a donations table and restroom doors.",
@@ -1181,24 +1181,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "basement_stair",
+            "zone_id": "BS",
             "zone": "Basement stair foot",
             "text": "A faint, dry shifting carries through from basement stair foot."
           }
         ],
         "exits": [
           {
-            "zone_id": "basement_stair",
+            "zone_id": "BS",
             "zone": "Basement stair foot",
             "text": "Through to Basement stair foot"
           },
           {
-            "zone_id": "church_storage",
+            "zone_id": "CS",
             "zone": "Storage",
             "text": "Through to Storage"
           },
           {
-            "zone_id": "parish_hall",
+            "zone_id": "PH",
             "zone": "Parish hall",
             "text": "Through to Parish hall"
           }
@@ -1223,7 +1223,7 @@
         }
       },
       {
-        "id": "church_storage",
+        "id": "CS",
         "name": "Storage",
         "walk_order": 15,
         "scene_feature": "Folding cots, Christmas pageant costumes and old hymnals.",
@@ -1248,14 +1248,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "hall_lobby",
+            "zone_id": "HL",
             "zone": "Hall lobby",
             "text": "A faint, dry shifting carries through from hall lobby."
           }
         ],
         "exits": [
           {
-            "zone_id": "hall_lobby",
+            "zone_id": "HL",
             "zone": "Hall lobby",
             "text": "Through to Hall lobby"
           }
@@ -1292,15 +1292,15 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "sacristy",
-          "chancel",
-          "vestry",
-          "north_aisle",
-          "nave",
-          "south_aisle",
-          "bell_closet",
-          "narthex",
-          "parish_office"
+          "SAC",
+          "CHA",
+          "VES",
+          "NA",
+          "NAV",
+          "SA",
+          "BC",
+          "NAR",
+          "PO"
         ]
       },
       {
@@ -1311,12 +1311,12 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "boiler_room",
-          "parish_hall",
-          "church_kitchen",
-          "basement_stair",
-          "hall_lobby",
-          "church_storage"
+          "BR",
+          "PH",
+          "CK",
+          "BS",
+          "HL",
+          "CS"
         ]
       }
     ],

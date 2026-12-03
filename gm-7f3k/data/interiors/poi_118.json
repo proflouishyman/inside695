@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_118",
   "title": "Johns Hopkins Bayview Medical Center (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Johns Hopkins Bayview Medical Center (interior)",
     "zones": [
       {
-        "id": "emergency_entrance",
+        "id": "EE",
         "name": "Emergency entrance",
         "scene_feature": "Ambulance bay on the Bayview side, canopy, an abandoned ambulance and a ring of stalled cars.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "burn_center",
+        "id": "BC",
         "name": "Burn center",
         "scene_feature": "Treatment rooms with hydrotherapy tubs and sealed windows; the sharp smell of antiseptic still lingers.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "a_building",
+        "id": "BUI",
         "name": "A Building wards",
         "scene_feature": "Medical and surgical wards; bed linen, stranded trolleys and handwritten whiteboards.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "aa_building",
+        "id": "AB",
         "name": "AA Building offices and labs",
         "scene_feature": "Administrative offices, a research lab with locked freezers and a staff kitchen.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "key_pavilion",
+        "id": "KP",
         "name": "Francis Scott Key Pavilion",
         "scene_feature": "Newer outpatient and surgical pavilion; atrium, glass walls, a coffee kiosk gone cold.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "central_hall",
+        "id": "CH",
         "name": "Central hall and lobby",
         "scene_feature": "Main hospital lobby off Hopkins Bayview Circle; info desk, wheelchairs and a drift of leaflets.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "burton_pavilion",
+        "id": "BP",
         "name": "John R. Burton Pavilion and Asthma and Allergy Center",
         "scene_feature": "Clinic suites, a children's waiting room and inhalers scattered on the floor.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "kimmel_center",
+        "id": "KC",
         "name": "Kimmel Cancer Center",
         "scene_feature": "Infusion suites, radiation oncology behind lead doors, a quiet chapel nook.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "emergency_dept",
+        "id": "ED",
         "name": "Emergency department",
         "scene_feature": "Triage bays, curtains torn down, supplies pulled from shelves, long-dried blood.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "lord_building",
+        "id": "LB",
         "name": "Mason F. Lord Building",
         "scene_feature": "Older research and clinic block; narrow corridors and a basement with the old boiler.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Loading dock and stores",
         "scene_feature": "Dock doors, pallets of IV fluid and linens, a forklift, a gated pharmacy store.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "helipad_roof",
+        "id": "HR",
         "name": "Roof and helipad",
         "scene_feature": "Gravel roof, a painted H, a locked stair door and a view over the harbour and the wire at I-95.",
         "layout": {
@@ -215,64 +215,64 @@
     ],
     "edges": [
       [
-        "emergency_entrance",
-        "emergency_dept"
+        "EE",
+        "ED"
       ],
       [
-        "emergency_entrance",
-        "loading_dock"
+        "EE",
+        "LD"
       ],
       [
-        "emergency_dept",
-        "central_hall"
+        "ED",
+        "CH"
       ],
       [
-        "emergency_dept",
-        "kimmel_center"
+        "ED",
+        "KC"
       ],
       [
-        "emergency_dept",
-        "lord_building"
+        "ED",
+        "LB"
       ],
       [
-        "loading_dock",
-        "kimmel_center"
+        "LD",
+        "KC"
       ],
       [
-        "central_hall",
-        "key_pavilion"
+        "CH",
+        "KP"
       ],
       [
-        "central_hall",
-        "burton_pavilion"
+        "CH",
+        "BP"
       ],
       [
-        "central_hall",
-        "a_building"
+        "CH",
+        "BUI"
       ],
       [
-        "a_building",
-        "burn_center"
+        "BUI",
+        "BC"
       ],
       [
-        "a_building",
-        "aa_building"
+        "BUI",
+        "AB"
       ],
       [
-        "burn_center",
-        "key_pavilion"
+        "BC",
+        "KP"
       ],
       [
-        "aa_building",
-        "burton_pavilion"
+        "AB",
+        "BP"
       ],
       [
-        "lord_building",
-        "helipad_roof"
+        "LB",
+        "HR"
       ],
       [
-        "kimmel_center",
-        "key_pavilion"
+        "KC",
+        "KP"
       ]
     ],
     "clocks": {
@@ -308,12 +308,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_118",
     "title": "Johns Hopkins Bayview Medical Center (interior)",
     "zones": [
       {
-        "id": "emergency_entrance",
+        "id": "EE",
         "name": "Emergency entrance",
         "walk_order": 1,
         "scene_feature": "Ambulance bay on the Bayview side, canopy, an abandoned ambulance and a ring of stalled cars.",
@@ -338,19 +338,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "emergency_dept",
+            "zone_id": "ED",
             "zone": "Emergency department",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "emergency_dept",
+            "zone_id": "ED",
             "zone": "Emergency department",
             "text": "Passage toward Emergency department"
           },
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Loading dock and stores",
             "text": "Passage toward Loading dock and"
           }
@@ -375,7 +375,7 @@
         }
       },
       {
-        "id": "burn_center",
+        "id": "BC",
         "name": "Burn center",
         "walk_order": 2,
         "scene_feature": "Treatment rooms with hydrotherapy tubs and sealed windows; the sharp smell of antiseptic still lingers.",
@@ -400,19 +400,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "a_building",
+            "zone_id": "BUI",
             "zone": "A Building wards",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "a_building",
+            "zone_id": "BUI",
             "zone": "A Building wards",
             "text": "Passage toward A Building wards"
           },
           {
-            "zone_id": "key_pavilion",
+            "zone_id": "KP",
             "zone": "Francis Scott Key Pavilion",
             "text": "Passage toward Francis Scott Key"
           }
@@ -437,7 +437,7 @@
         }
       },
       {
-        "id": "a_building",
+        "id": "BUI",
         "name": "A Building wards",
         "walk_order": 3,
         "scene_feature": "Medical and surgical wards; bed linen, stranded trolleys and handwritten whiteboards.",
@@ -462,24 +462,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Central hall and lobby",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Central hall and lobby",
             "text": "Passage toward Central hall and"
           },
           {
-            "zone_id": "burn_center",
+            "zone_id": "BC",
             "zone": "Burn center",
             "text": "Passage toward Burn center"
           },
           {
-            "zone_id": "aa_building",
+            "zone_id": "AB",
             "zone": "AA Building offices and labs",
             "text": "Passage toward AA Building offices"
           }
@@ -504,7 +504,7 @@
         }
       },
       {
-        "id": "aa_building",
+        "id": "AB",
         "name": "AA Building offices and labs",
         "walk_order": 4,
         "scene_feature": "Administrative offices, a research lab with locked freezers and a staff kitchen.",
@@ -529,19 +529,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "a_building",
+            "zone_id": "BUI",
             "zone": "A Building wards",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "a_building",
+            "zone_id": "BUI",
             "zone": "A Building wards",
             "text": "Passage toward A Building wards"
           },
           {
-            "zone_id": "burton_pavilion",
+            "zone_id": "BP",
             "zone": "John R. Burton Pavilion and Asthma and Allergy Center",
             "text": "Passage toward John R. Burton"
           }
@@ -566,7 +566,7 @@
         }
       },
       {
-        "id": "key_pavilion",
+        "id": "KP",
         "name": "Francis Scott Key Pavilion",
         "walk_order": 5,
         "scene_feature": "Newer outpatient and surgical pavilion; atrium, glass walls, a coffee kiosk gone cold.",
@@ -591,24 +591,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Central hall and lobby",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Central hall and lobby",
             "text": "Passage toward Central hall and"
           },
           {
-            "zone_id": "burn_center",
+            "zone_id": "BC",
             "zone": "Burn center",
             "text": "Passage toward Burn center"
           },
           {
-            "zone_id": "kimmel_center",
+            "zone_id": "KC",
             "zone": "Kimmel Cancer Center",
             "text": "Passage toward Kimmel Cancer Center"
           }
@@ -633,7 +633,7 @@
         }
       },
       {
-        "id": "central_hall",
+        "id": "CH",
         "name": "Central hall and lobby",
         "walk_order": 6,
         "scene_feature": "Main hospital lobby off Hopkins Bayview Circle; info desk, wheelchairs and a drift of leaflets.",
@@ -658,29 +658,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "emergency_dept",
+            "zone_id": "ED",
             "zone": "Emergency department",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "emergency_dept",
+            "zone_id": "ED",
             "zone": "Emergency department",
             "text": "Passage toward Emergency department"
           },
           {
-            "zone_id": "key_pavilion",
+            "zone_id": "KP",
             "zone": "Francis Scott Key Pavilion",
             "text": "Passage toward Francis Scott Key"
           },
           {
-            "zone_id": "burton_pavilion",
+            "zone_id": "BP",
             "zone": "John R. Burton Pavilion and Asthma and Allergy Center",
             "text": "Passage toward John R. Burton"
           },
           {
-            "zone_id": "a_building",
+            "zone_id": "BUI",
             "zone": "A Building wards",
             "text": "Passage toward A Building wards"
           }
@@ -705,7 +705,7 @@
         }
       },
       {
-        "id": "burton_pavilion",
+        "id": "BP",
         "name": "John R. Burton Pavilion and Asthma and Allergy Center",
         "walk_order": 7,
         "scene_feature": "Clinic suites, a children's waiting room and inhalers scattered on the floor.",
@@ -730,19 +730,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Central hall and lobby",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Central hall and lobby",
             "text": "Passage toward Central hall and"
           },
           {
-            "zone_id": "aa_building",
+            "zone_id": "AB",
             "zone": "AA Building offices and labs",
             "text": "Passage toward AA Building offices"
           }
@@ -767,7 +767,7 @@
         }
       },
       {
-        "id": "kimmel_center",
+        "id": "KC",
         "name": "Kimmel Cancer Center",
         "walk_order": 8,
         "scene_feature": "Infusion suites, radiation oncology behind lead doors, a quiet chapel nook.",
@@ -792,24 +792,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "emergency_dept",
+            "zone_id": "ED",
             "zone": "Emergency department",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "emergency_dept",
+            "zone_id": "ED",
             "zone": "Emergency department",
             "text": "Passage toward Emergency department"
           },
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Loading dock and stores",
             "text": "Passage toward Loading dock and"
           },
           {
-            "zone_id": "key_pavilion",
+            "zone_id": "KP",
             "zone": "Francis Scott Key Pavilion",
             "text": "Passage toward Francis Scott Key"
           }
@@ -834,7 +834,7 @@
         }
       },
       {
-        "id": "emergency_dept",
+        "id": "ED",
         "name": "Emergency department",
         "walk_order": 9,
         "scene_feature": "Triage bays, curtains torn down, supplies pulled from shelves, long-dried blood.",
@@ -859,29 +859,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "emergency_entrance",
+            "zone_id": "EE",
             "zone": "Emergency entrance",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "emergency_entrance",
+            "zone_id": "EE",
             "zone": "Emergency entrance",
             "text": "Passage toward Emergency entrance"
           },
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Central hall and lobby",
             "text": "Passage toward Central hall and"
           },
           {
-            "zone_id": "kimmel_center",
+            "zone_id": "KC",
             "zone": "Kimmel Cancer Center",
             "text": "Passage toward Kimmel Cancer Center"
           },
           {
-            "zone_id": "lord_building",
+            "zone_id": "LB",
             "zone": "Mason F. Lord Building",
             "text": "Passage toward Mason F. Lord"
           }
@@ -906,7 +906,7 @@
         }
       },
       {
-        "id": "lord_building",
+        "id": "LB",
         "name": "Mason F. Lord Building",
         "walk_order": 10,
         "scene_feature": "Older research and clinic block; narrow corridors and a basement with the old boiler.",
@@ -931,19 +931,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "emergency_dept",
+            "zone_id": "ED",
             "zone": "Emergency department",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "emergency_dept",
+            "zone_id": "ED",
             "zone": "Emergency department",
             "text": "Passage toward Emergency department"
           },
           {
-            "zone_id": "helipad_roof",
+            "zone_id": "HR",
             "zone": "Roof and helipad",
             "text": "Passage toward Roof and helipad"
           }
@@ -968,7 +968,7 @@
         }
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Loading dock and stores",
         "walk_order": 11,
         "scene_feature": "Dock doors, pallets of IV fluid and linens, a forklift, a gated pharmacy store.",
@@ -993,19 +993,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "emergency_entrance",
+            "zone_id": "EE",
             "zone": "Emergency entrance",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "emergency_entrance",
+            "zone_id": "EE",
             "zone": "Emergency entrance",
             "text": "Passage toward Emergency entrance"
           },
           {
-            "zone_id": "kimmel_center",
+            "zone_id": "KC",
             "zone": "Kimmel Cancer Center",
             "text": "Passage toward Kimmel Cancer Center"
           }
@@ -1030,7 +1030,7 @@
         }
       },
       {
-        "id": "helipad_roof",
+        "id": "HR",
         "name": "Roof and helipad",
         "walk_order": 12,
         "scene_feature": "Gravel roof, a painted H, a locked stair door and a view over the harbour and the wire at I-95.",
@@ -1055,14 +1055,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lord_building",
+            "zone_id": "LB",
             "zone": "Mason F. Lord Building",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "lord_building",
+            "zone_id": "LB",
             "zone": "Mason F. Lord Building",
             "text": "Passage toward Mason F. Lord"
           }
@@ -1099,18 +1099,18 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "burn_center",
-          "a_building",
-          "aa_building",
-          "key_pavilion",
-          "central_hall",
-          "burton_pavilion",
-          "kimmel_center",
-          "emergency_dept",
-          "lord_building",
-          "loading_dock",
-          "emergency_entrance",
-          "helipad_roof"
+          "BC",
+          "BUI",
+          "AB",
+          "KP",
+          "CH",
+          "BP",
+          "KC",
+          "ED",
+          "LB",
+          "LD",
+          "EE",
+          "HR"
         ]
       }
     ],

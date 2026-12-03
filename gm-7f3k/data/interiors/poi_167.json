@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_167",
   "title": "Tylers Firearms (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Tylers Firearms (interior)",
     "zones": [
       {
-        "id": "sales_floor",
+        "id": "SF",
         "name": "Showroom",
         "scene_feature": "Rifle racks, a glass counter of pistols, an ammunition wall and a lone bell on the counter.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "back_yard",
+        "id": "BY",
         "name": "Back lot",
         "scene_feature": "Gravel lot, a dumpster and a steel back door.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "stockroom",
+        "id": "STO",
         "name": "Back room and safe",
         "scene_feature": "Reloading bench, case-stacked ammunition and a floor safe.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "cellar",
+        "id": "CEL",
         "name": "Cellar",
         "scene_feature": "Low brick cellar with crates, a water heater and a hand-lettered \"private\" sign.",
         "layout": {
@@ -79,16 +79,16 @@
     ],
     "edges": [
       [
-        "sales_floor",
-        "stockroom"
+        "SF",
+        "STO"
       ],
       [
-        "stockroom",
-        "back_yard"
+        "STO",
+        "BY"
       ],
       [
-        "stockroom",
-        "cellar"
+        "STO",
+        "CEL"
       ]
     ],
     "clocks": {
@@ -124,12 +124,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_167",
     "title": "Tylers Firearms (interior)",
     "zones": [
       {
-        "id": "sales_floor",
+        "id": "SF",
         "name": "Showroom",
         "walk_order": 1,
         "scene_feature": "Rifle racks, a glass counter of pistols, an ammunition wall and a lone bell on the counter.",
@@ -162,14 +162,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Back room and safe",
             "text": "A faint dry sound carries from back room and safe."
           }
         ],
         "exits": [
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Back room and safe",
             "text": "Back room and safe"
           }
@@ -194,7 +194,7 @@
         }
       },
       {
-        "id": "stockroom",
+        "id": "STO",
         "name": "Back room and safe",
         "walk_order": 2,
         "scene_feature": "Reloading bench, case-stacked ammunition and a floor safe.",
@@ -227,24 +227,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "sales_floor",
+            "zone_id": "SF",
             "zone": "Showroom",
             "text": "A faint dry sound carries from showroom."
           }
         ],
         "exits": [
           {
-            "zone_id": "sales_floor",
+            "zone_id": "SF",
             "zone": "Showroom",
             "text": "Through to Showroom"
           },
           {
-            "zone_id": "back_yard",
+            "zone_id": "BY",
             "zone": "Back lot",
             "text": "Through to Back lot"
           },
           {
-            "zone_id": "cellar",
+            "zone_id": "CEL",
             "zone": "Cellar",
             "text": "Through to Cellar"
           }
@@ -269,7 +269,7 @@
         }
       },
       {
-        "id": "back_yard",
+        "id": "BY",
         "name": "Back lot",
         "walk_order": 3,
         "scene_feature": "Gravel lot, a dumpster and a steel back door.",
@@ -302,14 +302,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Back room and safe",
             "text": "A faint dry sound carries from back room and safe."
           }
         ],
         "exits": [
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Back room and safe",
             "text": "Back room and safe"
           }
@@ -334,7 +334,7 @@
         }
       },
       {
-        "id": "cellar",
+        "id": "CEL",
         "name": "Cellar",
         "walk_order": 4,
         "scene_feature": "Low brick cellar with crates, a water heater and a hand-lettered \"private\" sign.",
@@ -367,14 +367,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Back room and safe",
             "text": "A faint dry sound carries from back room and safe."
           }
         ],
         "exits": [
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Back room and safe",
             "text": "Back room and safe"
           }
@@ -411,9 +411,9 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "back_yard",
-          "stockroom",
-          "sales_floor"
+          "BY",
+          "STO",
+          "SF"
         ]
       },
       {
@@ -424,7 +424,7 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "cellar"
+          "CEL"
         ]
       }
     ],

@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_036",
   "title": "Hippodrome Theatre (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Hippodrome Theatre (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby and grand foyer",
         "scene_feature": "A tall marble foyer with posters of shows, a chandelier and doors to Eutaw Street.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "dressing_rooms",
+        "id": "DR",
         "name": "Dressing rooms",
         "scene_feature": "Mirrors ringed with dead bulbs, rails of costumes, a half-eaten meal.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "green_room",
+        "id": "GR",
         "name": "Green room",
         "scene_feature": "Sagging sofas, a kettle, a whiteboard of the last schedule.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Loading dock and stage door",
         "scene_feature": "Roll-up door, flight cases, a stage-door desk and the alley.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "stage_left",
+        "id": "SL",
         "name": "Stage left wing",
         "scene_feature": "Ropes, weights and shadowy flats.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "stage",
+        "id": "STA",
         "name": "Stage and fly loft",
         "scene_feature": "A bare stage under a black void; ropes and counterweights hang overhead.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "stage_right",
+        "id": "SR",
         "name": "Stage right wing",
         "scene_feature": "Props table, a ladder to the fly gallery.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "orchestra_pit",
+        "id": "OP",
         "name": "Orchestra pit",
         "scene_feature": "A dark trench of music stands and abandoned chairs.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "auditorium",
+        "id": "AUD",
         "name": "Orchestra level (stalls)",
         "scene_feature": "Rows of red seats rising to the dark; programmes underfoot.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "balcony",
+        "id": "BAL",
         "name": "Balcony and upper circle",
         "scene_feature": "Steep rows under a domed ceiling; a long drop to the stalls.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "box_office",
+        "id": "BO",
         "name": "Box office",
         "scene_feature": "Ticket windows, a dead card reader and a cash drawer.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "lounge_bar",
+        "id": "LB",
         "name": "Lounge and bar",
         "scene_feature": "A long bar, stacked glasses and spilled bottles.",
         "layout": {
@@ -215,60 +215,60 @@
     ],
     "edges": [
       [
-        "lobby",
-        "box_office"
+        "LOB",
+        "BO"
       ],
       [
-        "lobby",
-        "lounge_bar"
+        "LOB",
+        "LB"
       ],
       [
-        "lobby",
-        "auditorium"
+        "LOB",
+        "AUD"
       ],
       [
-        "lobby",
-        "balcony"
+        "LOB",
+        "BAL"
       ],
       [
-        "auditorium",
-        "balcony"
+        "AUD",
+        "BAL"
       ],
       [
-        "auditorium",
-        "orchestra_pit"
+        "AUD",
+        "OP"
       ],
       [
-        "orchestra_pit",
-        "stage"
+        "OP",
+        "STA"
       ],
       [
-        "stage",
-        "stage_left"
+        "STA",
+        "SL"
       ],
       [
-        "stage",
-        "stage_right"
+        "STA",
+        "SR"
       ],
       [
-        "stage_left",
-        "dressing_rooms"
+        "SL",
+        "DR"
       ],
       [
-        "stage_right",
-        "loading_dock"
+        "SR",
+        "LD"
       ],
       [
-        "dressing_rooms",
-        "green_room"
+        "DR",
+        "GR"
       ],
       [
-        "green_room",
-        "loading_dock"
+        "GR",
+        "LD"
       ],
       [
-        "stage",
-        "green_room"
+        "STA",
+        "GR"
       ]
     ],
     "clocks": {
@@ -304,12 +304,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_036",
     "title": "Hippodrome Theatre (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby and grand foyer",
         "walk_order": 1,
         "scene_feature": "A tall marble foyer with posters of shows, a chandelier and doors to Eutaw Street.",
@@ -342,29 +342,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "auditorium",
+            "zone_id": "AUD",
             "zone": "Orchestra level (stalls)",
             "text": "A seat creaks in the dark auditorium."
           }
         ],
         "exits": [
           {
-            "zone_id": "auditorium",
+            "zone_id": "AUD",
             "zone": "Orchestra level (stalls)",
             "text": "Through to Orchestra level"
           },
           {
-            "zone_id": "balcony",
+            "zone_id": "BAL",
             "zone": "Balcony and upper circle",
             "text": "Through to Balcony and upper"
           },
           {
-            "zone_id": "box_office",
+            "zone_id": "BO",
             "zone": "Box office",
             "text": "Through to Box office"
           },
           {
-            "zone_id": "lounge_bar",
+            "zone_id": "LB",
             "zone": "Lounge and bar",
             "text": "Through to Lounge and bar"
           }
@@ -389,7 +389,7 @@
         }
       },
       {
-        "id": "box_office",
+        "id": "BO",
         "name": "Box office",
         "walk_order": 2,
         "scene_feature": "Ticket windows, a dead card reader and a cash drawer.",
@@ -422,14 +422,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and grand foyer",
             "text": "Faint scratching from behind the walls."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and grand foyer",
             "text": "Through to Lobby and grand"
           }
@@ -454,7 +454,7 @@
         }
       },
       {
-        "id": "lounge_bar",
+        "id": "LB",
         "name": "Lounge and bar",
         "walk_order": 3,
         "scene_feature": "A long bar, stacked glasses and spilled bottles.",
@@ -487,14 +487,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and grand foyer",
             "text": "Broken glass shifts softly behind the bar."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and grand foyer",
             "text": "Through to Lobby and grand"
           }
@@ -519,7 +519,7 @@
         }
       },
       {
-        "id": "auditorium",
+        "id": "AUD",
         "name": "Orchestra level (stalls)",
         "walk_order": 4,
         "scene_feature": "Rows of red seats rising to the dark; programmes underfoot.",
@@ -552,24 +552,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "balcony",
+            "zone_id": "BAL",
             "zone": "Balcony and upper circle",
             "text": "A creak, as of a seat shifting."
           }
         ],
         "exits": [
           {
-            "zone_id": "balcony",
+            "zone_id": "BAL",
             "zone": "Balcony and upper circle",
             "text": "Through to Balcony and upper"
           },
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and grand foyer",
             "text": "Through to Lobby and grand"
           },
           {
-            "zone_id": "orchestra_pit",
+            "zone_id": "OP",
             "zone": "Orchestra pit",
             "text": "Through to Orchestra pit"
           }
@@ -594,7 +594,7 @@
         }
       },
       {
-        "id": "balcony",
+        "id": "BAL",
         "name": "Balcony and upper circle",
         "walk_order": 5,
         "scene_feature": "Steep rows under a domed ceiling; a long drop to the stalls.",
@@ -627,19 +627,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "auditorium",
+            "zone_id": "AUD",
             "zone": "Orchestra level (stalls)",
             "text": "Plaster dust trickles from the ceiling."
           }
         ],
         "exits": [
           {
-            "zone_id": "auditorium",
+            "zone_id": "AUD",
             "zone": "Orchestra level (stalls)",
             "text": "Through to Orchestra level"
           },
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and grand foyer",
             "text": "Through to Lobby and grand"
           }
@@ -664,7 +664,7 @@
         }
       },
       {
-        "id": "orchestra_pit",
+        "id": "OP",
         "name": "Orchestra pit",
         "walk_order": 6,
         "scene_feature": "A dark trench of music stands and abandoned chairs.",
@@ -697,19 +697,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "auditorium",
+            "zone_id": "AUD",
             "zone": "Orchestra level (stalls)",
             "text": "A string hums faintly as you pass."
           }
         ],
         "exits": [
           {
-            "zone_id": "auditorium",
+            "zone_id": "AUD",
             "zone": "Orchestra level (stalls)",
             "text": "Through to Orchestra level"
           },
           {
-            "zone_id": "stage",
+            "zone_id": "STA",
             "zone": "Stage and fly loft",
             "text": "Through to Stage and fly"
           }
@@ -734,7 +734,7 @@
         }
       },
       {
-        "id": "stage",
+        "id": "STA",
         "name": "Stage and fly loft",
         "walk_order": 7,
         "scene_feature": "A bare stage under a black void; ropes and counterweights hang overhead.",
@@ -767,29 +767,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "green_room",
+            "zone_id": "GR",
             "zone": "Green room",
             "text": "Ropes tick and shift high overhead."
           }
         ],
         "exits": [
           {
-            "zone_id": "green_room",
+            "zone_id": "GR",
             "zone": "Green room",
             "text": "Through to Green room"
           },
           {
-            "zone_id": "orchestra_pit",
+            "zone_id": "OP",
             "zone": "Orchestra pit",
             "text": "Through to Orchestra pit"
           },
           {
-            "zone_id": "stage_left",
+            "zone_id": "SL",
             "zone": "Stage left wing",
             "text": "Through to Stage left wing"
           },
           {
-            "zone_id": "stage_right",
+            "zone_id": "SR",
             "zone": "Stage right wing",
             "text": "Through to Stage right wing"
           }
@@ -814,7 +814,7 @@
         }
       },
       {
-        "id": "stage_left",
+        "id": "SL",
         "name": "Stage left wing",
         "walk_order": 8,
         "scene_feature": "Ropes, weights and shadowy flats.",
@@ -847,19 +847,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "dressing_rooms",
+            "zone_id": "DR",
             "zone": "Dressing rooms",
             "text": "Rope creaks as if something leans on it."
           }
         ],
         "exits": [
           {
-            "zone_id": "dressing_rooms",
+            "zone_id": "DR",
             "zone": "Dressing rooms",
             "text": "Through to Dressing rooms"
           },
           {
-            "zone_id": "stage",
+            "zone_id": "STA",
             "zone": "Stage and fly loft",
             "text": "Through to Stage and fly"
           }
@@ -884,7 +884,7 @@
         }
       },
       {
-        "id": "stage_right",
+        "id": "SR",
         "name": "Stage right wing",
         "walk_order": 9,
         "scene_feature": "Props table, a ladder to the fly gallery.",
@@ -917,19 +917,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Loading dock and stage door",
             "text": "A faint rustle of costumes."
           }
         ],
         "exits": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Loading dock and stage door",
             "text": "Through to Loading dock and"
           },
           {
-            "zone_id": "stage",
+            "zone_id": "STA",
             "zone": "Stage and fly loft",
             "text": "Through to Stage and fly"
           }
@@ -954,7 +954,7 @@
         }
       },
       {
-        "id": "dressing_rooms",
+        "id": "DR",
         "name": "Dressing rooms",
         "walk_order": 10,
         "scene_feature": "Mirrors ringed with dead bulbs, rails of costumes, a half-eaten meal.",
@@ -987,19 +987,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "green_room",
+            "zone_id": "GR",
             "zone": "Green room",
             "text": "Hangers clink gently on the rail."
           }
         ],
         "exits": [
           {
-            "zone_id": "green_room",
+            "zone_id": "GR",
             "zone": "Green room",
             "text": "Through to Green room"
           },
           {
-            "zone_id": "stage_left",
+            "zone_id": "SL",
             "zone": "Stage left wing",
             "text": "Through to Stage left wing"
           }
@@ -1024,7 +1024,7 @@
         }
       },
       {
-        "id": "green_room",
+        "id": "GR",
         "name": "Green room",
         "walk_order": 11,
         "scene_feature": "Sagging sofas, a kettle, a whiteboard of the last schedule.",
@@ -1057,24 +1057,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "dressing_rooms",
+            "zone_id": "DR",
             "zone": "Dressing rooms",
             "text": "A faint rustle from inside the cushion fort."
           }
         ],
         "exits": [
           {
-            "zone_id": "dressing_rooms",
+            "zone_id": "DR",
             "zone": "Dressing rooms",
             "text": "Through to Dressing rooms"
           },
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Loading dock and stage door",
             "text": "Through to Loading dock and"
           },
           {
-            "zone_id": "stage",
+            "zone_id": "STA",
             "zone": "Stage and fly loft",
             "text": "Through to Stage and fly"
           }
@@ -1099,7 +1099,7 @@
         }
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Loading dock and stage door",
         "walk_order": 12,
         "scene_feature": "Roll-up door, flight cases, a stage-door desk and the alley.",
@@ -1132,19 +1132,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "green_room",
+            "zone_id": "GR",
             "zone": "Green room",
             "text": "Wind whistles under the roll-up door."
           }
         ],
         "exits": [
           {
-            "zone_id": "green_room",
+            "zone_id": "GR",
             "zone": "Green room",
             "text": "Through to Green room"
           },
           {
-            "zone_id": "stage_right",
+            "zone_id": "SR",
             "zone": "Stage right wing",
             "text": "Through to Stage right wing"
           }
@@ -1181,18 +1181,18 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "dressing_rooms",
-          "green_room",
-          "loading_dock",
-          "stage_left",
-          "stage",
-          "stage_right",
-          "orchestra_pit",
-          "auditorium",
-          "balcony",
-          "box_office",
-          "lobby",
-          "lounge_bar"
+          "DR",
+          "GR",
+          "LD",
+          "SL",
+          "STA",
+          "SR",
+          "OP",
+          "AUD",
+          "BAL",
+          "BO",
+          "LOB",
+          "LB"
         ]
       }
     ],

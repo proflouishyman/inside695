@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_015",
   "title": "Penn Station (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Penn Station (interior)",
     "zones": [
       {
-        "id": "forecourt",
+        "id": "FOR",
         "name": "Charles Street forecourt",
         "scene_feature": "Raised island between the cuts; the tall sculpture, taxi lane, light rail stop and blowing paper.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "baggage_room",
+        "id": "BR",
         "name": "Baggage and mail room",
         "scene_feature": "Steel carts, cubbies of unclaimed luggage, a scale and a roll-up door.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "stair_head",
+        "id": "SH",
         "name": "Stairs and lifts to the platforms",
         "scene_feature": "A wide stair and two dead lifts going down into the dark.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "station_offices",
+        "id": "SO",
         "name": "Station offices and police desk",
         "scene_feature": "Dispatch desk, a cork board of timetables, a locked cabinet.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "amtrak_lounge",
+        "id": "AL",
         "name": "Metropolitan lounge",
         "scene_feature": "Leather chairs, a coffee station, a TV wall gone black.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "scene_feature": "Tiled washrooms; the mirrors are cracked and the floor is wet.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "ticket_counters",
+        "id": "TC",
         "name": "Ticket counters",
         "scene_feature": "Brass-grilled windows, queue ropes, paper tickets and a taped sign.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "main_hall",
+        "id": "MH",
         "name": "Main waiting room",
         "scene_feature": "Vast hall under a stained-glass skylight; long wooden benches and a departures board.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "java_cafe",
+        "id": "JC",
         "name": "Cafe and kiosk",
         "scene_feature": "Counter, stools, a shuttered espresso machine and a dead pastry case.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "news_gift",
+        "id": "NG",
         "name": "Newsstand and gift shop",
         "scene_feature": "Magazines, snacks and souvenir mugs behind a pulled grate.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "tunnel_mouth",
+        "id": "TM",
         "name": "Northbound tunnel mouth",
         "scene_feature": "Black arch of the Baltimore tunnel; cold air and old rail dust.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "platform_a",
+        "id": "PLA",
         "name": "Platform A",
         "scene_feature": "Long platform under a rusted canopy; benches, trolleys and luggage.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "stalled_train",
+        "id": "ST",
         "name": "Stalled train",
         "scene_feature": "Dead Amtrak consist on the track, doors open, seats full of belongings.",
         "layout": {
@@ -230,7 +230,7 @@
         "exits": []
       },
       {
-        "id": "platform_b",
+        "id": "PB",
         "name": "Platform B",
         "scene_feature": "Platform with a stopped information display and a dropped stroller.",
         "layout": {
@@ -247,7 +247,7 @@
         "exits": []
       },
       {
-        "id": "platform_tunnel",
+        "id": "PT",
         "name": "Platform tunnel",
         "scene_feature": "Tiled pedestrian tunnel under the tracks, stairs up to each platform.",
         "layout": {
@@ -264,7 +264,7 @@
         "exits": []
       },
       {
-        "id": "maintenance_room",
+        "id": "MR",
         "name": "Track maintenance room",
         "scene_feature": "Lockers, hi-vis vests, lamps and rail tools.",
         "layout": {
@@ -281,7 +281,7 @@
         "exits": []
       },
       {
-        "id": "stair_base",
+        "id": "SB",
         "name": "Stair base",
         "scene_feature": "Foot of the stairs from the main hall; a barricade of benches and cases.",
         "layout": {
@@ -300,80 +300,80 @@
     ],
     "edges": [
       [
-        "forecourt",
-        "main_hall"
+        "FOR",
+        "MH"
       ],
       [
-        "forecourt",
-        "java_cafe"
+        "FOR",
+        "JC"
       ],
       [
-        "main_hall",
-        "ticket_counters"
+        "MH",
+        "TC"
       ],
       [
-        "main_hall",
-        "java_cafe"
+        "MH",
+        "JC"
       ],
       [
-        "java_cafe",
-        "news_gift"
+        "JC",
+        "NG"
       ],
       [
-        "main_hall",
-        "stair_head"
+        "MH",
+        "SH"
       ],
       [
-        "main_hall",
-        "station_offices"
+        "MH",
+        "SO"
       ],
       [
-        "ticket_counters",
-        "baggage_room"
+        "TC",
+        "BR"
       ],
       [
-        "station_offices",
-        "amtrak_lounge"
+        "SO",
+        "AL"
       ],
       [
-        "news_gift",
-        "restrooms"
+        "NG",
+        "RES"
       ],
       [
-        "stair_base",
-        "platform_tunnel"
+        "SB",
+        "PT"
       ],
       [
-        "maintenance_room",
-        "stair_base"
+        "MR",
+        "SB"
       ],
       [
-        "platform_tunnel",
-        "platform_a"
+        "PT",
+        "PLA"
       ],
       [
-        "platform_tunnel",
-        "platform_b"
+        "PT",
+        "PB"
       ],
       [
-        "platform_a",
-        "stalled_train"
+        "PLA",
+        "ST"
       ],
       [
-        "stalled_train",
-        "platform_b"
+        "ST",
+        "PB"
       ],
       [
-        "platform_a",
-        "tunnel_mouth"
+        "PLA",
+        "TM"
       ],
       [
-        "stalled_train",
-        "tunnel_mouth"
+        "ST",
+        "TM"
       ],
       [
-        "stair_head",
-        "stair_base"
+        "SH",
+        "SB"
       ]
     ],
     "clocks": {
@@ -409,12 +409,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_015",
     "title": "Penn Station (interior)",
     "zones": [
       {
-        "id": "forecourt",
+        "id": "FOR",
         "name": "Charles Street forecourt",
         "walk_order": 1,
         "scene_feature": "Raised island between the cuts; the tall sculpture, taxi lane, light rail stop and blowing paper.",
@@ -439,19 +439,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "java_cafe",
+            "zone_id": "JC",
             "zone": "Cafe and kiosk",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "java_cafe",
+            "zone_id": "JC",
             "zone": "Cafe and kiosk",
             "text": "To Cafe and kiosk"
           },
           {
-            "zone_id": "main_hall",
+            "zone_id": "MH",
             "zone": "Main waiting room",
             "text": "To Main waiting room"
           }
@@ -476,7 +476,7 @@
         }
       },
       {
-        "id": "main_hall",
+        "id": "MH",
         "name": "Main waiting room",
         "walk_order": 2,
         "scene_feature": "Vast hall under a stained-glass skylight; long wooden benches and a departures board.",
@@ -501,34 +501,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "forecourt",
+            "zone_id": "FOR",
             "zone": "Charles Street forecourt",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "forecourt",
+            "zone_id": "FOR",
             "zone": "Charles Street forecourt",
             "text": "To Charles Street forecourt"
           },
           {
-            "zone_id": "java_cafe",
+            "zone_id": "JC",
             "zone": "Cafe and kiosk",
             "text": "To Cafe and kiosk"
           },
           {
-            "zone_id": "stair_head",
+            "zone_id": "SH",
             "zone": "Stairs and lifts to the platforms",
             "text": "To Stairs and lifts to the"
           },
           {
-            "zone_id": "station_offices",
+            "zone_id": "SO",
             "zone": "Station offices and police desk",
             "text": "To Station offices and police desk"
           },
           {
-            "zone_id": "ticket_counters",
+            "zone_id": "TC",
             "zone": "Ticket counters",
             "text": "To Ticket counters"
           }
@@ -553,7 +553,7 @@
         }
       },
       {
-        "id": "ticket_counters",
+        "id": "TC",
         "name": "Ticket counters",
         "walk_order": 3,
         "scene_feature": "Brass-grilled windows, queue ropes, paper tickets and a taped sign.",
@@ -578,19 +578,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_hall",
+            "zone_id": "MH",
             "zone": "Main waiting room",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_hall",
+            "zone_id": "MH",
             "zone": "Main waiting room",
             "text": "To Main waiting room"
           },
           {
-            "zone_id": "baggage_room",
+            "zone_id": "BR",
             "zone": "Baggage and mail room",
             "text": "To Baggage and mail room"
           }
@@ -615,7 +615,7 @@
         }
       },
       {
-        "id": "java_cafe",
+        "id": "JC",
         "name": "Cafe and kiosk",
         "walk_order": 4,
         "scene_feature": "Counter, stools, a shuttered espresso machine and a dead pastry case.",
@@ -640,24 +640,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "forecourt",
+            "zone_id": "FOR",
             "zone": "Charles Street forecourt",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "forecourt",
+            "zone_id": "FOR",
             "zone": "Charles Street forecourt",
             "text": "To Charles Street forecourt"
           },
           {
-            "zone_id": "news_gift",
+            "zone_id": "NG",
             "zone": "Newsstand and gift shop",
             "text": "To Newsstand and gift shop"
           },
           {
-            "zone_id": "main_hall",
+            "zone_id": "MH",
             "zone": "Main waiting room",
             "text": "To Main waiting room"
           }
@@ -682,7 +682,7 @@
         }
       },
       {
-        "id": "news_gift",
+        "id": "NG",
         "name": "Newsstand and gift shop",
         "walk_order": 5,
         "scene_feature": "Magazines, snacks and souvenir mugs behind a pulled grate.",
@@ -707,19 +707,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "java_cafe",
+            "zone_id": "JC",
             "zone": "Cafe and kiosk",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "java_cafe",
+            "zone_id": "JC",
             "zone": "Cafe and kiosk",
             "text": "To Cafe and kiosk"
           },
           {
-            "zone_id": "restrooms",
+            "zone_id": "RES",
             "zone": "Restrooms",
             "text": "Through the door to Restrooms"
           }
@@ -744,7 +744,7 @@
         }
       },
       {
-        "id": "stair_head",
+        "id": "SH",
         "name": "Stairs and lifts to the platforms",
         "walk_order": 6,
         "scene_feature": "A wide stair and two dead lifts going down into the dark.",
@@ -769,19 +769,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_hall",
+            "zone_id": "MH",
             "zone": "Main waiting room",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_hall",
+            "zone_id": "MH",
             "zone": "Main waiting room",
             "text": "To Main waiting room"
           },
           {
-            "zone_id": "stair_base",
+            "zone_id": "SB",
             "zone": "Stair base",
             "text": "To Stair base"
           }
@@ -806,7 +806,7 @@
         }
       },
       {
-        "id": "station_offices",
+        "id": "SO",
         "name": "Station offices and police desk",
         "walk_order": 7,
         "scene_feature": "Dispatch desk, a cork board of timetables, a locked cabinet.",
@@ -831,19 +831,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_hall",
+            "zone_id": "MH",
             "zone": "Main waiting room",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_hall",
+            "zone_id": "MH",
             "zone": "Main waiting room",
             "text": "To Main waiting room"
           },
           {
-            "zone_id": "amtrak_lounge",
+            "zone_id": "AL",
             "zone": "Metropolitan lounge",
             "text": "To Metropolitan lounge"
           }
@@ -868,7 +868,7 @@
         }
       },
       {
-        "id": "amtrak_lounge",
+        "id": "AL",
         "name": "Metropolitan lounge",
         "walk_order": 8,
         "scene_feature": "Leather chairs, a coffee station, a TV wall gone black.",
@@ -893,14 +893,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "station_offices",
+            "zone_id": "SO",
             "zone": "Station offices and police desk",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "station_offices",
+            "zone_id": "SO",
             "zone": "Station offices and police desk",
             "text": "To Station offices and police desk"
           }
@@ -925,7 +925,7 @@
         }
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "walk_order": 9,
         "scene_feature": "Tiled washrooms; the mirrors are cracked and the floor is wet.",
@@ -950,14 +950,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "news_gift",
+            "zone_id": "NG",
             "zone": "Newsstand and gift shop",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "news_gift",
+            "zone_id": "NG",
             "zone": "Newsstand and gift shop",
             "text": "To Newsstand and gift shop"
           }
@@ -982,7 +982,7 @@
         }
       },
       {
-        "id": "baggage_room",
+        "id": "BR",
         "name": "Baggage and mail room",
         "walk_order": 10,
         "scene_feature": "Steel carts, cubbies of unclaimed luggage, a scale and a roll-up door.",
@@ -1007,14 +1007,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "ticket_counters",
+            "zone_id": "TC",
             "zone": "Ticket counters",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "ticket_counters",
+            "zone_id": "TC",
             "zone": "Ticket counters",
             "text": "To Ticket counters"
           }
@@ -1039,7 +1039,7 @@
         }
       },
       {
-        "id": "platform_tunnel",
+        "id": "PT",
         "name": "Platform tunnel",
         "walk_order": 11,
         "scene_feature": "Tiled pedestrian tunnel under the tracks, stairs up to each platform.",
@@ -1064,24 +1064,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "platform_a",
+            "zone_id": "PLA",
             "zone": "Platform A",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "platform_a",
+            "zone_id": "PLA",
             "zone": "Platform A",
             "text": "To Platform A"
           },
           {
-            "zone_id": "platform_b",
+            "zone_id": "PB",
             "zone": "Platform B",
             "text": "To Platform B"
           },
           {
-            "zone_id": "stair_base",
+            "zone_id": "SB",
             "zone": "Stair base",
             "text": "To Stair base"
           }
@@ -1106,7 +1106,7 @@
         }
       },
       {
-        "id": "stair_base",
+        "id": "SB",
         "name": "Stair base",
         "walk_order": 12,
         "scene_feature": "Foot of the stairs from the main hall; a barricade of benches and cases.",
@@ -1131,24 +1131,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "maintenance_room",
+            "zone_id": "MR",
             "zone": "Track maintenance room",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "maintenance_room",
+            "zone_id": "MR",
             "zone": "Track maintenance room",
             "text": "To Track maintenance room"
           },
           {
-            "zone_id": "platform_tunnel",
+            "zone_id": "PT",
             "zone": "Platform tunnel",
             "text": "To Platform tunnel"
           },
           {
-            "zone_id": "stair_head",
+            "zone_id": "SH",
             "zone": "Stairs and lifts to the platforms",
             "text": "To Stairs and lifts to the"
           }
@@ -1173,7 +1173,7 @@
         }
       },
       {
-        "id": "maintenance_room",
+        "id": "MR",
         "name": "Track maintenance room",
         "walk_order": 13,
         "scene_feature": "Lockers, hi-vis vests, lamps and rail tools.",
@@ -1198,14 +1198,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "stair_base",
+            "zone_id": "SB",
             "zone": "Stair base",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "stair_base",
+            "zone_id": "SB",
             "zone": "Stair base",
             "text": "To Stair base"
           }
@@ -1230,7 +1230,7 @@
         }
       },
       {
-        "id": "platform_a",
+        "id": "PLA",
         "name": "Platform A",
         "walk_order": 14,
         "scene_feature": "Long platform under a rusted canopy; benches, trolleys and luggage.",
@@ -1255,24 +1255,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "stalled_train",
+            "zone_id": "ST",
             "zone": "Stalled train",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "stalled_train",
+            "zone_id": "ST",
             "zone": "Stalled train",
             "text": "To Stalled train"
           },
           {
-            "zone_id": "tunnel_mouth",
+            "zone_id": "TM",
             "zone": "Northbound tunnel mouth",
             "text": "To Northbound tunnel mouth"
           },
           {
-            "zone_id": "platform_tunnel",
+            "zone_id": "PT",
             "zone": "Platform tunnel",
             "text": "To Platform tunnel"
           }
@@ -1297,7 +1297,7 @@
         }
       },
       {
-        "id": "stalled_train",
+        "id": "ST",
         "name": "Stalled train",
         "walk_order": 15,
         "scene_feature": "Dead Amtrak consist on the track, doors open, seats full of belongings.",
@@ -1322,24 +1322,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "platform_a",
+            "zone_id": "PLA",
             "zone": "Platform A",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "platform_a",
+            "zone_id": "PLA",
             "zone": "Platform A",
             "text": "To Platform A"
           },
           {
-            "zone_id": "platform_b",
+            "zone_id": "PB",
             "zone": "Platform B",
             "text": "To Platform B"
           },
           {
-            "zone_id": "tunnel_mouth",
+            "zone_id": "TM",
             "zone": "Northbound tunnel mouth",
             "text": "To Northbound tunnel mouth"
           }
@@ -1364,7 +1364,7 @@
         }
       },
       {
-        "id": "platform_b",
+        "id": "PB",
         "name": "Platform B",
         "walk_order": 16,
         "scene_feature": "Platform with a stopped information display and a dropped stroller.",
@@ -1389,19 +1389,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "platform_tunnel",
+            "zone_id": "PT",
             "zone": "Platform tunnel",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "platform_tunnel",
+            "zone_id": "PT",
             "zone": "Platform tunnel",
             "text": "To Platform tunnel"
           },
           {
-            "zone_id": "stalled_train",
+            "zone_id": "ST",
             "zone": "Stalled train",
             "text": "To Stalled train"
           }
@@ -1426,7 +1426,7 @@
         }
       },
       {
-        "id": "tunnel_mouth",
+        "id": "TM",
         "name": "Northbound tunnel mouth",
         "walk_order": 17,
         "scene_feature": "Black arch of the Baltimore tunnel; cold air and old rail dust.",
@@ -1451,19 +1451,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "platform_a",
+            "zone_id": "PLA",
             "zone": "Platform A",
             "text": "The hall's cold air shifts and a loose sheet of paper skitters."
           }
         ],
         "exits": [
           {
-            "zone_id": "platform_a",
+            "zone_id": "PLA",
             "zone": "Platform A",
             "text": "To Platform A"
           },
           {
-            "zone_id": "stalled_train",
+            "zone_id": "ST",
             "zone": "Stalled train",
             "text": "To Stalled train"
           }
@@ -1500,16 +1500,16 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "baggage_room",
-          "stair_head",
-          "station_offices",
-          "amtrak_lounge",
-          "restrooms",
-          "ticket_counters",
-          "main_hall",
-          "java_cafe",
-          "news_gift",
-          "forecourt"
+          "BR",
+          "SH",
+          "SO",
+          "AL",
+          "RES",
+          "TC",
+          "MH",
+          "JC",
+          "NG",
+          "FOR"
         ]
       },
       {
@@ -1520,13 +1520,13 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "tunnel_mouth",
-          "platform_a",
-          "stalled_train",
-          "platform_b",
-          "platform_tunnel",
-          "maintenance_room",
-          "stair_base"
+          "TM",
+          "PLA",
+          "ST",
+          "PB",
+          "PT",
+          "MR",
+          "SB"
         ]
       }
     ],

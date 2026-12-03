@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_029",
   "title": "Peabody Library (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Peabody Library (interior)",
     "zones": [
       {
-        "id": "entrance_hall",
+        "id": "EH",
         "name": "Entrance Hall (Mount Vernon Place)",
         "scene_feature": "Tall doors, a vestibule, a smell of old paper and polish.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "reading_room",
+        "id": "RR",
         "name": "Reading Room",
         "scene_feature": "Long oak tables, green lamps, tall windows.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "atrium_floor",
+        "id": "AF",
         "name": "Atrium Floor (the Stack Room)",
         "scene_feature": "Black-and-white marble floor under a 61-foot skylight; five tiers of cast-iron balconies of books rise on every side.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "staff_workroom",
+        "id": "SW",
         "name": "Circulation and staff workroom",
         "scene_feature": "A cataloguing desk, carts, a safe, the old card files.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Grand stair",
         "scene_feature": "A stone stair with an iron rail curving up to Level 2.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "leakin_hall",
+        "id": "LH",
         "name": "Leakin Hall",
         "scene_feature": "A long hall of chairs and portraits used for lectures and receptions.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "stack_balconies",
+        "id": "SB",
         "name": "Stack balconies (tiers 2-3)",
         "scene_feature": "Narrow iron walkways around the open atrium; shelves of bound volumes to the ceiling.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "friedheim_library",
+        "id": "FL",
         "name": "Arthur Friedheim Library (music)",
         "scene_feature": "Scores, listening carrels and a locked piano room.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "stairs2",
+        "id": "STAI",
         "name": "Stair landing, Level 2",
         "scene_feature": "Landing above the entrance hall, facing the atrium.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "scene_feature": "Two restrooms and a drinking fountain.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "upper_balconies",
+        "id": "UB",
         "name": "Upper balconies (tiers 4-5)",
         "scene_feature": "The topmost iron walkways beside the skylight; stifling and dim.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "skylight_catwalk",
+        "id": "SC",
         "name": "Skylight catwalk",
         "scene_feature": "A service catwalk under the glass roof, a roof hatch to the leads.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "stairs3",
+        "id": "STAIR",
         "name": "Top stair landing",
         "scene_feature": "A cramped iron stair up to the topmost tier.",
         "layout": {
@@ -232,56 +232,56 @@
     ],
     "edges": [
       [
-        "entrance_hall",
-        "atrium_floor"
+        "EH",
+        "AF"
       ],
       [
-        "entrance_hall",
-        "stairs"
+        "EH",
+        "STA"
       ],
       [
-        "atrium_floor",
-        "reading_room"
+        "AF",
+        "RR"
       ],
       [
-        "atrium_floor",
-        "staff_workroom"
+        "AF",
+        "SW"
       ],
       [
-        "stairs",
-        "stairs2"
+        "STA",
+        "STAI"
       ],
       [
-        "stairs2",
-        "leakin_hall"
+        "STAI",
+        "LH"
       ],
       [
-        "stairs2",
-        "stack_balconies"
+        "STAI",
+        "SB"
       ],
       [
-        "stairs2",
-        "restrooms"
+        "STAI",
+        "RES"
       ],
       [
-        "stack_balconies",
-        "friedheim_library"
+        "SB",
+        "FL"
       ],
       [
-        "stack_balconies",
-        "leakin_hall"
+        "SB",
+        "LH"
       ],
       [
-        "stairs2",
-        "stairs3"
+        "STAI",
+        "STAIR"
       ],
       [
-        "stairs3",
-        "upper_balconies"
+        "STAIR",
+        "UB"
       ],
       [
-        "upper_balconies",
-        "skylight_catwalk"
+        "UB",
+        "SC"
       ]
     ],
     "clocks": {
@@ -317,12 +317,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_029",
     "title": "Peabody Library (interior)",
     "zones": [
       {
-        "id": "entrance_hall",
+        "id": "EH",
         "name": "Entrance Hall (Mount Vernon Place)",
         "walk_order": 1,
         "scene_feature": "Tall doors, a vestibule, a smell of old paper and polish.",
@@ -355,19 +355,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "atrium_floor",
+            "zone_id": "AF",
             "zone": "Atrium Floor (the Stack Room)",
             "text": "From beyond the doors, the faint echo of dripping."
           }
         ],
         "exits": [
           {
-            "zone_id": "atrium_floor",
+            "zone_id": "AF",
             "zone": "Atrium Floor (the Stack Room)",
             "text": "To the Atrium"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Grand stair",
             "text": "To the Grand stair"
           }
@@ -392,7 +392,7 @@
         }
       },
       {
-        "id": "reading_room",
+        "id": "RR",
         "name": "Reading Room",
         "walk_order": 2,
         "scene_feature": "Long oak tables, green lamps, tall windows.",
@@ -425,14 +425,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "atrium_floor",
+            "zone_id": "AF",
             "zone": "Atrium Floor (the Stack Room)",
             "text": "A slow patient scraping from behind the barricade."
           }
         ],
         "exits": [
           {
-            "zone_id": "atrium_floor",
+            "zone_id": "AF",
             "zone": "Atrium Floor (the Stack Room)",
             "text": "To the Atrium"
           }
@@ -457,7 +457,7 @@
         }
       },
       {
-        "id": "atrium_floor",
+        "id": "AF",
         "name": "Atrium Floor (the Stack Room)",
         "walk_order": 3,
         "scene_feature": "Black-and-white marble floor under a 61-foot skylight; five tiers of cast-iron balconies of books rise on every side.",
@@ -490,24 +490,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "entrance_hall",
+            "zone_id": "EH",
             "zone": "Entrance Hall (Mount Vernon Place)",
             "text": "Pages stirring on the marble as the draft lifts them."
           }
         ],
         "exits": [
           {
-            "zone_id": "entrance_hall",
+            "zone_id": "EH",
             "zone": "Entrance Hall (Mount Vernon Place)",
             "text": "To the Entrance Hall"
           },
           {
-            "zone_id": "reading_room",
+            "zone_id": "RR",
             "zone": "Reading Room",
             "text": "To the Reading Room"
           },
           {
-            "zone_id": "staff_workroom",
+            "zone_id": "SW",
             "zone": "Circulation and staff workroom",
             "text": "To the Staff workroom"
           }
@@ -532,7 +532,7 @@
         }
       },
       {
-        "id": "staff_workroom",
+        "id": "SW",
         "name": "Circulation and staff workroom",
         "walk_order": 4,
         "scene_feature": "A cataloguing desk, carts, a safe, the old card files.",
@@ -565,14 +565,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "atrium_floor",
+            "zone_id": "AF",
             "zone": "Atrium Floor (the Stack Room)",
             "text": "A tapping inside the card file, then a long hush."
           }
         ],
         "exits": [
           {
-            "zone_id": "atrium_floor",
+            "zone_id": "AF",
             "zone": "Atrium Floor (the Stack Room)",
             "text": "To the Atrium"
           }
@@ -597,7 +597,7 @@
         }
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Grand stair",
         "walk_order": 5,
         "scene_feature": "A stone stair with an iron rail curving up to Level 2.",
@@ -630,19 +630,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "entrance_hall",
+            "zone_id": "EH",
             "zone": "Entrance Hall (Mount Vernon Place)",
             "text": "The soft pat of something falling from the balcony above."
           }
         ],
         "exits": [
           {
-            "zone_id": "entrance_hall",
+            "zone_id": "EH",
             "zone": "Entrance Hall (Mount Vernon Place)",
             "text": "To the Entrance Hall"
           },
           {
-            "zone_id": "stairs2",
+            "zone_id": "STAI",
             "zone": "Stair landing, Level 2",
             "text": "To the Level 2 landing"
           }
@@ -667,7 +667,7 @@
         }
       },
       {
-        "id": "leakin_hall",
+        "id": "LH",
         "name": "Leakin Hall",
         "walk_order": 6,
         "scene_feature": "A long hall of chairs and portraits used for lectures and receptions.",
@@ -700,19 +700,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "stack_balconies",
+            "zone_id": "SB",
             "zone": "Stack balconies (tiers 2-3)",
             "text": "The faint murmur of the atrium through the floor."
           }
         ],
         "exits": [
           {
-            "zone_id": "stack_balconies",
+            "zone_id": "SB",
             "zone": "Stack balconies (tiers 2-3)",
             "text": "To the Stack balconies"
           },
           {
-            "zone_id": "stairs2",
+            "zone_id": "STAI",
             "zone": "Stair landing, Level 2",
             "text": "To the Level 2 landing"
           }
@@ -737,7 +737,7 @@
         }
       },
       {
-        "id": "stack_balconies",
+        "id": "SB",
         "name": "Stack balconies (tiers 2-3)",
         "walk_order": 7,
         "scene_feature": "Narrow iron walkways around the open atrium; shelves of bound volumes to the ceiling.",
@@ -770,24 +770,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "friedheim_library",
+            "zone_id": "FL",
             "zone": "Arthur Friedheim Library (music)",
             "text": "The iron floor of the balcony rings under unseen footsteps below."
           }
         ],
         "exits": [
           {
-            "zone_id": "friedheim_library",
+            "zone_id": "FL",
             "zone": "Arthur Friedheim Library (music)",
             "text": "To the Friedheim Library"
           },
           {
-            "zone_id": "leakin_hall",
+            "zone_id": "LH",
             "zone": "Leakin Hall",
             "text": "To the Leakin Hall"
           },
           {
-            "zone_id": "stairs2",
+            "zone_id": "STAI",
             "zone": "Stair landing, Level 2",
             "text": "To the Level 2 landing"
           }
@@ -812,7 +812,7 @@
         }
       },
       {
-        "id": "friedheim_library",
+        "id": "FL",
         "name": "Arthur Friedheim Library (music)",
         "walk_order": 8,
         "scene_feature": "Scores, listening carrels and a locked piano room.",
@@ -845,14 +845,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "stack_balconies",
+            "zone_id": "SB",
             "zone": "Stack balconies (tiers 2-3)",
             "text": "A low tuneless humming from behind the half-open door."
           }
         ],
         "exits": [
           {
-            "zone_id": "stack_balconies",
+            "zone_id": "SB",
             "zone": "Stack balconies (tiers 2-3)",
             "text": "To the Stack balconies"
           }
@@ -877,7 +877,7 @@
         }
       },
       {
-        "id": "stairs2",
+        "id": "STAI",
         "name": "Stair landing, Level 2",
         "walk_order": 9,
         "scene_feature": "Landing above the entrance hall, facing the atrium.",
@@ -910,34 +910,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "leakin_hall",
+            "zone_id": "LH",
             "zone": "Leakin Hall",
             "text": "A soft shuffling as the crowd below shifts."
           }
         ],
         "exits": [
           {
-            "zone_id": "leakin_hall",
+            "zone_id": "LH",
             "zone": "Leakin Hall",
             "text": "To the Leakin Hall"
           },
           {
-            "zone_id": "restrooms",
+            "zone_id": "RES",
             "zone": "Restrooms",
             "text": "To the Restrooms"
           },
           {
-            "zone_id": "stack_balconies",
+            "zone_id": "SB",
             "zone": "Stack balconies (tiers 2-3)",
             "text": "To the Stack balconies"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Grand stair",
             "text": "To the Grand stair"
           },
           {
-            "zone_id": "stairs3",
+            "zone_id": "STAIR",
             "zone": "Top stair landing",
             "text": "To the Top stair landing"
           }
@@ -962,7 +962,7 @@
         }
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "walk_order": 10,
         "scene_feature": "Two restrooms and a drinking fountain.",
@@ -995,14 +995,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "stairs2",
+            "zone_id": "STAI",
             "zone": "Stair landing, Level 2",
             "text": "A quiet knocking from the farthest stall."
           }
         ],
         "exits": [
           {
-            "zone_id": "stairs2",
+            "zone_id": "STAI",
             "zone": "Stair landing, Level 2",
             "text": "To the Level 2 landing"
           }
@@ -1027,7 +1027,7 @@
         }
       },
       {
-        "id": "upper_balconies",
+        "id": "UB",
         "name": "Upper balconies (tiers 4-5)",
         "walk_order": 11,
         "scene_feature": "The topmost iron walkways beside the skylight; stifling and dim.",
@@ -1060,19 +1060,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "skylight_catwalk",
+            "zone_id": "SC",
             "zone": "Skylight catwalk",
             "text": "The skylight ticking as it heats."
           }
         ],
         "exits": [
           {
-            "zone_id": "skylight_catwalk",
+            "zone_id": "SC",
             "zone": "Skylight catwalk",
             "text": "To the Skylight catwalk"
           },
           {
-            "zone_id": "stairs3",
+            "zone_id": "STAIR",
             "zone": "Top stair landing",
             "text": "To the Top stair landing"
           }
@@ -1097,7 +1097,7 @@
         }
       },
       {
-        "id": "skylight_catwalk",
+        "id": "SC",
         "name": "Skylight catwalk",
         "walk_order": 12,
         "scene_feature": "A service catwalk under the glass roof, a roof hatch to the leads.",
@@ -1130,14 +1130,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "upper_balconies",
+            "zone_id": "UB",
             "zone": "Upper balconies (tiers 4-5)",
             "text": "Pigeons shuffling in the ironwork."
           }
         ],
         "exits": [
           {
-            "zone_id": "upper_balconies",
+            "zone_id": "UB",
             "zone": "Upper balconies (tiers 4-5)",
             "text": "To the Upper balconies"
           }
@@ -1162,7 +1162,7 @@
         }
       },
       {
-        "id": "stairs3",
+        "id": "STAIR",
         "name": "Top stair landing",
         "walk_order": 13,
         "scene_feature": "A cramped iron stair up to the topmost tier.",
@@ -1195,19 +1195,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "stairs2",
+            "zone_id": "STAI",
             "zone": "Stair landing, Level 2",
             "text": "A bell-like ring of iron from below."
           }
         ],
         "exits": [
           {
-            "zone_id": "stairs2",
+            "zone_id": "STAI",
             "zone": "Stair landing, Level 2",
             "text": "To the Level 2 landing"
           },
           {
-            "zone_id": "upper_balconies",
+            "zone_id": "UB",
             "zone": "Upper balconies (tiers 4-5)",
             "text": "To the Upper balconies"
           }
@@ -1244,11 +1244,11 @@
         "w": 1720,
         "h": 330,
         "zones": [
-          "reading_room",
-          "atrium_floor",
-          "staff_workroom",
-          "entrance_hall",
-          "stairs"
+          "RR",
+          "AF",
+          "SW",
+          "EH",
+          "STA"
         ]
       },
       {
@@ -1259,11 +1259,11 @@
         "w": 1720,
         "h": 330,
         "zones": [
-          "leakin_hall",
-          "stack_balconies",
-          "friedheim_library",
-          "stairs2",
-          "restrooms"
+          "LH",
+          "SB",
+          "FL",
+          "STAI",
+          "RES"
         ]
       },
       {
@@ -1274,9 +1274,9 @@
         "w": 1720,
         "h": 330,
         "zones": [
-          "upper_balconies",
-          "skylight_catwalk",
-          "stairs3"
+          "UB",
+          "SC",
+          "STAIR"
         ]
       }
     ],

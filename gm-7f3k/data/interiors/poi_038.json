@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_038",
   "title": "Historic ships at Inner Harbor (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Historic ships at Inner Harbor (interior)",
     "zones": [
       {
-        "id": "pier_entrance",
+        "id": "PE",
         "name": "Pier entrance (Inner Harbor)",
         "scene_feature": "The promenade gate and a banner of the fleet.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "harbor_water",
+        "id": "HW",
         "name": "Harbor water",
         "scene_feature": "Black water, drifting trash, pilings and a bobbing bumper.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "lightship_chesapeake",
+        "id": "LC",
         "name": "Lightship Chesapeake",
         "scene_feature": "Red-hulled lightship: big lantern mast, crew bunks, engine room and a long iron deck.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "lighthouse",
+        "id": "LIG",
         "name": "Seven Foot Knoll Lighthouse",
         "scene_feature": "A small red screwpile lighthouse: tight stair, lamp room and a ring of windows.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "taney_deck",
+        "id": "TD",
         "name": "USCGC Taney, decks and bridge",
         "scene_feature": "A grey cutter with a bridge, gun mounts and a long weather deck.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "taney_below",
+        "id": "TB",
         "name": "USCGC Taney, below decks",
         "scene_feature": "Mess, berths, a radio room and the engine room behind heavy doors.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "pier_walk",
+        "id": "PW",
         "name": "Pier promenade",
         "scene_feature": "Wooden planks, bollards, cleats, benches and tourist signs.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "constellation_deck",
+        "id": "CD",
         "name": "USS Constellation, spar deck",
         "scene_feature": "Wooden deck, masts and rigging, cannons on carriages and a skylight hatch.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "gun_deck",
+        "id": "GD",
         "name": "USS Constellation, gun deck",
         "scene_feature": "Low beams, rows of cannon, hammock hooks; dark with sun-slits from the ports.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "berth_deck",
+        "id": "BD",
         "name": "USS Constellation, berth deck",
         "scene_feature": "Crew spaces, cabins and a long wooden ramp down.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "hold",
+        "id": "HOL",
         "name": "USS Constellation, hold",
         "scene_feature": "Ballast, barrels and black bilge water.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "ticket_office",
+        "id": "TO",
         "name": "Ticket office and gift shop",
         "scene_feature": "A small waterfront shed: turnstile, souvenirs and a cash box.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "harbor_plaza",
+        "id": "HP",
         "name": "Harbor plaza",
         "scene_feature": "Open brick plaza with kiosks, a dead fountain and abandoned strollers.",
         "layout": {
@@ -232,60 +232,60 @@
     ],
     "edges": [
       [
-        "pier_entrance",
-        "ticket_office"
+        "PE",
+        "TO"
       ],
       [
-        "pier_entrance",
-        "harbor_plaza"
+        "PE",
+        "HP"
       ],
       [
-        "pier_entrance",
-        "constellation_deck"
+        "PE",
+        "CD"
       ],
       [
-        "pier_walk",
-        "taney_deck"
+        "PW",
+        "TD"
       ],
       [
-        "pier_walk",
-        "lightship_chesapeake"
+        "PW",
+        "LC"
       ],
       [
-        "pier_walk",
-        "lighthouse"
+        "PW",
+        "LIG"
       ],
       [
-        "constellation_deck",
-        "gun_deck"
+        "CD",
+        "GD"
       ],
       [
-        "gun_deck",
-        "berth_deck"
+        "GD",
+        "BD"
       ],
       [
-        "berth_deck",
-        "hold"
+        "BD",
+        "HOL"
       ],
       [
-        "taney_deck",
-        "taney_below"
+        "TD",
+        "TB"
       ],
       [
-        "taney_deck",
-        "lighthouse"
+        "TD",
+        "LIG"
       ],
       [
-        "lighthouse",
-        "lightship_chesapeake"
+        "LIG",
+        "LC"
       ],
       [
-        "pier_walk",
-        "constellation_deck"
+        "PW",
+        "CD"
       ],
       [
-        "lightship_chesapeake",
-        "harbor_water"
+        "LC",
+        "HW"
       ]
     ],
     "clocks": {
@@ -321,12 +321,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_038",
     "title": "Historic ships at Inner Harbor (interior)",
     "zones": [
       {
-        "id": "pier_entrance",
+        "id": "PE",
         "name": "Pier entrance (Inner Harbor)",
         "walk_order": 1,
         "scene_feature": "The promenade gate and a banner of the fleet.",
@@ -359,24 +359,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "constellation_deck",
+            "zone_id": "CD",
             "zone": "USS Constellation, spar deck",
             "text": "Rigging taps against a mast somewhere."
           }
         ],
         "exits": [
           {
-            "zone_id": "constellation_deck",
+            "zone_id": "CD",
             "zone": "USS Constellation, spar deck",
             "text": "Through to USS Constellation"
           },
           {
-            "zone_id": "harbor_plaza",
+            "zone_id": "HP",
             "zone": "Harbor plaza",
             "text": "Through to Harbor plaza"
           },
           {
-            "zone_id": "ticket_office",
+            "zone_id": "TO",
             "zone": "Ticket office and gift shop",
             "text": "Through to Ticket office and"
           }
@@ -401,7 +401,7 @@
         }
       },
       {
-        "id": "ticket_office",
+        "id": "TO",
         "name": "Ticket office and gift shop",
         "walk_order": 2,
         "scene_feature": "A small waterfront shed: turnstile, souvenirs and a cash box.",
@@ -434,14 +434,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "pier_entrance",
+            "zone_id": "PE",
             "zone": "Pier entrance (Inner Harbor)",
             "text": "Static crackles and fades."
           }
         ],
         "exits": [
           {
-            "zone_id": "pier_entrance",
+            "zone_id": "PE",
             "zone": "Pier entrance (Inner Harbor)",
             "text": "Through to Pier entrance"
           }
@@ -466,7 +466,7 @@
         }
       },
       {
-        "id": "harbor_plaza",
+        "id": "HP",
         "name": "Harbor plaza",
         "walk_order": 3,
         "scene_feature": "Open brick plaza with kiosks, a dead fountain and abandoned strollers.",
@@ -499,14 +499,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "pier_entrance",
+            "zone_id": "PE",
             "zone": "Pier entrance (Inner Harbor)",
             "text": "Seagulls cry over the water."
           }
         ],
         "exits": [
           {
-            "zone_id": "pier_entrance",
+            "zone_id": "PE",
             "zone": "Pier entrance (Inner Harbor)",
             "text": "Through to Pier entrance"
           }
@@ -531,7 +531,7 @@
         }
       },
       {
-        "id": "pier_walk",
+        "id": "PW",
         "name": "Pier promenade",
         "walk_order": 4,
         "scene_feature": "Wooden planks, bollards, cleats, benches and tourist signs.",
@@ -564,29 +564,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "constellation_deck",
+            "zone_id": "CD",
             "zone": "USS Constellation, spar deck",
             "text": "Hulls groan against their lines."
           }
         ],
         "exits": [
           {
-            "zone_id": "constellation_deck",
+            "zone_id": "CD",
             "zone": "USS Constellation, spar deck",
             "text": "Through to USS Constellation"
           },
           {
-            "zone_id": "lighthouse",
+            "zone_id": "LIG",
             "zone": "Seven Foot Knoll Lighthouse",
             "text": "Through to Seven Foot Knoll"
           },
           {
-            "zone_id": "lightship_chesapeake",
+            "zone_id": "LC",
             "zone": "Lightship Chesapeake",
             "text": "Through to Lightship Chesapeake"
           },
           {
-            "zone_id": "taney_deck",
+            "zone_id": "TD",
             "zone": "USCGC Taney, decks and bridge",
             "text": "Through to USCGC Taney"
           }
@@ -611,7 +611,7 @@
         }
       },
       {
-        "id": "constellation_deck",
+        "id": "CD",
         "name": "USS Constellation, spar deck",
         "walk_order": 5,
         "scene_feature": "Wooden deck, masts and rigging, cannons on carriages and a skylight hatch.",
@@ -644,24 +644,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "gun_deck",
+            "zone_id": "GD",
             "zone": "USS Constellation, gun deck",
             "text": "A faint knocking from below decks."
           }
         ],
         "exits": [
           {
-            "zone_id": "gun_deck",
+            "zone_id": "GD",
             "zone": "USS Constellation, gun deck",
             "text": "Through to USS Constellation"
           },
           {
-            "zone_id": "pier_entrance",
+            "zone_id": "PE",
             "zone": "Pier entrance (Inner Harbor)",
             "text": "Through to Pier entrance"
           },
           {
-            "zone_id": "pier_walk",
+            "zone_id": "PW",
             "zone": "Pier promenade",
             "text": "Through to Pier promenade"
           }
@@ -686,7 +686,7 @@
         }
       },
       {
-        "id": "gun_deck",
+        "id": "GD",
         "name": "USS Constellation, gun deck",
         "walk_order": 6,
         "scene_feature": "Low beams, rows of cannon, hammock hooks; dark with sun-slits from the ports.",
@@ -719,19 +719,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "berth_deck",
+            "zone_id": "BD",
             "zone": "USS Constellation, berth deck",
             "text": "The hammocks swing, creaking, though there is no wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "berth_deck",
+            "zone_id": "BD",
             "zone": "USS Constellation, berth deck",
             "text": "Through to USS Constellation"
           },
           {
-            "zone_id": "constellation_deck",
+            "zone_id": "CD",
             "zone": "USS Constellation, spar deck",
             "text": "Through to USS Constellation"
           }
@@ -756,7 +756,7 @@
         }
       },
       {
-        "id": "berth_deck",
+        "id": "BD",
         "name": "USS Constellation, berth deck",
         "walk_order": 7,
         "scene_feature": "Crew spaces, cabins and a long wooden ramp down.",
@@ -789,19 +789,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "gun_deck",
+            "zone_id": "GD",
             "zone": "USS Constellation, gun deck",
             "text": "The tick of a clock behind the cabin door."
           }
         ],
         "exits": [
           {
-            "zone_id": "gun_deck",
+            "zone_id": "GD",
             "zone": "USS Constellation, gun deck",
             "text": "Through to USS Constellation"
           },
           {
-            "zone_id": "hold",
+            "zone_id": "HOL",
             "zone": "USS Constellation, hold",
             "text": "Through to USS Constellation"
           }
@@ -826,7 +826,7 @@
         }
       },
       {
-        "id": "hold",
+        "id": "HOL",
         "name": "USS Constellation, hold",
         "walk_order": 8,
         "scene_feature": "Ballast, barrels and black bilge water.",
@@ -859,14 +859,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "berth_deck",
+            "zone_id": "BD",
             "zone": "USS Constellation, berth deck",
             "text": "Water gurgles in the bilge."
           }
         ],
         "exits": [
           {
-            "zone_id": "berth_deck",
+            "zone_id": "BD",
             "zone": "USS Constellation, berth deck",
             "text": "Through to USS Constellation"
           }
@@ -891,7 +891,7 @@
         }
       },
       {
-        "id": "lightship_chesapeake",
+        "id": "LC",
         "name": "Lightship Chesapeake",
         "walk_order": 9,
         "scene_feature": "Red-hulled lightship: big lantern mast, crew bunks, engine room and a long iron deck.",
@@ -924,24 +924,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "harbor_water",
+            "zone_id": "HW",
             "zone": "Harbor water",
             "text": "The big bell stirs in the wind, but does not ring."
           }
         ],
         "exits": [
           {
-            "zone_id": "harbor_water",
+            "zone_id": "HW",
             "zone": "Harbor water",
             "text": "Through to Harbor water"
           },
           {
-            "zone_id": "lighthouse",
+            "zone_id": "LIG",
             "zone": "Seven Foot Knoll Lighthouse",
             "text": "Through to Seven Foot Knoll"
           },
           {
-            "zone_id": "pier_walk",
+            "zone_id": "PW",
             "zone": "Pier promenade",
             "text": "Through to Pier promenade"
           }
@@ -966,7 +966,7 @@
         }
       },
       {
-        "id": "lighthouse",
+        "id": "LIG",
         "name": "Seven Foot Knoll Lighthouse",
         "walk_order": 10,
         "scene_feature": "A small red screwpile lighthouse: tight stair, lamp room and a ring of windows.",
@@ -999,24 +999,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "lightship_chesapeake",
+            "zone_id": "LC",
             "zone": "Lightship Chesapeake",
             "text": "Wind whistles in the crack of the lantern glass."
           }
         ],
         "exits": [
           {
-            "zone_id": "lightship_chesapeake",
+            "zone_id": "LC",
             "zone": "Lightship Chesapeake",
             "text": "Through to Lightship Chesapeake"
           },
           {
-            "zone_id": "pier_walk",
+            "zone_id": "PW",
             "zone": "Pier promenade",
             "text": "Through to Pier promenade"
           },
           {
-            "zone_id": "taney_deck",
+            "zone_id": "TD",
             "zone": "USCGC Taney, decks and bridge",
             "text": "Through to USCGC Taney"
           }
@@ -1041,7 +1041,7 @@
         }
       },
       {
-        "id": "taney_deck",
+        "id": "TD",
         "name": "USCGC Taney, decks and bridge",
         "walk_order": 11,
         "scene_feature": "A grey cutter with a bridge, gun mounts and a long weather deck.",
@@ -1074,24 +1074,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "lighthouse",
+            "zone_id": "LIG",
             "zone": "Seven Foot Knoll Lighthouse",
             "text": "Scratching on metal below the deck."
           }
         ],
         "exits": [
           {
-            "zone_id": "lighthouse",
+            "zone_id": "LIG",
             "zone": "Seven Foot Knoll Lighthouse",
             "text": "Through to Seven Foot Knoll"
           },
           {
-            "zone_id": "pier_walk",
+            "zone_id": "PW",
             "zone": "Pier promenade",
             "text": "Through to Pier promenade"
           },
           {
-            "zone_id": "taney_below",
+            "zone_id": "TB",
             "zone": "USCGC Taney, below decks",
             "text": "Through to USCGC Taney"
           }
@@ -1116,7 +1116,7 @@
         }
       },
       {
-        "id": "taney_below",
+        "id": "TB",
         "name": "USCGC Taney, below decks",
         "walk_order": 12,
         "scene_feature": "Mess, berths, a radio room and the engine room behind heavy doors.",
@@ -1149,14 +1149,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "taney_deck",
+            "zone_id": "TD",
             "zone": "USCGC Taney, decks and bridge",
             "text": "Something large shifts in the engine room."
           }
         ],
         "exits": [
           {
-            "zone_id": "taney_deck",
+            "zone_id": "TD",
             "zone": "USCGC Taney, decks and bridge",
             "text": "Through to USCGC Taney"
           }
@@ -1181,7 +1181,7 @@
         }
       },
       {
-        "id": "harbor_water",
+        "id": "HW",
         "name": "Harbor water",
         "walk_order": 13,
         "scene_feature": "Black water, drifting trash, pilings and a bobbing bumper.",
@@ -1214,14 +1214,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lightship_chesapeake",
+            "zone_id": "LC",
             "zone": "Lightship Chesapeake",
             "text": "Something knocks against a piling."
           }
         ],
         "exits": [
           {
-            "zone_id": "lightship_chesapeake",
+            "zone_id": "LC",
             "zone": "Lightship Chesapeake",
             "text": "Through to Lightship Chesapeake"
           }
@@ -1258,19 +1258,19 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "harbor_water",
-          "lightship_chesapeake",
-          "lighthouse",
-          "taney_deck",
-          "taney_below",
-          "pier_walk",
-          "constellation_deck",
-          "gun_deck",
-          "berth_deck",
-          "hold",
-          "ticket_office",
-          "pier_entrance",
-          "harbor_plaza"
+          "HW",
+          "LC",
+          "LIG",
+          "TD",
+          "TB",
+          "PW",
+          "CD",
+          "GD",
+          "BD",
+          "HOL",
+          "TO",
+          "PE",
+          "HP"
         ]
       }
     ],

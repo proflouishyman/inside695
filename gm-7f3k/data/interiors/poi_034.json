@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_034",
   "title": "B&O Railroad Museum (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "B&O Railroad Museum (interior)",
     "zones": [
       {
-        "id": "parking_lot",
+        "id": "PL",
         "name": "Visitor parking lot",
         "scene_feature": "Wide lot with scattered cars, rail signals on display and a chain-link fence.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "platform_3",
+        "id": "PLA3",
         "name": "Platform 3",
         "scene_feature": "Open platform with a dynamometer car, a WWII troop car and a rusted siding.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "platform_1",
+        "id": "PLA1",
         "name": "Platform 1",
         "scene_feature": "Long platform: refrigerated freight car, caboose and a china dining car, track in the weeds.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "model_galleries",
+        "id": "MG",
         "name": "Gallery wing: models, Time, Underground Railroad",
         "scene_feature": "Narrow galleries off the entrance: the Smithsonian model trains, the standardization of time, the Underground Railroad exhibit and a model train gallery.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "gift_entrance",
+        "id": "GE",
         "name": "Entrance and gift shop",
         "scene_feature": "Brick entrance hall with the gift shop, information desk and a photo booth.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "rh_west",
+        "id": "RW",
         "name": "Roundhouse west bays",
         "scene_feature": "Civil War locomotive bays and the first American locomotives, dim under the dome.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "turntable",
+        "id": "TUR",
         "name": "Roundhouse turntable",
         "scene_feature": "The great turntable at the center of the round dome; rails fan out in all directions.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "rh_east",
+        "id": "RE",
         "name": "Roundhouse east bays",
         "scene_feature": "Historic train interiors: dining car, sleeper, coach, a cold stove.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "passenger_car_shops",
+        "id": "PCS",
         "name": "Passenger car shops",
         "scene_feature": "Long open shop sheds with locomotives, inspection pits and tool racks.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "platform_2",
+        "id": "PLA2",
         "name": "Platform 2 and train ride",
         "scene_feature": "Angled platform and a small ride train; rails run off east toward the loop.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "pavilion_scale_layouts",
+        "id": "PSL",
         "name": "Pavilion and G-scale layout",
         "scene_feature": "Outdoor pavilion, picnic tables, and a model railroad garden.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "classroom_cafe",
+        "id": "CC",
         "name": "Classrooms and cafe",
         "scene_feature": "Brick building with cafe counter, classrooms and restrooms.",
         "layout": {
@@ -215,84 +215,84 @@
     ],
     "edges": [
       [
-        "parking_lot",
-        "gift_entrance"
+        "PL",
+        "GE"
       ],
       [
-        "parking_lot",
-        "platform_1"
+        "PL",
+        "PLA1"
       ],
       [
-        "parking_lot",
-        "platform_3"
+        "PL",
+        "PLA3"
       ],
       [
-        "gift_entrance",
-        "model_galleries"
+        "GE",
+        "MG"
       ],
       [
-        "gift_entrance",
-        "rh_west"
+        "GE",
+        "RW"
       ],
       [
-        "model_galleries",
-        "rh_west"
+        "MG",
+        "RW"
       ],
       [
-        "rh_west",
-        "turntable"
+        "RW",
+        "TUR"
       ],
       [
-        "turntable",
-        "rh_east"
+        "TUR",
+        "RE"
       ],
       [
-        "platform_1",
-        "model_galleries"
+        "PLA1",
+        "MG"
       ],
       [
-        "platform_1",
-        "turntable"
+        "PLA1",
+        "TUR"
       ],
       [
-        "platform_1",
-        "platform_3"
+        "PLA1",
+        "PLA3"
       ],
       [
-        "platform_1",
-        "rh_east"
+        "PLA1",
+        "RE"
       ],
       [
-        "platform_1",
-        "platform_2"
+        "PLA1",
+        "PLA2"
       ],
       [
-        "platform_1",
-        "passenger_car_shops"
+        "PLA1",
+        "PCS"
       ],
       [
-        "rh_east",
-        "platform_2"
+        "RE",
+        "PLA2"
       ],
       [
-        "rh_east",
-        "pavilion_scale_layouts"
+        "RE",
+        "PSL"
       ],
       [
-        "platform_2",
-        "pavilion_scale_layouts"
+        "PLA2",
+        "PSL"
       ],
       [
-        "platform_2",
-        "classroom_cafe"
+        "PLA2",
+        "CC"
       ],
       [
-        "platform_2",
-        "passenger_car_shops"
+        "PLA2",
+        "PCS"
       ],
       [
-        "pavilion_scale_layouts",
-        "classroom_cafe"
+        "PSL",
+        "CC"
       ]
     ],
     "clocks": {
@@ -328,12 +328,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_034",
     "title": "B&O Railroad Museum (interior)",
     "zones": [
       {
-        "id": "parking_lot",
+        "id": "PL",
         "name": "Visitor parking lot",
         "walk_order": 1,
         "scene_feature": "Wide lot with scattered cars, rail signals on display and a chain-link fence.",
@@ -358,24 +358,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "gift_entrance",
+            "zone_id": "GE",
             "zone": "Entrance and gift shop",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "gift_entrance",
+            "zone_id": "GE",
             "zone": "Entrance and gift shop",
             "text": "To the entrance hall"
           },
           {
-            "zone_id": "platform_1",
+            "zone_id": "PLA1",
             "zone": "Platform 1",
             "text": "To Platform 1"
           },
           {
-            "zone_id": "platform_3",
+            "zone_id": "PLA3",
             "zone": "Platform 3",
             "text": "To Platform 3"
           }
@@ -400,7 +400,7 @@
         }
       },
       {
-        "id": "gift_entrance",
+        "id": "GE",
         "name": "Entrance and gift shop",
         "walk_order": 2,
         "scene_feature": "Brick entrance hall with the gift shop, information desk and a photo booth.",
@@ -425,24 +425,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "model_galleries",
+            "zone_id": "MG",
             "zone": "Gallery wing: models, Time, Underground Railroad",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "model_galleries",
+            "zone_id": "MG",
             "zone": "Gallery wing: models, Time, Underground Railroad",
             "text": "To the gallery wing"
           },
           {
-            "zone_id": "parking_lot",
+            "zone_id": "PL",
             "zone": "Visitor parking lot",
             "text": "To the parking lot"
           },
           {
-            "zone_id": "rh_west",
+            "zone_id": "RW",
             "zone": "Roundhouse west bays",
             "text": "To the west roundhouse"
           }
@@ -467,7 +467,7 @@
         }
       },
       {
-        "id": "model_galleries",
+        "id": "MG",
         "name": "Gallery wing: models, Time, Underground Railroad",
         "walk_order": 3,
         "scene_feature": "Narrow galleries off the entrance: the Smithsonian model trains, the standardization of time, the Underground Railroad exhibit and a model train gallery.",
@@ -492,24 +492,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "gift_entrance",
+            "zone_id": "GE",
             "zone": "Entrance and gift shop",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "gift_entrance",
+            "zone_id": "GE",
             "zone": "Entrance and gift shop",
             "text": "To the entrance hall"
           },
           {
-            "zone_id": "platform_1",
+            "zone_id": "PLA1",
             "zone": "Platform 1",
             "text": "To Platform 1"
           },
           {
-            "zone_id": "rh_west",
+            "zone_id": "RW",
             "zone": "Roundhouse west bays",
             "text": "To the west roundhouse"
           }
@@ -534,7 +534,7 @@
         }
       },
       {
-        "id": "rh_west",
+        "id": "RW",
         "name": "Roundhouse west bays",
         "walk_order": 4,
         "scene_feature": "Civil War locomotive bays and the first American locomotives, dim under the dome.",
@@ -559,24 +559,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "gift_entrance",
+            "zone_id": "GE",
             "zone": "Entrance and gift shop",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "gift_entrance",
+            "zone_id": "GE",
             "zone": "Entrance and gift shop",
             "text": "To the entrance hall"
           },
           {
-            "zone_id": "model_galleries",
+            "zone_id": "MG",
             "zone": "Gallery wing: models, Time, Underground Railroad",
             "text": "To the gallery wing"
           },
           {
-            "zone_id": "turntable",
+            "zone_id": "TUR",
             "zone": "Roundhouse turntable",
             "text": "To the turntable"
           }
@@ -601,7 +601,7 @@
         }
       },
       {
-        "id": "turntable",
+        "id": "TUR",
         "name": "Roundhouse turntable",
         "walk_order": 5,
         "scene_feature": "The great turntable at the center of the round dome; rails fan out in all directions.",
@@ -626,24 +626,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "platform_1",
+            "zone_id": "PLA1",
             "zone": "Platform 1",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "platform_1",
+            "zone_id": "PLA1",
             "zone": "Platform 1",
             "text": "To Platform 1"
           },
           {
-            "zone_id": "rh_east",
+            "zone_id": "RE",
             "zone": "Roundhouse east bays",
             "text": "To the east roundhouse"
           },
           {
-            "zone_id": "rh_west",
+            "zone_id": "RW",
             "zone": "Roundhouse west bays",
             "text": "To the west roundhouse"
           }
@@ -668,7 +668,7 @@
         }
       },
       {
-        "id": "rh_east",
+        "id": "RE",
         "name": "Roundhouse east bays",
         "walk_order": 6,
         "scene_feature": "Historic train interiors: dining car, sleeper, coach, a cold stove.",
@@ -693,29 +693,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "pavilion_scale_layouts",
+            "zone_id": "PSL",
             "zone": "Pavilion and G-scale layout",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "pavilion_scale_layouts",
+            "zone_id": "PSL",
             "zone": "Pavilion and G-scale layout",
             "text": "To the pavilion"
           },
           {
-            "zone_id": "platform_1",
+            "zone_id": "PLA1",
             "zone": "Platform 1",
             "text": "To Platform 1"
           },
           {
-            "zone_id": "platform_2",
+            "zone_id": "PLA2",
             "zone": "Platform 2 and train ride",
             "text": "To Platform 2"
           },
           {
-            "zone_id": "turntable",
+            "zone_id": "TUR",
             "zone": "Roundhouse turntable",
             "text": "To the turntable"
           }
@@ -740,7 +740,7 @@
         }
       },
       {
-        "id": "platform_1",
+        "id": "PLA1",
         "name": "Platform 1",
         "walk_order": 7,
         "scene_feature": "Long platform: refrigerated freight car, caboose and a china dining car, track in the weeds.",
@@ -765,44 +765,44 @@
         ],
         "sounds": [
           {
-            "zone_id": "model_galleries",
+            "zone_id": "MG",
             "zone": "Gallery wing: models, Time, Underground Railroad",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "model_galleries",
+            "zone_id": "MG",
             "zone": "Gallery wing: models, Time, Underground Railroad",
             "text": "To the gallery wing"
           },
           {
-            "zone_id": "parking_lot",
+            "zone_id": "PL",
             "zone": "Visitor parking lot",
             "text": "To the parking lot"
           },
           {
-            "zone_id": "passenger_car_shops",
+            "zone_id": "PCS",
             "zone": "Passenger car shops",
             "text": "To the car shops"
           },
           {
-            "zone_id": "platform_2",
+            "zone_id": "PLA2",
             "zone": "Platform 2 and train ride",
             "text": "To Platform 2"
           },
           {
-            "zone_id": "platform_3",
+            "zone_id": "PLA3",
             "zone": "Platform 3",
             "text": "To Platform 3"
           },
           {
-            "zone_id": "rh_east",
+            "zone_id": "RE",
             "zone": "Roundhouse east bays",
             "text": "To the east roundhouse"
           },
           {
-            "zone_id": "turntable",
+            "zone_id": "TUR",
             "zone": "Roundhouse turntable",
             "text": "To the turntable"
           }
@@ -827,7 +827,7 @@
         }
       },
       {
-        "id": "platform_3",
+        "id": "PLA3",
         "name": "Platform 3",
         "walk_order": 8,
         "scene_feature": "Open platform with a dynamometer car, a WWII troop car and a rusted siding.",
@@ -852,19 +852,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "parking_lot",
+            "zone_id": "PL",
             "zone": "Visitor parking lot",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "parking_lot",
+            "zone_id": "PL",
             "zone": "Visitor parking lot",
             "text": "To the parking lot"
           },
           {
-            "zone_id": "platform_1",
+            "zone_id": "PLA1",
             "zone": "Platform 1",
             "text": "To Platform 1"
           }
@@ -889,7 +889,7 @@
         }
       },
       {
-        "id": "platform_2",
+        "id": "PLA2",
         "name": "Platform 2 and train ride",
         "walk_order": 9,
         "scene_feature": "Angled platform and a small ride train; rails run off east toward the loop.",
@@ -914,34 +914,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "classroom_cafe",
+            "zone_id": "CC",
             "zone": "Classrooms and cafe",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "classroom_cafe",
+            "zone_id": "CC",
             "zone": "Classrooms and cafe",
             "text": "To the classrooms and cafe"
           },
           {
-            "zone_id": "passenger_car_shops",
+            "zone_id": "PCS",
             "zone": "Passenger car shops",
             "text": "To the car shops"
           },
           {
-            "zone_id": "pavilion_scale_layouts",
+            "zone_id": "PSL",
             "zone": "Pavilion and G-scale layout",
             "text": "To the pavilion"
           },
           {
-            "zone_id": "platform_1",
+            "zone_id": "PLA1",
             "zone": "Platform 1",
             "text": "To Platform 1"
           },
           {
-            "zone_id": "rh_east",
+            "zone_id": "RE",
             "zone": "Roundhouse east bays",
             "text": "To the east roundhouse"
           }
@@ -966,7 +966,7 @@
         }
       },
       {
-        "id": "passenger_car_shops",
+        "id": "PCS",
         "name": "Passenger car shops",
         "walk_order": 10,
         "scene_feature": "Long open shop sheds with locomotives, inspection pits and tool racks.",
@@ -991,19 +991,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "platform_1",
+            "zone_id": "PLA1",
             "zone": "Platform 1",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "platform_1",
+            "zone_id": "PLA1",
             "zone": "Platform 1",
             "text": "To Platform 1"
           },
           {
-            "zone_id": "platform_2",
+            "zone_id": "PLA2",
             "zone": "Platform 2 and train ride",
             "text": "To Platform 2"
           }
@@ -1028,7 +1028,7 @@
         }
       },
       {
-        "id": "pavilion_scale_layouts",
+        "id": "PSL",
         "name": "Pavilion and G-scale layout",
         "walk_order": 11,
         "scene_feature": "Outdoor pavilion, picnic tables, and a model railroad garden.",
@@ -1053,24 +1053,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "classroom_cafe",
+            "zone_id": "CC",
             "zone": "Classrooms and cafe",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "classroom_cafe",
+            "zone_id": "CC",
             "zone": "Classrooms and cafe",
             "text": "To the classrooms and cafe"
           },
           {
-            "zone_id": "platform_2",
+            "zone_id": "PLA2",
             "zone": "Platform 2 and train ride",
             "text": "To Platform 2"
           },
           {
-            "zone_id": "rh_east",
+            "zone_id": "RE",
             "zone": "Roundhouse east bays",
             "text": "To the east roundhouse"
           }
@@ -1095,7 +1095,7 @@
         }
       },
       {
-        "id": "classroom_cafe",
+        "id": "CC",
         "name": "Classrooms and cafe",
         "walk_order": 12,
         "scene_feature": "Brick building with cafe counter, classrooms and restrooms.",
@@ -1120,19 +1120,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "pavilion_scale_layouts",
+            "zone_id": "PSL",
             "zone": "Pavilion and G-scale layout",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "pavilion_scale_layouts",
+            "zone_id": "PSL",
             "zone": "Pavilion and G-scale layout",
             "text": "To the pavilion"
           },
           {
-            "zone_id": "platform_2",
+            "zone_id": "PLA2",
             "zone": "Platform 2 and train ride",
             "text": "To Platform 2"
           }
@@ -1169,18 +1169,18 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "parking_lot",
-          "platform_3",
-          "passenger_car_shops",
-          "platform_1",
-          "platform_2",
-          "model_galleries",
-          "rh_west",
-          "turntable",
-          "rh_east",
-          "pavilion_scale_layouts",
-          "classroom_cafe",
-          "gift_entrance"
+          "PL",
+          "PLA3",
+          "PCS",
+          "PLA1",
+          "PLA2",
+          "MG",
+          "RW",
+          "TUR",
+          "RE",
+          "PSL",
+          "CC",
+          "GE"
         ]
       }
     ],

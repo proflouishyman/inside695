@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_147",
   "title": "Broadway Pier water taxi stop (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Broadway Pier water taxi stop (interior)",
     "zones": [
       {
-        "id": "yard_lot",
+        "id": "YL",
         "name": "Broadway plaza",
         "scene_feature": "Brick plaza at the foot of Broadway, black lamp posts, a bike rack and tipped bar chairs.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "waterside",
+        "id": "WAT",
         "name": "Harbor edge",
         "scene_feature": "Green water against the bulkhead; things drift and bump under the pier.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "shed_a",
+        "id": "SHE",
         "name": "Floating docks",
         "scene_feature": "Floating docks on white posts; blue boats rock against the fenders.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "loading_apron",
+        "id": "LA",
         "name": "Pier head",
         "scene_feature": "Open brick pier end with bollards, a fish-cleaning table and a long view of the harbor.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "shed_b",
+        "id": "SB",
         "name": "Deckhand's boat",
         "scene_feature": "A moored taxi boat with a lit-by-candle cabin and a hand-lettered sign.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "signal_cabin",
+        "id": "SC",
         "name": "Dockmaster's shack",
         "scene_feature": "Cramped harbor shack: tide chart, radio set, lifejackets and a key board.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "yard_tracks",
+        "id": "YT",
         "name": "Thames Street strip",
         "scene_feature": "Cobbles lined with bar patios, shuttered doors and drifts of dormant dead.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "gatehouse",
+        "id": "GAT",
         "name": "Ticket kiosk",
         "scene_feature": "Little water-taxi kiosk: a route map, a dead card reader and a cash drawer.",
         "layout": {
@@ -147,40 +147,40 @@
     ],
     "edges": [
       [
-        "yard_lot",
-        "gatehouse"
+        "YL",
+        "GAT"
       ],
       [
-        "yard_lot",
-        "yard_tracks"
+        "YL",
+        "YT"
       ],
       [
-        "yard_tracks",
-        "loading_apron"
+        "YT",
+        "LA"
       ],
       [
-        "yard_tracks",
-        "shed_a"
+        "YT",
+        "SHE"
       ],
       [
-        "yard_tracks",
-        "shed_b"
+        "YT",
+        "SB"
       ],
       [
-        "yard_tracks",
-        "signal_cabin"
+        "YT",
+        "SC"
       ],
       [
-        "loading_apron",
-        "waterside"
+        "LA",
+        "WAT"
       ],
       [
-        "loading_apron",
-        "shed_a"
+        "LA",
+        "SHE"
       ],
       [
-        "loading_apron",
-        "shed_b"
+        "LA",
+        "SB"
       ]
     ],
     "clocks": {
@@ -216,12 +216,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_147",
     "title": "Broadway Pier water taxi stop (interior)",
     "zones": [
       {
-        "id": "yard_lot",
+        "id": "YL",
         "name": "Broadway plaza",
         "walk_order": 1,
         "scene_feature": "Brick plaza at the foot of Broadway, black lamp posts, a bike rack and tipped bar chairs.",
@@ -246,19 +246,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "gatehouse",
+            "zone_id": "GAT",
             "zone": "Ticket kiosk",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "gatehouse",
+            "zone_id": "GAT",
             "zone": "Ticket kiosk",
             "text": "Way to Ticket kiosk"
           },
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Thames Street strip",
             "text": "Way to Thames Street strip"
           }
@@ -283,7 +283,7 @@
         }
       },
       {
-        "id": "gatehouse",
+        "id": "GAT",
         "name": "Ticket kiosk",
         "walk_order": 2,
         "scene_feature": "Little water-taxi kiosk: a route map, a dead card reader and a cash drawer.",
@@ -308,14 +308,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_lot",
+            "zone_id": "YL",
             "zone": "Broadway plaza",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_lot",
+            "zone_id": "YL",
             "zone": "Broadway plaza",
             "text": "Way to Broadway plaza"
           }
@@ -340,7 +340,7 @@
         }
       },
       {
-        "id": "yard_tracks",
+        "id": "YT",
         "name": "Thames Street strip",
         "walk_order": 3,
         "scene_feature": "Cobbles lined with bar patios, shuttered doors and drifts of dormant dead.",
@@ -365,34 +365,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_lot",
+            "zone_id": "YL",
             "zone": "Broadway plaza",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_lot",
+            "zone_id": "YL",
             "zone": "Broadway plaza",
             "text": "Way to Broadway plaza"
           },
           {
-            "zone_id": "loading_apron",
+            "zone_id": "LA",
             "zone": "Pier head",
             "text": "Way to Pier head"
           },
           {
-            "zone_id": "shed_a",
+            "zone_id": "SHE",
             "zone": "Floating docks",
             "text": "Way to Floating docks"
           },
           {
-            "zone_id": "shed_b",
+            "zone_id": "SB",
             "zone": "Deckhand's boat",
             "text": "Way to Deckhand's boat"
           },
           {
-            "zone_id": "signal_cabin",
+            "zone_id": "SC",
             "zone": "Dockmaster's shack",
             "text": "Way to Dockmaster's shack"
           }
@@ -417,7 +417,7 @@
         }
       },
       {
-        "id": "loading_apron",
+        "id": "LA",
         "name": "Pier head",
         "walk_order": 4,
         "scene_feature": "Open brick pier end with bollards, a fish-cleaning table and a long view of the harbor.",
@@ -442,29 +442,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Thames Street strip",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Thames Street strip",
             "text": "Way to Thames Street strip"
           },
           {
-            "zone_id": "waterside",
+            "zone_id": "WAT",
             "zone": "Harbor edge",
             "text": "Way to Harbor edge"
           },
           {
-            "zone_id": "shed_a",
+            "zone_id": "SHE",
             "zone": "Floating docks",
             "text": "Way to Floating docks"
           },
           {
-            "zone_id": "shed_b",
+            "zone_id": "SB",
             "zone": "Deckhand's boat",
             "text": "Way to Deckhand's boat"
           }
@@ -489,7 +489,7 @@
         }
       },
       {
-        "id": "shed_a",
+        "id": "SHE",
         "name": "Floating docks",
         "walk_order": 5,
         "scene_feature": "Floating docks on white posts; blue boats rock against the fenders.",
@@ -514,19 +514,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Thames Street strip",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Thames Street strip",
             "text": "Way to Thames Street strip"
           },
           {
-            "zone_id": "loading_apron",
+            "zone_id": "LA",
             "zone": "Pier head",
             "text": "Way to Pier head"
           }
@@ -551,7 +551,7 @@
         }
       },
       {
-        "id": "shed_b",
+        "id": "SB",
         "name": "Deckhand's boat",
         "walk_order": 6,
         "scene_feature": "A moored taxi boat with a lit-by-candle cabin and a hand-lettered sign.",
@@ -576,19 +576,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Thames Street strip",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Thames Street strip",
             "text": "Way to Thames Street strip"
           },
           {
-            "zone_id": "loading_apron",
+            "zone_id": "LA",
             "zone": "Pier head",
             "text": "Way to Pier head"
           }
@@ -613,7 +613,7 @@
         }
       },
       {
-        "id": "signal_cabin",
+        "id": "SC",
         "name": "Dockmaster's shack",
         "walk_order": 7,
         "scene_feature": "Cramped harbor shack: tide chart, radio set, lifejackets and a key board.",
@@ -638,14 +638,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Thames Street strip",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Thames Street strip",
             "text": "Way to Thames Street strip"
           }
@@ -670,7 +670,7 @@
         }
       },
       {
-        "id": "waterside",
+        "id": "WAT",
         "name": "Harbor edge",
         "walk_order": 8,
         "scene_feature": "Green water against the bulkhead; things drift and bump under the pier.",
@@ -695,14 +695,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "loading_apron",
+            "zone_id": "LA",
             "zone": "Pier head",
             "text": "Distant creak and drip."
           }
         ],
         "exits": [
           {
-            "zone_id": "loading_apron",
+            "zone_id": "LA",
             "zone": "Pier head",
             "text": "Way to Pier head"
           }
@@ -739,14 +739,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "waterside",
-          "shed_a",
-          "loading_apron",
-          "shed_b",
-          "signal_cabin",
-          "yard_tracks",
-          "gatehouse",
-          "yard_lot"
+          "WAT",
+          "SHE",
+          "LA",
+          "SB",
+          "SC",
+          "YT",
+          "GAT",
+          "YL"
         ]
       }
     ],

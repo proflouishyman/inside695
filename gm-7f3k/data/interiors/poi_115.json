@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_115",
   "title": "Silo Point condominiums (former B&O grain elevator) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Silo Point condominiums (former B&O grain elevator) (interior)",
     "zones": [
       {
-        "id": "yard",
+        "id": "YAR",
         "name": "Forecourt and gate",
         "scene_feature": "Wrought-iron gate, a guard booth, reserved bays and a harbor view.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Garage ramp",
         "scene_feature": "Ramp to the resident garage, a gate arm stuck down.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "records_room",
+        "id": "RR",
         "name": "Mail and package room",
         "scene_feature": "Brass mailboxes and parcel lockers, some burst open.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Lobby stair core",
         "scene_feature": "Concrete stair core beside two dead elevators.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "front_office",
+        "id": "FO",
         "name": "Concierge lobby",
         "scene_feature": "Marble desk, a lobby sofa and a dead directory screen.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "warehouse_floor",
+        "id": "WF",
         "name": "Silo atrium",
         "scene_feature": "Soaring concrete grain-silo atrium, now a residents' hall with a long dark void overhead.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "mezz_manager_office",
+        "id": "MMO",
         "name": "Corner condo unit",
         "scene_feature": "Glass-walled corner unit over the harbor; a safe in the closet.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "mezz_stairs",
+        "id": "MS",
         "name": "Upper landing",
         "scene_feature": "Landing at the top of the core stair; unit doors in a row.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "mezz_break_room",
+        "id": "MBR",
         "name": "Residents' lounge",
         "scene_feature": "Lounge with a kitchenette, billiard table and harbor windows.",
         "layout": {
@@ -164,40 +164,40 @@
     ],
     "edges": [
       [
-        "yard",
-        "front_office"
+        "YAR",
+        "FO"
       ],
       [
-        "yard",
-        "warehouse_floor"
+        "YAR",
+        "WF"
       ],
       [
-        "front_office",
-        "stairs"
+        "FO",
+        "STA"
       ],
       [
-        "stairs",
-        "records_room"
+        "STA",
+        "RR"
       ],
       [
-        "loading_dock",
-        "warehouse_floor"
+        "LD",
+        "WF"
       ],
       [
-        "loading_dock",
-        "records_room"
+        "LD",
+        "RR"
       ],
       [
-        "stairs",
-        "mezz_stairs"
+        "STA",
+        "MS"
       ],
       [
-        "mezz_stairs",
-        "mezz_manager_office"
+        "MS",
+        "MMO"
       ],
       [
-        "mezz_stairs",
-        "mezz_break_room"
+        "MS",
+        "MBR"
       ]
     ],
     "clocks": {
@@ -233,12 +233,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_115",
     "title": "Silo Point condominiums (former B&O grain elevator) (interior)",
     "zones": [
       {
-        "id": "yard",
+        "id": "YAR",
         "name": "Forecourt and gate",
         "walk_order": 1,
         "scene_feature": "Wrought-iron gate, a guard booth, reserved bays and a harbor view.",
@@ -263,19 +263,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Concierge lobby",
             "text": "Halyards tinkling at a distant marina."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Concierge lobby",
             "text": "Through to Concierge lobby"
           },
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "Silo atrium",
             "text": "Through to Silo atrium"
           }
@@ -300,7 +300,7 @@
         }
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Garage ramp",
         "walk_order": 2,
         "scene_feature": "Ramp to the resident garage, a gate arm stuck down.",
@@ -325,19 +325,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "Silo atrium",
             "text": "A distant shuffle echoing below."
           }
         ],
         "exits": [
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "Silo atrium",
             "text": "Through to Silo atrium"
           },
           {
-            "zone_id": "records_room",
+            "zone_id": "RR",
             "zone": "Mail and package room",
             "text": "Through to Mail and package room"
           }
@@ -362,7 +362,7 @@
         }
       },
       {
-        "id": "records_room",
+        "id": "RR",
         "name": "Mail and package room",
         "walk_order": 3,
         "scene_feature": "Brass mailboxes and parcel lockers, some burst open.",
@@ -387,19 +387,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Lobby stair core",
             "text": "Faint thuds behind the lockers."
           }
         ],
         "exits": [
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Lobby stair core",
             "text": "Through to Lobby stair core"
           },
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Garage ramp",
             "text": "Through to Garage ramp"
           }
@@ -424,7 +424,7 @@
         }
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Lobby stair core",
         "walk_order": 4,
         "scene_feature": "Concrete stair core beside two dead elevators.",
@@ -449,24 +449,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Concierge lobby",
             "text": "A soft scrape from the shaft."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Concierge lobby",
             "text": "Through to Concierge lobby"
           },
           {
-            "zone_id": "records_room",
+            "zone_id": "RR",
             "zone": "Mail and package room",
             "text": "Through to Mail and package room"
           },
           {
-            "zone_id": "mezz_stairs",
+            "zone_id": "MS",
             "zone": "Upper landing",
             "text": "Through to Upper landing"
           }
@@ -491,7 +491,7 @@
         }
       },
       {
-        "id": "front_office",
+        "id": "FO",
         "name": "Concierge lobby",
         "walk_order": 5,
         "scene_feature": "Marble desk, a lobby sofa and a dead directory screen.",
@@ -516,19 +516,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Forecourt and gate",
             "text": "A distant wind whistle through some broken window."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Forecourt and gate",
             "text": "Through to Forecourt and gate"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Lobby stair core",
             "text": "Through to Lobby stair core"
           }
@@ -553,7 +553,7 @@
         }
       },
       {
-        "id": "warehouse_floor",
+        "id": "WF",
         "name": "Silo atrium",
         "walk_order": 6,
         "scene_feature": "Soaring concrete grain-silo atrium, now a residents' hall with a long dark void overhead.",
@@ -578,19 +578,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Forecourt and gate",
             "text": "Thumping from a high balcony."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Forecourt and gate",
             "text": "Through to Forecourt and gate"
           },
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Garage ramp",
             "text": "Through to Garage ramp"
           }
@@ -615,7 +615,7 @@
         }
       },
       {
-        "id": "mezz_stairs",
+        "id": "MS",
         "name": "Upper landing",
         "walk_order": 7,
         "scene_feature": "Landing at the top of the core stair; unit doors in a row.",
@@ -640,24 +640,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Lobby stair core",
             "text": "A soft voice murmuring behind a door."
           }
         ],
         "exits": [
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Lobby stair core",
             "text": "Through to Lobby stair core"
           },
           {
-            "zone_id": "mezz_manager_office",
+            "zone_id": "MMO",
             "zone": "Corner condo unit",
             "text": "Through to Corner condo unit"
           },
           {
-            "zone_id": "mezz_break_room",
+            "zone_id": "MBR",
             "zone": "Residents' lounge",
             "text": "Through to Residents' lounge"
           }
@@ -682,7 +682,7 @@
         }
       },
       {
-        "id": "mezz_manager_office",
+        "id": "MMO",
         "name": "Corner condo unit",
         "walk_order": 8,
         "scene_feature": "Glass-walled corner unit over the harbor; a safe in the closet.",
@@ -707,14 +707,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "mezz_stairs",
+            "zone_id": "MS",
             "zone": "Upper landing",
             "text": "Wind buffeting the glass."
           }
         ],
         "exits": [
           {
-            "zone_id": "mezz_stairs",
+            "zone_id": "MS",
             "zone": "Upper landing",
             "text": "Through to Upper landing"
           }
@@ -739,7 +739,7 @@
         }
       },
       {
-        "id": "mezz_break_room",
+        "id": "MBR",
         "name": "Residents' lounge",
         "walk_order": 9,
         "scene_feature": "Lounge with a kitchenette, billiard table and harbor windows.",
@@ -764,14 +764,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "mezz_stairs",
+            "zone_id": "MS",
             "zone": "Upper landing",
             "text": "A hush like held breath."
           }
         ],
         "exits": [
           {
-            "zone_id": "mezz_stairs",
+            "zone_id": "MS",
             "zone": "Upper landing",
             "text": "Through to Upper landing"
           }
@@ -808,12 +808,12 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "loading_dock",
-          "records_room",
-          "warehouse_floor",
-          "stairs",
-          "front_office",
-          "yard"
+          "LD",
+          "RR",
+          "WF",
+          "STA",
+          "FO",
+          "YAR"
         ]
       },
       {
@@ -824,9 +824,9 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "mezz_manager_office",
-          "mezz_stairs",
-          "mezz_break_room"
+          "MMO",
+          "MS",
+          "MBR"
         ]
       }
     ],

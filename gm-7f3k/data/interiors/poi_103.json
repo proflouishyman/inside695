@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_103",
   "title": "Fort Carroll (Patapsco River island fort) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Fort Carroll (Patapsco River island fort) (interior)",
     "zones": [
       {
-        "id": "landing",
+        "id": "LAN",
         "name": "Landing and boat ramp",
         "scene_feature": "Crumbling granite landing and a boat ramp; the only way on or off the island.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "sea_wall",
+        "id": "SW",
         "name": "Granite sea wall",
         "scene_feature": "Riprap and sea wall ringing the hexagon, gulls and rusted mooring rings.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "casemates_north",
+        "id": "CN",
         "name": "North casemates",
         "scene_feature": "Brick-vaulted gun rooms, dripping, with rusted gun mounts and graffiti.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "parade_ground",
+        "id": "PG",
         "name": "Parade ground",
         "scene_feature": "Overgrown hexagonal yard, trees pushing through the paving, a collapsed cistern.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "casemates_south",
+        "id": "CS",
         "name": "South casemates",
         "scene_feature": "More vaulted rooms with bird nests, old fishing gear and a dry corner.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "lighthouse",
+        "id": "LIG",
         "name": "Lighthouse",
         "scene_feature": "Short iron lighthouse tower on the parapet; stair up to a dead lamp room and a wide view.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "upper_terrace",
+        "id": "UT",
         "name": "Upper terrace",
         "scene_feature": "Grassy upper tier with gun pits, brambles and a view toward the dead Key Bridge.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "sally_port",
+        "id": "SP",
         "name": "Sally port",
         "scene_feature": "Heavy arched passage from the landing into the fort, a rotted door and a watchman's niche.",
         "layout": {
@@ -147,40 +147,40 @@
     ],
     "edges": [
       [
-        "landing",
-        "sally_port"
+        "LAN",
+        "SP"
       ],
       [
-        "landing",
-        "upper_terrace"
+        "LAN",
+        "UT"
       ],
       [
-        "upper_terrace",
-        "parade_ground"
+        "UT",
+        "PG"
       ],
       [
-        "upper_terrace",
-        "casemates_north"
+        "UT",
+        "CN"
       ],
       [
-        "upper_terrace",
-        "casemates_south"
+        "UT",
+        "CS"
       ],
       [
-        "upper_terrace",
-        "lighthouse"
+        "UT",
+        "LIG"
       ],
       [
-        "parade_ground",
-        "sea_wall"
+        "PG",
+        "SW"
       ],
       [
-        "parade_ground",
-        "casemates_north"
+        "PG",
+        "CN"
       ],
       [
-        "parade_ground",
-        "casemates_south"
+        "PG",
+        "CS"
       ]
     ],
     "clocks": {
@@ -216,12 +216,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_103",
     "title": "Fort Carroll (Patapsco River island fort) (interior)",
     "zones": [
       {
-        "id": "landing",
+        "id": "LAN",
         "name": "Landing and boat ramp",
         "walk_order": 1,
         "scene_feature": "Crumbling granite landing and a boat ramp; the only way on or off the island.",
@@ -246,19 +246,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "sally_port",
+            "zone_id": "SP",
             "zone": "Sally port",
             "text": "The drip of water in a tunnel and a faint metallic tick."
           }
         ],
         "exits": [
           {
-            "zone_id": "sally_port",
+            "zone_id": "SP",
             "zone": "Sally port",
             "text": "Toward the sally port"
           },
           {
-            "zone_id": "upper_terrace",
+            "zone_id": "UT",
             "zone": "Upper terrace",
             "text": "Toward the upper terrace"
           }
@@ -283,7 +283,7 @@
         }
       },
       {
-        "id": "sally_port",
+        "id": "SP",
         "name": "Sally port",
         "walk_order": 2,
         "scene_feature": "Heavy arched passage from the landing into the fort, a rotted door and a watchman's niche.",
@@ -308,14 +308,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "landing",
+            "zone_id": "LAN",
             "zone": "Landing and boat ramp",
             "text": "Waves knocking the pier and a gull's cry bouncing off stone."
           }
         ],
         "exits": [
           {
-            "zone_id": "landing",
+            "zone_id": "LAN",
             "zone": "Landing and boat ramp",
             "text": "Toward landing and boat ramp"
           }
@@ -340,7 +340,7 @@
         }
       },
       {
-        "id": "parade_ground",
+        "id": "PG",
         "name": "Parade ground",
         "walk_order": 3,
         "scene_feature": "Overgrown hexagonal yard, trees pushing through the paving, a collapsed cistern.",
@@ -365,29 +365,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "casemates_north",
+            "zone_id": "CN",
             "zone": "North casemates",
             "text": "A hollow thump, like a heavy door settling."
           }
         ],
         "exits": [
           {
-            "zone_id": "upper_terrace",
+            "zone_id": "UT",
             "zone": "Upper terrace",
             "text": "Toward the upper terrace"
           },
           {
-            "zone_id": "sea_wall",
+            "zone_id": "SW",
             "zone": "Granite sea wall",
             "text": "Toward the granite sea wall"
           },
           {
-            "zone_id": "casemates_north",
+            "zone_id": "CN",
             "zone": "North casemates",
             "text": "Toward the north casemates"
           },
           {
-            "zone_id": "casemates_south",
+            "zone_id": "CS",
             "zone": "South casemates",
             "text": "Toward the south casemates"
           }
@@ -412,7 +412,7 @@
         }
       },
       {
-        "id": "casemates_north",
+        "id": "CN",
         "name": "North casemates",
         "walk_order": 4,
         "scene_feature": "Brick-vaulted gun rooms, dripping, with rusted gun mounts and graffiti.",
@@ -437,19 +437,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "parade_ground",
+            "zone_id": "PG",
             "zone": "Parade ground",
             "text": "Water dripping and a bird shuffling in the rafters."
           }
         ],
         "exits": [
           {
-            "zone_id": "upper_terrace",
+            "zone_id": "UT",
             "zone": "Upper terrace",
             "text": "Toward the upper terrace"
           },
           {
-            "zone_id": "parade_ground",
+            "zone_id": "PG",
             "zone": "Parade ground",
             "text": "Toward the parade ground"
           }
@@ -474,7 +474,7 @@
         }
       },
       {
-        "id": "casemates_south",
+        "id": "CS",
         "name": "South casemates",
         "walk_order": 5,
         "scene_feature": "More vaulted rooms with bird nests, old fishing gear and a dry corner.",
@@ -499,19 +499,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "upper_terrace",
+            "zone_id": "UT",
             "zone": "Upper terrace",
             "text": "Wind howling across the open terrace above."
           }
         ],
         "exits": [
           {
-            "zone_id": "upper_terrace",
+            "zone_id": "UT",
             "zone": "Upper terrace",
             "text": "Toward the upper terrace"
           },
           {
-            "zone_id": "parade_ground",
+            "zone_id": "PG",
             "zone": "Parade ground",
             "text": "Toward the parade ground"
           }
@@ -536,7 +536,7 @@
         }
       },
       {
-        "id": "upper_terrace",
+        "id": "UT",
         "name": "Upper terrace",
         "walk_order": 6,
         "scene_feature": "Grassy upper tier with gun pits, brambles and a view toward the dead Key Bridge.",
@@ -561,34 +561,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "lighthouse",
+            "zone_id": "LIG",
             "zone": "Lighthouse",
             "text": "The iron stairs creaking in the wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "landing",
+            "zone_id": "LAN",
             "zone": "Landing and boat ramp",
             "text": "Toward landing and boat ramp"
           },
           {
-            "zone_id": "parade_ground",
+            "zone_id": "PG",
             "zone": "Parade ground",
             "text": "Toward the parade ground"
           },
           {
-            "zone_id": "casemates_north",
+            "zone_id": "CN",
             "zone": "North casemates",
             "text": "Toward the north casemates"
           },
           {
-            "zone_id": "casemates_south",
+            "zone_id": "CS",
             "zone": "South casemates",
             "text": "Toward the south casemates"
           },
           {
-            "zone_id": "lighthouse",
+            "zone_id": "LIG",
             "zone": "Lighthouse",
             "text": "Toward the lighthouse"
           }
@@ -613,7 +613,7 @@
         }
       },
       {
-        "id": "lighthouse",
+        "id": "LIG",
         "name": "Lighthouse",
         "walk_order": 7,
         "scene_feature": "Short iron lighthouse tower on the parapet; stair up to a dead lamp room and a wide view.",
@@ -638,14 +638,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "upper_terrace",
+            "zone_id": "UT",
             "zone": "Upper terrace",
             "text": "Wind and the clang of the stair."
           }
         ],
         "exits": [
           {
-            "zone_id": "upper_terrace",
+            "zone_id": "UT",
             "zone": "Upper terrace",
             "text": "Toward the upper terrace"
           }
@@ -670,7 +670,7 @@
         }
       },
       {
-        "id": "sea_wall",
+        "id": "SW",
         "name": "Granite sea wall",
         "walk_order": 8,
         "scene_feature": "Riprap and sea wall ringing the hexagon, gulls and rusted mooring rings.",
@@ -695,14 +695,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "parade_ground",
+            "zone_id": "PG",
             "zone": "Parade ground",
             "text": "Wind against stone and the slow knock of floating debris."
           }
         ],
         "exits": [
           {
-            "zone_id": "parade_ground",
+            "zone_id": "PG",
             "zone": "Parade ground",
             "text": "Toward the parade ground"
           }
@@ -739,14 +739,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "sea_wall",
-          "casemates_north",
-          "parade_ground",
-          "casemates_south",
-          "lighthouse",
-          "upper_terrace",
-          "sally_port",
-          "landing"
+          "SW",
+          "CN",
+          "PG",
+          "CS",
+          "LIG",
+          "UT",
+          "SP",
+          "LAN"
         ]
       }
     ],

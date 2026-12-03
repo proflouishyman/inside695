@@ -83,3 +83,8 @@
    north arrow or house-sheet legend strip (tokens and a VTT grid replace them). Room names, doors and the 5 ft grid stay. */
 .fp-clean .fp-token, .fp-clean .fp-badge, .fp-clean .fp-zbadge, .fp-clean .fp-zbadgen, .fp-clean .fp-found, .fp-clean .callout.zb,
 .fp-clean .fp-scale, .fp-clean .fp-north, .fp-clean .fp-legendstrip, .fp-clean .fp-tabs, .fp-clean .fp-legend { display: none; }
+
+/* Player-view battle map (tools/battlemap.py, GM-side overlay base): clean mode plus everything the party has not earned the right to read.
+   Geometry, walls, doors, windows and stair/bridge symbols stay (same layout and framing as the GM map); room ids and names, callouts, padlocks
+   and stair labels go. */
+.fp-pv .fp-labels, .fp-pv .fp-label, .fp-pv .fp-lock, .fp-pv .fp-translabel, .fp-pv .fp-leader, .fp-pv .fp-callcirc { display: none; }

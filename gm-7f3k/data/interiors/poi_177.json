@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_177",
   "title": "Guilford Arms Collection (the Ashcombe house) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Guilford Arms Collection (the Ashcombe house) (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Entrance hall",
         "scene_feature": "Black-and-white marble floor, a hat stand and the heavy oak front door.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "collections_storage",
+        "id": "CS",
         "name": "Vault and strongroom",
         "scene_feature": "Steel strongroom door behind the library, racks of long arms and a wall of drawers.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "conservation_lab",
+        "id": "CL",
         "name": "Armourer workshop",
         "scene_feature": "A bench with oils, rouge cloth, mannequin torsos and half-cleaned blades.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "staff_offices",
+        "id": "SO",
         "name": "Study and library",
         "scene_feature": "Leather chairs, dark shelves of catalogues and a desk with a locked drawer.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "gallery_west",
+        "id": "GW",
         "name": "Long gallery (swords and polearms)",
         "scene_feature": "Sabres, rapiers and halberds mounted in fans along panelled walls.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "central_hall",
+        "id": "CH",
         "name": "Great hall and staircase",
         "scene_feature": "Tall hall with suits of armour either side of a sweeping stair.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "gallery_east",
+        "id": "GE",
         "name": "Firearms gallery",
         "scene_feature": "Glass cases of flintlock pistols, muskets and a Kentucky rifle.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "gift_shop",
+        "id": "GS",
         "name": "Kitchen and pantry",
         "scene_feature": "Old range, copper pots and a pantry gone to rot.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "cloakroom",
+        "id": "CLO",
         "name": "Mud room and back door",
         "scene_feature": "Coat pegs, boots and a back door to the garden.",
         "layout": {
@@ -164,44 +164,44 @@
     ],
     "edges": [
       [
-        "lobby",
-        "central_hall"
+        "LOB",
+        "CH"
       ],
       [
-        "lobby",
-        "gift_shop"
+        "LOB",
+        "GS"
       ],
       [
-        "lobby",
-        "cloakroom"
+        "LOB",
+        "CLO"
       ],
       [
-        "central_hall",
-        "gallery_west"
+        "CH",
+        "GW"
       ],
       [
-        "central_hall",
-        "gallery_east"
+        "CH",
+        "GE"
       ],
       [
-        "central_hall",
-        "conservation_lab"
+        "CH",
+        "CL"
       ],
       [
-        "gallery_west",
-        "collections_storage"
+        "GW",
+        "CS"
       ],
       [
-        "gallery_east",
-        "staff_offices"
+        "GE",
+        "SO"
       ],
       [
-        "conservation_lab",
-        "collections_storage"
+        "CL",
+        "CS"
       ],
       [
-        "conservation_lab",
-        "staff_offices"
+        "CL",
+        "SO"
       ]
     ],
     "clocks": {
@@ -237,12 +237,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_177",
     "title": "Guilford Arms Collection (the Ashcombe house) (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Entrance hall",
         "walk_order": 1,
         "scene_feature": "Black-and-white marble floor, a hat stand and the heavy oak front door.",
@@ -267,24 +267,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and staircase",
             "text": "Something shifts, faintly."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and staircase",
             "text": "To Great hall and staircase"
           },
           {
-            "zone_id": "cloakroom",
+            "zone_id": "CLO",
             "zone": "Mud room and back door",
             "text": "To Mud room and back door"
           },
           {
-            "zone_id": "gift_shop",
+            "zone_id": "GS",
             "zone": "Kitchen and pantry",
             "text": "To Kitchen and pantry"
           }
@@ -309,7 +309,7 @@
         }
       },
       {
-        "id": "collections_storage",
+        "id": "CS",
         "name": "Vault and strongroom",
         "walk_order": 2,
         "scene_feature": "Steel strongroom door behind the library, racks of long arms and a wall of drawers.",
@@ -334,19 +334,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Armourer workshop",
             "text": "Something shifts, faintly."
           }
         ],
         "exits": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Armourer workshop",
             "text": "To Armourer workshop"
           },
           {
-            "zone_id": "gallery_west",
+            "zone_id": "GW",
             "zone": "Long gallery (swords and polearms)",
             "text": "To Long gallery (swords and polearms)"
           }
@@ -371,7 +371,7 @@
         }
       },
       {
-        "id": "conservation_lab",
+        "id": "CL",
         "name": "Armourer workshop",
         "walk_order": 3,
         "scene_feature": "A bench with oils, rouge cloth, mannequin torsos and half-cleaned blades.",
@@ -396,24 +396,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and staircase",
             "text": "Something shifts, faintly."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and staircase",
             "text": "To Great hall and staircase"
           },
           {
-            "zone_id": "collections_storage",
+            "zone_id": "CS",
             "zone": "Vault and strongroom",
             "text": "To Vault and strongroom"
           },
           {
-            "zone_id": "staff_offices",
+            "zone_id": "SO",
             "zone": "Study and library",
             "text": "To Study and library"
           }
@@ -438,7 +438,7 @@
         }
       },
       {
-        "id": "staff_offices",
+        "id": "SO",
         "name": "Study and library",
         "walk_order": 4,
         "scene_feature": "Leather chairs, dark shelves of catalogues and a desk with a locked drawer.",
@@ -463,19 +463,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Armourer workshop",
             "text": "Something shifts, faintly."
           }
         ],
         "exits": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Armourer workshop",
             "text": "To Armourer workshop"
           },
           {
-            "zone_id": "gallery_east",
+            "zone_id": "GE",
             "zone": "Firearms gallery",
             "text": "To Firearms gallery"
           }
@@ -500,7 +500,7 @@
         }
       },
       {
-        "id": "gallery_west",
+        "id": "GW",
         "name": "Long gallery (swords and polearms)",
         "walk_order": 5,
         "scene_feature": "Sabres, rapiers and halberds mounted in fans along panelled walls.",
@@ -525,19 +525,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and staircase",
             "text": "Something shifts, faintly."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and staircase",
             "text": "To Great hall and staircase"
           },
           {
-            "zone_id": "collections_storage",
+            "zone_id": "CS",
             "zone": "Vault and strongroom",
             "text": "To Vault and strongroom"
           }
@@ -562,7 +562,7 @@
         }
       },
       {
-        "id": "central_hall",
+        "id": "CH",
         "name": "Great hall and staircase",
         "walk_order": 6,
         "scene_feature": "Tall hall with suits of armour either side of a sweeping stair.",
@@ -587,29 +587,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Armourer workshop",
             "text": "Something shifts, faintly."
           }
         ],
         "exits": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Armourer workshop",
             "text": "To Armourer workshop"
           },
           {
-            "zone_id": "gallery_east",
+            "zone_id": "GE",
             "zone": "Firearms gallery",
             "text": "To Firearms gallery"
           },
           {
-            "zone_id": "gallery_west",
+            "zone_id": "GW",
             "zone": "Long gallery (swords and polearms)",
             "text": "To Long gallery (swords and polearms)"
           },
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Entrance hall",
             "text": "To Entrance hall"
           }
@@ -634,7 +634,7 @@
         }
       },
       {
-        "id": "gallery_east",
+        "id": "GE",
         "name": "Firearms gallery",
         "walk_order": 7,
         "scene_feature": "Glass cases of flintlock pistols, muskets and a Kentucky rifle.",
@@ -659,19 +659,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and staircase",
             "text": "Something shifts, faintly."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and staircase",
             "text": "To Great hall and staircase"
           },
           {
-            "zone_id": "staff_offices",
+            "zone_id": "SO",
             "zone": "Study and library",
             "text": "To Study and library"
           }
@@ -696,7 +696,7 @@
         }
       },
       {
-        "id": "gift_shop",
+        "id": "GS",
         "name": "Kitchen and pantry",
         "walk_order": 8,
         "scene_feature": "Old range, copper pots and a pantry gone to rot.",
@@ -721,14 +721,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Entrance hall",
             "text": "Something shifts, faintly."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Entrance hall",
             "text": "To Entrance hall"
           }
@@ -753,7 +753,7 @@
         }
       },
       {
-        "id": "cloakroom",
+        "id": "CLO",
         "name": "Mud room and back door",
         "walk_order": 9,
         "scene_feature": "Coat pegs, boots and a back door to the garden.",
@@ -778,14 +778,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Entrance hall",
             "text": "Something shifts, faintly."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Entrance hall",
             "text": "To Entrance hall"
           }
@@ -822,15 +822,15 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "collections_storage",
-          "conservation_lab",
-          "staff_offices",
-          "gallery_west",
-          "central_hall",
-          "gallery_east",
-          "gift_shop",
-          "lobby",
-          "cloakroom"
+          "CS",
+          "CL",
+          "SO",
+          "GW",
+          "CH",
+          "GE",
+          "GS",
+          "LOB",
+          "CLO"
         ]
       }
     ],

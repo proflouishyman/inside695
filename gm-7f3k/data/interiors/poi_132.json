@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_132",
   "title": "Baltimore Police Eastern District (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Baltimore Police Eastern District (interior)",
     "zones": [
       {
-        "id": "front_lobby",
+        "id": "FL",
         "name": "Front lobby and desk",
         "scene_feature": "Public counter behind glass, a bench and the main doors.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "holding_cells",
+        "id": "HC",
         "name": "Holding cells",
         "scene_feature": "Three steel cells, a bench and a drain in the floor.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "locker_room",
+        "id": "LR",
         "name": "Locker room",
         "scene_feature": "Rows of lockers, benches and a shower stall.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "radio_room",
+        "id": "RR",
         "name": "Radio room",
         "scene_feature": "Dispatch consoles, a map wall and a dead radio set.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "squad_room",
+        "id": "SR",
         "name": "Squad room",
         "scene_feature": "Desks, whiteboards, a coffee machine and a duty roster.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Main stairs",
         "scene_feature": "Stairwell with a steel handrail and a window on the landing.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "captains_office",
+        "id": "CO",
         "name": "Captain's office",
         "scene_feature": "Desk, a flag and a locked gun cabinet.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "apparatus_bays",
+        "id": "AB",
         "name": "Apparatus bays",
         "scene_feature": "Big bay doors, a hose tower, turnout gear and parked vehicles.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "f2_bunk_room_1",
+        "id": "F2BR1",
         "name": "Bunk room 2.1",
         "scene_feature": "Rows of bunks, lockers and a poster of a long-gone season.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "f2_bunk_room_2",
+        "id": "F2BR2",
         "name": "Bunk room 2.2",
         "scene_feature": "Rows of bunks, lockers and a poster of a long-gone season.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "f2_bunk_room_3",
+        "id": "F2BR3",
         "name": "Bunk room 2.3",
         "scene_feature": "Rows of bunks, lockers and a poster of a long-gone season.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "f2_bunk_room_4",
+        "id": "F2BR4",
         "name": "Bunk room 2.4",
         "scene_feature": "Rows of bunks, lockers and a poster of a long-gone season.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "f2_corridor",
+        "id": "F2COR",
         "name": "Corridor, floor 2",
         "scene_feature": "Upper corridor with a stair at one end.",
         "layout": {
@@ -230,7 +230,7 @@
         "exits": []
       },
       {
-        "id": "f2_stairs",
+        "id": "F2STA",
         "name": "Stairwell, floor 2",
         "scene_feature": "Stairwell with a steel handrail; the landing smells of damp concrete.",
         "layout": {
@@ -247,7 +247,7 @@
         "exits": []
       },
       {
-        "id": "f2_day_room_5",
+        "id": "F2DR5",
         "name": "Day room 2.5",
         "scene_feature": "Sofas, a TV and a kitchen counter.",
         "layout": {
@@ -264,7 +264,7 @@
         "exits": []
       },
       {
-        "id": "f2_training_room_6",
+        "id": "F2TR6",
         "name": "Training room 2.6",
         "scene_feature": "Folding chairs and a projector.",
         "layout": {
@@ -281,7 +281,7 @@
         "exits": []
       },
       {
-        "id": "f2_day_room_7",
+        "id": "F2DR7",
         "name": "Day room 2.7",
         "scene_feature": "Sofas, a TV and a kitchen counter.",
         "layout": {
@@ -300,76 +300,76 @@
     ],
     "edges": [
       [
-        "front_lobby",
-        "captains_office"
+        "FL",
+        "CO"
       ],
       [
-        "front_lobby",
-        "apparatus_bays"
+        "FL",
+        "AB"
       ],
       [
-        "apparatus_bays",
-        "squad_room"
+        "AB",
+        "SR"
       ],
       [
-        "squad_room",
-        "holding_cells"
+        "SR",
+        "HC"
       ],
       [
-        "squad_room",
-        "locker_room"
+        "SR",
+        "LR"
       ],
       [
-        "squad_room",
-        "stairs"
+        "SR",
+        "STA"
       ],
       [
-        "captains_office",
-        "stairs"
+        "CO",
+        "STA"
       ],
       [
-        "captains_office",
-        "radio_room"
+        "CO",
+        "RR"
       ],
       [
-        "radio_room",
-        "locker_room"
+        "RR",
+        "LR"
       ],
       [
-        "f2_bunk_room_1",
-        "f2_corridor"
+        "F2BR1",
+        "F2COR"
       ],
       [
-        "f2_bunk_room_2",
-        "f2_corridor"
+        "F2BR2",
+        "F2COR"
       ],
       [
-        "f2_bunk_room_3",
-        "f2_corridor"
+        "F2BR3",
+        "F2COR"
       ],
       [
-        "f2_bunk_room_4",
-        "f2_corridor"
+        "F2BR4",
+        "F2COR"
       ],
       [
-        "f2_stairs",
-        "f2_corridor"
+        "F2STA",
+        "F2COR"
       ],
       [
-        "f2_day_room_5",
-        "f2_corridor"
+        "F2DR5",
+        "F2COR"
       ],
       [
-        "f2_training_room_6",
-        "f2_corridor"
+        "F2TR6",
+        "F2COR"
       ],
       [
-        "f2_day_room_7",
-        "f2_corridor"
+        "F2DR7",
+        "F2COR"
       ],
       [
-        "stairs",
-        "f2_stairs"
+        "STA",
+        "F2STA"
       ]
     ],
     "clocks": {
@@ -405,12 +405,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_132",
     "title": "Baltimore Police Eastern District (interior)",
     "zones": [
       {
-        "id": "front_lobby",
+        "id": "FL",
         "name": "Front lobby and desk",
         "walk_order": 1,
         "scene_feature": "Public counter behind glass, a bench and the main doors.",
@@ -435,19 +435,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "captains_office",
+            "zone_id": "CO",
             "zone": "Captain's office",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "captains_office",
+            "zone_id": "CO",
             "zone": "Captain's office",
             "text": "Passage toward Captain's office"
           },
           {
-            "zone_id": "apparatus_bays",
+            "zone_id": "AB",
             "zone": "Apparatus bays",
             "text": "Passage toward Apparatus bays"
           }
@@ -472,7 +472,7 @@
         }
       },
       {
-        "id": "holding_cells",
+        "id": "HC",
         "name": "Holding cells",
         "walk_order": 2,
         "scene_feature": "Three steel cells, a bench and a drain in the floor.",
@@ -497,14 +497,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "squad_room",
+            "zone_id": "SR",
             "zone": "Squad room",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "squad_room",
+            "zone_id": "SR",
             "zone": "Squad room",
             "text": "Passage toward Squad room"
           }
@@ -529,7 +529,7 @@
         }
       },
       {
-        "id": "locker_room",
+        "id": "LR",
         "name": "Locker room",
         "walk_order": 3,
         "scene_feature": "Rows of lockers, benches and a shower stall.",
@@ -554,19 +554,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "squad_room",
+            "zone_id": "SR",
             "zone": "Squad room",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "squad_room",
+            "zone_id": "SR",
             "zone": "Squad room",
             "text": "Passage toward Squad room"
           },
           {
-            "zone_id": "radio_room",
+            "zone_id": "RR",
             "zone": "Radio room",
             "text": "Passage toward Radio room"
           }
@@ -591,7 +591,7 @@
         }
       },
       {
-        "id": "radio_room",
+        "id": "RR",
         "name": "Radio room",
         "walk_order": 4,
         "scene_feature": "Dispatch consoles, a map wall and a dead radio set.",
@@ -616,19 +616,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "captains_office",
+            "zone_id": "CO",
             "zone": "Captain's office",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "captains_office",
+            "zone_id": "CO",
             "zone": "Captain's office",
             "text": "Passage toward Captain's office"
           },
           {
-            "zone_id": "locker_room",
+            "zone_id": "LR",
             "zone": "Locker room",
             "text": "Passage toward Locker room"
           }
@@ -653,7 +653,7 @@
         }
       },
       {
-        "id": "squad_room",
+        "id": "SR",
         "name": "Squad room",
         "walk_order": 5,
         "scene_feature": "Desks, whiteboards, a coffee machine and a duty roster.",
@@ -678,29 +678,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "apparatus_bays",
+            "zone_id": "AB",
             "zone": "Apparatus bays",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "apparatus_bays",
+            "zone_id": "AB",
             "zone": "Apparatus bays",
             "text": "Passage toward Apparatus bays"
           },
           {
-            "zone_id": "holding_cells",
+            "zone_id": "HC",
             "zone": "Holding cells",
             "text": "Passage toward Holding cells"
           },
           {
-            "zone_id": "locker_room",
+            "zone_id": "LR",
             "zone": "Locker room",
             "text": "Passage toward Locker room"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Main stairs",
             "text": "Passage toward Main stairs"
           }
@@ -725,7 +725,7 @@
         }
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Main stairs",
         "walk_order": 6,
         "scene_feature": "Stairwell with a steel handrail and a window on the landing.",
@@ -750,24 +750,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "squad_room",
+            "zone_id": "SR",
             "zone": "Squad room",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "squad_room",
+            "zone_id": "SR",
             "zone": "Squad room",
             "text": "Passage toward Squad room"
           },
           {
-            "zone_id": "captains_office",
+            "zone_id": "CO",
             "zone": "Captain's office",
             "text": "Passage toward Captain's office"
           },
           {
-            "zone_id": "f2_stairs",
+            "zone_id": "F2STA",
             "zone": "Stairwell, floor 2",
             "text": "Passage toward Stairwell floor 2"
           }
@@ -792,7 +792,7 @@
         }
       },
       {
-        "id": "captains_office",
+        "id": "CO",
         "name": "Captain's office",
         "walk_order": 7,
         "scene_feature": "Desk, a flag and a locked gun cabinet.",
@@ -817,24 +817,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "front_lobby",
+            "zone_id": "FL",
             "zone": "Front lobby and desk",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_lobby",
+            "zone_id": "FL",
             "zone": "Front lobby and desk",
             "text": "Passage toward Front lobby and"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Main stairs",
             "text": "Passage toward Main stairs"
           },
           {
-            "zone_id": "radio_room",
+            "zone_id": "RR",
             "zone": "Radio room",
             "text": "Passage toward Radio room"
           }
@@ -859,7 +859,7 @@
         }
       },
       {
-        "id": "apparatus_bays",
+        "id": "AB",
         "name": "Apparatus bays",
         "walk_order": 8,
         "scene_feature": "Big bay doors, a hose tower, turnout gear and parked vehicles.",
@@ -884,19 +884,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "front_lobby",
+            "zone_id": "FL",
             "zone": "Front lobby and desk",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_lobby",
+            "zone_id": "FL",
             "zone": "Front lobby and desk",
             "text": "Passage toward Front lobby and"
           },
           {
-            "zone_id": "squad_room",
+            "zone_id": "SR",
             "zone": "Squad room",
             "text": "Passage toward Squad room"
           }
@@ -921,7 +921,7 @@
         }
       },
       {
-        "id": "f2_bunk_room_1",
+        "id": "F2BR1",
         "name": "Bunk room 2.1",
         "walk_order": 9,
         "scene_feature": "Rows of bunks, lockers and a poster of a long-gone season.",
@@ -946,14 +946,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Passage toward Corridor floor 2"
           }
@@ -978,7 +978,7 @@
         }
       },
       {
-        "id": "f2_bunk_room_2",
+        "id": "F2BR2",
         "name": "Bunk room 2.2",
         "walk_order": 10,
         "scene_feature": "Rows of bunks, lockers and a poster of a long-gone season.",
@@ -1003,14 +1003,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Passage toward Corridor floor 2"
           }
@@ -1035,7 +1035,7 @@
         }
       },
       {
-        "id": "f2_bunk_room_3",
+        "id": "F2BR3",
         "name": "Bunk room 2.3",
         "walk_order": 11,
         "scene_feature": "Rows of bunks, lockers and a poster of a long-gone season.",
@@ -1060,14 +1060,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Passage toward Corridor floor 2"
           }
@@ -1092,7 +1092,7 @@
         }
       },
       {
-        "id": "f2_bunk_room_4",
+        "id": "F2BR4",
         "name": "Bunk room 2.4",
         "walk_order": 12,
         "scene_feature": "Rows of bunks, lockers and a poster of a long-gone season.",
@@ -1117,14 +1117,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Passage toward Corridor floor 2"
           }
@@ -1149,7 +1149,7 @@
         }
       },
       {
-        "id": "f2_corridor",
+        "id": "F2COR",
         "name": "Corridor, floor 2",
         "walk_order": 13,
         "scene_feature": "Upper corridor with a stair at one end.",
@@ -1174,49 +1174,49 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_bunk_room_1",
+            "zone_id": "F2BR1",
             "zone": "Bunk room 2.1",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_bunk_room_1",
+            "zone_id": "F2BR1",
             "zone": "Bunk room 2.1",
             "text": "Passage toward Bunk room 2.1"
           },
           {
-            "zone_id": "f2_bunk_room_2",
+            "zone_id": "F2BR2",
             "zone": "Bunk room 2.2",
             "text": "Passage toward Bunk room 2.2"
           },
           {
-            "zone_id": "f2_bunk_room_3",
+            "zone_id": "F2BR3",
             "zone": "Bunk room 2.3",
             "text": "Passage toward Bunk room 2.3"
           },
           {
-            "zone_id": "f2_bunk_room_4",
+            "zone_id": "F2BR4",
             "zone": "Bunk room 2.4",
             "text": "Passage toward Bunk room 2.4"
           },
           {
-            "zone_id": "f2_stairs",
+            "zone_id": "F2STA",
             "zone": "Stairwell, floor 2",
             "text": "Passage toward Stairwell floor 2"
           },
           {
-            "zone_id": "f2_day_room_5",
+            "zone_id": "F2DR5",
             "zone": "Day room 2.5",
             "text": "Passage toward Day room 2.5"
           },
           {
-            "zone_id": "f2_training_room_6",
+            "zone_id": "F2TR6",
             "zone": "Training room 2.6",
             "text": "Passage toward Training room 2.6"
           },
           {
-            "zone_id": "f2_day_room_7",
+            "zone_id": "F2DR7",
             "zone": "Day room 2.7",
             "text": "Passage toward Day room 2.7"
           }
@@ -1241,7 +1241,7 @@
         }
       },
       {
-        "id": "f2_stairs",
+        "id": "F2STA",
         "name": "Stairwell, floor 2",
         "walk_order": 14,
         "scene_feature": "Stairwell with a steel handrail; the landing smells of damp concrete.",
@@ -1266,19 +1266,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Passage toward Corridor floor 2"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Main stairs",
             "text": "Passage toward Main stairs"
           }
@@ -1303,7 +1303,7 @@
         }
       },
       {
-        "id": "f2_day_room_5",
+        "id": "F2DR5",
         "name": "Day room 2.5",
         "walk_order": 15,
         "scene_feature": "Sofas, a TV and a kitchen counter.",
@@ -1328,14 +1328,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Passage toward Corridor floor 2"
           }
@@ -1360,7 +1360,7 @@
         }
       },
       {
-        "id": "f2_training_room_6",
+        "id": "F2TR6",
         "name": "Training room 2.6",
         "walk_order": 16,
         "scene_feature": "Folding chairs and a projector.",
@@ -1385,14 +1385,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Passage toward Corridor floor 2"
           }
@@ -1417,7 +1417,7 @@
         }
       },
       {
-        "id": "f2_day_room_7",
+        "id": "F2DR7",
         "name": "Day room 2.7",
         "walk_order": 17,
         "scene_feature": "Sofas, a TV and a kitchen counter.",
@@ -1442,14 +1442,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "f2_corridor",
+            "zone_id": "F2COR",
             "zone": "Corridor, floor 2",
             "text": "Passage toward Corridor floor 2"
           }
@@ -1486,14 +1486,14 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "holding_cells",
-          "locker_room",
-          "radio_room",
-          "squad_room",
-          "stairs",
-          "captains_office",
-          "apparatus_bays",
-          "front_lobby"
+          "HC",
+          "LR",
+          "RR",
+          "SR",
+          "STA",
+          "CO",
+          "AB",
+          "FL"
         ]
       },
       {
@@ -1504,15 +1504,15 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "f2_bunk_room_1",
-          "f2_bunk_room_2",
-          "f2_bunk_room_3",
-          "f2_bunk_room_4",
-          "f2_corridor",
-          "f2_stairs",
-          "f2_day_room_5",
-          "f2_training_room_6",
-          "f2_day_room_7"
+          "F2BR1",
+          "F2BR2",
+          "F2BR3",
+          "F2BR4",
+          "F2COR",
+          "F2STA",
+          "F2DR5",
+          "F2TR6",
+          "F2DR7"
         ]
       }
     ],

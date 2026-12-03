@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_100",
   "title": "Kirk Avenue Bus Division (MTA) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Kirk Avenue Bus Division (MTA) (interior)",
     "zones": [
       {
-        "id": "yard",
+        "id": "YAR",
         "name": "Bus lot and gate",
         "scene_feature": "Fenced lot of parked buses, a sliding gate and a guard hut.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Fuel and wash bays",
         "scene_feature": "Diesel pumps, a drive-through wash bay and chemical drums.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "records_room",
+        "id": "RR",
         "name": "Driver room and rosters",
         "scene_feature": "Lockers, rosters on a corkboard and a coffee machine.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "office_closet",
+        "id": "OC",
         "name": "Parts and supply closet",
         "scene_feature": "Shelves of filters, belts and cleaning gear.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "front_office",
+        "id": "FO",
         "name": "Dispatch office",
         "scene_feature": "Dispatcher desk, route maps and a radio console.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "warehouse_floor",
+        "id": "WF",
         "name": "Maintenance bay",
         "scene_feature": "Long bays with floor pits, lifts and tire racks under high roof trusses.",
         "layout": {
@@ -113,28 +113,28 @@
     ],
     "edges": [
       [
-        "yard",
-        "front_office"
+        "YAR",
+        "FO"
       ],
       [
-        "yard",
-        "warehouse_floor"
+        "YAR",
+        "WF"
       ],
       [
-        "front_office",
-        "office_closet"
+        "FO",
+        "OC"
       ],
       [
-        "office_closet",
-        "records_room"
+        "OC",
+        "RR"
       ],
       [
-        "loading_dock",
-        "warehouse_floor"
+        "LD",
+        "WF"
       ],
       [
-        "loading_dock",
-        "records_room"
+        "LD",
+        "RR"
       ]
     ],
     "clocks": {
@@ -170,12 +170,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_100",
     "title": "Kirk Avenue Bus Division (MTA) (interior)",
     "zones": [
       {
-        "id": "yard",
+        "id": "YAR",
         "name": "Bus lot and gate",
         "walk_order": 1,
         "scene_feature": "Fenced lot of parked buses, a sliding gate and a guard hut.",
@@ -200,19 +200,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Dispatch office",
             "text": "Wind in the open doors."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Dispatch office",
             "text": "Through to Dispatch office"
           },
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "Maintenance bay",
             "text": "Through to Maintenance bay"
           }
@@ -237,7 +237,7 @@
         }
       },
       {
-        "id": "front_office",
+        "id": "FO",
         "name": "Dispatch office",
         "walk_order": 2,
         "scene_feature": "Dispatcher desk, route maps and a radio console.",
@@ -262,19 +262,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Bus lot and gate",
             "text": "A rasp from the radio."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Bus lot and gate",
             "text": "Through to Bus lot and gate"
           },
           {
-            "zone_id": "office_closet",
+            "zone_id": "OC",
             "zone": "Parts and supply closet",
             "text": "Through to Parts and supply closet"
           }
@@ -299,7 +299,7 @@
         }
       },
       {
-        "id": "warehouse_floor",
+        "id": "WF",
         "name": "Maintenance bay",
         "walk_order": 3,
         "scene_feature": "Long bays with floor pits, lifts and tire racks under high roof trusses.",
@@ -324,19 +324,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Bus lot and gate",
             "text": "Dragging noises in the pits."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Bus lot and gate",
             "text": "Through to Bus lot and gate"
           },
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Fuel and wash bays",
             "text": "Through to Fuel and wash bays"
           }
@@ -361,7 +361,7 @@
         }
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Fuel and wash bays",
         "walk_order": 4,
         "scene_feature": "Diesel pumps, a drive-through wash bay and chemical drums.",
@@ -386,19 +386,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "Maintenance bay",
             "text": "Drip, drip, from the brushes."
           }
         ],
         "exits": [
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "Maintenance bay",
             "text": "Through to Maintenance bay"
           },
           {
-            "zone_id": "records_room",
+            "zone_id": "RR",
             "zone": "Driver room and rosters",
             "text": "Through to Driver room and rosters"
           }
@@ -423,7 +423,7 @@
         }
       },
       {
-        "id": "records_room",
+        "id": "RR",
         "name": "Driver room and rosters",
         "walk_order": 5,
         "scene_feature": "Lockers, rosters on a corkboard and a coffee machine.",
@@ -448,19 +448,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "office_closet",
+            "zone_id": "OC",
             "zone": "Parts and supply closet",
             "text": "Breathing from the corner."
           }
         ],
         "exits": [
           {
-            "zone_id": "office_closet",
+            "zone_id": "OC",
             "zone": "Parts and supply closet",
             "text": "Through to Parts and supply closet"
           },
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Fuel and wash bays",
             "text": "Through to Fuel and wash bays"
           }
@@ -485,7 +485,7 @@
         }
       },
       {
-        "id": "office_closet",
+        "id": "OC",
         "name": "Parts and supply closet",
         "walk_order": 6,
         "scene_feature": "Shelves of filters, belts and cleaning gear.",
@@ -510,19 +510,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Dispatch office",
             "text": "A pulse of hush."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Dispatch office",
             "text": "Through to Dispatch office"
           },
           {
-            "zone_id": "records_room",
+            "zone_id": "RR",
             "zone": "Driver room and rosters",
             "text": "Through to Driver room and rosters"
           }
@@ -559,12 +559,12 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "loading_dock",
-          "records_room",
-          "warehouse_floor",
-          "office_closet",
-          "front_office",
-          "yard"
+          "LD",
+          "RR",
+          "WF",
+          "OC",
+          "FO",
+          "YAR"
         ]
       }
     ],

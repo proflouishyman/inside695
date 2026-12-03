@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_002",
   "title": "JHU Homewood (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "JHU Homewood (interior)",
     "zones": [
       {
-        "id": "charles_street_gate",
+        "id": "CSG",
         "name": "N Charles Street gate",
         "scene_feature": "Campus gate and sidewalk on N Charles Street, a campus map board and a Blue Jay Shuttle stop.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "wyman_park",
+        "id": "WP",
         "name": "Stony Run and Wyman Park",
         "scene_feature": "Wooded slope above Stony Run, the park paths and a view west over the Dell toward the museum.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "engineering",
+        "id": "ENG",
         "name": "Whiting labs: Hackerman, Malone and Latrobe",
         "scene_feature": "Brick engineering halls: teaching labs, robotics rooms, server closets and a loading court.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "machine_shops",
+        "id": "MS",
         "name": "Olin Hall and the machine shops",
         "scene_feature": "Student machine shops, fabrication benches, tool cribs and prototype gear.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "athletics",
+        "id": "ATH",
         "name": "Homewood Field and Newton White Athletic Center",
         "scene_feature": "Stadium bowl, bleachers and the athletic centre's gym, trainers' rooms and locker rooms.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "decker_wyman_quads",
+        "id": "DWQ",
         "name": "Decker and Wyman Quads",
         "scene_feature": "Lawns and tree-lined paths between dorms and classroom halls.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "gilman_hall",
+        "id": "GH",
         "name": "Gilman Hall",
         "scene_feature": "The 1915 humanities building under its clock tower: seminar rooms, the Hutzler reading room and a stair to the tower.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "keyser_quad",
+        "id": "KQ",
         "name": "Keyser Quad",
         "scene_feature": "Broad lawn in front of the library, brick paths and campus signs.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "levering_dining",
+        "id": "LD",
         "name": "Levering Hall and dining",
         "scene_feature": "Dining hall, kitchens, a food court and the student offices upstairs.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "power_plant",
+        "id": "PP",
         "name": "Power Plant and Muller Garage",
         "scene_feature": "Boilers, switchgear and a parking structure; dark since the grid failed.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "eisenhower_library",
+        "id": "EL",
         "name": "Eisenhower Library and Brody Learning Commons",
         "scene_feature": "Tiered stacks below ground, reading rooms, study carrels and a cafe.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "homewood_museum",
+        "id": "HM",
         "name": "Homewood Museum and lawn",
         "scene_feature": "Federal-style house museum with period rooms, set back on a lawn.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "bloomberg_center",
+        "id": "BC",
         "name": "Bloomberg Student Center",
         "scene_feature": "Atrium student centre: a food court, the bookstore, offices and meeting rooms.",
         "layout": {
@@ -230,7 +230,7 @@
         "exits": []
       },
       {
-        "id": "the_beach",
+        "id": "BEA",
         "name": "The Beach and Freshman Quad",
         "scene_feature": "Wide sunken lawn with a few abandoned tents and bicycles.",
         "layout": {
@@ -247,7 +247,7 @@
         "exits": []
       },
       {
-        "id": "dorms",
+        "id": "DOR",
         "name": "Alumni Memorial Residences",
         "scene_feature": "Brick residence halls: suites, a common room and a laundry.",
         "layout": {
@@ -266,92 +266,92 @@
     ],
     "edges": [
       [
-        "charles_street_gate",
-        "the_beach"
+        "CSG",
+        "BEA"
       ],
       [
-        "the_beach",
-        "bloomberg_center"
+        "BEA",
+        "BC"
       ],
       [
-        "charles_street_gate",
-        "dorms"
+        "CSG",
+        "DOR"
       ],
       [
-        "the_beach",
-        "eisenhower_library"
+        "BEA",
+        "EL"
       ],
       [
-        "eisenhower_library",
-        "keyser_quad"
+        "EL",
+        "KQ"
       ],
       [
-        "charles_street_gate",
-        "eisenhower_library"
+        "CSG",
+        "EL"
       ],
       [
-        "charles_street_gate",
-        "homewood_museum"
+        "CSG",
+        "HM"
       ],
       [
-        "homewood_museum",
-        "dorms"
+        "HM",
+        "DOR"
       ],
       [
-        "homewood_museum",
-        "keyser_quad"
+        "HM",
+        "KQ"
       ],
       [
-        "homewood_museum",
-        "levering_dining"
+        "HM",
+        "LD"
       ],
       [
-        "power_plant",
-        "bloomberg_center"
+        "PP",
+        "BC"
       ],
       [
-        "power_plant",
-        "decker_wyman_quads"
+        "PP",
+        "DWQ"
       ],
       [
-        "gilman_hall",
-        "keyser_quad"
+        "GH",
+        "KQ"
       ],
       [
-        "gilman_hall",
-        "decker_wyman_quads"
+        "GH",
+        "DWQ"
       ],
       [
-        "decker_wyman_quads",
-        "wyman_park"
+        "DWQ",
+        "WP"
       ],
       [
-        "gilman_hall",
-        "engineering"
+        "GH",
+        "ENG"
       ],
       [
-        "keyser_quad",
-        "machine_shops"
+        "KQ",
+        "MS"
       ],
       [
-        "levering_dining",
-        "athletics"
+        "LD",
+        "ATH"
       ],
       [
-        "keyser_quad",
-        "levering_dining"
+        "KQ",
+        "LD"
       ],
       [
-        "engineering",
-        "machine_shops"
+        "ENG",
+        "MS"
       ],
       [
-        "wyman_park",
-        "engineering"
+        "WP",
+        "ENG"
       ],
       [
-        "machine_shops",
-        "athletics"
+        "MS",
+        "ATH"
       ]
     ],
     "clocks": {
@@ -387,12 +387,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_002",
     "title": "JHU Homewood (interior)",
     "zones": [
       {
-        "id": "charles_street_gate",
+        "id": "CSG",
         "name": "N Charles Street gate",
         "walk_order": 1,
         "scene_feature": "Campus gate and sidewalk on N Charles Street, a campus map board and a Blue Jay Shuttle stop.",
@@ -417,29 +417,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "dorms",
+            "zone_id": "DOR",
             "zone": "Alumni Memorial Residences",
             "text": "A faint, dry sound carries from alumni memorial residences."
           }
         ],
         "exits": [
           {
-            "zone_id": "dorms",
+            "zone_id": "DOR",
             "zone": "Alumni Memorial Residences",
             "text": "Through to Alumni Memorial"
           },
           {
-            "zone_id": "eisenhower_library",
+            "zone_id": "EL",
             "zone": "Eisenhower Library and Brody Learning Commons",
             "text": "Through to Eisenhower Library"
           },
           {
-            "zone_id": "homewood_museum",
+            "zone_id": "HM",
             "zone": "Homewood Museum and lawn",
             "text": "Through to Homewood Museum"
           },
           {
-            "zone_id": "the_beach",
+            "zone_id": "BEA",
             "zone": "The Beach and Freshman Quad",
             "text": "Through to The Beach"
           }
@@ -464,7 +464,7 @@
         }
       },
       {
-        "id": "wyman_park",
+        "id": "WP",
         "name": "Stony Run and Wyman Park",
         "walk_order": 2,
         "scene_feature": "Wooded slope above Stony Run, the park paths and a view west over the Dell toward the museum.",
@@ -489,19 +489,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "decker_wyman_quads",
+            "zone_id": "DWQ",
             "zone": "Decker and Wyman Quads",
             "text": "A faint, dry sound carries from decker and wyman quads."
           }
         ],
         "exits": [
           {
-            "zone_id": "decker_wyman_quads",
+            "zone_id": "DWQ",
             "zone": "Decker and Wyman Quads",
             "text": "Through to Decker and"
           },
           {
-            "zone_id": "engineering",
+            "zone_id": "ENG",
             "zone": "Whiting labs: Hackerman, Malone and Latrobe",
             "text": "Through to Whiting labs:"
           }
@@ -526,7 +526,7 @@
         }
       },
       {
-        "id": "engineering",
+        "id": "ENG",
         "name": "Whiting labs: Hackerman, Malone and Latrobe",
         "walk_order": 3,
         "scene_feature": "Brick engineering halls: teaching labs, robotics rooms, server closets and a loading court.",
@@ -551,24 +551,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "machine_shops",
+            "zone_id": "MS",
             "zone": "Olin Hall and the machine shops",
             "text": "A faint, dry sound carries from olin hall and the machine shop."
           }
         ],
         "exits": [
           {
-            "zone_id": "gilman_hall",
+            "zone_id": "GH",
             "zone": "Gilman Hall",
             "text": "Through to Gilman Hall"
           },
           {
-            "zone_id": "machine_shops",
+            "zone_id": "MS",
             "zone": "Olin Hall and the machine shops",
             "text": "Through to Olin Hall"
           },
           {
-            "zone_id": "wyman_park",
+            "zone_id": "WP",
             "zone": "Stony Run and Wyman Park",
             "text": "Through to Stony Run"
           }
@@ -593,7 +593,7 @@
         }
       },
       {
-        "id": "machine_shops",
+        "id": "MS",
         "name": "Olin Hall and the machine shops",
         "walk_order": 4,
         "scene_feature": "Student machine shops, fabrication benches, tool cribs and prototype gear.",
@@ -618,24 +618,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "engineering",
+            "zone_id": "ENG",
             "zone": "Whiting labs: Hackerman, Malone and Latrobe",
             "text": "A faint, dry sound carries from whiting labs: hackerman, malon."
           }
         ],
         "exits": [
           {
-            "zone_id": "athletics",
+            "zone_id": "ATH",
             "zone": "Homewood Field and Newton White Athletic Center",
             "text": "Through to Homewood Field"
           },
           {
-            "zone_id": "engineering",
+            "zone_id": "ENG",
             "zone": "Whiting labs: Hackerman, Malone and Latrobe",
             "text": "Through to Whiting labs:"
           },
           {
-            "zone_id": "keyser_quad",
+            "zone_id": "KQ",
             "zone": "Keyser Quad",
             "text": "Through to Keyser Quad"
           }
@@ -660,7 +660,7 @@
         }
       },
       {
-        "id": "athletics",
+        "id": "ATH",
         "name": "Homewood Field and Newton White Athletic Center",
         "walk_order": 5,
         "scene_feature": "Stadium bowl, bleachers and the athletic centre's gym, trainers' rooms and locker rooms.",
@@ -685,19 +685,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "levering_dining",
+            "zone_id": "LD",
             "zone": "Levering Hall and dining",
             "text": "A faint, dry sound carries from levering hall and dining."
           }
         ],
         "exits": [
           {
-            "zone_id": "levering_dining",
+            "zone_id": "LD",
             "zone": "Levering Hall and dining",
             "text": "Through to Levering Hall"
           },
           {
-            "zone_id": "machine_shops",
+            "zone_id": "MS",
             "zone": "Olin Hall and the machine shops",
             "text": "Through to Olin Hall"
           }
@@ -722,7 +722,7 @@
         }
       },
       {
-        "id": "decker_wyman_quads",
+        "id": "DWQ",
         "name": "Decker and Wyman Quads",
         "walk_order": 6,
         "scene_feature": "Lawns and tree-lined paths between dorms and classroom halls.",
@@ -747,24 +747,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "wyman_park",
+            "zone_id": "WP",
             "zone": "Stony Run and Wyman Park",
             "text": "A faint, dry sound carries from stony run and wyman park."
           }
         ],
         "exits": [
           {
-            "zone_id": "gilman_hall",
+            "zone_id": "GH",
             "zone": "Gilman Hall",
             "text": "Through to Gilman Hall"
           },
           {
-            "zone_id": "power_plant",
+            "zone_id": "PP",
             "zone": "Power Plant and Muller Garage",
             "text": "Through to Power Plant"
           },
           {
-            "zone_id": "wyman_park",
+            "zone_id": "WP",
             "zone": "Stony Run and Wyman Park",
             "text": "Through to Stony Run"
           }
@@ -789,7 +789,7 @@
         }
       },
       {
-        "id": "gilman_hall",
+        "id": "GH",
         "name": "Gilman Hall",
         "walk_order": 7,
         "scene_feature": "The 1915 humanities building under its clock tower: seminar rooms, the Hutzler reading room and a stair to the tower.",
@@ -814,24 +814,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "decker_wyman_quads",
+            "zone_id": "DWQ",
             "zone": "Decker and Wyman Quads",
             "text": "A faint, dry sound carries from decker and wyman quads."
           }
         ],
         "exits": [
           {
-            "zone_id": "decker_wyman_quads",
+            "zone_id": "DWQ",
             "zone": "Decker and Wyman Quads",
             "text": "Through to Decker and"
           },
           {
-            "zone_id": "engineering",
+            "zone_id": "ENG",
             "zone": "Whiting labs: Hackerman, Malone and Latrobe",
             "text": "Through to Whiting labs:"
           },
           {
-            "zone_id": "keyser_quad",
+            "zone_id": "KQ",
             "zone": "Keyser Quad",
             "text": "Through to Keyser Quad"
           }
@@ -856,7 +856,7 @@
         }
       },
       {
-        "id": "keyser_quad",
+        "id": "KQ",
         "name": "Keyser Quad",
         "walk_order": 8,
         "scene_feature": "Broad lawn in front of the library, brick paths and campus signs.",
@@ -881,34 +881,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "eisenhower_library",
+            "zone_id": "EL",
             "zone": "Eisenhower Library and Brody Learning Commons",
             "text": "A faint, dry sound carries from eisenhower library and brody l."
           }
         ],
         "exits": [
           {
-            "zone_id": "eisenhower_library",
+            "zone_id": "EL",
             "zone": "Eisenhower Library and Brody Learning Commons",
             "text": "Through to Eisenhower Library"
           },
           {
-            "zone_id": "gilman_hall",
+            "zone_id": "GH",
             "zone": "Gilman Hall",
             "text": "Through to Gilman Hall"
           },
           {
-            "zone_id": "homewood_museum",
+            "zone_id": "HM",
             "zone": "Homewood Museum and lawn",
             "text": "Through to Homewood Museum"
           },
           {
-            "zone_id": "levering_dining",
+            "zone_id": "LD",
             "zone": "Levering Hall and dining",
             "text": "Through to Levering Hall"
           },
           {
-            "zone_id": "machine_shops",
+            "zone_id": "MS",
             "zone": "Olin Hall and the machine shops",
             "text": "Through to Olin Hall"
           }
@@ -933,7 +933,7 @@
         }
       },
       {
-        "id": "levering_dining",
+        "id": "LD",
         "name": "Levering Hall and dining",
         "walk_order": 9,
         "scene_feature": "Dining hall, kitchens, a food court and the student offices upstairs.",
@@ -958,24 +958,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "homewood_museum",
+            "zone_id": "HM",
             "zone": "Homewood Museum and lawn",
             "text": "A faint, dry sound carries from homewood museum and lawn."
           }
         ],
         "exits": [
           {
-            "zone_id": "athletics",
+            "zone_id": "ATH",
             "zone": "Homewood Field and Newton White Athletic Center",
             "text": "Through to Homewood Field"
           },
           {
-            "zone_id": "homewood_museum",
+            "zone_id": "HM",
             "zone": "Homewood Museum and lawn",
             "text": "Through to Homewood Museum"
           },
           {
-            "zone_id": "keyser_quad",
+            "zone_id": "KQ",
             "zone": "Keyser Quad",
             "text": "Through to Keyser Quad"
           }
@@ -1000,7 +1000,7 @@
         }
       },
       {
-        "id": "power_plant",
+        "id": "PP",
         "name": "Power Plant and Muller Garage",
         "walk_order": 10,
         "scene_feature": "Boilers, switchgear and a parking structure; dark since the grid failed.",
@@ -1025,19 +1025,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "bloomberg_center",
+            "zone_id": "BC",
             "zone": "Bloomberg Student Center",
             "text": "A faint, dry sound carries from bloomberg student center."
           }
         ],
         "exits": [
           {
-            "zone_id": "bloomberg_center",
+            "zone_id": "BC",
             "zone": "Bloomberg Student Center",
             "text": "Through to Bloomberg Student"
           },
           {
-            "zone_id": "decker_wyman_quads",
+            "zone_id": "DWQ",
             "zone": "Decker and Wyman Quads",
             "text": "Through to Decker and"
           }
@@ -1062,7 +1062,7 @@
         }
       },
       {
-        "id": "eisenhower_library",
+        "id": "EL",
         "name": "Eisenhower Library and Brody Learning Commons",
         "walk_order": 11,
         "scene_feature": "Tiered stacks below ground, reading rooms, study carrels and a cafe.",
@@ -1087,24 +1087,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "charles_street_gate",
+            "zone_id": "CSG",
             "zone": "N Charles Street gate",
             "text": "A faint, dry sound carries from n charles street gate."
           }
         ],
         "exits": [
           {
-            "zone_id": "charles_street_gate",
+            "zone_id": "CSG",
             "zone": "N Charles Street gate",
             "text": "Through to N Charles"
           },
           {
-            "zone_id": "keyser_quad",
+            "zone_id": "KQ",
             "zone": "Keyser Quad",
             "text": "Through to Keyser Quad"
           },
           {
-            "zone_id": "the_beach",
+            "zone_id": "BEA",
             "zone": "The Beach and Freshman Quad",
             "text": "Through to The Beach"
           }
@@ -1129,7 +1129,7 @@
         }
       },
       {
-        "id": "homewood_museum",
+        "id": "HM",
         "name": "Homewood Museum and lawn",
         "walk_order": 12,
         "scene_feature": "Federal-style house museum with period rooms, set back on a lawn.",
@@ -1154,29 +1154,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "charles_street_gate",
+            "zone_id": "CSG",
             "zone": "N Charles Street gate",
             "text": "A faint, dry sound carries from n charles street gate."
           }
         ],
         "exits": [
           {
-            "zone_id": "charles_street_gate",
+            "zone_id": "CSG",
             "zone": "N Charles Street gate",
             "text": "Through to N Charles"
           },
           {
-            "zone_id": "dorms",
+            "zone_id": "DOR",
             "zone": "Alumni Memorial Residences",
             "text": "Through to Alumni Memorial"
           },
           {
-            "zone_id": "keyser_quad",
+            "zone_id": "KQ",
             "zone": "Keyser Quad",
             "text": "Through to Keyser Quad"
           },
           {
-            "zone_id": "levering_dining",
+            "zone_id": "LD",
             "zone": "Levering Hall and dining",
             "text": "Through to Levering Hall"
           }
@@ -1201,7 +1201,7 @@
         }
       },
       {
-        "id": "bloomberg_center",
+        "id": "BC",
         "name": "Bloomberg Student Center",
         "walk_order": 13,
         "scene_feature": "Atrium student centre: a food court, the bookstore, offices and meeting rooms.",
@@ -1226,19 +1226,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "power_plant",
+            "zone_id": "PP",
             "zone": "Power Plant and Muller Garage",
             "text": "A faint, dry sound carries from power plant and muller garage."
           }
         ],
         "exits": [
           {
-            "zone_id": "power_plant",
+            "zone_id": "PP",
             "zone": "Power Plant and Muller Garage",
             "text": "Through to Power Plant"
           },
           {
-            "zone_id": "the_beach",
+            "zone_id": "BEA",
             "zone": "The Beach and Freshman Quad",
             "text": "Through to The Beach"
           }
@@ -1263,7 +1263,7 @@
         }
       },
       {
-        "id": "the_beach",
+        "id": "BEA",
         "name": "The Beach and Freshman Quad",
         "walk_order": 14,
         "scene_feature": "Wide sunken lawn with a few abandoned tents and bicycles.",
@@ -1288,24 +1288,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "charles_street_gate",
+            "zone_id": "CSG",
             "zone": "N Charles Street gate",
             "text": "A faint, dry sound carries from n charles street gate."
           }
         ],
         "exits": [
           {
-            "zone_id": "bloomberg_center",
+            "zone_id": "BC",
             "zone": "Bloomberg Student Center",
             "text": "Through to Bloomberg Student"
           },
           {
-            "zone_id": "charles_street_gate",
+            "zone_id": "CSG",
             "zone": "N Charles Street gate",
             "text": "Through to N Charles"
           },
           {
-            "zone_id": "eisenhower_library",
+            "zone_id": "EL",
             "zone": "Eisenhower Library and Brody Learning Commons",
             "text": "Through to Eisenhower Library"
           }
@@ -1330,7 +1330,7 @@
         }
       },
       {
-        "id": "dorms",
+        "id": "DOR",
         "name": "Alumni Memorial Residences",
         "walk_order": 15,
         "scene_feature": "Brick residence halls: suites, a common room and a laundry.",
@@ -1355,19 +1355,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "charles_street_gate",
+            "zone_id": "CSG",
             "zone": "N Charles Street gate",
             "text": "A faint, dry sound carries from n charles street gate."
           }
         ],
         "exits": [
           {
-            "zone_id": "charles_street_gate",
+            "zone_id": "CSG",
             "zone": "N Charles Street gate",
             "text": "Through to N Charles"
           },
           {
-            "zone_id": "homewood_museum",
+            "zone_id": "HM",
             "zone": "Homewood Museum and lawn",
             "text": "Through to Homewood Museum"
           }
@@ -1404,21 +1404,21 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "wyman_park",
-          "engineering",
-          "machine_shops",
-          "athletics",
-          "decker_wyman_quads",
-          "gilman_hall",
-          "keyser_quad",
-          "levering_dining",
-          "power_plant",
-          "eisenhower_library",
-          "homewood_museum",
-          "bloomberg_center",
-          "the_beach",
-          "charles_street_gate",
-          "dorms"
+          "WP",
+          "ENG",
+          "MS",
+          "ATH",
+          "DWQ",
+          "GH",
+          "KQ",
+          "LD",
+          "PP",
+          "EL",
+          "HM",
+          "BC",
+          "BEA",
+          "CSG",
+          "DOR"
         ]
       }
     ],

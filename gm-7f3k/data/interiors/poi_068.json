@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_068",
   "title": "Giant Food, East 33rd Street (Waverly) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Giant Food, East 33rd Street (Waverly) (interior)",
     "zones": [
       {
-        "id": "entrance",
+        "id": "ENT",
         "name": "Entrance",
         "scene_feature": "Carts, sliding doors and a bulletin board.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "scene_feature": "Restrooms on the west wall with a drinking fountain and a mop closet.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "produce",
+        "id": "PRO",
         "name": "Produce and floral",
         "scene_feature": "Empty bins and a smell of spoilt fruit.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "deli_bakery",
+        "id": "DB",
         "name": "Deli and bakery",
         "scene_feature": "Glass cases, slicers and a bakery oven.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "meat_seafood",
+        "id": "MS",
         "name": "Meat and seafood",
         "scene_feature": "Warm refrigerated cases and butcher block.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "grocery_aisles",
+        "id": "GA",
         "name": "Grocery aisles",
         "scene_feature": "Long aisles of shelving, mostly looted.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "frozen_dairy",
+        "id": "FD",
         "name": "Frozen and dairy",
         "scene_feature": "Dead cases and a swampy smell.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "household",
+        "id": "HOU",
         "name": "Household and pharmacy",
         "scene_feature": "Cleaning supplies and a pharmacy counter.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "stockroom",
+        "id": "STO",
         "name": "Stockroom",
         "scene_feature": "Tall shelving, pallets and a roof ladder.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "receiving_dock",
+        "id": "RD",
         "name": "Receiving dock",
         "scene_feature": "Dock doors and a compactor.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "manager_office",
+        "id": "MO",
         "name": "Manager's office",
         "scene_feature": "Safe and a bank of CCTV monitors.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "exit",
+        "id": "EXI",
         "name": "Exit",
         "scene_feature": "Exit lane and a bottle-return machine.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "checkouts",
+        "id": "CHE",
         "name": "Checkouts",
         "scene_feature": "Registers, bagging stands and a customer-service counter.",
         "layout": {
@@ -230,7 +230,7 @@
         "exits": []
       },
       {
-        "id": "seasonal",
+        "id": "SEA",
         "name": "Seasonal and coffee",
         "scene_feature": "Flowers, a coffee kiosk and holiday stock.",
         "layout": {
@@ -247,7 +247,7 @@
         "exits": []
       },
       {
-        "id": "roof_west",
+        "id": "RW",
         "name": "West roof",
         "scene_feature": "Gravel roof with vents and a parapet.",
         "layout": {
@@ -264,7 +264,7 @@
         "exits": []
       },
       {
-        "id": "roof_hvac",
+        "id": "RH",
         "name": "HVAC roof",
         "scene_feature": "Rooftop units, a roof hatch and a ladder down.",
         "layout": {
@@ -281,7 +281,7 @@
         "exits": []
       },
       {
-        "id": "roof_east",
+        "id": "RE",
         "name": "East roof",
         "scene_feature": "Gravel roof, skylights and a sign structure.",
         "layout": {
@@ -300,88 +300,88 @@
     ],
     "edges": [
       [
-        "restrooms",
-        "produce"
+        "RES",
+        "PRO"
       ],
       [
-        "produce",
-        "deli_bakery"
+        "PRO",
+        "DB"
       ],
       [
-        "deli_bakery",
-        "meat_seafood"
+        "DB",
+        "MS"
       ],
       [
-        "grocery_aisles",
-        "frozen_dairy"
+        "GA",
+        "FD"
       ],
       [
-        "frozen_dairy",
-        "household"
+        "FD",
+        "HOU"
       ],
       [
-        "meat_seafood",
-        "household"
+        "MS",
+        "HOU"
       ],
       [
-        "produce",
-        "grocery_aisles"
+        "PRO",
+        "GA"
       ],
       [
-        "exit",
-        "checkouts"
+        "EXI",
+        "CHE"
       ],
       [
-        "checkouts",
-        "entrance"
+        "CHE",
+        "ENT"
       ],
       [
-        "entrance",
-        "seasonal"
+        "ENT",
+        "SEA"
       ],
       [
-        "exit",
-        "grocery_aisles"
+        "EXI",
+        "GA"
       ],
       [
-        "checkouts",
-        "frozen_dairy"
+        "CHE",
+        "FD"
       ],
       [
-        "entrance",
-        "frozen_dairy"
+        "ENT",
+        "FD"
       ],
       [
-        "seasonal",
-        "household"
+        "SEA",
+        "HOU"
       ],
       [
-        "meat_seafood",
-        "stockroom"
+        "MS",
+        "STO"
       ],
       [
-        "household",
-        "manager_office"
+        "HOU",
+        "MO"
       ],
       [
-        "stockroom",
-        "receiving_dock"
+        "STO",
+        "RD"
       ],
       [
-        "receiving_dock",
-        "manager_office"
+        "RD",
+        "MO"
       ],
       [
-        "stockroom",
-        "roof_hvac"
+        "STO",
+        "RH"
       ],
       [
-        "roof_west",
-        "roof_hvac"
+        "RW",
+        "RH"
       ],
       [
-        "roof_hvac",
-        "roof_east"
+        "RH",
+        "RE"
       ]
     ],
     "clocks": {
@@ -417,12 +417,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_068",
     "title": "Giant Food, East 33rd Street (Waverly) (interior)",
     "zones": [
       {
-        "id": "entrance",
+        "id": "ENT",
         "name": "Entrance",
         "walk_order": 1,
         "scene_feature": "Carts, sliding doors and a bulletin board.",
@@ -455,29 +455,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "A faint creak somewhere in the dark."
           },
           {
-            "zone_id": "frozen_dairy",
+            "zone_id": "FD",
             "zone": "Frozen and dairy",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "Through to Checkouts"
           },
           {
-            "zone_id": "frozen_dairy",
+            "zone_id": "FD",
             "zone": "Frozen and dairy",
             "text": "Through to Frozen and dairy"
           },
           {
-            "zone_id": "seasonal",
+            "zone_id": "SEA",
             "zone": "Seasonal and coffee",
             "text": "Through to Seasonal and coffee"
           }
@@ -502,7 +502,7 @@
         }
       },
       {
-        "id": "checkouts",
+        "id": "CHE",
         "name": "Checkouts",
         "walk_order": 2,
         "scene_feature": "Registers, bagging stands and a customer-service counter.",
@@ -527,29 +527,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "entrance",
+            "zone_id": "ENT",
             "zone": "Entrance",
             "text": "A faint creak somewhere in the dark."
           },
           {
-            "zone_id": "frozen_dairy",
+            "zone_id": "FD",
             "zone": "Frozen and dairy",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "entrance",
+            "zone_id": "ENT",
             "zone": "Entrance",
             "text": "Through to Entrance"
           },
           {
-            "zone_id": "frozen_dairy",
+            "zone_id": "FD",
             "zone": "Frozen and dairy",
             "text": "Through to Frozen and dairy"
           },
           {
-            "zone_id": "exit",
+            "zone_id": "EXI",
             "zone": "Exit",
             "text": "Through to Exit"
           }
@@ -574,7 +574,7 @@
         }
       },
       {
-        "id": "seasonal",
+        "id": "SEA",
         "name": "Seasonal and coffee",
         "walk_order": 3,
         "scene_feature": "Flowers, a coffee kiosk and holiday stock.",
@@ -599,24 +599,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "entrance",
+            "zone_id": "ENT",
             "zone": "Entrance",
             "text": "A faint creak somewhere in the dark."
           },
           {
-            "zone_id": "household",
+            "zone_id": "HOU",
             "zone": "Household and pharmacy",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "entrance",
+            "zone_id": "ENT",
             "zone": "Entrance",
             "text": "Through to Entrance"
           },
           {
-            "zone_id": "household",
+            "zone_id": "HOU",
             "zone": "Household and pharmacy",
             "text": "Through to Household and pharmacy"
           }
@@ -641,7 +641,7 @@
         }
       },
       {
-        "id": "frozen_dairy",
+        "id": "FD",
         "name": "Frozen and dairy",
         "walk_order": 4,
         "scene_feature": "Dead cases and a swampy smell.",
@@ -666,34 +666,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "A faint creak somewhere in the dark."
           },
           {
-            "zone_id": "entrance",
+            "zone_id": "ENT",
             "zone": "Entrance",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "Through to Checkouts"
           },
           {
-            "zone_id": "entrance",
+            "zone_id": "ENT",
             "zone": "Entrance",
             "text": "Through to Entrance"
           },
           {
-            "zone_id": "household",
+            "zone_id": "HOU",
             "zone": "Household and pharmacy",
             "text": "Through to Household and pharmacy"
           },
           {
-            "zone_id": "grocery_aisles",
+            "zone_id": "GA",
             "zone": "Grocery aisles",
             "text": "Through to Grocery aisles"
           }
@@ -718,7 +718,7 @@
         }
       },
       {
-        "id": "grocery_aisles",
+        "id": "GA",
         "name": "Grocery aisles",
         "walk_order": 5,
         "scene_feature": "Long aisles of shelving, mostly looted.",
@@ -743,29 +743,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "exit",
+            "zone_id": "EXI",
             "zone": "Exit",
             "text": "A faint creak somewhere in the dark."
           },
           {
-            "zone_id": "frozen_dairy",
+            "zone_id": "FD",
             "zone": "Frozen and dairy",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "exit",
+            "zone_id": "EXI",
             "zone": "Exit",
             "text": "Through to Exit"
           },
           {
-            "zone_id": "frozen_dairy",
+            "zone_id": "FD",
             "zone": "Frozen and dairy",
             "text": "Through to Frozen and dairy"
           },
           {
-            "zone_id": "produce",
+            "zone_id": "PRO",
             "zone": "Produce and floral",
             "text": "Through to Produce and floral"
           }
@@ -790,7 +790,7 @@
         }
       },
       {
-        "id": "produce",
+        "id": "PRO",
         "name": "Produce and floral",
         "walk_order": 6,
         "scene_feature": "Empty bins and a smell of spoilt fruit.",
@@ -815,29 +815,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "deli_bakery",
+            "zone_id": "DB",
             "zone": "Deli and bakery",
             "text": "A faint creak somewhere in the dark."
           },
           {
-            "zone_id": "grocery_aisles",
+            "zone_id": "GA",
             "zone": "Grocery aisles",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "deli_bakery",
+            "zone_id": "DB",
             "zone": "Deli and bakery",
             "text": "Through to Deli and bakery"
           },
           {
-            "zone_id": "grocery_aisles",
+            "zone_id": "GA",
             "zone": "Grocery aisles",
             "text": "Through to Grocery aisles"
           },
           {
-            "zone_id": "restrooms",
+            "zone_id": "RES",
             "zone": "Restrooms",
             "text": "Through to Restrooms"
           }
@@ -862,7 +862,7 @@
         }
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "walk_order": 7,
         "scene_feature": "Restrooms on the west wall with a drinking fountain and a mop closet.",
@@ -887,14 +887,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "produce",
+            "zone_id": "PRO",
             "zone": "Produce and floral",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "produce",
+            "zone_id": "PRO",
             "zone": "Produce and floral",
             "text": "Through to Produce and floral"
           }
@@ -919,7 +919,7 @@
         }
       },
       {
-        "id": "deli_bakery",
+        "id": "DB",
         "name": "Deli and bakery",
         "walk_order": 8,
         "scene_feature": "Glass cases, slicers and a bakery oven.",
@@ -944,24 +944,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "meat_seafood",
+            "zone_id": "MS",
             "zone": "Meat and seafood",
             "text": "A faint creak somewhere in the dark."
           },
           {
-            "zone_id": "produce",
+            "zone_id": "PRO",
             "zone": "Produce and floral",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "meat_seafood",
+            "zone_id": "MS",
             "zone": "Meat and seafood",
             "text": "Through to Meat and seafood"
           },
           {
-            "zone_id": "produce",
+            "zone_id": "PRO",
             "zone": "Produce and floral",
             "text": "Through to Produce and floral"
           }
@@ -986,7 +986,7 @@
         }
       },
       {
-        "id": "meat_seafood",
+        "id": "MS",
         "name": "Meat and seafood",
         "walk_order": 9,
         "scene_feature": "Warm refrigerated cases and butcher block.",
@@ -1011,29 +1011,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "deli_bakery",
+            "zone_id": "DB",
             "zone": "Deli and bakery",
             "text": "A faint creak somewhere in the dark."
           },
           {
-            "zone_id": "household",
+            "zone_id": "HOU",
             "zone": "Household and pharmacy",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "deli_bakery",
+            "zone_id": "DB",
             "zone": "Deli and bakery",
             "text": "Through to Deli and bakery"
           },
           {
-            "zone_id": "household",
+            "zone_id": "HOU",
             "zone": "Household and pharmacy",
             "text": "Through to Household and pharmacy"
           },
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Stockroom",
             "text": "Through to Stockroom"
           }
@@ -1058,7 +1058,7 @@
         }
       },
       {
-        "id": "household",
+        "id": "HOU",
         "name": "Household and pharmacy",
         "walk_order": 10,
         "scene_feature": "Cleaning supplies and a pharmacy counter.",
@@ -1083,34 +1083,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "frozen_dairy",
+            "zone_id": "FD",
             "zone": "Frozen and dairy",
             "text": "A faint creak somewhere in the dark."
           },
           {
-            "zone_id": "manager_office",
+            "zone_id": "MO",
             "zone": "Manager's office",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "frozen_dairy",
+            "zone_id": "FD",
             "zone": "Frozen and dairy",
             "text": "Through to Frozen and dairy"
           },
           {
-            "zone_id": "manager_office",
+            "zone_id": "MO",
             "zone": "Manager's office",
             "text": "Through to Manager's office"
           },
           {
-            "zone_id": "meat_seafood",
+            "zone_id": "MS",
             "zone": "Meat and seafood",
             "text": "Through to Meat and seafood"
           },
           {
-            "zone_id": "seasonal",
+            "zone_id": "SEA",
             "zone": "Seasonal and coffee",
             "text": "Through to Seasonal and coffee"
           }
@@ -1135,7 +1135,7 @@
         }
       },
       {
-        "id": "manager_office",
+        "id": "MO",
         "name": "Manager's office",
         "walk_order": 11,
         "scene_feature": "Safe and a bank of CCTV monitors.",
@@ -1160,24 +1160,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "household",
+            "zone_id": "HOU",
             "zone": "Household and pharmacy",
             "text": "A faint creak somewhere in the dark."
           },
           {
-            "zone_id": "receiving_dock",
+            "zone_id": "RD",
             "zone": "Receiving dock",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "household",
+            "zone_id": "HOU",
             "zone": "Household and pharmacy",
             "text": "Through to Household and pharmacy"
           },
           {
-            "zone_id": "receiving_dock",
+            "zone_id": "RD",
             "zone": "Receiving dock",
             "text": "Through to Receiving dock"
           }
@@ -1202,7 +1202,7 @@
         }
       },
       {
-        "id": "exit",
+        "id": "EXI",
         "name": "Exit",
         "walk_order": 12,
         "scene_feature": "Exit lane and a bottle-return machine.",
@@ -1227,24 +1227,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "A faint creak somewhere in the dark."
           },
           {
-            "zone_id": "grocery_aisles",
+            "zone_id": "GA",
             "zone": "Grocery aisles",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "checkouts",
+            "zone_id": "CHE",
             "zone": "Checkouts",
             "text": "Through to Checkouts"
           },
           {
-            "zone_id": "grocery_aisles",
+            "zone_id": "GA",
             "zone": "Grocery aisles",
             "text": "Through to Grocery aisles"
           }
@@ -1269,7 +1269,7 @@
         }
       },
       {
-        "id": "stockroom",
+        "id": "STO",
         "name": "Stockroom",
         "walk_order": 13,
         "scene_feature": "Tall shelving, pallets and a roof ladder.",
@@ -1294,29 +1294,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "meat_seafood",
+            "zone_id": "MS",
             "zone": "Meat and seafood",
             "text": "A faint creak somewhere in the dark."
           },
           {
-            "zone_id": "receiving_dock",
+            "zone_id": "RD",
             "zone": "Receiving dock",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "meat_seafood",
+            "zone_id": "MS",
             "zone": "Meat and seafood",
             "text": "Through to Meat and seafood"
           },
           {
-            "zone_id": "receiving_dock",
+            "zone_id": "RD",
             "zone": "Receiving dock",
             "text": "Through to Receiving dock"
           },
           {
-            "zone_id": "roof_hvac",
+            "zone_id": "RH",
             "zone": "HVAC roof",
             "text": "Through to HVAC roof"
           }
@@ -1341,7 +1341,7 @@
         }
       },
       {
-        "id": "receiving_dock",
+        "id": "RD",
         "name": "Receiving dock",
         "walk_order": 14,
         "scene_feature": "Dock doors and a compactor.",
@@ -1366,24 +1366,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "manager_office",
+            "zone_id": "MO",
             "zone": "Manager's office",
             "text": "A faint creak somewhere in the dark."
           },
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Stockroom",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "manager_office",
+            "zone_id": "MO",
             "zone": "Manager's office",
             "text": "Through to Manager's office"
           },
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Stockroom",
             "text": "Through to Stockroom"
           }
@@ -1408,7 +1408,7 @@
         }
       },
       {
-        "id": "roof_hvac",
+        "id": "RH",
         "name": "HVAC roof",
         "walk_order": 15,
         "scene_feature": "Rooftop units, a roof hatch and a ladder down.",
@@ -1433,29 +1433,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "roof_east",
+            "zone_id": "RE",
             "zone": "East roof",
             "text": "A faint creak somewhere in the dark."
           },
           {
-            "zone_id": "roof_west",
+            "zone_id": "RW",
             "zone": "West roof",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "roof_east",
+            "zone_id": "RE",
             "zone": "East roof",
             "text": "Through to East roof"
           },
           {
-            "zone_id": "roof_west",
+            "zone_id": "RW",
             "zone": "West roof",
             "text": "Through to West roof"
           },
           {
-            "zone_id": "stockroom",
+            "zone_id": "STO",
             "zone": "Stockroom",
             "text": "Through to Stockroom"
           }
@@ -1480,7 +1480,7 @@
         }
       },
       {
-        "id": "roof_west",
+        "id": "RW",
         "name": "West roof",
         "walk_order": 16,
         "scene_feature": "Gravel roof with vents and a parapet.",
@@ -1505,14 +1505,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "roof_hvac",
+            "zone_id": "RH",
             "zone": "HVAC roof",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "roof_hvac",
+            "zone_id": "RH",
             "zone": "HVAC roof",
             "text": "Through to HVAC roof"
           }
@@ -1537,7 +1537,7 @@
         }
       },
       {
-        "id": "roof_east",
+        "id": "RE",
         "name": "East roof",
         "walk_order": 17,
         "scene_feature": "Gravel roof, skylights and a sign structure.",
@@ -1562,14 +1562,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "roof_hvac",
+            "zone_id": "RH",
             "zone": "HVAC roof",
             "text": "A faint creak somewhere in the dark."
           }
         ],
         "exits": [
           {
-            "zone_id": "roof_hvac",
+            "zone_id": "RH",
             "zone": "HVAC roof",
             "text": "Through to HVAC roof"
           }
@@ -1606,20 +1606,20 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "restrooms",
-          "produce",
-          "deli_bakery",
-          "meat_seafood",
-          "stockroom",
-          "receiving_dock",
-          "grocery_aisles",
-          "frozen_dairy",
-          "household",
-          "manager_office",
-          "exit",
-          "checkouts",
-          "entrance",
-          "seasonal"
+          "RES",
+          "PRO",
+          "DB",
+          "MS",
+          "STO",
+          "RD",
+          "GA",
+          "FD",
+          "HOU",
+          "MO",
+          "EXI",
+          "CHE",
+          "ENT",
+          "SEA"
         ]
       },
       {
@@ -1630,9 +1630,9 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "roof_west",
-          "roof_hvac",
-          "roof_east"
+          "RW",
+          "RH",
+          "RE"
         ]
       }
     ],

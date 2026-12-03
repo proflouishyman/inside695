@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_099",
   "title": "Anchorage Marina, Canton (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Anchorage Marina, Canton (interior)",
     "zones": [
       {
-        "id": "yard_lot",
+        "id": "YL",
         "name": "Marina lot and gate",
         "scene_feature": "Gravel lot, trailers, a sliding gate and a few abandoned cars.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "waterside",
+        "id": "WAT",
         "name": "Fuel dock",
         "scene_feature": "Floating fuel dock, bollards and black water; a drifting cooler.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "shed_a",
+        "id": "SHE",
         "name": "Boatyard shed",
         "scene_feature": "Corrugated shed: outboards, hulls on stands and paint cans.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "loading_apron",
+        "id": "LA",
         "name": "Travel-lift apron",
         "scene_feature": "Concrete apron with a boat travel lift and shrink-wrapped hulls.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "shed_b",
+        "id": "SB",
         "name": "Ship's store",
         "scene_feature": "Chandlery with rope, flares, life jackets and a dead cash register.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "signal_cabin",
+        "id": "SC",
         "name": "Harbormaster hut",
         "scene_feature": "Tiny hut with a VHF radio, a log book and a stove.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "yard_tracks",
+        "id": "YT",
         "name": "Pier walkways",
         "scene_feature": "Floating docks and finger piers, boats rocking against fenders.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "gatehouse",
+        "id": "GAT",
         "name": "Gate office",
         "scene_feature": "Desk, key board for slip gates and a kettle.",
         "layout": {
@@ -147,40 +147,40 @@
     ],
     "edges": [
       [
-        "yard_lot",
-        "gatehouse"
+        "YL",
+        "GAT"
       ],
       [
-        "yard_lot",
-        "yard_tracks"
+        "YL",
+        "YT"
       ],
       [
-        "yard_tracks",
-        "loading_apron"
+        "YT",
+        "LA"
       ],
       [
-        "yard_tracks",
-        "shed_a"
+        "YT",
+        "SHE"
       ],
       [
-        "yard_tracks",
-        "shed_b"
+        "YT",
+        "SB"
       ],
       [
-        "yard_tracks",
-        "signal_cabin"
+        "YT",
+        "SC"
       ],
       [
-        "loading_apron",
-        "waterside"
+        "LA",
+        "WAT"
       ],
       [
-        "loading_apron",
-        "shed_a"
+        "LA",
+        "SHE"
       ],
       [
-        "loading_apron",
-        "shed_b"
+        "LA",
+        "SB"
       ]
     ],
     "clocks": {
@@ -216,12 +216,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_099",
     "title": "Anchorage Marina, Canton (interior)",
     "zones": [
       {
-        "id": "yard_lot",
+        "id": "YL",
         "name": "Marina lot and gate",
         "walk_order": 1,
         "scene_feature": "Gravel lot, trailers, a sliding gate and a few abandoned cars.",
@@ -246,19 +246,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "gatehouse",
+            "zone_id": "GAT",
             "zone": "Gate office",
             "text": "Rigging ticking on the masts."
           }
         ],
         "exits": [
           {
-            "zone_id": "gatehouse",
+            "zone_id": "GAT",
             "zone": "Gate office",
             "text": "Through to Gate office"
           },
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Pier walkways",
             "text": "Through to Pier walkways"
           }
@@ -283,7 +283,7 @@
         }
       },
       {
-        "id": "gatehouse",
+        "id": "GAT",
         "name": "Gate office",
         "walk_order": 2,
         "scene_feature": "Desk, key board for slip gates and a kettle.",
@@ -308,14 +308,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_lot",
+            "zone_id": "YL",
             "zone": "Marina lot and gate",
             "text": "Dock lines creaking."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_lot",
+            "zone_id": "YL",
             "zone": "Marina lot and gate",
             "text": "Through to Marina lot and gate"
           }
@@ -340,7 +340,7 @@
         }
       },
       {
-        "id": "yard_tracks",
+        "id": "YT",
         "name": "Pier walkways",
         "walk_order": 3,
         "scene_feature": "Floating docks and finger piers, boats rocking against fenders.",
@@ -365,34 +365,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_lot",
+            "zone_id": "YL",
             "zone": "Marina lot and gate",
             "text": "Water slapping hulls."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_lot",
+            "zone_id": "YL",
             "zone": "Marina lot and gate",
             "text": "Through to Marina lot and gate"
           },
           {
-            "zone_id": "loading_apron",
+            "zone_id": "LA",
             "zone": "Travel-lift apron",
             "text": "Through to Travel-lift apron"
           },
           {
-            "zone_id": "shed_a",
+            "zone_id": "SHE",
             "zone": "Boatyard shed",
             "text": "Through to Boatyard shed"
           },
           {
-            "zone_id": "shed_b",
+            "zone_id": "SB",
             "zone": "Ship's store",
             "text": "Through to Ship's store"
           },
           {
-            "zone_id": "signal_cabin",
+            "zone_id": "SC",
             "zone": "Harbormaster hut",
             "text": "Through to Harbormaster hut"
           }
@@ -417,7 +417,7 @@
         }
       },
       {
-        "id": "loading_apron",
+        "id": "LA",
         "name": "Travel-lift apron",
         "walk_order": 4,
         "scene_feature": "Concrete apron with a boat travel lift and shrink-wrapped hulls.",
@@ -442,29 +442,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Pier walkways",
             "text": "Plastic wrap flapping."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Pier walkways",
             "text": "Through to Pier walkways"
           },
           {
-            "zone_id": "waterside",
+            "zone_id": "WAT",
             "zone": "Fuel dock",
             "text": "Through to Fuel dock"
           },
           {
-            "zone_id": "shed_a",
+            "zone_id": "SHE",
             "zone": "Boatyard shed",
             "text": "Through to Boatyard shed"
           },
           {
-            "zone_id": "shed_b",
+            "zone_id": "SB",
             "zone": "Ship's store",
             "text": "Through to Ship's store"
           }
@@ -489,7 +489,7 @@
         }
       },
       {
-        "id": "shed_a",
+        "id": "SHE",
         "name": "Boatyard shed",
         "walk_order": 5,
         "scene_feature": "Corrugated shed: outboards, hulls on stands and paint cans.",
@@ -514,19 +514,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Pier walkways",
             "text": "Metal ticking in the sun."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Pier walkways",
             "text": "Through to Pier walkways"
           },
           {
-            "zone_id": "loading_apron",
+            "zone_id": "LA",
             "zone": "Travel-lift apron",
             "text": "Through to Travel-lift apron"
           }
@@ -551,7 +551,7 @@
         }
       },
       {
-        "id": "shed_b",
+        "id": "SB",
         "name": "Ship's store",
         "walk_order": 6,
         "scene_feature": "Chandlery with rope, flares, life jackets and a dead cash register.",
@@ -576,19 +576,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Pier walkways",
             "text": "A faint pinging."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Pier walkways",
             "text": "Through to Pier walkways"
           },
           {
-            "zone_id": "loading_apron",
+            "zone_id": "LA",
             "zone": "Travel-lift apron",
             "text": "Through to Travel-lift apron"
           }
@@ -613,7 +613,7 @@
         }
       },
       {
-        "id": "signal_cabin",
+        "id": "SC",
         "name": "Harbormaster hut",
         "walk_order": 7,
         "scene_feature": "Tiny hut with a VHF radio, a log book and a stove.",
@@ -638,14 +638,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Pier walkways",
             "text": "A hiss, like breath, on the radio."
           }
         ],
         "exits": [
           {
-            "zone_id": "yard_tracks",
+            "zone_id": "YT",
             "zone": "Pier walkways",
             "text": "Through to Pier walkways"
           }
@@ -670,7 +670,7 @@
         }
       },
       {
-        "id": "waterside",
+        "id": "WAT",
         "name": "Fuel dock",
         "walk_order": 8,
         "scene_feature": "Floating fuel dock, bollards and black water; a drifting cooler.",
@@ -695,14 +695,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "loading_apron",
+            "zone_id": "LA",
             "zone": "Travel-lift apron",
             "text": "Wet knocking against the piling."
           }
         ],
         "exits": [
           {
-            "zone_id": "loading_apron",
+            "zone_id": "LA",
             "zone": "Travel-lift apron",
             "text": "Through to Travel-lift apron"
           }
@@ -739,14 +739,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "waterside",
-          "shed_a",
-          "loading_apron",
-          "shed_b",
-          "signal_cabin",
-          "yard_tracks",
-          "gatehouse",
-          "yard_lot"
+          "WAT",
+          "SHE",
+          "LA",
+          "SB",
+          "SC",
+          "YT",
+          "GAT",
+          "YL"
         ]
       }
     ],

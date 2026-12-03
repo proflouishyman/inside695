@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_084",
   "title": "Patterson Park (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Patterson Park (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Eastern Avenue entrance",
         "scene_feature": "Stone piers, a map board and a bus shelter on the Eastern Avenue side.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Boat Lake shore",
         "scene_feature": "Reedy edge of the boat lake, green water and an overturned paddle boat.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Playground",
         "scene_feature": "Swings, a slide and sand with a lost shoe.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Athletic fields",
         "scene_feature": "Open grass with backstops, goalposts and long weeds.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Picnic grove",
         "scene_feature": "Tables, grills and tall shade trees.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Pulaski Monument promenade",
         "scene_feature": "Paved walk to the old monument, benches and lamp posts.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Park maintenance yard",
         "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "The Pagoda",
         "scene_feature": "A tall Victorian pagoda tower on the hill, stair inside, view over the rowhouse roofs.",
         "layout": {
@@ -147,32 +147,32 @@
     ],
     "edges": [
       [
-        "park_path",
-        "playground"
+        "PP",
+        "PLA"
       ],
       [
-        "park_path",
-        "ball_field"
+        "PP",
+        "BF"
       ],
       [
-        "park_path",
-        "picnic_grove"
+        "PP",
+        "PG"
       ],
       [
-        "park_path",
-        "main_gate"
+        "PP",
+        "MG"
       ],
       [
-        "park_path",
-        "pavilion"
+        "PP",
+        "PAV"
       ],
       [
-        "park_path",
-        "maintenance_building"
+        "PP",
+        "MB"
       ],
       [
-        "woods_edge",
-        "ball_field"
+        "WE",
+        "BF"
       ]
     ],
     "clocks": {
@@ -208,12 +208,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_084",
     "title": "Patterson Park (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Eastern Avenue entrance",
         "walk_order": 1,
         "scene_feature": "Stone piers, a map board and a bus shelter on the Eastern Avenue side.",
@@ -238,14 +238,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Pulaski Monument promenade",
             "text": "A swing chain creaking in the playground."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Pulaski Monument promenade",
             "text": "Go to the promenade"
           }
@@ -270,7 +270,7 @@
         }
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Boat Lake shore",
         "walk_order": 2,
         "scene_feature": "Reedy edge of the boat lake, green water and an overturned paddle boat.",
@@ -295,14 +295,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Athletic fields",
             "text": "Ducks muttering; water slapping concrete."
           }
         ],
         "exits": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Athletic fields",
             "text": "Go to the fields"
           }
@@ -327,7 +327,7 @@
         }
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Playground",
         "walk_order": 3,
         "scene_feature": "Swings, a slide and sand with a lost shoe.",
@@ -352,14 +352,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Pulaski Monument promenade",
             "text": "A slow, rhythmic creaking from the swings."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Pulaski Monument promenade",
             "text": "Go to the promenade"
           }
@@ -384,7 +384,7 @@
         }
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Athletic fields",
         "walk_order": 4,
         "scene_feature": "Open grass with backstops, goalposts and long weeds.",
@@ -409,19 +409,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "woods_edge",
+            "zone_id": "WE",
             "zone": "Boat Lake shore",
             "text": "Wind in the banner."
           }
         ],
         "exits": [
           {
-            "zone_id": "woods_edge",
+            "zone_id": "WE",
             "zone": "Boat Lake shore",
             "text": "Go to the lake"
           },
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Pulaski Monument promenade",
             "text": "Go to the promenade"
           }
@@ -446,7 +446,7 @@
         }
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Picnic grove",
         "walk_order": 5,
         "scene_feature": "Tables, grills and tall shade trees.",
@@ -471,14 +471,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Pulaski Monument promenade",
             "text": "Flies, thick as a motor."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Pulaski Monument promenade",
             "text": "Go to the promenade"
           }
@@ -503,7 +503,7 @@
         }
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Pulaski Monument promenade",
         "walk_order": 6,
         "scene_feature": "Paved walk to the old monument, benches and lamp posts.",
@@ -528,39 +528,39 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Eastern Avenue entrance",
             "text": "Pigeons rising in a rush."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Eastern Avenue entrance",
             "text": "Go to the entrance"
           },
           {
-            "zone_id": "playground",
+            "zone_id": "PLA",
             "zone": "Playground",
             "text": "Go to the playground"
           },
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Athletic fields",
             "text": "Go to the fields"
           },
           {
-            "zone_id": "picnic_grove",
+            "zone_id": "PG",
             "zone": "Picnic grove",
             "text": "Go to the grove"
           },
           {
-            "zone_id": "maintenance_building",
+            "zone_id": "MB",
             "zone": "Park maintenance yard",
             "text": "Go to the yard"
           },
           {
-            "zone_id": "pavilion",
+            "zone_id": "PAV",
             "zone": "The Pagoda",
             "text": "Go to the Pagoda"
           }
@@ -585,7 +585,7 @@
         }
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Park maintenance yard",
         "walk_order": 7,
         "scene_feature": "Concrete block shed: mowers, tools, a break table and a locked cage.",
@@ -610,14 +610,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Pulaski Monument promenade",
             "text": "A radio hisses faintly if turned on."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Pulaski Monument promenade",
             "text": "Go to the promenade"
           }
@@ -642,7 +642,7 @@
         }
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "The Pagoda",
         "walk_order": 8,
         "scene_feature": "A tall Victorian pagoda tower on the hill, stair inside, view over the rowhouse roofs.",
@@ -667,14 +667,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Pulaski Monument promenade",
             "text": "Wings above; a loose shutter slapping."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Pulaski Monument promenade",
             "text": "Go to the promenade"
           }
@@ -711,14 +711,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "woods_edge",
-          "playground",
-          "ball_field",
-          "picnic_grove",
-          "park_path",
-          "maintenance_building",
-          "main_gate",
-          "pavilion"
+          "WE",
+          "PLA",
+          "BF",
+          "PG",
+          "PP",
+          "MB",
+          "MG",
+          "PAV"
         ]
       }
     ],

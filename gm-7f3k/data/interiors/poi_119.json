@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_119",
   "title": "R Adams Cowley Shock Trauma Center / University of Maryland Medical Center (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "R Adams Cowley Shock Trauma Center / University of Maryland Medical Center (interior)",
     "zones": [
       {
-        "id": "er_entrance",
+        "id": "EE",
         "name": "Emergency Room entrance",
         "scene_feature": "Sliding doors on Lombard Street, an ambulance bay with abandoned vehicles, triage tents collapsed.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "north_wing",
+        "id": "NW",
         "name": "North building wards",
         "scene_feature": "Long ward floors off a dead elevator bank, call lights dark, doors ajar.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "stoler_wing",
+        "id": "SW",
         "name": "Stoler building and cancer center",
         "scene_feature": "Infusion chairs, a quiet waiting area and a volunteer desk with a half-finished jigsaw.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "annex",
+        "id": "ANN",
         "name": "Annex",
         "scene_feature": "Offices and storerooms off a connecting hall; boxes of records on trolleys.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "main_lobby",
+        "id": "ML",
         "name": "Main lobby, check-in and registration",
         "scene_feature": "Revolving doors, a security desk, an information kiosk and a long blue-route hall.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "hope_garden",
+        "id": "HG",
         "name": "Hope Garden",
         "scene_feature": "Courtyard beds gone to seed, benches, a fountain with stagnant water.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "records_health",
+        "id": "RH",
         "name": "Medical records and employee health",
         "scene_feature": "Rolling shelves of paper charts, a nurse's station and a workplace-safety poster.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "green_route",
+        "id": "GR",
         "name": "Green route corridor",
         "scene_feature": "Long east-west corridor linking every wing, lit only by daylight from the ends.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "rotunda",
+        "id": "ROT",
         "name": "The Rotunda",
         "scene_feature": "Round atrium under a dome, elevator bank, a gift shop and a cookie counter with the shutters down.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "chapel_cafe",
+        "id": "CC",
         "name": "Chapel and cafe",
         "scene_feature": "A small multifaith chapel and a courtyard cafe with chairs stacked on tables.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "trauma_wing",
+        "id": "TW",
         "name": "Trauma resuscitation and operating rooms",
         "scene_feature": "Resuscitation bays, gurneys, bloody drapes, a helicopter pad above and a hum that is no longer there.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "weinberg_wing",
+        "id": "WW",
         "name": "Weinberg wing",
         "scene_feature": "Surgical and intensive care floors, glass-walled bays, monitors dead.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "gudelsky_wing",
+        "id": "GW",
         "name": "Gudelsky wing",
         "scene_feature": "Outpatient clinics and an ambulatory surgery suite; ramps down to radiology and oncology below.",
         "layout": {
@@ -230,7 +230,7 @@
         "exits": []
       },
       {
-        "id": "shock_trauma_entrance",
+        "id": "STE",
         "name": "Shock Trauma entrance",
         "scene_feature": "Lower-level doors facing Penn Street, an ambulance bay and a canopy.",
         "layout": {
@@ -247,7 +247,7 @@
         "exits": []
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Loading dock",
         "scene_feature": "Roll-up doors, pallets of supplies, a compactor and a dock office.",
         "layout": {
@@ -266,84 +266,84 @@
     ],
     "edges": [
       [
-        "er_entrance",
-        "weinberg_wing"
+        "EE",
+        "WW"
       ],
       [
-        "weinberg_wing",
-        "trauma_wing"
+        "WW",
+        "TW"
       ],
       [
-        "er_entrance",
-        "shock_trauma_entrance"
+        "EE",
+        "STE"
       ],
       [
-        "shock_trauma_entrance",
-        "trauma_wing"
+        "STE",
+        "TW"
       ],
       [
-        "loading_dock",
-        "gudelsky_wing"
+        "LD",
+        "GW"
       ],
       [
-        "loading_dock",
-        "er_entrance"
+        "LD",
+        "EE"
       ],
       [
-        "trauma_wing",
-        "green_route"
+        "TW",
+        "GR"
       ],
       [
-        "weinberg_wing",
-        "gudelsky_wing"
+        "WW",
+        "GW"
       ],
       [
-        "weinberg_wing",
-        "rotunda"
+        "WW",
+        "ROT"
       ],
       [
-        "gudelsky_wing",
-        "chapel_cafe"
+        "GW",
+        "CC"
       ],
       [
-        "green_route",
-        "rotunda"
+        "GR",
+        "ROT"
       ],
       [
-        "green_route",
-        "records_health"
+        "GR",
+        "RH"
       ],
       [
-        "rotunda",
-        "chapel_cafe"
+        "ROT",
+        "CC"
       ],
       [
-        "rotunda",
-        "main_lobby"
+        "ROT",
+        "ML"
       ],
       [
-        "main_lobby",
-        "stoler_wing"
+        "ML",
+        "SW"
       ],
       [
-        "main_lobby",
-        "annex"
+        "ML",
+        "ANN"
       ],
       [
-        "main_lobby",
-        "hope_garden"
+        "ML",
+        "HG"
       ],
       [
-        "north_wing",
-        "annex"
+        "NW",
+        "ANN"
       ],
       [
-        "north_wing",
-        "stoler_wing"
+        "NW",
+        "SW"
       ],
       [
-        "records_health",
-        "trauma_wing"
+        "RH",
+        "TW"
       ]
     ],
     "clocks": {
@@ -379,12 +379,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_119",
     "title": "R Adams Cowley Shock Trauma Center / University of Maryland Medical Center (interior)",
     "zones": [
       {
-        "id": "er_entrance",
+        "id": "EE",
         "name": "Emergency Room entrance",
         "walk_order": 1,
         "scene_feature": "Sliding doors on Lombard Street, an ambulance bay with abandoned vehicles, triage tents collapsed.",
@@ -409,24 +409,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "weinberg_wing",
+            "zone_id": "WW",
             "zone": "Weinberg wing",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "weinberg_wing",
+            "zone_id": "WW",
             "zone": "Weinberg wing",
             "text": "Passage toward Weinberg wing"
           },
           {
-            "zone_id": "shock_trauma_entrance",
+            "zone_id": "STE",
             "zone": "Shock Trauma entrance",
             "text": "Passage toward Shock Trauma entrance"
           },
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Loading dock",
             "text": "Passage toward Loading dock"
           }
@@ -451,7 +451,7 @@
         }
       },
       {
-        "id": "north_wing",
+        "id": "NW",
         "name": "North building wards",
         "walk_order": 2,
         "scene_feature": "Long ward floors off a dead elevator bank, call lights dark, doors ajar.",
@@ -476,19 +476,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "annex",
+            "zone_id": "ANN",
             "zone": "Annex",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "annex",
+            "zone_id": "ANN",
             "zone": "Annex",
             "text": "Passage toward Annex"
           },
           {
-            "zone_id": "stoler_wing",
+            "zone_id": "SW",
             "zone": "Stoler building and cancer center",
             "text": "Passage toward Stoler building and"
           }
@@ -513,7 +513,7 @@
         }
       },
       {
-        "id": "stoler_wing",
+        "id": "SW",
         "name": "Stoler building and cancer center",
         "walk_order": 3,
         "scene_feature": "Infusion chairs, a quiet waiting area and a volunteer desk with a half-finished jigsaw.",
@@ -538,19 +538,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_lobby",
+            "zone_id": "ML",
             "zone": "Main lobby, check-in and registration",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_lobby",
+            "zone_id": "ML",
             "zone": "Main lobby, check-in and registration",
             "text": "Passage toward Main lobby check-in"
           },
           {
-            "zone_id": "north_wing",
+            "zone_id": "NW",
             "zone": "North building wards",
             "text": "Passage toward North building wards"
           }
@@ -575,7 +575,7 @@
         }
       },
       {
-        "id": "annex",
+        "id": "ANN",
         "name": "Annex",
         "walk_order": 4,
         "scene_feature": "Offices and storerooms off a connecting hall; boxes of records on trolleys.",
@@ -600,19 +600,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_lobby",
+            "zone_id": "ML",
             "zone": "Main lobby, check-in and registration",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_lobby",
+            "zone_id": "ML",
             "zone": "Main lobby, check-in and registration",
             "text": "Passage toward Main lobby check-in"
           },
           {
-            "zone_id": "north_wing",
+            "zone_id": "NW",
             "zone": "North building wards",
             "text": "Passage toward North building wards"
           }
@@ -637,7 +637,7 @@
         }
       },
       {
-        "id": "main_lobby",
+        "id": "ML",
         "name": "Main lobby, check-in and registration",
         "walk_order": 5,
         "scene_feature": "Revolving doors, a security desk, an information kiosk and a long blue-route hall.",
@@ -662,29 +662,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "rotunda",
+            "zone_id": "ROT",
             "zone": "The Rotunda",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "rotunda",
+            "zone_id": "ROT",
             "zone": "The Rotunda",
             "text": "Passage toward The Rotunda"
           },
           {
-            "zone_id": "stoler_wing",
+            "zone_id": "SW",
             "zone": "Stoler building and cancer center",
             "text": "Passage toward Stoler building and"
           },
           {
-            "zone_id": "annex",
+            "zone_id": "ANN",
             "zone": "Annex",
             "text": "Passage toward Annex"
           },
           {
-            "zone_id": "hope_garden",
+            "zone_id": "HG",
             "zone": "Hope Garden",
             "text": "Passage toward Hope Garden"
           }
@@ -709,7 +709,7 @@
         }
       },
       {
-        "id": "hope_garden",
+        "id": "HG",
         "name": "Hope Garden",
         "walk_order": 6,
         "scene_feature": "Courtyard beds gone to seed, benches, a fountain with stagnant water.",
@@ -734,14 +734,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_lobby",
+            "zone_id": "ML",
             "zone": "Main lobby, check-in and registration",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_lobby",
+            "zone_id": "ML",
             "zone": "Main lobby, check-in and registration",
             "text": "Passage toward Main lobby check-in"
           }
@@ -766,7 +766,7 @@
         }
       },
       {
-        "id": "records_health",
+        "id": "RH",
         "name": "Medical records and employee health",
         "walk_order": 7,
         "scene_feature": "Rolling shelves of paper charts, a nurse's station and a workplace-safety poster.",
@@ -791,19 +791,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "green_route",
+            "zone_id": "GR",
             "zone": "Green route corridor",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "green_route",
+            "zone_id": "GR",
             "zone": "Green route corridor",
             "text": "Passage toward Green route corridor"
           },
           {
-            "zone_id": "trauma_wing",
+            "zone_id": "TW",
             "zone": "Trauma resuscitation and operating rooms",
             "text": "Passage toward Trauma resuscitation and"
           }
@@ -828,7 +828,7 @@
         }
       },
       {
-        "id": "green_route",
+        "id": "GR",
         "name": "Green route corridor",
         "walk_order": 8,
         "scene_feature": "Long east-west corridor linking every wing, lit only by daylight from the ends.",
@@ -853,24 +853,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "trauma_wing",
+            "zone_id": "TW",
             "zone": "Trauma resuscitation and operating rooms",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "trauma_wing",
+            "zone_id": "TW",
             "zone": "Trauma resuscitation and operating rooms",
             "text": "Passage toward Trauma resuscitation and"
           },
           {
-            "zone_id": "rotunda",
+            "zone_id": "ROT",
             "zone": "The Rotunda",
             "text": "Passage toward The Rotunda"
           },
           {
-            "zone_id": "records_health",
+            "zone_id": "RH",
             "zone": "Medical records and employee health",
             "text": "Passage toward Medical records and"
           }
@@ -895,7 +895,7 @@
         }
       },
       {
-        "id": "rotunda",
+        "id": "ROT",
         "name": "The Rotunda",
         "walk_order": 9,
         "scene_feature": "Round atrium under a dome, elevator bank, a gift shop and a cookie counter with the shutters down.",
@@ -920,29 +920,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "weinberg_wing",
+            "zone_id": "WW",
             "zone": "Weinberg wing",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "weinberg_wing",
+            "zone_id": "WW",
             "zone": "Weinberg wing",
             "text": "Passage toward Weinberg wing"
           },
           {
-            "zone_id": "green_route",
+            "zone_id": "GR",
             "zone": "Green route corridor",
             "text": "Passage toward Green route corridor"
           },
           {
-            "zone_id": "chapel_cafe",
+            "zone_id": "CC",
             "zone": "Chapel and cafe",
             "text": "Passage toward Chapel and cafe"
           },
           {
-            "zone_id": "main_lobby",
+            "zone_id": "ML",
             "zone": "Main lobby, check-in and registration",
             "text": "Passage toward Main lobby check-in"
           }
@@ -967,7 +967,7 @@
         }
       },
       {
-        "id": "chapel_cafe",
+        "id": "CC",
         "name": "Chapel and cafe",
         "walk_order": 10,
         "scene_feature": "A small multifaith chapel and a courtyard cafe with chairs stacked on tables.",
@@ -992,19 +992,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "gudelsky_wing",
+            "zone_id": "GW",
             "zone": "Gudelsky wing",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "gudelsky_wing",
+            "zone_id": "GW",
             "zone": "Gudelsky wing",
             "text": "Passage toward Gudelsky wing"
           },
           {
-            "zone_id": "rotunda",
+            "zone_id": "ROT",
             "zone": "The Rotunda",
             "text": "Passage toward The Rotunda"
           }
@@ -1029,7 +1029,7 @@
         }
       },
       {
-        "id": "trauma_wing",
+        "id": "TW",
         "name": "Trauma resuscitation and operating rooms",
         "walk_order": 11,
         "scene_feature": "Resuscitation bays, gurneys, bloody drapes, a helicopter pad above and a hum that is no longer there.",
@@ -1054,29 +1054,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "weinberg_wing",
+            "zone_id": "WW",
             "zone": "Weinberg wing",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "weinberg_wing",
+            "zone_id": "WW",
             "zone": "Weinberg wing",
             "text": "Passage toward Weinberg wing"
           },
           {
-            "zone_id": "shock_trauma_entrance",
+            "zone_id": "STE",
             "zone": "Shock Trauma entrance",
             "text": "Passage toward Shock Trauma entrance"
           },
           {
-            "zone_id": "green_route",
+            "zone_id": "GR",
             "zone": "Green route corridor",
             "text": "Passage toward Green route corridor"
           },
           {
-            "zone_id": "records_health",
+            "zone_id": "RH",
             "zone": "Medical records and employee health",
             "text": "Passage toward Medical records and"
           }
@@ -1101,7 +1101,7 @@
         }
       },
       {
-        "id": "weinberg_wing",
+        "id": "WW",
         "name": "Weinberg wing",
         "walk_order": 12,
         "scene_feature": "Surgical and intensive care floors, glass-walled bays, monitors dead.",
@@ -1126,29 +1126,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "er_entrance",
+            "zone_id": "EE",
             "zone": "Emergency Room entrance",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "er_entrance",
+            "zone_id": "EE",
             "zone": "Emergency Room entrance",
             "text": "Passage toward Emergency Room entrance"
           },
           {
-            "zone_id": "trauma_wing",
+            "zone_id": "TW",
             "zone": "Trauma resuscitation and operating rooms",
             "text": "Passage toward Trauma resuscitation and"
           },
           {
-            "zone_id": "gudelsky_wing",
+            "zone_id": "GW",
             "zone": "Gudelsky wing",
             "text": "Passage toward Gudelsky wing"
           },
           {
-            "zone_id": "rotunda",
+            "zone_id": "ROT",
             "zone": "The Rotunda",
             "text": "Passage toward The Rotunda"
           }
@@ -1173,7 +1173,7 @@
         }
       },
       {
-        "id": "gudelsky_wing",
+        "id": "GW",
         "name": "Gudelsky wing",
         "walk_order": 13,
         "scene_feature": "Outpatient clinics and an ambulatory surgery suite; ramps down to radiology and oncology below.",
@@ -1198,24 +1198,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Loading dock",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Loading dock",
             "text": "Passage toward Loading dock"
           },
           {
-            "zone_id": "weinberg_wing",
+            "zone_id": "WW",
             "zone": "Weinberg wing",
             "text": "Passage toward Weinberg wing"
           },
           {
-            "zone_id": "chapel_cafe",
+            "zone_id": "CC",
             "zone": "Chapel and cafe",
             "text": "Passage toward Chapel and cafe"
           }
@@ -1240,7 +1240,7 @@
         }
       },
       {
-        "id": "shock_trauma_entrance",
+        "id": "STE",
         "name": "Shock Trauma entrance",
         "walk_order": 14,
         "scene_feature": "Lower-level doors facing Penn Street, an ambulance bay and a canopy.",
@@ -1265,19 +1265,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "er_entrance",
+            "zone_id": "EE",
             "zone": "Emergency Room entrance",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "er_entrance",
+            "zone_id": "EE",
             "zone": "Emergency Room entrance",
             "text": "Passage toward Emergency Room entrance"
           },
           {
-            "zone_id": "trauma_wing",
+            "zone_id": "TW",
             "zone": "Trauma resuscitation and operating rooms",
             "text": "Passage toward Trauma resuscitation and"
           }
@@ -1302,7 +1302,7 @@
         }
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Loading dock",
         "walk_order": 15,
         "scene_feature": "Roll-up doors, pallets of supplies, a compactor and a dock office.",
@@ -1327,19 +1327,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "gudelsky_wing",
+            "zone_id": "GW",
             "zone": "Gudelsky wing",
             "text": "A faint scrape or creak from that direction."
           }
         ],
         "exits": [
           {
-            "zone_id": "gudelsky_wing",
+            "zone_id": "GW",
             "zone": "Gudelsky wing",
             "text": "Passage toward Gudelsky wing"
           },
           {
-            "zone_id": "er_entrance",
+            "zone_id": "EE",
             "zone": "Emergency Room entrance",
             "text": "Passage toward Emergency Room entrance"
           }
@@ -1376,21 +1376,21 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "north_wing",
-          "stoler_wing",
-          "annex",
-          "main_lobby",
-          "hope_garden",
-          "records_health",
-          "green_route",
-          "rotunda",
-          "chapel_cafe",
-          "trauma_wing",
-          "weinberg_wing",
-          "gudelsky_wing",
-          "shock_trauma_entrance",
-          "er_entrance",
-          "loading_dock"
+          "NW",
+          "SW",
+          "ANN",
+          "ML",
+          "HG",
+          "RH",
+          "GR",
+          "ROT",
+          "CC",
+          "TW",
+          "WW",
+          "GW",
+          "STE",
+          "EE",
+          "LD"
         ]
       }
     ],

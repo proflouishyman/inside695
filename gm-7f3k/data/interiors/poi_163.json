@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_163",
   "title": "Bank of America, Eastern Avenue (Canton) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Bank of America, Eastern Avenue (Canton) (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby",
         "scene_feature": "Rope-line queue posts, a pen table and a long window onto the street.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "break_room",
+        "id": "BR",
         "name": "Staff room and server closet",
         "scene_feature": "A microwave, a calendar of birthdays and a humming rack of dead network gear.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "vault",
+        "id": "VAU",
         "name": "Vault and safe-deposit room",
         "scene_feature": "A round steel door standing ajar on its time lock, and rows of numbered boxes in the dark beyond.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "manager_office",
+        "id": "MO",
         "name": "Branch manager's office",
         "scene_feature": "A glass-walled office: framed certificates, a desk safe and a window onto the lobby.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "loan_offices",
+        "id": "LO",
         "name": "Platform desks and loan offices",
         "scene_feature": "Little desks with brochures, pens on chains and a loan-rates board nobody updated.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "teller_line",
+        "id": "TL",
         "name": "Teller line",
         "scene_feature": "A counter of bandit glass, tickets on spikes and drawers pulled out and emptied.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "atm_vestibule",
+        "id": "AV",
         "name": "ATM vestibule",
         "scene_feature": "Two dead cash machines, one with its face prised off.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "drive_through",
+        "id": "DT",
         "name": "Drive-through lane",
         "scene_feature": "A covered lane, a pneumatic tube and a teller window facing the cars.",
         "layout": {
@@ -147,40 +147,40 @@
     ],
     "edges": [
       [
-        "lobby",
-        "atm_vestibule"
+        "LOB",
+        "AV"
       ],
       [
-        "lobby",
-        "drive_through"
+        "LOB",
+        "DT"
       ],
       [
-        "lobby",
-        "teller_line"
+        "LOB",
+        "TL"
       ],
       [
-        "lobby",
-        "loan_offices"
+        "LOB",
+        "LO"
       ],
       [
-        "teller_line",
-        "vault"
+        "TL",
+        "VAU"
       ],
       [
-        "teller_line",
-        "manager_office"
+        "TL",
+        "MO"
       ],
       [
-        "loan_offices",
-        "break_room"
+        "LO",
+        "BR"
       ],
       [
-        "break_room",
-        "vault"
+        "BR",
+        "VAU"
       ],
       [
-        "vault",
-        "manager_office"
+        "VAU",
+        "MO"
       ]
     ],
     "clocks": {
@@ -216,12 +216,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_163",
     "title": "Bank of America, Eastern Avenue (Canton) (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby",
         "walk_order": 1,
         "scene_feature": "Rope-line queue posts, a pen table and a long window onto the street.",
@@ -246,29 +246,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "atm_vestibule",
+            "zone_id": "AV",
             "zone": "ATM vestibule",
             "text": "The window glass ticks in the wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "atm_vestibule",
+            "zone_id": "AV",
             "zone": "ATM vestibule",
             "text": "Through to ATM vestibule"
           },
           {
-            "zone_id": "drive_through",
+            "zone_id": "DT",
             "zone": "Drive-through lane",
             "text": "Through to Drive-through lane"
           },
           {
-            "zone_id": "loan_offices",
+            "zone_id": "LO",
             "zone": "Platform desks and loan offices",
             "text": "Through to Platform desks and loan"
           },
           {
-            "zone_id": "teller_line",
+            "zone_id": "TL",
             "zone": "Teller line",
             "text": "Through to Teller line"
           }
@@ -293,7 +293,7 @@
         }
       },
       {
-        "id": "break_room",
+        "id": "BR",
         "name": "Staff room and server closet",
         "walk_order": 2,
         "scene_feature": "A microwave, a calendar of birthdays and a humming rack of dead network gear.",
@@ -318,19 +318,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "loan_offices",
+            "zone_id": "LO",
             "zone": "Platform desks and loan offices",
             "text": "The fridge is silent; the hum that used to fill this room is gone."
           }
         ],
         "exits": [
           {
-            "zone_id": "loan_offices",
+            "zone_id": "LO",
             "zone": "Platform desks and loan offices",
             "text": "Through to Platform desks and loan"
           },
           {
-            "zone_id": "vault",
+            "zone_id": "VAU",
             "zone": "Vault and safe-deposit room",
             "text": "Through to Vault and safe-deposit room"
           }
@@ -355,7 +355,7 @@
         }
       },
       {
-        "id": "vault",
+        "id": "VAU",
         "name": "Vault and safe-deposit room",
         "walk_order": 3,
         "scene_feature": "A round steel door standing ajar on its time lock, and rows of numbered boxes in the dark beyond.",
@@ -380,24 +380,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "break_room",
+            "zone_id": "BR",
             "zone": "Staff room and server closet",
             "text": "Absolute stillness inside the vault."
           }
         ],
         "exits": [
           {
-            "zone_id": "break_room",
+            "zone_id": "BR",
             "zone": "Staff room and server closet",
             "text": "Through to Staff room and server"
           },
           {
-            "zone_id": "manager_office",
+            "zone_id": "MO",
             "zone": "Branch manager's office",
             "text": "Through to Branch manager's office"
           },
           {
-            "zone_id": "teller_line",
+            "zone_id": "TL",
             "zone": "Teller line",
             "text": "Through to Teller line"
           }
@@ -431,7 +431,7 @@
         }
       },
       {
-        "id": "manager_office",
+        "id": "MO",
         "name": "Branch manager's office",
         "walk_order": 4,
         "scene_feature": "A glass-walled office: framed certificates, a desk safe and a window onto the lobby.",
@@ -456,19 +456,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "teller_line",
+            "zone_id": "TL",
             "zone": "Teller line",
             "text": "The blinds sway and tick against the glass."
           }
         ],
         "exits": [
           {
-            "zone_id": "teller_line",
+            "zone_id": "TL",
             "zone": "Teller line",
             "text": "Through to Teller line"
           },
           {
-            "zone_id": "vault",
+            "zone_id": "VAU",
             "zone": "Vault and safe-deposit room",
             "text": "Through to Vault and safe-deposit room"
           }
@@ -493,7 +493,7 @@
         }
       },
       {
-        "id": "loan_offices",
+        "id": "LO",
         "name": "Platform desks and loan offices",
         "walk_order": 5,
         "scene_feature": "Little desks with brochures, pens on chains and a loan-rates board nobody updated.",
@@ -518,19 +518,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "break_room",
+            "zone_id": "BR",
             "zone": "Staff room and server closet",
             "text": "The window frame creaks."
           }
         ],
         "exits": [
           {
-            "zone_id": "break_room",
+            "zone_id": "BR",
             "zone": "Staff room and server closet",
             "text": "Through to Staff room and server"
           },
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby",
             "text": "Through to Lobby"
           }
@@ -555,7 +555,7 @@
         }
       },
       {
-        "id": "teller_line",
+        "id": "TL",
         "name": "Teller line",
         "walk_order": 6,
         "scene_feature": "A counter of bandit glass, tickets on spikes and drawers pulled out and emptied.",
@@ -580,24 +580,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby",
             "text": "Paper rustles and a drawer pings as it settles."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby",
             "text": "Through to Lobby"
           },
           {
-            "zone_id": "manager_office",
+            "zone_id": "MO",
             "zone": "Branch manager's office",
             "text": "Through to Branch manager's office"
           },
           {
-            "zone_id": "vault",
+            "zone_id": "VAU",
             "zone": "Vault and safe-deposit room",
             "text": "Through to Vault and safe-deposit room"
           }
@@ -622,7 +622,7 @@
         }
       },
       {
-        "id": "atm_vestibule",
+        "id": "AV",
         "name": "ATM vestibule",
         "walk_order": 7,
         "scene_feature": "Two dead cash machines, one with its face prised off.",
@@ -647,14 +647,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby",
             "text": "Wind whistles through the open door."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby",
             "text": "Through to Lobby"
           }
@@ -679,7 +679,7 @@
         }
       },
       {
-        "id": "drive_through",
+        "id": "DT",
         "name": "Drive-through lane",
         "walk_order": 8,
         "scene_feature": "A covered lane, a pneumatic tube and a teller window facing the cars.",
@@ -704,14 +704,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby",
             "text": "Something rustles in the car, then stops."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby",
             "text": "Through to Lobby"
           }
@@ -748,14 +748,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "break_room",
-          "vault",
-          "manager_office",
-          "loan_offices",
-          "teller_line",
-          "atm_vestibule",
-          "lobby",
-          "drive_through"
+          "BR",
+          "VAU",
+          "MO",
+          "LO",
+          "TL",
+          "AV",
+          "LOB",
+          "DT"
         ]
       }
     ],

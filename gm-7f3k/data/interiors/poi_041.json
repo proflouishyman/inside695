@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_041",
   "title": "University of Baltimore area (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "University of Baltimore area (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby and circulation desk",
         "scene_feature": "Circulation desk, card catalogue and the main doors.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "staff_workroom",
+        "id": "SW",
         "name": "Staff workroom",
         "scene_feature": "Book carts, a cataloguing desk and a break-room fridge.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "stacks",
+        "id": "STA",
         "name": "The stacks",
         "scene_feature": "Tall shelves, a rolling ladder and a smell of paper.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "meeting_room",
+        "id": "MR",
         "name": "Meeting room",
         "scene_feature": "Folding tables and a whiteboard from a community talk.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "children_room",
+        "id": "CR",
         "name": "Children's room",
         "scene_feature": "Low shelves, beanbags and a mural of a dragon.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "reading_room",
+        "id": "RR",
         "name": "Reading room",
         "scene_feature": "Long tables, green lamps and big windows.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "book_drop",
+        "id": "BD",
         "name": "Book drop room",
         "scene_feature": "Return chute, carts and a stack of unshelved books.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "scene_feature": "Two restrooms and a drinking fountain.",
         "layout": {
@@ -147,36 +147,36 @@
     ],
     "edges": [
       [
-        "lobby",
-        "reading_room"
+        "LOB",
+        "RR"
       ],
       [
-        "lobby",
-        "book_drop"
+        "LOB",
+        "BD"
       ],
       [
-        "lobby",
-        "restrooms"
+        "LOB",
+        "RES"
       ],
       [
-        "reading_room",
-        "children_room"
+        "RR",
+        "CR"
       ],
       [
-        "reading_room",
-        "stacks"
+        "RR",
+        "STA"
       ],
       [
-        "stacks",
-        "staff_workroom"
+        "STA",
+        "SW"
       ],
       [
-        "stacks",
-        "meeting_room"
+        "STA",
+        "MR"
       ],
       [
-        "staff_workroom",
-        "children_room"
+        "SW",
+        "CR"
       ]
     ],
     "clocks": {
@@ -212,12 +212,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_041",
     "title": "University of Baltimore area (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Lobby and circulation desk",
         "walk_order": 1,
         "scene_feature": "Circulation desk, card catalogue and the main doors.",
@@ -242,24 +242,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "book_drop",
+            "zone_id": "BD",
             "zone": "Book drop room",
             "text": "A faint sound carries from Book drop room."
           }
         ],
         "exits": [
           {
-            "zone_id": "book_drop",
+            "zone_id": "BD",
             "zone": "Book drop room",
             "text": "Through to Book drop room"
           },
           {
-            "zone_id": "reading_room",
+            "zone_id": "RR",
             "zone": "Reading room",
             "text": "Through to Reading room"
           },
           {
-            "zone_id": "restrooms",
+            "zone_id": "RES",
             "zone": "Restrooms",
             "text": "Through to Restrooms"
           }
@@ -284,7 +284,7 @@
         }
       },
       {
-        "id": "staff_workroom",
+        "id": "SW",
         "name": "Staff workroom",
         "walk_order": 2,
         "scene_feature": "Book carts, a cataloguing desk and a break-room fridge.",
@@ -309,19 +309,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "stacks",
+            "zone_id": "STA",
             "zone": "The stacks",
             "text": "A faint sound carries from The stacks."
           }
         ],
         "exits": [
           {
-            "zone_id": "stacks",
+            "zone_id": "STA",
             "zone": "The stacks",
             "text": "Through to The stacks"
           },
           {
-            "zone_id": "children_room",
+            "zone_id": "CR",
             "zone": "Children's room",
             "text": "Through to Children's room"
           }
@@ -346,7 +346,7 @@
         }
       },
       {
-        "id": "stacks",
+        "id": "STA",
         "name": "The stacks",
         "walk_order": 3,
         "scene_feature": "Tall shelves, a rolling ladder and a smell of paper.",
@@ -371,24 +371,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "reading_room",
+            "zone_id": "RR",
             "zone": "Reading room",
             "text": "A faint sound carries from Reading room."
           }
         ],
         "exits": [
           {
-            "zone_id": "reading_room",
+            "zone_id": "RR",
             "zone": "Reading room",
             "text": "Through to Reading room"
           },
           {
-            "zone_id": "meeting_room",
+            "zone_id": "MR",
             "zone": "Meeting room",
             "text": "Through to Meeting room"
           },
           {
-            "zone_id": "staff_workroom",
+            "zone_id": "SW",
             "zone": "Staff workroom",
             "text": "Through to Staff workroom"
           }
@@ -413,7 +413,7 @@
         }
       },
       {
-        "id": "meeting_room",
+        "id": "MR",
         "name": "Meeting room",
         "walk_order": 4,
         "scene_feature": "Folding tables and a whiteboard from a community talk.",
@@ -438,14 +438,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "stacks",
+            "zone_id": "STA",
             "zone": "The stacks",
             "text": "A faint sound carries from The stacks."
           }
         ],
         "exits": [
           {
-            "zone_id": "stacks",
+            "zone_id": "STA",
             "zone": "The stacks",
             "text": "Through to The stacks"
           }
@@ -470,7 +470,7 @@
         }
       },
       {
-        "id": "children_room",
+        "id": "CR",
         "name": "Children's room",
         "walk_order": 5,
         "scene_feature": "Low shelves, beanbags and a mural of a dragon.",
@@ -495,19 +495,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "reading_room",
+            "zone_id": "RR",
             "zone": "Reading room",
             "text": "A faint sound carries from Reading room."
           }
         ],
         "exits": [
           {
-            "zone_id": "reading_room",
+            "zone_id": "RR",
             "zone": "Reading room",
             "text": "Through to Reading room"
           },
           {
-            "zone_id": "staff_workroom",
+            "zone_id": "SW",
             "zone": "Staff workroom",
             "text": "Through to Staff workroom"
           }
@@ -532,7 +532,7 @@
         }
       },
       {
-        "id": "reading_room",
+        "id": "RR",
         "name": "Reading room",
         "walk_order": 6,
         "scene_feature": "Long tables, green lamps and big windows.",
@@ -557,24 +557,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and circulation desk",
             "text": "A faint sound carries from Lobby and circulation desk."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and circulation desk",
             "text": "Through to Lobby and circulation desk"
           },
           {
-            "zone_id": "children_room",
+            "zone_id": "CR",
             "zone": "Children's room",
             "text": "Through to Children's room"
           },
           {
-            "zone_id": "stacks",
+            "zone_id": "STA",
             "zone": "The stacks",
             "text": "Through to The stacks"
           }
@@ -599,7 +599,7 @@
         }
       },
       {
-        "id": "book_drop",
+        "id": "BD",
         "name": "Book drop room",
         "walk_order": 7,
         "scene_feature": "Return chute, carts and a stack of unshelved books.",
@@ -624,14 +624,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and circulation desk",
             "text": "A faint sound carries from Lobby and circulation desk."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and circulation desk",
             "text": "Through to Lobby and circulation desk"
           }
@@ -656,7 +656,7 @@
         }
       },
       {
-        "id": "restrooms",
+        "id": "RES",
         "name": "Restrooms",
         "walk_order": 8,
         "scene_feature": "Two restrooms and a drinking fountain.",
@@ -681,14 +681,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and circulation desk",
             "text": "A faint sound carries from Lobby and circulation desk."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Lobby and circulation desk",
             "text": "Through to Lobby and circulation desk"
           }
@@ -725,14 +725,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "staff_workroom",
-          "stacks",
-          "meeting_room",
-          "children_room",
-          "reading_room",
-          "book_drop",
-          "lobby",
-          "restrooms"
+          "SW",
+          "STA",
+          "MR",
+          "CR",
+          "RR",
+          "BD",
+          "LOB",
+          "RES"
         ]
       }
     ],

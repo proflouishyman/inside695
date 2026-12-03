@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_142",
   "title": "Eager Park (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Eager Park (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Entry plaza",
         "scene_feature": "Paved entry plaza at the street with a map board.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Boardwalk and tree edge",
         "scene_feature": "Raised boardwalk over a swale, young trees and a muddy drainage ditch.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Playground",
         "scene_feature": "Swings, a slide and sand with a lost shoe.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Great lawn",
         "scene_feature": "Open lawn, long sightlines and a few flattened tents.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Terraced lawn",
         "scene_feature": "Grass terraces stepping down to the plaza, benches and dead tall grass.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Main path",
         "scene_feature": "Paved loop path with benches and lamp posts.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Service booth and tool shed",
         "scene_feature": "Small glass-fronted booth, tool shed and a raised tomato bed.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "Glass-roofed pavilion",
         "scene_feature": "Open pavilion under a glass roof, picnic tables and a fire ring made of a trash can.",
         "layout": {
@@ -147,32 +147,32 @@
     ],
     "edges": [
       [
-        "park_path",
-        "playground"
+        "PP",
+        "PLA"
       ],
       [
-        "park_path",
-        "ball_field"
+        "PP",
+        "BF"
       ],
       [
-        "park_path",
-        "picnic_grove"
+        "PP",
+        "PG"
       ],
       [
-        "park_path",
-        "main_gate"
+        "PP",
+        "MG"
       ],
       [
-        "park_path",
-        "pavilion"
+        "PP",
+        "PAV"
       ],
       [
-        "park_path",
-        "maintenance_building"
+        "PP",
+        "MB"
       ],
       [
-        "woods_edge",
-        "ball_field"
+        "WE",
+        "BF"
       ]
     ],
     "clocks": {
@@ -208,12 +208,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_142",
     "title": "Eager Park (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Entry plaza",
         "walk_order": 1,
         "scene_feature": "Paved entry plaza at the street with a map board.",
@@ -238,14 +238,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "A thin whistling from the pavilion's glass roof."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Through to main path"
           }
@@ -270,7 +270,7 @@
         }
       },
       {
-        "id": "park_path",
+        "id": "PP",
         "name": "Main path",
         "walk_order": 2,
         "scene_feature": "Paved loop path with benches and lamp posts.",
@@ -295,39 +295,39 @@
         ],
         "sounds": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Great lawn",
             "text": "Grass hissing in the wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Great lawn",
             "text": "Through to great lawn"
           },
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Entry plaza",
             "text": "Through to entry plaza"
           },
           {
-            "zone_id": "maintenance_building",
+            "zone_id": "MB",
             "zone": "Service booth and tool shed",
             "text": "Through to service booth"
           },
           {
-            "zone_id": "pavilion",
+            "zone_id": "PAV",
             "zone": "Glass-roofed pavilion",
             "text": "Through to glass-roofed pavilion"
           },
           {
-            "zone_id": "picnic_grove",
+            "zone_id": "PG",
             "zone": "Terraced lawn",
             "text": "Through to terraced lawn"
           },
           {
-            "zone_id": "playground",
+            "zone_id": "PLA",
             "zone": "Playground",
             "text": "Through to playground"
           }
@@ -352,7 +352,7 @@
         }
       },
       {
-        "id": "pavilion",
+        "id": "PAV",
         "name": "Glass-roofed pavilion",
         "walk_order": 3,
         "scene_feature": "Open pavilion under a glass roof, picnic tables and a fire ring made of a trash can.",
@@ -377,14 +377,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "The glass pings and ticks overhead."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Through to main path"
           }
@@ -409,7 +409,7 @@
         }
       },
       {
-        "id": "maintenance_building",
+        "id": "MB",
         "name": "Service booth and tool shed",
         "walk_order": 4,
         "scene_feature": "Small glass-fronted booth, tool shed and a raised tomato bed.",
@@ -434,14 +434,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "A faint whistling tune from inside the booth."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Through to main path"
           }
@@ -466,7 +466,7 @@
         }
       },
       {
-        "id": "picnic_grove",
+        "id": "PG",
         "name": "Terraced lawn",
         "walk_order": 5,
         "scene_feature": "Grass terraces stepping down to the plaza, benches and dead tall grass.",
@@ -491,14 +491,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Bees and a distant rattle."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Through to main path"
           }
@@ -523,7 +523,7 @@
         }
       },
       {
-        "id": "playground",
+        "id": "PLA",
         "name": "Playground",
         "walk_order": 6,
         "scene_feature": "Swings, a slide and sand with a lost shoe.",
@@ -548,14 +548,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "The creak of a swing, steady as breath."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Through to main path"
           }
@@ -580,7 +580,7 @@
         }
       },
       {
-        "id": "ball_field",
+        "id": "BF",
         "name": "Great lawn",
         "walk_order": 7,
         "scene_feature": "Open lawn, long sightlines and a few flattened tents.",
@@ -605,19 +605,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Crows croaking over the lawn."
           }
         ],
         "exits": [
           {
-            "zone_id": "park_path",
+            "zone_id": "PP",
             "zone": "Main path",
             "text": "Through to main path"
           },
           {
-            "zone_id": "woods_edge",
+            "zone_id": "WE",
             "zone": "Boardwalk and tree edge",
             "text": "Through to boardwalk"
           }
@@ -642,7 +642,7 @@
         }
       },
       {
-        "id": "woods_edge",
+        "id": "WE",
         "name": "Boardwalk and tree edge",
         "walk_order": 8,
         "scene_feature": "Raised boardwalk over a swale, young trees and a muddy drainage ditch.",
@@ -667,14 +667,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Great lawn",
             "text": "A soft splash from the ditch."
           }
         ],
         "exits": [
           {
-            "zone_id": "ball_field",
+            "zone_id": "BF",
             "zone": "Great lawn",
             "text": "Through to great lawn"
           }
@@ -711,14 +711,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "woods_edge",
-          "playground",
-          "ball_field",
-          "picnic_grove",
-          "park_path",
-          "maintenance_building",
-          "main_gate",
-          "pavilion"
+          "WE",
+          "PLA",
+          "BF",
+          "PG",
+          "PP",
+          "MB",
+          "MG",
+          "PAV"
         ]
       }
     ],

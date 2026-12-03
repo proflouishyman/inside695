@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_145",
   "title": "Amazon fulfillment center (Holabird) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Amazon fulfillment center (Holabird) (interior)",
     "zones": [
       {
-        "id": "yard",
+        "id": "YAR",
         "name": "Trailer yard",
         "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Dock bays",
         "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "records_room",
+        "id": "RR",
         "name": "Returns office",
         "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Steel stairs",
         "scene_feature": "Steel stairs up to the office mezzanine.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "front_office",
+        "id": "FO",
         "name": "Security badge office",
         "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "warehouse_floor",
+        "id": "WF",
         "name": "The pick floor",
         "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "mezz_manager_office",
+        "id": "MMO",
         "name": "Manager's office",
         "scene_feature": "Glass-walled office over the floor; a safe and a view of every aisle.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "mezz_stairs",
+        "id": "MS",
         "name": "Mezzanine landing",
         "scene_feature": "Landing at the top of the steel stairs.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "mezz_break_room",
+        "id": "MBR",
         "name": "Break room",
         "scene_feature": "Vending machine, microwave and a card table.",
         "layout": {
@@ -164,40 +164,40 @@
     ],
     "edges": [
       [
-        "yard",
-        "front_office"
+        "YAR",
+        "FO"
       ],
       [
-        "yard",
-        "warehouse_floor"
+        "YAR",
+        "WF"
       ],
       [
-        "front_office",
-        "stairs"
+        "FO",
+        "STA"
       ],
       [
-        "stairs",
-        "records_room"
+        "STA",
+        "RR"
       ],
       [
-        "loading_dock",
-        "warehouse_floor"
+        "LD",
+        "WF"
       ],
       [
-        "loading_dock",
-        "records_room"
+        "LD",
+        "RR"
       ],
       [
-        "stairs",
-        "mezz_stairs"
+        "STA",
+        "MS"
       ],
       [
-        "mezz_stairs",
-        "mezz_manager_office"
+        "MS",
+        "MMO"
       ],
       [
-        "mezz_stairs",
-        "mezz_break_room"
+        "MS",
+        "MBR"
       ]
     ],
     "clocks": {
@@ -233,12 +233,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_145",
     "title": "Amazon fulfillment center (Holabird) (interior)",
     "zones": [
       {
-        "id": "yard",
+        "id": "YAR",
         "name": "Trailer yard",
         "walk_order": 1,
         "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
@@ -263,19 +263,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "The pick floor",
             "text": "Roll-up doors clatter in the wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Security badge office",
             "text": "Head to Security badge office"
           },
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "The pick floor",
             "text": "Head to The pick floor"
           }
@@ -300,7 +300,7 @@
         }
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Dock bays",
         "walk_order": 2,
         "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
@@ -325,19 +325,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "The pick floor",
             "text": "Dull thumps and shuffling, many feet on concrete."
           }
         ],
         "exits": [
           {
-            "zone_id": "records_room",
+            "zone_id": "RR",
             "zone": "Returns office",
             "text": "Head to Returns office"
           },
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "The pick floor",
             "text": "Head to The pick floor"
           }
@@ -362,7 +362,7 @@
         }
       },
       {
-        "id": "records_room",
+        "id": "RR",
         "name": "Returns office",
         "walk_order": 3,
         "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
@@ -387,19 +387,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Dock bays",
             "text": "Muffled movement from the docks."
           }
         ],
         "exits": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Dock bays",
             "text": "Head to Dock bays"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Steel stairs",
             "text": "Head to Steel stairs"
           }
@@ -424,7 +424,7 @@
         }
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Steel stairs",
         "walk_order": 4,
         "scene_feature": "Steel stairs up to the office mezzanine.",
@@ -449,24 +449,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "mezz_stairs",
+            "zone_id": "MS",
             "zone": "Mezzanine landing",
             "text": "Quiet breathing, not your own."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Security badge office",
             "text": "Head to Security badge office"
           },
           {
-            "zone_id": "mezz_stairs",
+            "zone_id": "MS",
             "zone": "Mezzanine landing",
             "text": "Head to Mezzanine landing"
           },
           {
-            "zone_id": "records_room",
+            "zone_id": "RR",
             "zone": "Returns office",
             "text": "Head to Returns office"
           }
@@ -491,7 +491,7 @@
         }
       },
       {
-        "id": "front_office",
+        "id": "FO",
         "name": "Security badge office",
         "walk_order": 5,
         "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
@@ -516,19 +516,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Steel stairs",
             "text": "The steel stairs tick and ring as they cool."
           }
         ],
         "exits": [
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Steel stairs",
             "text": "Head to Steel stairs"
           },
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Trailer yard",
             "text": "Head to Trailer yard"
           }
@@ -553,7 +553,7 @@
         }
       },
       {
-        "id": "warehouse_floor",
+        "id": "WF",
         "name": "The pick floor",
         "walk_order": 6,
         "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
@@ -578,19 +578,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Trailer yard",
             "text": "Wind across the yard, a long low note."
           }
         ],
         "exits": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Dock bays",
             "text": "Head to Dock bays"
           },
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Trailer yard",
             "text": "Head to Trailer yard"
           }
@@ -615,7 +615,7 @@
         }
       },
       {
-        "id": "mezz_manager_office",
+        "id": "MMO",
         "name": "Manager's office",
         "walk_order": 7,
         "scene_feature": "Glass-walled office over the floor; a safe and a view of every aisle.",
@@ -640,14 +640,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "mezz_stairs",
+            "zone_id": "MS",
             "zone": "Mezzanine landing",
             "text": "The wind whistles through the cracked glass."
           }
         ],
         "exits": [
           {
-            "zone_id": "mezz_stairs",
+            "zone_id": "MS",
             "zone": "Mezzanine landing",
             "text": "Head to Mezzanine landing"
           }
@@ -672,7 +672,7 @@
         }
       },
       {
-        "id": "mezz_stairs",
+        "id": "MS",
         "name": "Mezzanine landing",
         "walk_order": 8,
         "scene_feature": "Landing at the top of the steel stairs.",
@@ -697,24 +697,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "mezz_break_room",
+            "zone_id": "MBR",
             "zone": "Break room",
             "text": "Muffled voices, low, ending when you step."
           }
         ],
         "exits": [
           {
-            "zone_id": "mezz_break_room",
+            "zone_id": "MBR",
             "zone": "Break room",
             "text": "Head to Break room"
           },
           {
-            "zone_id": "mezz_manager_office",
+            "zone_id": "MMO",
             "zone": "Manager's office",
             "text": "Head to Manager's office"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Steel stairs",
             "text": "Head to Steel stairs"
           }
@@ -739,7 +739,7 @@
         }
       },
       {
-        "id": "mezz_break_room",
+        "id": "MBR",
         "name": "Break room",
         "walk_order": 9,
         "scene_feature": "Vending machine, microwave and a card table.",
@@ -764,14 +764,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "mezz_stairs",
+            "zone_id": "MS",
             "zone": "Mezzanine landing",
             "text": "A whisper and then silence."
           }
         ],
         "exits": [
           {
-            "zone_id": "mezz_stairs",
+            "zone_id": "MS",
             "zone": "Mezzanine landing",
             "text": "Head to Mezzanine landing"
           }
@@ -808,12 +808,12 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "loading_dock",
-          "records_room",
-          "warehouse_floor",
-          "stairs",
-          "front_office",
-          "yard"
+          "LD",
+          "RR",
+          "WF",
+          "STA",
+          "FO",
+          "YAR"
         ]
       },
       {
@@ -824,9 +824,9 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "mezz_manager_office",
-          "mezz_stairs",
-          "mezz_break_room"
+          "MMO",
+          "MS",
+          "MBR"
         ]
       }
     ],

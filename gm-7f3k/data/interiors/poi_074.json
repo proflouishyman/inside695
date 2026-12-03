@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_074",
   "title": "Charles Village rowhouse block, Abell Ave (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Charles Village rowhouse block, Abell Ave (interior)",
     "zones": [
       {
-        "id": "shop",
+        "id": "SHO",
         "name": "Shop",
         "scene_feature": "Counter, shelves, a security gate and a shop window facing the street.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "back_yard",
+        "id": "BY",
         "name": "Back yard",
         "scene_feature": "Walled yard with a shed, a back gate and a fire-escape ladder.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "storeroom",
+        "id": "STO",
         "name": "Storeroom",
         "scene_feature": "Stock, a sink and a back door to the yard.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "flat_entry",
+        "id": "FE",
         "name": "Flat entry and stair foot",
         "scene_feature": "Narrow hall with mailboxes and the stair up to the flat.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "flat_bath",
+        "id": "FB",
         "name": "Bathroom",
         "scene_feature": "Clawfoot tub, mildewed tile and a small window.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "flat_bedroom",
+        "id": "FLB",
         "name": "Bedroom",
         "scene_feature": "Iron bed, a closet and a window over the yard.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "flat_landing",
+        "id": "FL",
         "name": "Flat landing",
         "scene_feature": "Top of the stairs, coats on hooks and a door to the flat.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "flat_living",
+        "id": "FLL",
         "name": "Living room and kitchenette",
         "scene_feature": "Sofa, a small kitchen and a bay window over the street.",
         "layout": {
@@ -147,36 +147,36 @@
     ],
     "edges": [
       [
-        "shop",
-        "flat_entry"
+        "SHO",
+        "FE"
       ],
       [
-        "shop",
-        "storeroom"
+        "SHO",
+        "STO"
       ],
       [
-        "storeroom",
-        "back_yard"
+        "STO",
+        "BY"
       ],
       [
-        "storeroom",
-        "flat_entry"
+        "STO",
+        "FE"
       ],
       [
-        "flat_entry",
-        "flat_landing"
+        "FE",
+        "FL"
       ],
       [
-        "flat_landing",
-        "flat_living"
+        "FL",
+        "FLL"
       ],
       [
-        "flat_landing",
-        "flat_bath"
+        "FL",
+        "FB"
       ],
       [
-        "flat_living",
-        "flat_bedroom"
+        "FLL",
+        "FLB"
       ]
     ],
     "clocks": {
@@ -212,12 +212,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_074",
     "title": "Charles Village rowhouse block, Abell Ave (interior)",
     "zones": [
       {
-        "id": "shop",
+        "id": "SHO",
         "name": "Shop",
         "walk_order": 1,
         "scene_feature": "Counter, shelves, a security gate and a shop window facing the street.",
@@ -250,19 +250,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "flat_entry",
+            "zone_id": "FE",
             "zone": "Flat entry and stair foot",
             "text": "A shuffling from the storeroom."
           }
         ],
         "exits": [
           {
-            "zone_id": "flat_entry",
+            "zone_id": "FE",
             "zone": "Flat entry and stair foot",
             "text": "Through to flat entry"
           },
           {
-            "zone_id": "storeroom",
+            "zone_id": "STO",
             "zone": "Storeroom",
             "text": "Through to storeroom"
           }
@@ -287,7 +287,7 @@
         }
       },
       {
-        "id": "storeroom",
+        "id": "STO",
         "name": "Storeroom",
         "walk_order": 2,
         "scene_feature": "Stock, a sink and a back door to the yard.",
@@ -312,24 +312,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "shop",
+            "zone_id": "SHO",
             "zone": "Shop",
             "text": "Scratching behind the cartons."
           }
         ],
         "exits": [
           {
-            "zone_id": "shop",
+            "zone_id": "SHO",
             "zone": "Shop",
             "text": "Through to shop"
           },
           {
-            "zone_id": "back_yard",
+            "zone_id": "BY",
             "zone": "Back yard",
             "text": "Through to back yard"
           },
           {
-            "zone_id": "flat_entry",
+            "zone_id": "FE",
             "zone": "Flat entry and stair foot",
             "text": "Through to flat entry"
           }
@@ -354,7 +354,7 @@
         }
       },
       {
-        "id": "back_yard",
+        "id": "BY",
         "name": "Back yard",
         "walk_order": 3,
         "scene_feature": "Walled yard with a shed, a back gate and a fire-escape ladder.",
@@ -379,14 +379,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "storeroom",
+            "zone_id": "STO",
             "zone": "Storeroom",
             "text": "The alley gate rattles."
           }
         ],
         "exits": [
           {
-            "zone_id": "storeroom",
+            "zone_id": "STO",
             "zone": "Storeroom",
             "text": "Through to storeroom"
           }
@@ -411,7 +411,7 @@
         }
       },
       {
-        "id": "flat_entry",
+        "id": "FE",
         "name": "Flat entry and stair foot",
         "walk_order": 4,
         "scene_feature": "Narrow hall with mailboxes and the stair up to the flat.",
@@ -436,24 +436,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "flat_landing",
+            "zone_id": "FL",
             "zone": "Flat landing",
             "text": "Creaking from the landing above."
           }
         ],
         "exits": [
           {
-            "zone_id": "flat_landing",
+            "zone_id": "FL",
             "zone": "Flat landing",
             "text": "Through to flat landing"
           },
           {
-            "zone_id": "shop",
+            "zone_id": "SHO",
             "zone": "Shop",
             "text": "Through to shop"
           },
           {
-            "zone_id": "storeroom",
+            "zone_id": "STO",
             "zone": "Storeroom",
             "text": "Through to storeroom"
           }
@@ -478,7 +478,7 @@
         }
       },
       {
-        "id": "flat_landing",
+        "id": "FL",
         "name": "Flat landing",
         "walk_order": 5,
         "scene_feature": "Top of the stairs, coats on hooks and a door to the flat.",
@@ -503,24 +503,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "flat_entry",
+            "zone_id": "FE",
             "zone": "Flat entry and stair foot",
             "text": "Tapping behind the bathroom door."
           }
         ],
         "exits": [
           {
-            "zone_id": "flat_entry",
+            "zone_id": "FE",
             "zone": "Flat entry and stair foot",
             "text": "Through to flat entry"
           },
           {
-            "zone_id": "flat_bath",
+            "zone_id": "FB",
             "zone": "Bathroom",
             "text": "Through to bathroom"
           },
           {
-            "zone_id": "flat_living",
+            "zone_id": "FLL",
             "zone": "Living room and kitchenette",
             "text": "Through to living room"
           }
@@ -545,7 +545,7 @@
         }
       },
       {
-        "id": "flat_living",
+        "id": "FLL",
         "name": "Living room and kitchenette",
         "walk_order": 6,
         "scene_feature": "Sofa, a small kitchen and a bay window over the street.",
@@ -570,19 +570,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "flat_landing",
+            "zone_id": "FL",
             "zone": "Flat landing",
             "text": "The faint tapping continues."
           }
         ],
         "exits": [
           {
-            "zone_id": "flat_landing",
+            "zone_id": "FL",
             "zone": "Flat landing",
             "text": "Through to flat landing"
           },
           {
-            "zone_id": "flat_bedroom",
+            "zone_id": "FLB",
             "zone": "Bedroom",
             "text": "Through to bedroom"
           }
@@ -607,7 +607,7 @@
         }
       },
       {
-        "id": "flat_bedroom",
+        "id": "FLB",
         "name": "Bedroom",
         "walk_order": 7,
         "scene_feature": "Iron bed, a closet and a window over the yard.",
@@ -632,14 +632,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "flat_living",
+            "zone_id": "FLL",
             "zone": "Living room and kitchenette",
             "text": "Scratching in the closet."
           }
         ],
         "exits": [
           {
-            "zone_id": "flat_living",
+            "zone_id": "FLL",
             "zone": "Living room and kitchenette",
             "text": "Through to living room"
           }
@@ -664,7 +664,7 @@
         }
       },
       {
-        "id": "flat_bath",
+        "id": "FB",
         "name": "Bathroom",
         "walk_order": 8,
         "scene_feature": "Clawfoot tub, mildewed tile and a small window.",
@@ -689,14 +689,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "flat_landing",
+            "zone_id": "FL",
             "zone": "Flat landing",
             "text": "Dripping from the tap."
           }
         ],
         "exits": [
           {
-            "zone_id": "flat_landing",
+            "zone_id": "FL",
             "zone": "Flat landing",
             "text": "Through to flat landing"
           }
@@ -733,10 +733,10 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "back_yard",
-          "storeroom",
-          "flat_entry",
-          "shop"
+          "BY",
+          "STO",
+          "FE",
+          "SHO"
         ]
       },
       {
@@ -747,10 +747,10 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "flat_bath",
-          "flat_bedroom",
-          "flat_landing",
-          "flat_living"
+          "FB",
+          "FLB",
+          "FL",
+          "FLL"
         ]
       }
     ],

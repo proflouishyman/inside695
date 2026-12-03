@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_108",
   "title": "U.S. Coast Guard Yard (Curtis Bay) (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "U.S. Coast Guard Yard (Curtis Bay) (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Main gate and lot",
         "scene_feature": "Fenced lot with a sliding gate, parked trucks and floodlights.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "bulkhead",
+        "id": "BUL",
         "name": "Bulkhead on Curtis Creek",
         "scene_feature": "Steel bulkhead, mooring bollards and black water; patrol boats tied up.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "machine_shop",
+        "id": "MS",
         "name": "Machine shop",
         "scene_feature": "Big shed: lathes, welders, a rusted forklift and pallets of fittings.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "drydock_apron",
+        "id": "DA",
         "name": "Drydock and crane apron",
         "scene_feature": "Concrete apron with a gantry crane rail, a drydock and cradled hulls.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "stores_shed",
+        "id": "SS",
         "name": "Stores shed",
         "scene_feature": "Long shed stacked with crates, line, paint and spare engines.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "ops_office",
+        "id": "OO",
         "name": "Operations office",
         "scene_feature": "Small office with a duty board, a stove, a kettle and a dead radio.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "hardstand",
+        "id": "HAR",
         "name": "Hardstand and rail spur",
         "scene_feature": "Boat cradles, a rail spur, parked wagons and cinders.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "gatehouse",
+        "id": "GAT",
         "name": "Gatehouse",
         "scene_feature": "Guard desk, a gate controller, a kettle and a time clock.",
         "layout": {
@@ -147,40 +147,40 @@
     ],
     "edges": [
       [
-        "main_gate",
-        "gatehouse"
+        "MG",
+        "GAT"
       ],
       [
-        "main_gate",
-        "hardstand"
+        "MG",
+        "HAR"
       ],
       [
-        "hardstand",
-        "drydock_apron"
+        "HAR",
+        "DA"
       ],
       [
-        "hardstand",
-        "machine_shop"
+        "HAR",
+        "MS"
       ],
       [
-        "hardstand",
-        "stores_shed"
+        "HAR",
+        "SS"
       ],
       [
-        "hardstand",
-        "ops_office"
+        "HAR",
+        "OO"
       ],
       [
-        "drydock_apron",
-        "bulkhead"
+        "DA",
+        "BUL"
       ],
       [
-        "drydock_apron",
-        "machine_shop"
+        "DA",
+        "MS"
       ],
       [
-        "drydock_apron",
-        "stores_shed"
+        "DA",
+        "SS"
       ]
     ],
     "clocks": {
@@ -216,12 +216,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_108",
     "title": "U.S. Coast Guard Yard (Curtis Bay) (interior)",
     "zones": [
       {
-        "id": "main_gate",
+        "id": "MG",
         "name": "Main gate and lot",
         "walk_order": 1,
         "scene_feature": "Fenced lot with a sliding gate, parked trucks and floodlights.",
@@ -254,19 +254,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "gatehouse",
+            "zone_id": "GAT",
             "zone": "Gatehouse",
             "text": "A faint scrape."
           }
         ],
         "exits": [
           {
-            "zone_id": "gatehouse",
+            "zone_id": "GAT",
             "zone": "Gatehouse",
             "text": "Door to Gatehouse"
           },
           {
-            "zone_id": "hardstand",
+            "zone_id": "HAR",
             "zone": "Hardstand and rail spur",
             "text": "Door to Hardstand and rail spur"
           }
@@ -291,7 +291,7 @@
         }
       },
       {
-        "id": "gatehouse",
+        "id": "GAT",
         "name": "Gatehouse",
         "walk_order": 2,
         "scene_feature": "Guard desk, a gate controller, a kettle and a time clock.",
@@ -324,14 +324,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Main gate and lot",
             "text": "A slow, hollow knock."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Main gate and lot",
             "text": "Door to Main gate and lot"
           }
@@ -356,7 +356,7 @@
         }
       },
       {
-        "id": "machine_shop",
+        "id": "MS",
         "name": "Machine shop",
         "walk_order": 3,
         "scene_feature": "Big shed: lathes, welders, a rusted forklift and pallets of fittings.",
@@ -389,19 +389,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "hardstand",
+            "zone_id": "HAR",
             "zone": "Hardstand and rail spur",
             "text": "Something shifts, then stills."
           }
         ],
         "exits": [
           {
-            "zone_id": "hardstand",
+            "zone_id": "HAR",
             "zone": "Hardstand and rail spur",
             "text": "Door to Hardstand and rail spur"
           },
           {
-            "zone_id": "drydock_apron",
+            "zone_id": "DA",
             "zone": "Drydock and crane apron",
             "text": "Door to Drydock and crane apron"
           }
@@ -426,7 +426,7 @@
         }
       },
       {
-        "id": "drydock_apron",
+        "id": "DA",
         "name": "Drydock and crane apron",
         "walk_order": 4,
         "scene_feature": "Concrete apron with a gantry crane rail, a drydock and cradled hulls.",
@@ -459,29 +459,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "hardstand",
+            "zone_id": "HAR",
             "zone": "Hardstand and rail spur",
             "text": "A drip, steady and patient."
           }
         ],
         "exits": [
           {
-            "zone_id": "hardstand",
+            "zone_id": "HAR",
             "zone": "Hardstand and rail spur",
             "text": "Door to Hardstand and rail spur"
           },
           {
-            "zone_id": "bulkhead",
+            "zone_id": "BUL",
             "zone": "Bulkhead on Curtis Creek",
             "text": "Door to Bulkhead on Curtis Creek"
           },
           {
-            "zone_id": "machine_shop",
+            "zone_id": "MS",
             "zone": "Machine shop",
             "text": "Door to Machine shop"
           },
           {
-            "zone_id": "stores_shed",
+            "zone_id": "SS",
             "zone": "Stores shed",
             "text": "Door to Stores shed"
           }
@@ -506,7 +506,7 @@
         }
       },
       {
-        "id": "bulkhead",
+        "id": "BUL",
         "name": "Bulkhead on Curtis Creek",
         "walk_order": 5,
         "scene_feature": "Steel bulkhead, mooring bollards and black water; patrol boats tied up.",
@@ -539,14 +539,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "drydock_apron",
+            "zone_id": "DA",
             "zone": "Drydock and crane apron",
             "text": "A faint scrape."
           }
         ],
         "exits": [
           {
-            "zone_id": "drydock_apron",
+            "zone_id": "DA",
             "zone": "Drydock and crane apron",
             "text": "Door to Drydock and crane apron"
           }
@@ -571,7 +571,7 @@
         }
       },
       {
-        "id": "stores_shed",
+        "id": "SS",
         "name": "Stores shed",
         "walk_order": 6,
         "scene_feature": "Long shed stacked with crates, line, paint and spare engines.",
@@ -596,19 +596,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "hardstand",
+            "zone_id": "HAR",
             "zone": "Hardstand and rail spur",
             "text": "A slow, hollow knock."
           }
         ],
         "exits": [
           {
-            "zone_id": "hardstand",
+            "zone_id": "HAR",
             "zone": "Hardstand and rail spur",
             "text": "Door to Hardstand and rail spur"
           },
           {
-            "zone_id": "drydock_apron",
+            "zone_id": "DA",
             "zone": "Drydock and crane apron",
             "text": "Door to Drydock and crane apron"
           }
@@ -633,7 +633,7 @@
         }
       },
       {
-        "id": "ops_office",
+        "id": "OO",
         "name": "Operations office",
         "walk_order": 7,
         "scene_feature": "Small office with a duty board, a stove, a kettle and a dead radio.",
@@ -658,14 +658,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "hardstand",
+            "zone_id": "HAR",
             "zone": "Hardstand and rail spur",
             "text": "Something shifts, then stills."
           }
         ],
         "exits": [
           {
-            "zone_id": "hardstand",
+            "zone_id": "HAR",
             "zone": "Hardstand and rail spur",
             "text": "Door to Hardstand and rail spur"
           }
@@ -690,7 +690,7 @@
         }
       },
       {
-        "id": "hardstand",
+        "id": "HAR",
         "name": "Hardstand and rail spur",
         "walk_order": 8,
         "scene_feature": "Boat cradles, a rail spur, parked wagons and cinders.",
@@ -715,34 +715,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Main gate and lot",
             "text": "A drip, steady and patient."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_gate",
+            "zone_id": "MG",
             "zone": "Main gate and lot",
             "text": "Door to Main gate and lot"
           },
           {
-            "zone_id": "drydock_apron",
+            "zone_id": "DA",
             "zone": "Drydock and crane apron",
             "text": "Door to Drydock and crane apron"
           },
           {
-            "zone_id": "machine_shop",
+            "zone_id": "MS",
             "zone": "Machine shop",
             "text": "Door to Machine shop"
           },
           {
-            "zone_id": "stores_shed",
+            "zone_id": "SS",
             "zone": "Stores shed",
             "text": "Door to Stores shed"
           },
           {
-            "zone_id": "ops_office",
+            "zone_id": "OO",
             "zone": "Operations office",
             "text": "Door to Operations office"
           }
@@ -779,14 +779,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "bulkhead",
-          "machine_shop",
-          "drydock_apron",
-          "stores_shed",
-          "ops_office",
-          "hardstand",
-          "gatehouse",
-          "main_gate"
+          "BUL",
+          "MS",
+          "DA",
+          "SS",
+          "OO",
+          "HAR",
+          "GAT",
+          "MG"
         ]
       }
     ],

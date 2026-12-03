@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_039",
   "title": "Morgan State University (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Morgan State University (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Front lobby",
         "scene_feature": "Trophy case, security desk and a mural; the main doors face the street.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "boiler_room",
+        "id": "BR",
         "name": "Boiler room",
         "scene_feature": "Oil-fired boiler, pipes, a janitor's cot and a steel door to the yard.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "classroom_1",
+        "id": "CLA1",
         "name": "Classroom 1",
         "scene_feature": "Rows of desks, a chalkboard and a window wall; backpacks left behind.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "classroom_2",
+        "id": "CLA2",
         "name": "Classroom 2",
         "scene_feature": "Rows of desks, a chalkboard and a window wall; backpacks left behind.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "classroom_3",
+        "id": "CLA3",
         "name": "Classroom 3",
         "scene_feature": "Rows of desks, a chalkboard and a window wall; backpacks left behind.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "corridor",
+        "id": "COR",
         "name": "Corridor",
         "scene_feature": "Long corridor lined with doors, dust and old notices.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "main_office",
+        "id": "MO",
         "name": "Main office",
         "scene_feature": "Counter, sign-out binders, the PA microphone and a locked records cabinet.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "custodian_closet",
+        "id": "CC",
         "name": "Custodian closet",
         "scene_feature": "Mops, buckets, floor wax and a ring of keys.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "classroom_4",
+        "id": "CLA4",
         "name": "Classroom 4",
         "scene_feature": "Rows of desks, a chalkboard and a window wall.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "gym_cafeteria",
+        "id": "GC",
         "name": "Gym and cafeteria",
         "scene_feature": "Basketball court with fold-out lunch tables, a stage and a kitchen counter.",
         "layout": {
@@ -181,40 +181,40 @@
     ],
     "edges": [
       [
-        "boiler_room",
-        "corridor"
+        "BR",
+        "COR"
       ],
       [
-        "classroom_1",
-        "corridor"
+        "CLA1",
+        "COR"
       ],
       [
-        "classroom_2",
-        "corridor"
+        "CLA2",
+        "COR"
       ],
       [
-        "classroom_3",
-        "corridor"
+        "CLA3",
+        "COR"
       ],
       [
-        "lobby",
-        "corridor"
+        "LOB",
+        "COR"
       ],
       [
-        "main_office",
-        "corridor"
+        "MO",
+        "COR"
       ],
       [
-        "custodian_closet",
-        "corridor"
+        "CC",
+        "COR"
       ],
       [
-        "classroom_4",
-        "corridor"
+        "CLA4",
+        "COR"
       ],
       [
-        "gym_cafeteria",
-        "corridor"
+        "GC",
+        "COR"
       ]
     ],
     "clocks": {
@@ -250,12 +250,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_039",
     "title": "Morgan State University (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Front lobby",
         "walk_order": 1,
         "scene_feature": "Trophy case, security desk and a mural; the main doors face the street.",
@@ -280,14 +280,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "A faint sound carries from Corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "Through to Corridor"
           }
@@ -312,7 +312,7 @@
         }
       },
       {
-        "id": "boiler_room",
+        "id": "BR",
         "name": "Boiler room",
         "walk_order": 2,
         "scene_feature": "Oil-fired boiler, pipes, a janitor's cot and a steel door to the yard.",
@@ -337,14 +337,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "A faint sound carries from Corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "Through to Corridor"
           }
@@ -369,7 +369,7 @@
         }
       },
       {
-        "id": "classroom_1",
+        "id": "CLA1",
         "name": "Classroom 1",
         "walk_order": 3,
         "scene_feature": "Rows of desks, a chalkboard and a window wall; backpacks left behind.",
@@ -394,14 +394,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "A faint sound carries from Corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "Through to Corridor"
           }
@@ -426,7 +426,7 @@
         }
       },
       {
-        "id": "classroom_2",
+        "id": "CLA2",
         "name": "Classroom 2",
         "walk_order": 4,
         "scene_feature": "Rows of desks, a chalkboard and a window wall; backpacks left behind.",
@@ -451,14 +451,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "A faint sound carries from Corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "Through to Corridor"
           }
@@ -483,7 +483,7 @@
         }
       },
       {
-        "id": "classroom_3",
+        "id": "CLA3",
         "name": "Classroom 3",
         "walk_order": 5,
         "scene_feature": "Rows of desks, a chalkboard and a window wall; backpacks left behind.",
@@ -508,14 +508,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "A faint sound carries from Corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "Through to Corridor"
           }
@@ -540,7 +540,7 @@
         }
       },
       {
-        "id": "corridor",
+        "id": "COR",
         "name": "Corridor",
         "walk_order": 6,
         "scene_feature": "Long corridor lined with doors, dust and old notices.",
@@ -565,54 +565,54 @@
         ],
         "sounds": [
           {
-            "zone_id": "boiler_room",
+            "zone_id": "BR",
             "zone": "Boiler room",
             "text": "A faint sound carries from Boiler room."
           }
         ],
         "exits": [
           {
-            "zone_id": "boiler_room",
+            "zone_id": "BR",
             "zone": "Boiler room",
             "text": "Through to Boiler room"
           },
           {
-            "zone_id": "classroom_1",
+            "zone_id": "CLA1",
             "zone": "Classroom 1",
             "text": "Through to Classroom 1"
           },
           {
-            "zone_id": "classroom_2",
+            "zone_id": "CLA2",
             "zone": "Classroom 2",
             "text": "Through to Classroom 2"
           },
           {
-            "zone_id": "classroom_3",
+            "zone_id": "CLA3",
             "zone": "Classroom 3",
             "text": "Through to Classroom 3"
           },
           {
-            "zone_id": "classroom_4",
+            "zone_id": "CLA4",
             "zone": "Classroom 4",
             "text": "Through to Classroom 4"
           },
           {
-            "zone_id": "custodian_closet",
+            "zone_id": "CC",
             "zone": "Custodian closet",
             "text": "Through to Custodian closet"
           },
           {
-            "zone_id": "gym_cafeteria",
+            "zone_id": "GC",
             "zone": "Gym and cafeteria",
             "text": "Through to Gym and cafeteria"
           },
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Front lobby",
             "text": "Through to Front lobby"
           },
           {
-            "zone_id": "main_office",
+            "zone_id": "MO",
             "zone": "Main office",
             "text": "Through to Main office"
           }
@@ -637,7 +637,7 @@
         }
       },
       {
-        "id": "main_office",
+        "id": "MO",
         "name": "Main office",
         "walk_order": 7,
         "scene_feature": "Counter, sign-out binders, the PA microphone and a locked records cabinet.",
@@ -662,14 +662,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "A faint sound carries from Corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "Through to Corridor"
           }
@@ -694,7 +694,7 @@
         }
       },
       {
-        "id": "custodian_closet",
+        "id": "CC",
         "name": "Custodian closet",
         "walk_order": 8,
         "scene_feature": "Mops, buckets, floor wax and a ring of keys.",
@@ -719,14 +719,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "A faint sound carries from Corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "Through to Corridor"
           }
@@ -751,7 +751,7 @@
         }
       },
       {
-        "id": "classroom_4",
+        "id": "CLA4",
         "name": "Classroom 4",
         "walk_order": 9,
         "scene_feature": "Rows of desks, a chalkboard and a window wall.",
@@ -776,14 +776,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "A faint sound carries from Corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "Through to Corridor"
           }
@@ -808,7 +808,7 @@
         }
       },
       {
-        "id": "gym_cafeteria",
+        "id": "GC",
         "name": "Gym and cafeteria",
         "walk_order": 10,
         "scene_feature": "Basketball court with fold-out lunch tables, a stage and a kitchen counter.",
@@ -833,14 +833,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "A faint sound carries from Corridor."
           }
         ],
         "exits": [
           {
-            "zone_id": "corridor",
+            "zone_id": "COR",
             "zone": "Corridor",
             "text": "Through to Corridor"
           }
@@ -877,16 +877,16 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "boiler_room",
-          "classroom_1",
-          "classroom_2",
-          "classroom_3",
-          "gym_cafeteria",
-          "corridor",
-          "lobby",
-          "main_office",
-          "custodian_closet",
-          "classroom_4"
+          "BR",
+          "CLA1",
+          "CLA2",
+          "CLA3",
+          "GC",
+          "COR",
+          "LOB",
+          "MO",
+          "CC",
+          "CLA4"
         ]
       }
     ],

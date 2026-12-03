@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_169",
   "title": "Evergreen Museum and Library (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Evergreen Museum and Library (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Entrance hall",
         "scene_feature": "Stone-floored entrance under the porte-cochere, a donor plaque and a visitor desk.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "collections_storage",
+        "id": "CS",
         "name": "Rare book stacks",
         "scene_feature": "Dark library stacks of leather spines, glass cases and cold, dry air.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "conservation_lab",
+        "id": "CL",
         "name": "Bakst Theatre",
         "scene_feature": "A tiny jewel-box theatre painted in blues and golds, with a proscenium stage and a few rows of seats.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "staff_offices",
+        "id": "SO",
         "name": "Curator offices",
         "scene_feature": "Desks, card catalogues and a locked cabinet of keys.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "gallery_west",
+        "id": "GW",
         "name": "Drawing and dining rooms",
         "scene_feature": "Gilded Age drawing and dining rooms: chandeliers, a long table and silver left set.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "central_hall",
+        "id": "CH",
         "name": "Great hall and grand stair",
         "scene_feature": "Tall oak hall, a sweeping staircase, portraits and a stained-glass window.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "gallery_east",
+        "id": "GE",
         "name": "Arms and armor gallery",
         "scene_feature": "Glass cases of antique swords, daggers, a few suits of armor and pistols, with a Japanese room beyond.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "gift_shop",
+        "id": "GS",
         "name": "Museum shop",
         "scene_feature": "Postcards, totes and a till behind a counter.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "cloakroom",
+        "id": "CLO",
         "name": "Butler pantry and kitchen",
         "scene_feature": "Service corridor, pantry shelves and a cold black range.",
         "layout": {
@@ -164,44 +164,44 @@
     ],
     "edges": [
       [
-        "lobby",
-        "central_hall"
+        "LOB",
+        "CH"
       ],
       [
-        "lobby",
-        "gift_shop"
+        "LOB",
+        "GS"
       ],
       [
-        "lobby",
-        "cloakroom"
+        "LOB",
+        "CLO"
       ],
       [
-        "central_hall",
-        "gallery_west"
+        "CH",
+        "GW"
       ],
       [
-        "central_hall",
-        "gallery_east"
+        "CH",
+        "GE"
       ],
       [
-        "central_hall",
-        "conservation_lab"
+        "CH",
+        "CL"
       ],
       [
-        "gallery_west",
-        "collections_storage"
+        "GW",
+        "CS"
       ],
       [
-        "gallery_east",
-        "staff_offices"
+        "GE",
+        "SO"
       ],
       [
-        "conservation_lab",
-        "collections_storage"
+        "CL",
+        "CS"
       ],
       [
-        "conservation_lab",
-        "staff_offices"
+        "CL",
+        "SO"
       ]
     ],
     "clocks": {
@@ -237,12 +237,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_169",
     "title": "Evergreen Museum and Library (interior)",
     "zones": [
       {
-        "id": "lobby",
+        "id": "LOB",
         "name": "Entrance hall",
         "walk_order": 1,
         "scene_feature": "Stone-floored entrance under the porte-cochere, a donor plaque and a visitor desk.",
@@ -275,24 +275,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and grand stair",
             "text": "A faint dry sound carries from great hall and grand stair."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and grand stair",
             "text": "Great hall and grand stair"
           },
           {
-            "zone_id": "cloakroom",
+            "zone_id": "CLO",
             "zone": "Butler pantry and kitchen",
             "text": "Butler pantry and kitchen"
           },
           {
-            "zone_id": "gift_shop",
+            "zone_id": "GS",
             "zone": "Museum shop",
             "text": "Through to Museum shop"
           }
@@ -317,7 +317,7 @@
         }
       },
       {
-        "id": "central_hall",
+        "id": "CH",
         "name": "Great hall and grand stair",
         "walk_order": 2,
         "scene_feature": "Tall oak hall, a sweeping staircase, portraits and a stained-glass window.",
@@ -350,29 +350,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Bakst Theatre",
             "text": "A faint dry sound carries from bakst theatre."
           }
         ],
         "exits": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Bakst Theatre",
             "text": "Through to Bakst Theatre"
           },
           {
-            "zone_id": "gallery_east",
+            "zone_id": "GE",
             "zone": "Arms and armor gallery",
             "text": "Arms and armor gallery"
           },
           {
-            "zone_id": "gallery_west",
+            "zone_id": "GW",
             "zone": "Drawing and dining rooms",
             "text": "Drawing and dining rooms"
           },
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Entrance hall",
             "text": "Through to Entrance hall"
           }
@@ -397,7 +397,7 @@
         }
       },
       {
-        "id": "gallery_east",
+        "id": "GE",
         "name": "Arms and armor gallery",
         "walk_order": 3,
         "scene_feature": "Glass cases of antique swords, daggers, a few suits of armor and pistols, with a Japanese room beyond.",
@@ -430,19 +430,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and grand stair",
             "text": "A faint dry sound carries from great hall and grand stair."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and grand stair",
             "text": "Great hall and grand stair"
           },
           {
-            "zone_id": "staff_offices",
+            "zone_id": "SO",
             "zone": "Curator offices",
             "text": "Through to Curator offices"
           }
@@ -467,7 +467,7 @@
         }
       },
       {
-        "id": "gallery_west",
+        "id": "GW",
         "name": "Drawing and dining rooms",
         "walk_order": 4,
         "scene_feature": "Gilded Age drawing and dining rooms: chandeliers, a long table and silver left set.",
@@ -500,19 +500,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and grand stair",
             "text": "A faint dry sound carries from great hall and grand stair."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and grand stair",
             "text": "Great hall and grand stair"
           },
           {
-            "zone_id": "collections_storage",
+            "zone_id": "CS",
             "zone": "Rare book stacks",
             "text": "Rare book stacks"
           }
@@ -537,7 +537,7 @@
         }
       },
       {
-        "id": "collections_storage",
+        "id": "CS",
         "name": "Rare book stacks",
         "walk_order": 5,
         "scene_feature": "Dark library stacks of leather spines, glass cases and cold, dry air.",
@@ -570,19 +570,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Bakst Theatre",
             "text": "A faint dry sound carries from bakst theatre."
           }
         ],
         "exits": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Bakst Theatre",
             "text": "Through to Bakst Theatre"
           },
           {
-            "zone_id": "gallery_west",
+            "zone_id": "GW",
             "zone": "Drawing and dining rooms",
             "text": "Drawing and dining rooms"
           }
@@ -607,7 +607,7 @@
         }
       },
       {
-        "id": "conservation_lab",
+        "id": "CL",
         "name": "Bakst Theatre",
         "walk_order": 6,
         "scene_feature": "A tiny jewel-box theatre painted in blues and golds, with a proscenium stage and a few rows of seats.",
@@ -640,24 +640,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and grand stair",
             "text": "A faint dry sound carries from great hall and grand stair."
           }
         ],
         "exits": [
           {
-            "zone_id": "central_hall",
+            "zone_id": "CH",
             "zone": "Great hall and grand stair",
             "text": "Great hall and grand stair"
           },
           {
-            "zone_id": "collections_storage",
+            "zone_id": "CS",
             "zone": "Rare book stacks",
             "text": "Rare book stacks"
           },
           {
-            "zone_id": "staff_offices",
+            "zone_id": "SO",
             "zone": "Curator offices",
             "text": "Through to Curator offices"
           }
@@ -682,7 +682,7 @@
         }
       },
       {
-        "id": "staff_offices",
+        "id": "SO",
         "name": "Curator offices",
         "walk_order": 7,
         "scene_feature": "Desks, card catalogues and a locked cabinet of keys.",
@@ -715,19 +715,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Bakst Theatre",
             "text": "A faint dry sound carries from bakst theatre."
           }
         ],
         "exits": [
           {
-            "zone_id": "conservation_lab",
+            "zone_id": "CL",
             "zone": "Bakst Theatre",
             "text": "Through to Bakst Theatre"
           },
           {
-            "zone_id": "gallery_east",
+            "zone_id": "GE",
             "zone": "Arms and armor gallery",
             "text": "Arms and armor gallery"
           }
@@ -752,7 +752,7 @@
         }
       },
       {
-        "id": "gift_shop",
+        "id": "GS",
         "name": "Museum shop",
         "walk_order": 8,
         "scene_feature": "Postcards, totes and a till behind a counter.",
@@ -785,14 +785,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Entrance hall",
             "text": "A faint dry sound carries from entrance hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Entrance hall",
             "text": "Through to Entrance hall"
           }
@@ -817,7 +817,7 @@
         }
       },
       {
-        "id": "cloakroom",
+        "id": "CLO",
         "name": "Butler pantry and kitchen",
         "walk_order": 9,
         "scene_feature": "Service corridor, pantry shelves and a cold black range.",
@@ -850,14 +850,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Entrance hall",
             "text": "A faint dry sound carries from entrance hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "lobby",
+            "zone_id": "LOB",
             "zone": "Entrance hall",
             "text": "Through to Entrance hall"
           }
@@ -894,15 +894,15 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "collections_storage",
-          "conservation_lab",
-          "staff_offices",
-          "gallery_west",
-          "central_hall",
-          "gallery_east",
-          "gift_shop",
-          "lobby",
-          "cloakroom"
+          "CS",
+          "CL",
+          "SO",
+          "GW",
+          "CH",
+          "GE",
+          "GS",
+          "LOB",
+          "CLO"
         ]
       }
     ],

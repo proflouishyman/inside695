@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_003",
   "title": "Downtown correctional complex (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Downtown correctional complex (interior)",
     "zones": [
       {
-        "id": "front_lobby",
+        "id": "FL",
         "name": "Front lobby and desk",
         "scene_feature": "Public counter behind glass, a bench and the main doors.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "holding_cells",
+        "id": "HC",
         "name": "Holding cells",
         "scene_feature": "Three steel cells, a bench and a drain in the floor.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "locker_room",
+        "id": "LR",
         "name": "Locker room",
         "scene_feature": "Rows of lockers, benches and a shower stall.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "radio_room",
+        "id": "RR",
         "name": "Radio room",
         "scene_feature": "Dispatch consoles, a map wall and a dead radio set.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "squad_room",
+        "id": "SR",
         "name": "Squad room",
         "scene_feature": "Desks, whiteboards, a coffee machine and a duty roster.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "supply_closet",
+        "id": "SC",
         "name": "Supply closet",
         "scene_feature": "Forms, flares and spare uniforms.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "captains_office",
+        "id": "CO",
         "name": "Captain's office",
         "scene_feature": "Desk, a flag and a locked gun cabinet.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "apparatus_bays",
+        "id": "AB",
         "name": "Apparatus bays",
         "scene_feature": "Big bay doors, a hose tower, turnout gear and parked vehicles.",
         "layout": {
@@ -147,40 +147,40 @@
     ],
     "edges": [
       [
-        "front_lobby",
-        "captains_office"
+        "FL",
+        "CO"
       ],
       [
-        "front_lobby",
-        "apparatus_bays"
+        "FL",
+        "AB"
       ],
       [
-        "apparatus_bays",
-        "squad_room"
+        "AB",
+        "SR"
       ],
       [
-        "squad_room",
-        "holding_cells"
+        "SR",
+        "HC"
       ],
       [
-        "squad_room",
-        "locker_room"
+        "SR",
+        "LR"
       ],
       [
-        "squad_room",
-        "supply_closet"
+        "SR",
+        "SC"
       ],
       [
-        "captains_office",
-        "supply_closet"
+        "CO",
+        "SC"
       ],
       [
-        "captains_office",
-        "radio_room"
+        "CO",
+        "RR"
       ],
       [
-        "radio_room",
-        "locker_room"
+        "RR",
+        "LR"
       ]
     ],
     "clocks": {
@@ -216,12 +216,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_003",
     "title": "Downtown correctional complex (interior)",
     "zones": [
       {
-        "id": "front_lobby",
+        "id": "FL",
         "name": "Front lobby and desk",
         "walk_order": 1,
         "scene_feature": "Public counter behind glass, a bench and the main doors.",
@@ -246,19 +246,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "apparatus_bays",
+            "zone_id": "AB",
             "zone": "Apparatus bays",
             "text": "A diesel engine coughing, then silence."
           }
         ],
         "exits": [
           {
-            "zone_id": "captains_office",
+            "zone_id": "CO",
             "zone": "Captain's office",
             "text": "To the duty captain's office"
           },
           {
-            "zone_id": "apparatus_bays",
+            "zone_id": "AB",
             "zone": "Apparatus bays",
             "text": "To the sally port"
           }
@@ -284,7 +284,7 @@
         }
       },
       {
-        "id": "holding_cells",
+        "id": "HC",
         "name": "Holding cells",
         "walk_order": 2,
         "scene_feature": "Three steel cells, a bench and a drain in the floor.",
@@ -309,14 +309,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "squad_room",
+            "zone_id": "SR",
             "zone": "Squad room",
             "text": "Distant voices reading the roster."
           }
         ],
         "exits": [
           {
-            "zone_id": "squad_room",
+            "zone_id": "SR",
             "zone": "Squad room",
             "text": "To the muster hall"
           }
@@ -342,7 +342,7 @@
         }
       },
       {
-        "id": "locker_room",
+        "id": "LR",
         "name": "Locker room",
         "walk_order": 3,
         "scene_feature": "Rows of lockers, benches and a shower stall.",
@@ -367,19 +367,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "radio_room",
+            "zone_id": "RR",
             "zone": "Radio room",
             "text": "A faint hiss of static, then nothing."
           }
         ],
         "exits": [
           {
-            "zone_id": "squad_room",
+            "zone_id": "SR",
             "zone": "Squad room",
             "text": "To the muster hall"
           },
           {
-            "zone_id": "radio_room",
+            "zone_id": "RR",
             "zone": "Radio room",
             "text": "To the control room"
           }
@@ -405,7 +405,7 @@
         }
       },
       {
-        "id": "radio_room",
+        "id": "RR",
         "name": "Radio room",
         "walk_order": 4,
         "scene_feature": "Dispatch consoles, a map wall and a dead radio set.",
@@ -430,19 +430,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "captains_office",
+            "zone_id": "CO",
             "zone": "Captain's office",
             "text": "Paper rustling."
           }
         ],
         "exits": [
           {
-            "zone_id": "captains_office",
+            "zone_id": "CO",
             "zone": "Captain's office",
             "text": "To the duty captain's office"
           },
           {
-            "zone_id": "locker_room",
+            "zone_id": "LR",
             "zone": "Locker room",
             "text": "To the locker room"
           }
@@ -468,7 +468,7 @@
         }
       },
       {
-        "id": "squad_room",
+        "id": "SR",
         "name": "Squad room",
         "walk_order": 5,
         "scene_feature": "Desks, whiteboards, a coffee machine and a duty roster.",
@@ -493,29 +493,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "holding_cells",
+            "zone_id": "HC",
             "zone": "Holding cells",
             "text": "A faint knocking, slow and uneven."
           }
         ],
         "exits": [
           {
-            "zone_id": "apparatus_bays",
+            "zone_id": "AB",
             "zone": "Apparatus bays",
             "text": "To the sally port"
           },
           {
-            "zone_id": "holding_cells",
+            "zone_id": "HC",
             "zone": "Holding cells",
             "text": "To the holding cells"
           },
           {
-            "zone_id": "locker_room",
+            "zone_id": "LR",
             "zone": "Locker room",
             "text": "To the locker room"
           },
           {
-            "zone_id": "supply_closet",
+            "zone_id": "SC",
             "zone": "Supply closet",
             "text": "To the stores closet"
           }
@@ -541,7 +541,7 @@
         }
       },
       {
-        "id": "supply_closet",
+        "id": "SC",
         "name": "Supply closet",
         "walk_order": 6,
         "scene_feature": "Forms, flares and spare uniforms.",
@@ -566,19 +566,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "captains_office",
+            "zone_id": "CO",
             "zone": "Captain's office",
             "text": "Muffled footsteps."
           }
         ],
         "exits": [
           {
-            "zone_id": "squad_room",
+            "zone_id": "SR",
             "zone": "Squad room",
             "text": "To the muster hall"
           },
           {
-            "zone_id": "captains_office",
+            "zone_id": "CO",
             "zone": "Captain's office",
             "text": "To the duty captain's office"
           }
@@ -604,7 +604,7 @@
         }
       },
       {
-        "id": "captains_office",
+        "id": "CO",
         "name": "Captain's office",
         "walk_order": 7,
         "scene_feature": "Desk, a flag and a locked gun cabinet.",
@@ -629,24 +629,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "radio_room",
+            "zone_id": "RR",
             "zone": "Radio room",
             "text": "A static crackle."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_lobby",
+            "zone_id": "FL",
             "zone": "Front lobby and desk",
             "text": "To the gatehouse"
           },
           {
-            "zone_id": "supply_closet",
+            "zone_id": "SC",
             "zone": "Supply closet",
             "text": "To the stores closet"
           },
           {
-            "zone_id": "radio_room",
+            "zone_id": "RR",
             "zone": "Radio room",
             "text": "To the control room"
           }
@@ -672,7 +672,7 @@
         }
       },
       {
-        "id": "apparatus_bays",
+        "id": "AB",
         "name": "Apparatus bays",
         "walk_order": 8,
         "scene_feature": "Big bay doors, a hose tower, turnout gear and parked vehicles.",
@@ -697,19 +697,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "front_lobby",
+            "zone_id": "FL",
             "zone": "Front lobby and desk",
             "text": "Quiet voices at the desk."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_lobby",
+            "zone_id": "FL",
             "zone": "Front lobby and desk",
             "text": "To the gatehouse"
           },
           {
-            "zone_id": "squad_room",
+            "zone_id": "SR",
             "zone": "Squad room",
             "text": "To the muster hall"
           }
@@ -747,14 +747,14 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "holding_cells",
-          "locker_room",
-          "radio_room",
-          "squad_room",
-          "supply_closet",
-          "captains_office",
-          "apparatus_bays",
-          "front_lobby"
+          "HC",
+          "LR",
+          "RR",
+          "SR",
+          "SC",
+          "CO",
+          "AB",
+          "FL"
         ]
       }
     ],

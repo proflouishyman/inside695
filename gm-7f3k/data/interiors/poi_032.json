@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_032",
   "title": "American Visionary Art Museum (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "American Visionary Art Museum (interior)",
     "zones": [
       {
-        "id": "mirror_tree_lot",
+        "id": "MTL",
         "name": "Key Highway frontage",
         "scene_feature": "Grassy harbor-side lot: the mirrored tree, the mosaic bluebird on its plinth, a whirligig, and the road beyond.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "tall_sculpture_barn",
+        "id": "TSB",
         "name": "Tall Sculpture Barn",
         "scene_feature": "Soaring barn hall of giant sculptures; a whirligig creaks in the rafters and light falls through the high windows.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "wildflower_garden",
+        "id": "WG",
         "name": "Wildflower Garden",
         "scene_feature": "Overgrown garden of wildflowers, mosaic benches and tiled paths gone to seed.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "jim_rouse_visionary_center",
+        "id": "JRVC",
         "name": "Jim Rouse Visionary Center",
         "scene_feature": "Tall hall of the newer wing: mirrored walls, a stage and an unfinished installation of names.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "museum_shop",
+        "id": "MS",
         "name": "Museum shop",
         "scene_feature": "Toys, books and bright trinkets, a till, a spinning card rack.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "main_hall",
+        "id": "MH",
         "name": "Main hall and gallery",
         "scene_feature": "Double-height hall hung with mobiles, mirrors and mosaic; strings of bells and wire cross the floor.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Main stairs",
         "scene_feature": "Stairwell with a painted rail and a mosaic landing.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "art_studio",
+        "id": "AS",
         "name": "Studio and workshop",
         "scene_feature": "Paint, glue, tile, wire and glass; tools on pegboard and half-finished mosaics.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "gallery_2a",
+        "id": "G2",
         "name": "Second floor gallery A",
         "scene_feature": "Outsider art on tall walls: embroidery, matchstick and bottle-cap work.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "gallery_2b",
+        "id": "GA2",
         "name": "Second floor gallery B",
         "scene_feature": "Narrow gallery of found-object machines and a wall of obsessive drawings.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "stairs2",
+        "id": "STAI",
         "name": "Stairs, floor 2",
         "scene_feature": "Landing with a window over the harbor.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "gallery_3a",
+        "id": "G3",
         "name": "Top floor gallery",
         "scene_feature": "Quiet gallery under skylights; glass sculptures throw colored light.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "roof_terrace",
+        "id": "RT",
         "name": "Roof terrace",
         "scene_feature": "Open terrace above the harbor, planters gone wild, a view over Federal Hill and the basin.",
         "layout": {
@@ -230,7 +230,7 @@
         "exits": []
       },
       {
-        "id": "stairs3",
+        "id": "STAIR",
         "name": "Stairs, floor 3",
         "scene_feature": "Top landing; a door to the roof.",
         "layout": {
@@ -249,64 +249,64 @@
     ],
     "edges": [
       [
-        "mirror_tree_lot",
-        "main_hall"
+        "MTL",
+        "MH"
       ],
       [
-        "mirror_tree_lot",
-        "museum_shop"
+        "MTL",
+        "MS"
       ],
       [
-        "mirror_tree_lot",
-        "art_studio"
+        "MTL",
+        "AS"
       ],
       [
-        "main_hall",
-        "museum_shop"
+        "MH",
+        "MS"
       ],
       [
-        "main_hall",
-        "stairs"
+        "MH",
+        "STA"
       ],
       [
-        "stairs",
-        "art_studio"
+        "STA",
+        "AS"
       ],
       [
-        "main_hall",
-        "tall_sculpture_barn"
+        "MH",
+        "TSB"
       ],
       [
-        "tall_sculpture_barn",
-        "wildflower_garden"
+        "TSB",
+        "WG"
       ],
       [
-        "wildflower_garden",
-        "jim_rouse_visionary_center"
+        "WG",
+        "JRVC"
       ],
       [
-        "stairs",
-        "stairs2"
+        "STA",
+        "STAI"
       ],
       [
-        "stairs2",
-        "stairs3"
+        "STAI",
+        "STAIR"
       ],
       [
-        "stairs2",
-        "gallery_2b"
+        "STAI",
+        "GA2"
       ],
       [
-        "gallery_2b",
-        "gallery_2a"
+        "GA2",
+        "G2"
       ],
       [
-        "stairs3",
-        "roof_terrace"
+        "STAIR",
+        "RT"
       ],
       [
-        "roof_terrace",
-        "gallery_3a"
+        "RT",
+        "G3"
       ]
     ],
     "clocks": {
@@ -342,12 +342,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_032",
     "title": "American Visionary Art Museum (interior)",
     "zones": [
       {
-        "id": "mirror_tree_lot",
+        "id": "MTL",
         "name": "Key Highway frontage",
         "walk_order": 1,
         "scene_feature": "Grassy harbor-side lot: the mirrored tree, the mosaic bluebird on its plinth, a whirligig, and the road beyond.",
@@ -372,24 +372,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "art_studio",
+            "zone_id": "AS",
             "zone": "Studio and workshop",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "art_studio",
+            "zone_id": "AS",
             "zone": "Studio and workshop",
             "text": "To the art studio"
           },
           {
-            "zone_id": "main_hall",
+            "zone_id": "MH",
             "zone": "Main hall and gallery",
             "text": "To the main hall"
           },
           {
-            "zone_id": "museum_shop",
+            "zone_id": "MS",
             "zone": "Museum shop",
             "text": "To the museum shop"
           }
@@ -414,7 +414,7 @@
         }
       },
       {
-        "id": "main_hall",
+        "id": "MH",
         "name": "Main hall and gallery",
         "walk_order": 2,
         "scene_feature": "Double-height hall hung with mobiles, mirrors and mosaic; strings of bells and wire cross the floor.",
@@ -439,29 +439,29 @@
         ],
         "sounds": [
           {
-            "zone_id": "mirror_tree_lot",
+            "zone_id": "MTL",
             "zone": "Key Highway frontage",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "mirror_tree_lot",
+            "zone_id": "MTL",
             "zone": "Key Highway frontage",
             "text": "To the Key Highway lot"
           },
           {
-            "zone_id": "museum_shop",
+            "zone_id": "MS",
             "zone": "Museum shop",
             "text": "To the museum shop"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Main stairs",
             "text": "To the main stairs"
           },
           {
-            "zone_id": "tall_sculpture_barn",
+            "zone_id": "TSB",
             "zone": "Tall Sculpture Barn",
             "text": "To the Tall Sculpture Barn"
           }
@@ -486,7 +486,7 @@
         }
       },
       {
-        "id": "museum_shop",
+        "id": "MS",
         "name": "Museum shop",
         "walk_order": 3,
         "scene_feature": "Toys, books and bright trinkets, a till, a spinning card rack.",
@@ -511,19 +511,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_hall",
+            "zone_id": "MH",
             "zone": "Main hall and gallery",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_hall",
+            "zone_id": "MH",
             "zone": "Main hall and gallery",
             "text": "To the main hall"
           },
           {
-            "zone_id": "mirror_tree_lot",
+            "zone_id": "MTL",
             "zone": "Key Highway frontage",
             "text": "To the Key Highway lot"
           }
@@ -548,7 +548,7 @@
         }
       },
       {
-        "id": "art_studio",
+        "id": "AS",
         "name": "Studio and workshop",
         "walk_order": 4,
         "scene_feature": "Paint, glue, tile, wire and glass; tools on pegboard and half-finished mosaics.",
@@ -573,19 +573,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "mirror_tree_lot",
+            "zone_id": "MTL",
             "zone": "Key Highway frontage",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "mirror_tree_lot",
+            "zone_id": "MTL",
             "zone": "Key Highway frontage",
             "text": "To the Key Highway lot"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Main stairs",
             "text": "To the main stairs"
           }
@@ -610,7 +610,7 @@
         }
       },
       {
-        "id": "stairs",
+        "id": "STA",
         "name": "Main stairs",
         "walk_order": 5,
         "scene_feature": "Stairwell with a painted rail and a mosaic landing.",
@@ -635,24 +635,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "art_studio",
+            "zone_id": "AS",
             "zone": "Studio and workshop",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "art_studio",
+            "zone_id": "AS",
             "zone": "Studio and workshop",
             "text": "To the art studio"
           },
           {
-            "zone_id": "main_hall",
+            "zone_id": "MH",
             "zone": "Main hall and gallery",
             "text": "To the main hall"
           },
           {
-            "zone_id": "stairs2",
+            "zone_id": "STAI",
             "zone": "Stairs, floor 2",
             "text": "To the stairs, floor 2"
           }
@@ -677,7 +677,7 @@
         }
       },
       {
-        "id": "tall_sculpture_barn",
+        "id": "TSB",
         "name": "Tall Sculpture Barn",
         "walk_order": 6,
         "scene_feature": "Soaring barn hall of giant sculptures; a whirligig creaks in the rafters and light falls through the high windows.",
@@ -702,19 +702,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_hall",
+            "zone_id": "MH",
             "zone": "Main hall and gallery",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_hall",
+            "zone_id": "MH",
             "zone": "Main hall and gallery",
             "text": "To the main hall"
           },
           {
-            "zone_id": "wildflower_garden",
+            "zone_id": "WG",
             "zone": "Wildflower Garden",
             "text": "To the garden"
           }
@@ -739,7 +739,7 @@
         }
       },
       {
-        "id": "wildflower_garden",
+        "id": "WG",
         "name": "Wildflower Garden",
         "walk_order": 7,
         "scene_feature": "Overgrown garden of wildflowers, mosaic benches and tiled paths gone to seed.",
@@ -764,19 +764,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "jim_rouse_visionary_center",
+            "zone_id": "JRVC",
             "zone": "Jim Rouse Visionary Center",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "jim_rouse_visionary_center",
+            "zone_id": "JRVC",
             "zone": "Jim Rouse Visionary Center",
             "text": "To the Visionary Center"
           },
           {
-            "zone_id": "tall_sculpture_barn",
+            "zone_id": "TSB",
             "zone": "Tall Sculpture Barn",
             "text": "To the Tall Sculpture Barn"
           }
@@ -801,7 +801,7 @@
         }
       },
       {
-        "id": "jim_rouse_visionary_center",
+        "id": "JRVC",
         "name": "Jim Rouse Visionary Center",
         "walk_order": 8,
         "scene_feature": "Tall hall of the newer wing: mirrored walls, a stage and an unfinished installation of names.",
@@ -826,14 +826,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "wildflower_garden",
+            "zone_id": "WG",
             "zone": "Wildflower Garden",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "wildflower_garden",
+            "zone_id": "WG",
             "zone": "Wildflower Garden",
             "text": "To the garden"
           }
@@ -858,7 +858,7 @@
         }
       },
       {
-        "id": "gallery_2a",
+        "id": "G2",
         "name": "Second floor gallery A",
         "walk_order": 9,
         "scene_feature": "Outsider art on tall walls: embroidery, matchstick and bottle-cap work.",
@@ -883,14 +883,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "gallery_2b",
+            "zone_id": "GA2",
             "zone": "Second floor gallery B",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "gallery_2b",
+            "zone_id": "GA2",
             "zone": "Second floor gallery B",
             "text": "To gallery 2B"
           }
@@ -915,7 +915,7 @@
         }
       },
       {
-        "id": "gallery_2b",
+        "id": "GA2",
         "name": "Second floor gallery B",
         "walk_order": 10,
         "scene_feature": "Narrow gallery of found-object machines and a wall of obsessive drawings.",
@@ -940,19 +940,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "gallery_2a",
+            "zone_id": "G2",
             "zone": "Second floor gallery A",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "gallery_2a",
+            "zone_id": "G2",
             "zone": "Second floor gallery A",
             "text": "To gallery 2A"
           },
           {
-            "zone_id": "stairs2",
+            "zone_id": "STAI",
             "zone": "Stairs, floor 2",
             "text": "To the stairs, floor 2"
           }
@@ -977,7 +977,7 @@
         }
       },
       {
-        "id": "stairs2",
+        "id": "STAI",
         "name": "Stairs, floor 2",
         "walk_order": 11,
         "scene_feature": "Landing with a window over the harbor.",
@@ -1002,24 +1002,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "gallery_2b",
+            "zone_id": "GA2",
             "zone": "Second floor gallery B",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "gallery_2b",
+            "zone_id": "GA2",
             "zone": "Second floor gallery B",
             "text": "To gallery 2B"
           },
           {
-            "zone_id": "stairs",
+            "zone_id": "STA",
             "zone": "Main stairs",
             "text": "To the main stairs"
           },
           {
-            "zone_id": "stairs3",
+            "zone_id": "STAIR",
             "zone": "Stairs, floor 3",
             "text": "To the top stairs"
           }
@@ -1044,7 +1044,7 @@
         }
       },
       {
-        "id": "gallery_3a",
+        "id": "G3",
         "name": "Top floor gallery",
         "walk_order": 12,
         "scene_feature": "Quiet gallery under skylights; glass sculptures throw colored light.",
@@ -1069,14 +1069,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "roof_terrace",
+            "zone_id": "RT",
             "zone": "Roof terrace",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "roof_terrace",
+            "zone_id": "RT",
             "zone": "Roof terrace",
             "text": "To the roof terrace"
           }
@@ -1101,7 +1101,7 @@
         }
       },
       {
-        "id": "roof_terrace",
+        "id": "RT",
         "name": "Roof terrace",
         "walk_order": 13,
         "scene_feature": "Open terrace above the harbor, planters gone wild, a view over Federal Hill and the basin.",
@@ -1126,19 +1126,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "gallery_3a",
+            "zone_id": "G3",
             "zone": "Top floor gallery",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "gallery_3a",
+            "zone_id": "G3",
             "zone": "Top floor gallery",
             "text": "To the top gallery"
           },
           {
-            "zone_id": "stairs3",
+            "zone_id": "STAIR",
             "zone": "Stairs, floor 3",
             "text": "To the top stairs"
           }
@@ -1163,7 +1163,7 @@
         }
       },
       {
-        "id": "stairs3",
+        "id": "STAIR",
         "name": "Stairs, floor 3",
         "walk_order": 14,
         "scene_feature": "Top landing; a door to the roof.",
@@ -1188,19 +1188,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "roof_terrace",
+            "zone_id": "RT",
             "zone": "Roof terrace",
             "text": "A faint sound carries from that direction: metal, cloth or a shuffling step."
           }
         ],
         "exits": [
           {
-            "zone_id": "roof_terrace",
+            "zone_id": "RT",
             "zone": "Roof terrace",
             "text": "To the roof terrace"
           },
           {
-            "zone_id": "stairs2",
+            "zone_id": "STAI",
             "zone": "Stairs, floor 2",
             "text": "To the stairs, floor 2"
           }
@@ -1237,14 +1237,14 @@
         "w": 1720,
         "h": 330,
         "zones": [
-          "tall_sculpture_barn",
-          "wildflower_garden",
-          "jim_rouse_visionary_center",
-          "museum_shop",
-          "main_hall",
-          "stairs",
-          "art_studio",
-          "mirror_tree_lot"
+          "TSB",
+          "WG",
+          "JRVC",
+          "MS",
+          "MH",
+          "STA",
+          "AS",
+          "MTL"
         ]
       },
       {
@@ -1255,9 +1255,9 @@
         "w": 1720,
         "h": 330,
         "zones": [
-          "gallery_2a",
-          "gallery_2b",
-          "stairs2"
+          "G2",
+          "GA2",
+          "STAI"
         ]
       },
       {
@@ -1268,9 +1268,9 @@
         "w": 1720,
         "h": 330,
         "zones": [
-          "gallery_3a",
-          "roof_terrace",
-          "stairs3"
+          "G3",
+          "RT",
+          "STAIR"
         ]
       }
     ],

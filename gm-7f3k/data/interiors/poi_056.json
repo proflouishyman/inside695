@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_056",
   "title": "Holabird Avenue logistics warehouse, Dundalk (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Holabird Avenue logistics warehouse, Dundalk (interior)",
     "zones": [
       {
-        "id": "yard",
+        "id": "YAR",
         "name": "Truck yard",
         "scene_feature": "Fenced truck yard with trailers backed to the dock, a gate and a guard hut.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Dock doors",
         "scene_feature": "A row of roll-up dock doors, some open, with levellers and trailers still backed in.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "records_room",
+        "id": "RR",
         "name": "Dispatch records room",
         "scene_feature": "Filing cabinets, a copier and clipboards of bills of lading.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "office_closet",
+        "id": "OC",
         "name": "Supply closet",
         "scene_feature": "Pallet wrap, strapping, label rolls and cleaning gear.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "front_office",
+        "id": "FO",
         "name": "Dispatch office",
         "scene_feature": "Dispatcher's desks, a wall map of routes and a whiteboard of loads.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "warehouse_floor",
+        "id": "WF",
         "name": "Warehouse floor",
         "scene_feature": "Tall racks of pallets under steel beams; forklifts and pallet jacks stranded in the aisles.",
         "layout": {
@@ -113,28 +113,28 @@
     ],
     "edges": [
       [
-        "yard",
-        "front_office"
+        "YAR",
+        "FO"
       ],
       [
-        "yard",
-        "warehouse_floor"
+        "YAR",
+        "WF"
       ],
       [
-        "front_office",
-        "office_closet"
+        "FO",
+        "OC"
       ],
       [
-        "office_closet",
-        "records_room"
+        "OC",
+        "RR"
       ],
       [
-        "loading_dock",
-        "warehouse_floor"
+        "LD",
+        "WF"
       ],
       [
-        "loading_dock",
-        "records_room"
+        "LD",
+        "RR"
       ]
     ],
     "clocks": {
@@ -170,12 +170,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_056",
     "title": "Holabird Avenue logistics warehouse, Dundalk (interior)",
     "zones": [
       {
-        "id": "yard",
+        "id": "YAR",
         "name": "Truck yard",
         "walk_order": 1,
         "scene_feature": "Fenced truck yard with trailers backed to the dock, a gate and a guard hut.",
@@ -200,19 +200,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "Warehouse floor",
             "text": "Shrink-wrap crackles in the draught."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Dispatch office",
             "text": "To Dispatch office"
           },
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "Warehouse floor",
             "text": "To Warehouse floor"
           }
@@ -237,7 +237,7 @@
         }
       },
       {
-        "id": "front_office",
+        "id": "FO",
         "name": "Dispatch office",
         "walk_order": 2,
         "scene_feature": "Dispatcher's desks, a wall map of routes and a whiteboard of loads.",
@@ -262,19 +262,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "office_closet",
+            "zone_id": "OC",
             "zone": "Supply closet",
             "text": "A faint dry scrape, then nothing."
           }
         ],
         "exits": [
           {
-            "zone_id": "office_closet",
+            "zone_id": "OC",
             "zone": "Supply closet",
             "text": "To Supply closet"
           },
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Truck yard",
             "text": "To Truck yard"
           }
@@ -299,7 +299,7 @@
         }
       },
       {
-        "id": "warehouse_floor",
+        "id": "WF",
         "name": "Warehouse floor",
         "walk_order": 3,
         "scene_feature": "Tall racks of pallets under steel beams; forklifts and pallet jacks stranded in the aisles.",
@@ -324,19 +324,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Dock doors",
             "text": "A trailer door ticks in the wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Dock doors",
             "text": "To Dock doors"
           },
           {
-            "zone_id": "yard",
+            "zone_id": "YAR",
             "zone": "Truck yard",
             "text": "To Truck yard"
           }
@@ -361,7 +361,7 @@
         }
       },
       {
-        "id": "loading_dock",
+        "id": "LD",
         "name": "Dock doors",
         "walk_order": 4,
         "scene_feature": "A row of roll-up dock doors, some open, with levellers and trailers still backed in.",
@@ -386,19 +386,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "Warehouse floor",
             "text": "Shrink-wrap crackles in the draught."
           }
         ],
         "exits": [
           {
-            "zone_id": "records_room",
+            "zone_id": "RR",
             "zone": "Dispatch records room",
             "text": "To Dispatch records room"
           },
           {
-            "zone_id": "warehouse_floor",
+            "zone_id": "WF",
             "zone": "Warehouse floor",
             "text": "To Warehouse floor"
           }
@@ -423,7 +423,7 @@
         }
       },
       {
-        "id": "records_room",
+        "id": "RR",
         "name": "Dispatch records room",
         "walk_order": 5,
         "scene_feature": "Filing cabinets, a copier and clipboards of bills of lading.",
@@ -448,19 +448,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Dock doors",
             "text": "A trailer door ticks in the wind."
           }
         ],
         "exits": [
           {
-            "zone_id": "loading_dock",
+            "zone_id": "LD",
             "zone": "Dock doors",
             "text": "To Dock doors"
           },
           {
-            "zone_id": "office_closet",
+            "zone_id": "OC",
             "zone": "Supply closet",
             "text": "To Supply closet"
           }
@@ -485,7 +485,7 @@
         }
       },
       {
-        "id": "office_closet",
+        "id": "OC",
         "name": "Supply closet",
         "walk_order": 6,
         "scene_feature": "Pallet wrap, strapping, label rolls and cleaning gear.",
@@ -510,19 +510,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Dispatch office",
             "text": "Wind ticks through a loose panel."
           }
         ],
         "exits": [
           {
-            "zone_id": "front_office",
+            "zone_id": "FO",
             "zone": "Dispatch office",
             "text": "To Dispatch office"
           },
           {
-            "zone_id": "records_room",
+            "zone_id": "RR",
             "zone": "Dispatch records room",
             "text": "To Dispatch records room"
           }
@@ -559,12 +559,12 @@
         "w": 1720,
         "h": 1020,
         "zones": [
-          "loading_dock",
-          "records_room",
-          "warehouse_floor",
-          "office_closet",
-          "front_office",
-          "yard"
+          "LD",
+          "RR",
+          "WF",
+          "OC",
+          "FO",
+          "YAR"
         ]
       }
     ],

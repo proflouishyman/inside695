@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T16:49:48+00:00",
+  "generated_at": "2026-12-03T17:17:26+00:00",
   "site_id": "poi_018",
   "title": "Fifth Regiment Armory (interior)",
   "site": {
@@ -9,7 +9,7 @@
     "title": "Fifth Regiment Armory (interior)",
     "zones": [
       {
-        "id": "main_entrance",
+        "id": "ME",
         "name": "Main entrance hall",
         "scene_feature": "Gothic gatehouse hall with iron doors, a guard desk and a bronze plaque.",
         "layout": {
@@ -26,7 +26,7 @@
         "exits": []
       },
       {
-        "id": "supply_arms_room",
+        "id": "SAR",
         "name": "Supply and arms room",
         "scene_feature": "Steel cages, empty racks and a bolted vault door hanging open.",
         "layout": {
@@ -43,7 +43,7 @@
         "exits": []
       },
       {
-        "id": "motor_pool_bay",
+        "id": "MPB",
         "name": "Motor pool bay",
         "scene_feature": "Garage bay with a roll-up door; a stripped truck on blocks.",
         "layout": {
@@ -60,7 +60,7 @@
         "exits": []
       },
       {
-        "id": "kitchen_mess",
+        "id": "KM",
         "name": "Kitchen and mess hall",
         "scene_feature": "Stainless kitchen, long tables and a stained menu board.",
         "layout": {
@@ -77,7 +77,7 @@
         "exits": []
       },
       {
-        "id": "rifle_range",
+        "id": "RR",
         "name": "Indoor range",
         "scene_feature": "Narrow range with sandbags, a target carriage and spent brass.",
         "layout": {
@@ -94,7 +94,7 @@
         "exits": []
       },
       {
-        "id": "drill_hall",
+        "id": "DH",
         "name": "Drill hall",
         "scene_feature": "Immense hall under a vaulted iron-trussed roof; a painted floor, bleachers and rows of cots and tents.",
         "layout": {
@@ -111,7 +111,7 @@
         "exits": []
       },
       {
-        "id": "west_tower_stair",
+        "id": "WTS",
         "name": "West tower stair",
         "scene_feature": "Narrow stone stair in a castellated tower.",
         "layout": {
@@ -128,7 +128,7 @@
         "exits": []
       },
       {
-        "id": "officers_club",
+        "id": "OC",
         "name": "Officers' club",
         "scene_feature": "Panelled club room with a bar, trophies and portraits.",
         "layout": {
@@ -145,7 +145,7 @@
         "exits": []
       },
       {
-        "id": "regimental_offices",
+        "id": "RO",
         "name": "Regimental offices",
         "scene_feature": "Desks, filing cabinets, a flag stand and a radio set.",
         "layout": {
@@ -162,7 +162,7 @@
         "exits": []
       },
       {
-        "id": "east_tower_stair",
+        "id": "ETS",
         "name": "East tower stair",
         "scene_feature": "Narrow stone stair in a castellated tower.",
         "layout": {
@@ -179,7 +179,7 @@
         "exits": []
       },
       {
-        "id": "battlements",
+        "id": "BAT",
         "name": "Battlements and tower roofs",
         "scene_feature": "Crenellated walkway with a view over Bolton Hill and the freeway.",
         "layout": {
@@ -196,7 +196,7 @@
         "exits": []
       },
       {
-        "id": "west_tower_landing",
+        "id": "WTL",
         "name": "West tower landing",
         "scene_feature": "Round tower room with arrow-slit windows.",
         "layout": {
@@ -213,7 +213,7 @@
         "exits": []
       },
       {
-        "id": "spectator_gallery",
+        "id": "SG",
         "name": "Spectator gallery and ballroom",
         "scene_feature": "Balcony above the drill hall, a ballroom with a stage and stacked chairs.",
         "layout": {
@@ -230,7 +230,7 @@
         "exits": []
       },
       {
-        "id": "east_tower_landing",
+        "id": "ETL",
         "name": "East tower landing",
         "scene_feature": "Round tower room with a bell rope.",
         "layout": {
@@ -249,64 +249,64 @@
     ],
     "edges": [
       [
-        "main_entrance",
-        "drill_hall"
+        "ME",
+        "DH"
       ],
       [
-        "main_entrance",
-        "officers_club"
+        "ME",
+        "OC"
       ],
       [
-        "main_entrance",
-        "regimental_offices"
+        "ME",
+        "RO"
       ],
       [
-        "officers_club",
-        "west_tower_stair"
+        "OC",
+        "WTS"
       ],
       [
-        "regimental_offices",
-        "east_tower_stair"
+        "RO",
+        "ETS"
       ],
       [
-        "drill_hall",
-        "supply_arms_room"
+        "DH",
+        "SAR"
       ],
       [
-        "drill_hall",
-        "motor_pool_bay"
+        "DH",
+        "MPB"
       ],
       [
-        "drill_hall",
-        "kitchen_mess"
+        "DH",
+        "KM"
       ],
       [
-        "drill_hall",
-        "rifle_range"
+        "DH",
+        "RR"
       ],
       [
-        "west_tower_stair",
-        "west_tower_landing"
+        "WTS",
+        "WTL"
       ],
       [
-        "east_tower_stair",
-        "east_tower_landing"
+        "ETS",
+        "ETL"
       ],
       [
-        "west_tower_landing",
-        "spectator_gallery"
+        "WTL",
+        "SG"
       ],
       [
-        "east_tower_landing",
-        "spectator_gallery"
+        "ETL",
+        "SG"
       ],
       [
-        "west_tower_landing",
-        "battlements"
+        "WTL",
+        "BAT"
       ],
       [
-        "east_tower_landing",
-        "battlements"
+        "ETL",
+        "BAT"
       ]
     ],
     "clocks": {
@@ -342,12 +342,12 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T16:49:48+00:00",
+    "generated_at": "2026-12-03T17:17:26+00:00",
     "site_id": "poi_018",
     "title": "Fifth Regiment Armory (interior)",
     "zones": [
       {
-        "id": "main_entrance",
+        "id": "ME",
         "name": "Main entrance hall",
         "walk_order": 1,
         "scene_feature": "Gothic gatehouse hall with iron doors, a guard desk and a bronze plaque.",
@@ -372,24 +372,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "drill_hall",
+            "zone_id": "DH",
             "zone": "Drill hall",
             "text": "Canvas flaps somewhere in the great hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "drill_hall",
+            "zone_id": "DH",
             "zone": "Drill hall",
             "text": "To Drill hall"
           },
           {
-            "zone_id": "officers_club",
+            "zone_id": "OC",
             "zone": "Officers' club",
             "text": "To Officers' club"
           },
           {
-            "zone_id": "regimental_offices",
+            "zone_id": "RO",
             "zone": "Regimental offices",
             "text": "To Regimental offices"
           }
@@ -414,7 +414,7 @@
         }
       },
       {
-        "id": "drill_hall",
+        "id": "DH",
         "name": "Drill hall",
         "walk_order": 2,
         "scene_feature": "Immense hall under a vaulted iron-trussed roof; a painted floor, bleachers and rows of cots and tents.",
@@ -439,34 +439,34 @@
         ],
         "sounds": [
           {
-            "zone_id": "kitchen_mess",
+            "zone_id": "KM",
             "zone": "Kitchen and mess hall",
             "text": "Canvas flaps somewhere in the great hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "kitchen_mess",
+            "zone_id": "KM",
             "zone": "Kitchen and mess hall",
             "text": "To Kitchen and mess hall"
           },
           {
-            "zone_id": "motor_pool_bay",
+            "zone_id": "MPB",
             "zone": "Motor pool bay",
             "text": "To Motor pool bay"
           },
           {
-            "zone_id": "rifle_range",
+            "zone_id": "RR",
             "zone": "Indoor range",
             "text": "To Indoor range"
           },
           {
-            "zone_id": "supply_arms_room",
+            "zone_id": "SAR",
             "zone": "Supply and arms room",
             "text": "To Supply and arms room"
           },
           {
-            "zone_id": "main_entrance",
+            "zone_id": "ME",
             "zone": "Main entrance hall",
             "text": "To Main entrance hall"
           }
@@ -491,7 +491,7 @@
         }
       },
       {
-        "id": "officers_club",
+        "id": "OC",
         "name": "Officers' club",
         "walk_order": 3,
         "scene_feature": "Panelled club room with a bar, trophies and portraits.",
@@ -516,19 +516,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_entrance",
+            "zone_id": "ME",
             "zone": "Main entrance hall",
             "text": "Canvas flaps somewhere in the great hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_entrance",
+            "zone_id": "ME",
             "zone": "Main entrance hall",
             "text": "To Main entrance hall"
           },
           {
-            "zone_id": "west_tower_stair",
+            "zone_id": "WTS",
             "zone": "West tower stair",
             "text": "To West tower stair"
           }
@@ -553,7 +553,7 @@
         }
       },
       {
-        "id": "regimental_offices",
+        "id": "RO",
         "name": "Regimental offices",
         "walk_order": 4,
         "scene_feature": "Desks, filing cabinets, a flag stand and a radio set.",
@@ -578,19 +578,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "main_entrance",
+            "zone_id": "ME",
             "zone": "Main entrance hall",
             "text": "Canvas flaps somewhere in the great hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "main_entrance",
+            "zone_id": "ME",
             "zone": "Main entrance hall",
             "text": "To Main entrance hall"
           },
           {
-            "zone_id": "east_tower_stair",
+            "zone_id": "ETS",
             "zone": "East tower stair",
             "text": "To East tower stair"
           }
@@ -615,7 +615,7 @@
         }
       },
       {
-        "id": "west_tower_stair",
+        "id": "WTS",
         "name": "West tower stair",
         "walk_order": 5,
         "scene_feature": "Narrow stone stair in a castellated tower.",
@@ -640,19 +640,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "officers_club",
+            "zone_id": "OC",
             "zone": "Officers' club",
             "text": "Canvas flaps somewhere in the great hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "officers_club",
+            "zone_id": "OC",
             "zone": "Officers' club",
             "text": "To Officers' club"
           },
           {
-            "zone_id": "west_tower_landing",
+            "zone_id": "WTL",
             "zone": "West tower landing",
             "text": "To West tower landing"
           }
@@ -677,7 +677,7 @@
         }
       },
       {
-        "id": "east_tower_stair",
+        "id": "ETS",
         "name": "East tower stair",
         "walk_order": 6,
         "scene_feature": "Narrow stone stair in a castellated tower.",
@@ -702,19 +702,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "east_tower_landing",
+            "zone_id": "ETL",
             "zone": "East tower landing",
             "text": "Canvas flaps somewhere in the great hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "east_tower_landing",
+            "zone_id": "ETL",
             "zone": "East tower landing",
             "text": "To East tower landing"
           },
           {
-            "zone_id": "regimental_offices",
+            "zone_id": "RO",
             "zone": "Regimental offices",
             "text": "To Regimental offices"
           }
@@ -739,7 +739,7 @@
         }
       },
       {
-        "id": "kitchen_mess",
+        "id": "KM",
         "name": "Kitchen and mess hall",
         "walk_order": 7,
         "scene_feature": "Stainless kitchen, long tables and a stained menu board.",
@@ -764,14 +764,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "drill_hall",
+            "zone_id": "DH",
             "zone": "Drill hall",
             "text": "Canvas flaps somewhere in the great hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "drill_hall",
+            "zone_id": "DH",
             "zone": "Drill hall",
             "text": "To Drill hall"
           }
@@ -796,7 +796,7 @@
         }
       },
       {
-        "id": "supply_arms_room",
+        "id": "SAR",
         "name": "Supply and arms room",
         "walk_order": 8,
         "scene_feature": "Steel cages, empty racks and a bolted vault door hanging open.",
@@ -821,14 +821,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "drill_hall",
+            "zone_id": "DH",
             "zone": "Drill hall",
             "text": "Canvas flaps somewhere in the great hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "drill_hall",
+            "zone_id": "DH",
             "zone": "Drill hall",
             "text": "To Drill hall"
           }
@@ -853,7 +853,7 @@
         }
       },
       {
-        "id": "motor_pool_bay",
+        "id": "MPB",
         "name": "Motor pool bay",
         "walk_order": 9,
         "scene_feature": "Garage bay with a roll-up door; a stripped truck on blocks.",
@@ -878,14 +878,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "drill_hall",
+            "zone_id": "DH",
             "zone": "Drill hall",
             "text": "Canvas flaps somewhere in the great hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "drill_hall",
+            "zone_id": "DH",
             "zone": "Drill hall",
             "text": "To Drill hall"
           }
@@ -910,7 +910,7 @@
         }
       },
       {
-        "id": "rifle_range",
+        "id": "RR",
         "name": "Indoor range",
         "walk_order": 10,
         "scene_feature": "Narrow range with sandbags, a target carriage and spent brass.",
@@ -935,14 +935,14 @@
         ],
         "sounds": [
           {
-            "zone_id": "drill_hall",
+            "zone_id": "DH",
             "zone": "Drill hall",
             "text": "Canvas flaps somewhere in the great hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "drill_hall",
+            "zone_id": "DH",
             "zone": "Drill hall",
             "text": "To Drill hall"
           }
@@ -967,7 +967,7 @@
         }
       },
       {
-        "id": "west_tower_landing",
+        "id": "WTL",
         "name": "West tower landing",
         "walk_order": 11,
         "scene_feature": "Round tower room with arrow-slit windows.",
@@ -992,24 +992,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "battlements",
+            "zone_id": "BAT",
             "zone": "Battlements and tower roofs",
             "text": "Canvas flaps somewhere in the great hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "battlements",
+            "zone_id": "BAT",
             "zone": "Battlements and tower roofs",
             "text": "To Battlements and tower roofs"
           },
           {
-            "zone_id": "spectator_gallery",
+            "zone_id": "SG",
             "zone": "Spectator gallery and ballroom",
             "text": "To Spectator gallery and ballroom"
           },
           {
-            "zone_id": "west_tower_stair",
+            "zone_id": "WTS",
             "zone": "West tower stair",
             "text": "To West tower stair"
           }
@@ -1034,7 +1034,7 @@
         }
       },
       {
-        "id": "east_tower_landing",
+        "id": "ETL",
         "name": "East tower landing",
         "walk_order": 12,
         "scene_feature": "Round tower room with a bell rope.",
@@ -1059,24 +1059,24 @@
         ],
         "sounds": [
           {
-            "zone_id": "battlements",
+            "zone_id": "BAT",
             "zone": "Battlements and tower roofs",
             "text": "Canvas flaps somewhere in the great hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "battlements",
+            "zone_id": "BAT",
             "zone": "Battlements and tower roofs",
             "text": "To Battlements and tower roofs"
           },
           {
-            "zone_id": "spectator_gallery",
+            "zone_id": "SG",
             "zone": "Spectator gallery and ballroom",
             "text": "To Spectator gallery and ballroom"
           },
           {
-            "zone_id": "east_tower_stair",
+            "zone_id": "ETS",
             "zone": "East tower stair",
             "text": "To East tower stair"
           }
@@ -1101,7 +1101,7 @@
         }
       },
       {
-        "id": "spectator_gallery",
+        "id": "SG",
         "name": "Spectator gallery and ballroom",
         "walk_order": 13,
         "scene_feature": "Balcony above the drill hall, a ballroom with a stage and stacked chairs.",
@@ -1126,19 +1126,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "east_tower_landing",
+            "zone_id": "ETL",
             "zone": "East tower landing",
             "text": "Canvas flaps somewhere in the great hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "east_tower_landing",
+            "zone_id": "ETL",
             "zone": "East tower landing",
             "text": "To East tower landing"
           },
           {
-            "zone_id": "west_tower_landing",
+            "zone_id": "WTL",
             "zone": "West tower landing",
             "text": "To West tower landing"
           }
@@ -1163,7 +1163,7 @@
         }
       },
       {
-        "id": "battlements",
+        "id": "BAT",
         "name": "Battlements and tower roofs",
         "walk_order": 14,
         "scene_feature": "Crenellated walkway with a view over Bolton Hill and the freeway.",
@@ -1188,19 +1188,19 @@
         ],
         "sounds": [
           {
-            "zone_id": "east_tower_landing",
+            "zone_id": "ETL",
             "zone": "East tower landing",
             "text": "Canvas flaps somewhere in the great hall."
           }
         ],
         "exits": [
           {
-            "zone_id": "east_tower_landing",
+            "zone_id": "ETL",
             "zone": "East tower landing",
             "text": "To East tower landing"
           },
           {
-            "zone_id": "west_tower_landing",
+            "zone_id": "WTL",
             "zone": "West tower landing",
             "text": "To West tower landing"
           }
@@ -1237,16 +1237,16 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "supply_arms_room",
-          "motor_pool_bay",
-          "kitchen_mess",
-          "rifle_range",
-          "drill_hall",
-          "west_tower_stair",
-          "officers_club",
-          "main_entrance",
-          "regimental_offices",
-          "east_tower_stair"
+          "SAR",
+          "MPB",
+          "KM",
+          "RR",
+          "DH",
+          "WTS",
+          "OC",
+          "ME",
+          "RO",
+          "ETS"
         ]
       },
       {
@@ -1257,10 +1257,10 @@
         "w": 1720,
         "h": 500,
         "zones": [
-          "battlements",
-          "west_tower_landing",
-          "spectator_gallery",
-          "east_tower_landing"
+          "BAT",
+          "WTL",
+          "SG",
+          "ETL"
         ]
       }
     ],
