@@ -90,12 +90,17 @@ export function fogItems(m) {
 // Hidden from players, TEXT layer, centred on the zone's label point.
 export const MARKER_SIZE = 2 * SCENE_DPI;
 function zombieMarker(z) {
+  // A CIRCLE shape is positioned by its CENTRE (found live 2026-12-03: positioning it by top-left put the disc one square up-left of its
+  // text), while a TEXT item is positioned by its top-left corner. Text size: bold Roboto is ~0.62 em per glyph, so size the font so the
+  // label spans ~90% of the disc diameter, capped at half the disc.
+  const cx = z.x * SCENE_DPI, cy = z.y * SCENE_DPI, label = `Z x${z.count}`;
+  const fs = Math.round(Math.min(MARKER_SIZE / 2, (MARKER_SIZE * 0.9) / (0.62 * label.length)));
   const disc = buildShape().shapeType("CIRCLE").width(MARKER_SIZE).height(MARKER_SIZE).fillColor("#1a1a1a").fillOpacity(0.9)
     .strokeColor("#e11d1d").strokeWidth(10).name(`Zombies x${z.count} marker – zone ${z.zone}`).layer("TEXT")
-    .position({ x: z.x * SCENE_DPI - MARKER_SIZE / 2, y: z.y * SCENE_DPI - MARKER_SIZE / 2 }).visible(false).build();
-  const text = buildText().textType("PLAIN").plainText(`Z x${z.count}`).name(`Zombies x${z.count} – zone ${z.zone}`).width(MARKER_SIZE).height(MARKER_SIZE)
-    .fontSize(96).fontWeight(900).fillColor("#ff2a2a").strokeColor("#000000").strokeWidth(6).textAlign("CENTER").textAlignVertical("MIDDLE")
-    .layer("TEXT").position({ x: z.x * SCENE_DPI - MARKER_SIZE / 2, y: z.y * SCENE_DPI - MARKER_SIZE / 2 }).attachedTo(disc.id).visible(false).build();
+    .position({ x: cx, y: cy }).visible(false).build();
+  const text = buildText().textType("PLAIN").plainText(label).name(`Zombies x${z.count} – zone ${z.zone}`).width(MARKER_SIZE).height(MARKER_SIZE)
+    .fontSize(fs).fontWeight(900).lineHeight(1).fillColor("#ff2a2a").strokeColor("#000000").strokeWidth(6).textAlign("CENTER").textAlignVertical("MIDDLE")
+    .layer("TEXT").position({ x: cx - MARKER_SIZE / 2, y: cy - MARKER_SIZE / 2 }).attachedTo(disc.id).visible(false).build();
   return [disc, text];
 }
 
