@@ -15,7 +15,7 @@
   var DEFAULTS = {
     dormant_rise_per_turn: { day: 0.0, dusk: 0.05, night: 0.10, dawn: 0.03 },
     light_multiplier: { lit: 0.0, dim: 0.5, dark: 1.0 },
-    runner_street_weight: { day: 0.6, dusk: 1.0, night: 1.0, dawn: 0.8 },
+    runner_street_weight: { day: 1.0, dusk: 1.0, night: 1.0, dawn: 1.0 },
     other_street_weight: { day: 0.0, dusk: 1.0, night: 1.0, dawn: 0.25 }
   };
   var OUTDOOR = /\b(alley|yard|stoop|steps|patio|roofs?|rooftop|street|sidewalk|plaza|lot|courtyard|garden|gardens|pad|drive|gate|quad|park|campus|pier|wharf|forecourt|lawn|porch)\b/i;
