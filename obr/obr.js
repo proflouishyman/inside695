@@ -45,6 +45,9 @@ async function loadList(list) {
   return { ...list, base: new URL(".", url), idx: validateIndex(await res.json(), url.href) };
 }
 
+// The scene upload stamps the base map with a zIndex of "now" (~1.8e12), so a GM map left at a small zIndex sits UNDER the opaque base and is never
+// seen (found live, 2026-12-03). GM_Z is far above any timestamp so the GM map always draws over the base.
+const GM_Z = 1e15;
 const SCENE_DPI = 150;   // Owlbear scene units per grid square; an image's own grid dpi scales it to this
 
 async function pngFile(url, name) {
@@ -59,9 +62,9 @@ async function pngFile(url, name) {
 export function gmItems(list, m, label) {
   const grid = { dpi: m.px_per_square, offset: { x: 0, y: 0 } };
   const items = [buildImage({ width: m.width_px, height: m.height_px, url: new URL(m.file, list.base).href, mime: "image/png" }, grid)
-    .name(`GM map – ${label}`).position({ x: 0, y: 0 }).layer("MAP").zIndex(10).visible(false).locked(true).build()];
+    .name(`GM map – ${label}`).position({ x: 0, y: 0 }).layer("MAP").zIndex(GM_Z).visible(false).locked(true).build()];
   for (const z of m.zombies || []) {
-    items.push(buildText().plainText(`Z x${z.count}`).name(`Zombies x${z.count} – zone ${z.zone}`).width(300).height(100).fontSize(56)
+    items.push(buildText().textType("PLAIN").plainText(`Z x${z.count}`).name(`Zombies x${z.count} – zone ${z.zone}`).width(300).height(100).fontSize(56)
       .fillColor("#c0392b").strokeColor("#ffffff").strokeWidth(4).textAlign("CENTER").textAlignVertical("MIDDLE").layer("TEXT")
       .position({ x: z.x * SCENE_DPI - 150, y: z.y * SCENE_DPI - 50 }).visible(false).build());
   }
