@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T06:31:07+00:00",
+  "generated_at": "2026-12-03T15:33:51+00:00",
   "site_id": "poi_152",
   "title": "Canton rehabbed rowhouse with roof deck",
   "site": {
@@ -96,7 +96,7 @@
       {
         "id": "G3",
         "name": "Kitchen and dining",
-        "scene_feature": "A long open kitchen with a concrete counter, a six-burner range gone cold, a farm table with two stools and a back door with a pane of reeded glass.",
+        "scene_feature": "A long open kitchen with a concrete counter, a six-burner range gone cold, a farm table with two stools, two people standing very still beside the range and a back door with a pane of reeded glass.",
         "layout": {
           "x": 55,
           "y": 90,
@@ -148,7 +148,7 @@
       {
         "id": "Y1",
         "name": "Rear patio and parking pad",
-        "scene_feature": "A paved rear patio behind a steel gate on the alley, with a gas grill under a cover, a pad where a car once parked and a dying row of planters.",
+        "scene_feature": "A paved rear patio behind a steel gate on the alley, with a gas grill under a cover, a pad where a car once parked, a dog lead on the flags and a dying row of planters.",
         "layout": {
           "x": 310,
           "y": 90,
@@ -349,7 +349,7 @@
       {
         "id": "T2",
         "name": "Top stair and hatch",
-        "scene_feature": "The stair ends under a square roof hatch with a steel ladder bolted to the brick; cold air and gull noise fall down the shaft.",
+        "scene_feature": "The stair ends under a square roof hatch with a steel ladder bolted to the brick; cold air and gull noise fall down the shaft, and a woman in a housecoat sits curled in the corner behind the ladder.",
         "layout": {
           "x": 1390,
           "y": 235,
@@ -551,7 +551,7 @@
       {
         "id": "R3",
         "name": "Neighbouring roofs",
-        "scene_feature": "A level roof of black tar beside the deck, with a plank bridging the parapet gap, a lounge chair and, in the chair, someone in a sun hat and sunglasses.",
+        "scene_feature": "A level roof of black tar beside the deck, with a plank bridging the parapet gap and a lounge chair with a sun hat and sunglasses on its arm.",
         "layout": {
           "x": 310,
           "y": 590,
@@ -682,7 +682,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T06:31:07+00:00",
+    "generated_at": "2026-12-03T15:33:51+00:00",
     "site_id": "poi_152",
     "title": "Canton rehabbed rowhouse with roof deck",
     "zones": [
@@ -886,8 +886,8 @@
         "id": "G3",
         "name": "Kitchen and dining",
         "walk_order": 3,
-        "scene_feature": "A long open kitchen with a concrete counter, a six-burner range gone cold, a farm table with two stools and a back door with a pane of reeded glass.",
-        "read_aloud": "A long galley kitchen runs back from the stair, with a concrete counter, a heavy six-burner range gone cold and a farm table with two stools pulled up to one end. A shelf over the range holds tins, jars and bags with half of every row missing. Four blue water jugs stand in a line under the counter. A magnetic knife strip is missing its largest blade. At the back, a door of ribbed glass lets in a milky light and shows the shape of a gate beyond. Everything is tidy, the way people tidy when they expect to be gone a while.",
+        "scene_feature": "A long open kitchen with a concrete counter, a six-burner range gone cold, a farm table with two stools, two people standing very still beside the range and a back door with a pane of reeded glass.",
+        "read_aloud": "A long galley kitchen runs back from the stair, with a concrete counter, a heavy six-burner range gone cold and a farm table with two stools pulled up to one end. Beside the range, in the dim, two people stand with their backs to you, quite still, one with a dog lead hanging from a hand. A shelf over the range holds tins, jars and bags with half of every row missing. Four blue water jugs stand in a line under the counter. A magnetic knife strip is missing its largest blade. At the back, a door of ribbed glass lets in a milky light and shows the shape of a gate beyond. Everything is tidy, the way people tidy when they expect to be gone a while.",
         "look_closer": [
           {
             "text": "The shelf over the range holds tins of chickpeas and tomatoes, pickles, rice and a scraped jar of peanut butter.",
@@ -940,7 +940,7 @@
           {
             "zone_id": "Y1",
             "zone": "Rear patio and parking pad",
-            "text": "A scuff and a shuffle on the patio flags."
+            "text": "The scrape of a loose flag on the patio, nothing more."
           }
         ],
         "exits": [
@@ -961,9 +961,46 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_152_Y1_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 2,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Two neighbours who came into the patio from the alley on Day 4 and have stood among the planters since [Light canon 2026-12-03: by day sheltering in Kitchen and dining (was in Rear patio and parking pad); out at dusk]",
+              "wake": [
+                {
+                  "from": "G3",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "G1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "G2",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "Y1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
-            "Noticeable (1 on d6): working the back door carelessly is heard on the patio (earshot G3 to Y1).",
+            "Noticeable (1 on d6): working the back door carelessly wakes the two neighbours standing in this room (zg_poi_152_Y1_1) and is heard on the patio (earshot G3 to Y1).",
             "Quiet: lifting the latch with a slow hand."
           ],
           "locks": [],
@@ -971,7 +1008,8 @@
           "survivor": null,
           "notes": [
             "Groceries came from the Boston Street Safeway on Day 2-3, now half gone.",
-            "No gas pressure since Day 9; the range is useless."
+            "No gas pressure since Day 9; the range is useless.",
+            "By day the two neighbours (zg_poi_152_Y1_1; the id keeps their patio post) stand in the dim by the range: they came in by the patio gate and the ribbed-glass door on Day 4 and the couple leave them be. From dusk they walk back out to the planters."
           ],
           "complication": "A jug shifts under the counter and its cap taps the cabinet door twice.",
           "sources": [],
@@ -1014,8 +1052,8 @@
         "id": "Y1",
         "name": "Rear patio and parking pad",
         "walk_order": 4,
-        "scene_feature": "A paved rear patio behind a steel gate on the alley, with a gas grill under a cover, a pad where a car once parked and a dying row of planters.",
-        "read_aloud": "A small paved patio sits behind a steel gate, a car's width of concrete between brick walls. A gas grill wears a gray cover. Raised planters line one wall with basil gone to seed and a dead lemon tree in a pot. Over the alley gate the sky is a hard bright slot. Two people stand among the planters with their backs to you, quite still, one with a dog lead hanging from a hand. The only sound is a bit of trash rolling in the alley and the faint hum of wind across the gate.",
+        "scene_feature": "A paved rear patio behind a steel gate on the alley, with a gas grill under a cover, a pad where a car once parked, a dog lead on the flags and a dying row of planters.",
+        "read_aloud": "A small paved patio sits behind a steel gate, a car's width of concrete between brick walls. A gas grill wears a gray cover. Raised planters line one wall with basil gone to seed and a dead lemon tree in a pot. Over the alley gate the sky is a hard bright slot. Among the planters two patches of flattened dust and a dog lead coiled on the flags show where two people stood with their backs to the house. The only sound is a bit of trash rolling in the alley and the faint hum of wind across the gate.",
         "look_closer": [
           {
             "text": "A propane grill sits under a gray cover, its hose coiled and the tank on the bottom rack nearly full.",
@@ -1074,53 +1112,16 @@
           }
         ],
         "gm_only": {
-          "groups": [
-            {
-              "id": "zg_poi_152_Y1_1",
-              "profile_id": "dormant",
-              "profile": "Dormant",
-              "count": 2,
-              "state": "dormant",
-              "phase": "dormant",
-              "ac": null,
-              "note": "Two neighbours who came into the patio from the alley on Day 4 and have stood among the planters since",
-              "wake": [
-                {
-                  "from": "Y1",
-                  "level": "noticeable",
-                  "d6": 1,
-                  "via": "same zone"
-                },
-                {
-                  "from": "G3",
-                  "level": "noticeable",
-                  "d6": 1,
-                  "via": "earshot"
-                },
-                {
-                  "from": "U3",
-                  "level": "loud",
-                  "d6": 3,
-                  "via": "earshot"
-                },
-                {
-                  "from": "G3",
-                  "level": "extreme",
-                  "d6": 5,
-                  "via": "adjacent (extreme only)"
-                }
-              ]
-            }
-          ],
+          "groups": [],
           "noise": [
-            "Noticeable (1 on d6): working the gate, or noise from the kitchen door, reaches the two figures.",
+            "By day the patio is empty: the two neighbours (zg_poi_152_Y1_1) stand indoors in the kitchen (G3). From dusk they are back among the planters, and working the gate, or noise from the kitchen door, reaches them (Noticeable, 1 on d6).",
             "Loud (1-3 on d6): a shout from the bath window carries down."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "The alley is the street's back side; going out this way means passing the two standing figures.",
+            "The alley is the street's back side; by day going out this way crosses only the empty patio, but the two neighbours stand in the kitchen just behind the door (G3).",
             "The roofs are the better way out."
           ],
           "complication": "A gust sets the grill cover snapping against its hose.",
@@ -1343,7 +1344,7 @@
         "name": "Bath and laundry",
         "walk_order": 7,
         "scene_feature": "A long bathroom with a walk-in shower tiled in gray subway tile, a double sink, a stacked washer-dryer behind a slatted door and a window onto the yard.",
-        "read_aloud": "A long bathroom of gray tile and chrome. A walk-in shower lies at the far end with a glass door, beside a double sink under a long mirror, and at one side a deep tub filled to its overflow and covered with a curtain. A red kit lies open on a towel on the floor, its bandages half used. Behind a slatted door a stacked washer and dryer stands silent. A frosted window shows the shape of the patio below, and over it, tall thin shapes among the planters.",
+        "read_aloud": "A long bathroom of gray tile and chrome. A walk-in shower lies at the far end with a glass door, beside a double sink under a long mirror, and at one side a deep tub filled to its overflow and covered with a curtain. A red kit lies open on a towel on the floor, its bandages half used. Behind a slatted door a stacked washer and dryer stands silent. A frosted window shows the shape of the patio below, and over it, the dark rows of the planters.",
         "look_closer": [
           {
             "text": "A red nylon kit lies open under the double sink, a few strips and an elastic bandage left and an empty ibuprofen bottle.",
@@ -1370,7 +1371,7 @@
             }
           },
           {
-            "text": "The frosted window opens onto the patio, with a clear view of the figures among the planters.",
+            "text": "The frosted window opens onto the patio, with a clear view of the empty patio and the planters.",
             "discoverable": {
               "id": "ca_bath_window",
               "player_text": "The frosted window opens onto the patio; a hand on the frame can see the figure standing among the planters.",
@@ -1448,8 +1449,8 @@
         "id": "T2",
         "name": "Top stair and hatch",
         "walk_order": 8,
-        "scene_feature": "The stair ends under a square roof hatch with a steel ladder bolted to the brick; cold air and gull noise fall down the shaft.",
-        "read_aloud": "The stair ends beneath a square steel hatch propped half open with a notched stick, and a fixed ladder climbs the brick into the light. Cool air falls down the shaft, with gull noise and the smell of warm tar. A cat bowl sits on the top tread, licked clean. Two doors open off the small landing, one to a study at the front, one to a long room at the back with sunlight through a skylight. The brick beside the ladder is scuffed by boots, each mark overlapping the last.",
+        "scene_feature": "The stair ends under a square roof hatch with a steel ladder bolted to the brick; cold air and gull noise fall down the shaft, and a woman in a housecoat sits curled in the corner behind the ladder.",
+        "read_aloud": "The stair ends beneath a square steel hatch propped half open with a notched stick, and a fixed ladder climbs the brick into the light. Cool air falls down the shaft, with gull noise and the smell of warm tar. A cat bowl sits on the top tread, licked clean. Two doors open off the small landing, one to a study at the front, one to a long room at the back with sunlight through a skylight. Folded into the corner of the landing behind the ladder, a woman in a floral housecoat sits with her knees drawn up, perfectly still. The brick beside the ladder is scuffed by boots, each mark overlapping the last.",
         "look_closer": [
           {
             "text": "The hatch is propped half open with a notched stick; closing it quietly takes a hand under the spring.",
@@ -1533,16 +1534,60 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_152_R3_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "A neighbour in a lounge chair on the next roof, sun hat and glasses, facing the harbor; avoidable by crossing behind the chair [Light canon 2026-12-03: by day sheltering in Top stair and hatch (was in Neighbouring roofs); out at dusk]",
+              "wake": [
+                {
+                  "from": "T2",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "R1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "T1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "T3",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "U2",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
-            "Noticeable (1 on d6): dropping the hatch is heard in the bedroom and on the deck.",
+            "Noticeable (1 on d6): dropping the hatch is heard in the bedroom and on the deck, and wakes Mrs. Pell (zg_poi_152_R3_1) sitting in the corner of this landing.",
             "Quiet: climbing slowly."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "Fixed ladder leads to the pilot house; the couple's route to the deck."
+            "Fixed ladder leads to the pilot house; the couple's route to the deck.",
+            "By day Mrs. Pell (zg_poi_152_R3_1; the id keeps her roof post), the neighbour from the next roof, sits in the shade behind the ladder: she followed Jonah down in on Day 11 and the couple step round her; Tessa will not say why. From dusk she climbs back to her chair on the next roof."
           ],
           "complication": "The notched stick slips and the hatch drops an inch with a thud.",
           "sources": [],
@@ -1960,8 +2005,8 @@
         "id": "R3",
         "name": "Neighbouring roofs",
         "walk_order": 13,
-        "scene_feature": "A level roof of black tar beside the deck, with a plank bridging the parapet gap, a lounge chair and, in the chair, someone in a sun hat and sunglasses.",
-        "read_aloud": "The next roof is a level sheet of black tar a step beyond the deck's low parapet, with a plank laid across the gap. A lounge chair faces southwest toward the masts, and a woman in a floral sun hat and cat-eye glasses sits in it, a glass at her elbow on a small table. She does not turn. Beyond her the tar runs on to the next house and the next, a long flat pavement under the sky. A tin pilot-house door stands open on a short stair down into the dark of her house.",
+        "scene_feature": "A level roof of black tar beside the deck, with a plank bridging the parapet gap and a lounge chair with a sun hat and sunglasses on its arm.",
+        "read_aloud": "The next roof is a level sheet of black tar a step beyond the deck's low parapet, with a plank laid across the gap. A lounge chair faces southwest toward the masts, empty, a floral sun hat and a pair of cat-eye glasses on its arm and a glass at its elbow on a small table. Nobody is in it. Beyond her the tar runs on to the next house and the next, a long flat pavement under the sky. A tin pilot-house door stands open on a short stair down into the dark of her house.",
         "look_closer": [
           {
             "text": "A scorched plank bridges the parapet gap, held by a brick, the tar beside it scuffed with boot soles.",
@@ -1976,7 +2021,7 @@
             }
           },
           {
-            "text": "A woman in a sun hat and cat-eye glasses sits in a lounge chair facing southwest over the roofs, a glass on a small table beside her.",
+            "text": "A lounge chair faces southwest over the roofs, a sun hat and cat-eye glasses on its arm and a glass on a small table beside it.",
             "discoverable": {
               "id": "ca_roof_chair",
               "player_text": "A woman in a floral sun hat and cat-eye glasses sits in a lounge chair facing the harbor, a glass on a little table beside her.",
@@ -2015,50 +2060,19 @@
           }
         ],
         "gm_only": {
-          "groups": [
-            {
-              "id": "zg_poi_152_R3_1",
-              "profile_id": "dormant",
-              "profile": "Dormant",
-              "count": 1,
-              "state": "dormant",
-              "phase": "dormant",
-              "ac": null,
-              "note": "A neighbour in a lounge chair on the next roof, sun hat and glasses, facing the harbor; avoidable by crossing behind the chair",
-              "wake": [
-                {
-                  "from": "R3",
-                  "level": "noticeable",
-                  "d6": 1,
-                  "via": "same zone"
-                },
-                {
-                  "from": "R2",
-                  "level": "noticeable",
-                  "d6": 1,
-                  "via": "earshot"
-                },
-                {
-                  "from": "R2",
-                  "level": "extreme",
-                  "d6": 5,
-                  "via": "adjacent (extreme only)"
-                }
-              ]
-            }
-          ],
+          "groups": [],
           "noise": [
-            "Noticeable (1 on d6): passing behind the chair or working the hatch wakes the woman in the chair.",
+            "By day the chair is empty: Mrs. Pell (zg_poi_152_R3_1) sits in the dark on the top landing of the couple's house (T2). From dusk she is back in the chair, and then passing behind it or working the hatch wakes her (Noticeable, 1 on d6).",
             "Quiet: crossing the plank slowly."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "Mrs. Pell, dormant in her chair since Day 11; the pantry below is Jonah and Tessa's raid.",
+            "Mrs. Pell, dormant since Day 11: by day on the top landing of the couple's house (T2), from dusk back in her chair; the pantry below is Jonah and Tessa's raid.",
             "The roofs of the row are contiguous: north and south are level, parapets steppable."
           ],
-          "complication": "Her sun hat brim lifts in the wind and settles again, and the glass at her elbow clinks.",
+          "complication": "The sun hat on the chair arm lifts in the wind and settles again, and the glass at the chair's elbow clinks.",
           "sources": [
             "https://baltimoremagazine.com/section/homegarden/baltimore-rowhome-architectural-history (rowhouses share walls; Canton rows c. 1905; roof decks from the 1990s in harbor-front neighbourhoods)"
           ],

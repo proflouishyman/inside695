@@ -34,8 +34,8 @@
     var opts = h("div", "dice-opts");
     var ac = num("Target AC ", "Target AC"), tt = num("Target's Trauma Target ", "Target Trauma Target", "6");
     var auto = check(" Auto-hit (no AC) ", "", "Auto-hit: target has no AC"), lethal = check(" Lethal ", "", "Lethal attack: roll the Trauma Die");
-    var light = sel(" Light ", "light-select", "Light level at the target", [["bright", "Bright"], ["dim", "Dim"], ["dark", "Dark"]]);
-    var lit = check(" Target lit ", "target-lit", "Target is lit (needed for a headshot in the Dark)");
+    var light = sel(" Light ", "light-select", "Light level at the target", [["bright", "Bright"], ["dim", "Dim"], ["very_dim", "Very dim (-4)"], ["dark", "Complete darkness (-8)"]]);
+    var lit = check(" Target lit ", "target-lit", "Target is lit (needed for a headshot in complete darkness)");
     var far = check(" Ranged beyond 30 ft ", "ranged-far", "Ranged attack beyond 30 feet (Dim light, minus 2)");
     var hs = check(" Headshot (−4) ", "headshot-toggle", "Headshot: called shot to the head, minus 4 to hit");
     var kind = sel(" Target is ", "", "Headshot target type", [["zombie", "Zombie"], ["armored", "Armored zombie (helmet)"]], "pick target type...");
@@ -46,7 +46,7 @@
       far.input.disabled = light.input.value !== "dim"; if (far.input.disabled) far.input.checked = false;
     });
     [ac.label, tt.label, auto.label, lethal.label, light.label, lit.label, far.label, hs.label, kind.label, visor.label].forEach(function (n) { opts.appendChild(n); });
-    opts.appendChild(h("span", "hint", "(Dark: -4 to hit, no headshot unless the target is lit. Dim: -2 for ranged beyond 30 ft. Headshot: -4; a hit kills a zombie, a helmet needs a natural 20 or a visor shot.)"));
+    opts.appendChild(h("span", "hint", "(Complete darkness: -8 to hit, no headshot unless the target is lit. Very dim: -4. Dim: -2 for ranged beyond 30 ft. Headshot: -4; a hit kills a zombie, a helmet needs a natural 20 or a visor shot.)"));
     box.appendChild(opts);
 
     var wt = h("table");

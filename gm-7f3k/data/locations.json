@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.locations/1",
-  "generated_at": "2026-12-03T06:32:09+00:00",
+  "generated_at": "2026-12-03T15:34:53+00:00",
   "party": {
     "id": "main",
     "site_id": "poi_001",
@@ -101,6 +101,117 @@
       "has_interior": true,
       "map_notes": [],
       "events": [
+        {
+          "id": 1835,
+          "day": 14,
+          "cmd": "room_d_bags_fix_gm_notes",
+          "party": null,
+          "args": {
+            "rows": [
+              {
+                "id": "bag_marcellus_weatherly_phone",
+                "old": "Sender is on the sheet's important-people list: former partner on the pawn and evidence unit. Invented message; no outbreak cause.",
+                "new": "Sender: entry 1 of Marcellus's important-people list. Invented message; no outbreak cause."
+              },
+              {
+                "id": "bag_nico_petrakis_phone",
+                "old": "Sender is on the sheet's important-people list: sister in Hampden. Invented message; no outbreak cause.",
+                "new": "Sender: entry 1 of Nico's important-people list. Invented message; no outbreak cause."
+              },
+              {
+                "id": "bag_marisol_vega_phone",
+                "old": "Sender is on the sheet's important-people list: Mother in Highlandtown. Invented message; no outbreak cause.",
+                "new": "Sender: entry 1 of Daniela's important-people list. Invented message; no outbreak cause."
+              },
+              {
+                "id": "bag_curtis_hollins_phone",
+                "old": "Sender is on the sheet's important-people list: Wife Loretta in Hamilton. Invented message; no outbreak cause.",
+                "new": "Sender: entry 1 of Curtis's important-people list. Invented message; no outbreak cause."
+              },
+              {
+                "id": "bag_gwen_marshall_phone",
+                "old": "Sender is on the sheet's important-people list: Daughter in Belair-Edison. Invented message; no outbreak cause.",
+                "new": "Sender: entry 1 of Gwen's important-people list. Invented message; no outbreak cause."
+              },
+              {
+                "id": "bag_andre_pruitt_phone",
+                "old": "Sender is on the sheet's important-people list: Sister in Oliver. Invented message; no outbreak cause.",
+                "new": "Sender: entry 1 of Andre's important-people list. Invented message; no outbreak cause."
+              },
+              {
+                "id": "bag_josie_calloway_phone",
+                "old": "Sender is on the sheet's important-people list: Grandmother in Waverly. Invented message; no outbreak cause.",
+                "new": "Sender: entry 1 of Josie's important-people list. Invented message; no outbreak cause."
+              }
+            ]
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1833,
+          "day": 14,
+          "cmd": "import_descriptions",
+          "party": null,
+          "args": {
+            "file": "poi_001_descriptions.json",
+            "sha256": "6724c3e24b8389f9e18dc27d059a8f1c0da3dba03aed98fbad2667d6656f69e5",
+            "zones": 21,
+            "replaced_rows": 21,
+            "untied_look_closer": 2
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1832,
+          "day": 14,
+          "cmd": "room_d_bags_apply",
+          "party": null,
+          "args": {
+            "generic": {
+              "id": 6,
+              "name": "personal bags (clothing, ID, keys, wallet, phone if appropriate)",
+              "qty": 6
+            },
+            "bags": [
+              {
+                "character_id": "marcellus_weatherly",
+                "item_id": 6,
+                "discoverable": "bag_marcellus_weatherly_phone"
+              },
+              {
+                "character_id": "nico_petrakis",
+                "item_id": 190,
+                "discoverable": "bag_nico_petrakis_phone"
+              },
+              {
+                "character_id": "marisol_vega",
+                "item_id": 191,
+                "discoverable": "bag_marisol_vega_phone"
+              },
+              {
+                "character_id": "curtis_hollins",
+                "item_id": 192,
+                "discoverable": "bag_curtis_hollins_phone"
+              },
+              {
+                "character_id": "gwen_marshall",
+                "item_id": 193,
+                "discoverable": "bag_gwen_marshall_phone"
+              },
+              {
+                "character_id": "andre_pruitt",
+                "item_id": 194,
+                "discoverable": "bag_andre_pruitt_phone"
+              },
+              {
+                "character_id": "josie_calloway",
+                "item_id": 195,
+                "discoverable": "bag_josie_calloway_phone"
+              }
+            ]
+          },
+          "maintenance": true
+        },
         {
           "id": 1713,
           "day": 14,
@@ -295,62 +406,6 @@
           "maintenance": true
         },
         {
-          "id": 210,
-          "day": 14,
-          "cmd": "import_descriptions",
-          "party": null,
-          "args": {
-            "file": "poi_001_descriptions.json",
-            "sha256": "376a07fa15f76e744be6bd923312f66b9da2293891a318cf3a63a3c1435629f8",
-            "zones": 21,
-            "replaced_rows": 21,
-            "untied_look_closer": 2
-          },
-          "maintenance": true
-        },
-        {
-          "id": 209,
-          "day": 14,
-          "cmd": "hospital_prune_rotunda_edges",
-          "party": null,
-          "args": {
-            "edges": [
-              [
-                "L",
-                "U"
-              ],
-              [
-                "O",
-                "U"
-              ]
-            ],
-            "earshot": [
-              {
-                "site_id": "poi_001",
-                "from_zone": "L",
-                "to_zone": "U",
-                "min_level": "loud",
-                "note": "Loud work in the kitchen is heard in the Main lobby"
-              }
-            ]
-          },
-          "maintenance": true
-        },
-        {
-          "id": 208,
-          "day": 14,
-          "cmd": "import_descriptions",
-          "party": null,
-          "args": {
-            "file": "poi_001_descriptions.json",
-            "sha256": "4b610c2d3801a7601cbaadbec8893ff0bff54581d0969093bf29121edde856cd",
-            "zones": 21,
-            "replaced_rows": 21,
-            "untied_look_closer": 2
-          },
-          "maintenance": true
-        },
-        {
           "id": 4,
           "day": 14,
           "cmd": "find",
@@ -381,7 +436,7 @@
           "maintenance": false
         }
       ],
-      "event_count": 35,
+      "event_count": 38,
       "news": [],
       "salvage": [
         {
@@ -421,8 +476,50 @@
         },
         {
           "zone": "D",
-          "item": "personal bags (clothing, ID, keys, wallet, phone if appropriate)",
-          "qty": 6,
+          "item": "personal bag, Marcellus Weatherly: leather satchel with reading glasses, a jeweler's loupe, a roll of watchmaker's screwdrivers, a notebook with pawn-ticket stubs, wallet and ID, house keys; personal item: a brass pocket watch he was mid-repair on, stopped at ten past three",
+          "qty": 1,
+          "unit": "bag",
+          "taken": 0
+        },
+        {
+          "zone": "D",
+          "item": "personal bag, Nico Petrakis: canvas gig bag with a gimmicked deck of cards, a compact multitool, canvas work gloves, a crew pass for a downtown theater, wallet and ID, room keys; personal item: a bridge-size deck with one card signed by his sister, held shut with a rubber band",
+          "qty": 1,
+          "unit": "bag",
+          "taken": 0
+        },
+        {
+          "zone": "D",
+          "item": "personal bag, Daniela Vega: nylon duffel with kitchen clogs, a folded apron, a side towel, wallet and ID, house keys, a hunting licence card; personal item: a laminated photo of her uncle Beto holding up a whitetail rack",
+          "qty": 1,
+          "unit": "bag",
+          "taken": 0
+        },
+        {
+          "zone": "D",
+          "item": "personal bag, Curtis Hollins: gym bag with a security-officer uniform shirt, a hospital staff badge on a lanyard, a small flashlight, wallet and ID, house keys; personal item: a Marine Corps challenge coin worn smooth on one face",
+          "qty": 1,
+          "unit": "bag",
+          "taken": 0
+        },
+        {
+          "zone": "D",
+          "item": "personal bag, Gwen Marshall: canvas tote with a transit operator badge on a lanyard, a folded route timetable with her pencil notes, a steel thermos, wallet and ID, house keys; personal item: a small St. Christopher medal her daughter gave her",
+          "qty": 1,
+          "unit": "bag",
+          "taken": 0
+        },
+        {
+          "zone": "D",
+          "item": "personal bag, Andre Pruitt: duffel bag with hand wraps, a mouthguard, a cornerman's kit (gauze, adhesive tape, petroleum jelly), wallet and ID, gym keys; personal item: a pair of cracked red leather amateur gloves from his first fight",
+          "qty": 1,
+          "unit": "bag",
+          "taken": 0
+        },
+        {
+          "zone": "D",
+          "item": "personal bag, Josie Calloway: shoulder bag with folded sheet music, a choir set-list, a pocket tuning fork, wallet and ID, house keys; personal item: a hymn card with her grandmother's handwriting on the back",
+          "qty": 1,
           "unit": "bag",
           "taken": 0
         },
@@ -1339,6 +1436,28 @@
       "map_notes": [],
       "events": [
         {
+          "id": 1818,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_003_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
           "id": 1347,
           "day": 14,
           "cmd": "import_site_prep",
@@ -1544,7 +1663,7 @@
           "maintenance": true
         }
       ],
-      "event_count": 10,
+      "event_count": 11,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -1580,10 +1699,10 @@
         ],
         "status": "draft",
         "source": "OSM Overpass (way/69489466 and neighbours within 300 m, retrieved 2026-12-02); Wikipedia Metropolitan_Transition_Center; data/geo/region_demographics.json reg_nbhd_penn_fallsway; Commons photo 03 (Baltimore Heritage, CC0); gm/campaign.db enclaves 'prison'; docs/Inside_695_Campaign_Notes_v8 s03, s06, s12; Mechanics Handbook v8 s02",
-        "updated_at": "2026-12-03T03:26:16+00:00",
+        "updated_at": "2026-12-03T14:59:54+00:00",
         "sections": {
           "at_a_glance": {
-            "hook": "An occupied institutional refuge where a roster committee governs 580 people in a walled complex: a truce that depends on who controls the food and who is believed.",
+            "hook": "An occupied institutional refuge, 580 people in a walled complex, where invented Sgt. Walt Kessler and his night-shift guards eat double rations off a roster padded with ghost names, and a truce depends on who controls the food and who is believed.",
             "status": "occupied",
             "held_by": "DB enclave 'prison' (Downtown correctional complex): population 580, Power 2 (action die d8), Cohesion 2, Dominion 0, Trouble 3. Features: Existing institutional enclosure; Guards and prisoners maintain a ration roster. Problems: Legitimacy dispute 2, Food scarcity 1. Goal: Keep the uneasy truce. Stock: food 5,800 person-days, water 4,060, fuel 0, medicine 0. No Interest points. The enclave is linked to this site (enclave_links, 2026-12-02), so the live enclave card is populated [DB enclaves, enclave_features, enclave_problems, enclave_links].",
             "threat_level": "high",
@@ -1649,12 +1768,12 @@
               }
             ],
             "survivors": {
-              "text": "580 people (DB): a roster committee in shared authority. The party meets sentries first; an escort takes them to a roster desk.",
+              "text": "580 people (DB): invented Sgt. Walt Kessler's night-shift guards hold the gate and the stores, and day-shift lead Dana Rourke runs the roster desk. The party meets sentries first; an escort takes them to the roster desk.",
               "invented": true
             },
             "complications": [
               {
-                "text": "The ration roster is contested: members of the roster committee accuse one another of padding it for their own families",
+                "text": "The ration roster is contested: Sgt. Walt Kessler's guards draw double rations for their own families off ghost names, and Dana Rourke knows it and says nothing",
                 "invented": true
               },
               {
@@ -1684,10 +1803,10 @@
                   "text": "Dana Rourke, keeper of the ration roster, 40s",
                   "invented": true
                 },
-                "role": "Keeps the roster board at the main desk and speaks for the committee's day-shift side",
+                "role": "Keeps the roster board at the main desk and runs the day shift",
                 "want": "To keep the truce until a rescue or a legal authority returns",
-                "fear": "That a committee member who knows the rules accuses her of favouring her own people and sets off a revolt",
-                "secret": "The roster over-counts: she has been feeding 40 'ghost' names to hide that she lost count of the dead",
+                "fear": "That someone proves the ghost names are Sgt. Kessler's doing and her signature is on every line, and the east side revolts",
+                "secret": "The roster over-counts: at Sgt. Walt Kessler's order she enters 40 'ghost' names so his guards draw double rations for their families; she is afraid to stop",
                 "attitude": "Formal, wary; checks who answers",
                 "trade": "A night in the visitors' hall for medicine, batteries or hand tools; information on which streets are clear"
               },
@@ -1696,15 +1815,15 @@
                   "text": "Leon 'Deacon' Tillery, prisoner representative, 40s",
                   "invented": true
                 },
-                "role": "Speaks for the long-term residents of the east side on the roster committee",
+                "role": "Speaks for the long-term residents of the east side in front of the shift leads",
                 "want": "Equal rations and a written record that nobody is locked in who does not have to be",
-                "fear": "That the committee 'solves' the dispute by sealing the east block with people in it",
+                "fear": "That Sgt. Kessler 'solves' the dispute by sealing the east block with people in it",
                 "secret": "He has a key to the sealed block's service door and uses it to feed two prisoners he is hiding",
                 "attitude": "Calm, reads people well",
                 "trade": "Names and details of who is in which block; fair treatment for any outsider who helps"
               }
             ],
-            "enclave_relationships": "Enclave 'prison' (DB, linked to this site): power 2, d8, cohesion 2, trouble 3, goal 'Keep the uneasy truce'. Interest (prep note, not in the DB): the roster committee is compiling a census of the living and collecting property records in the east-side houses; no DB Interest points yet. Nearest enclaves by DB link (distance and direction from this site): Bolton Hill (poi_075) 1.3 km NW, 220 people, Power 1; Reservoir Hill (poi_012) 2.6 km NW, 150 people, Power 1; M&T Bank Stadium (poi_004) 2.7 km SW, 900 people, Power 2. No documented link to any of them. Pop. context: region reg_nbhd_penn_fallsway has 2,493 residents but only 262 households, 79.8 percent without a vehicle, 61.7 percent poverty (data/geo/region_demographics.json); the gap suggests a large group-quarters population (inference, not in the file)."
+            "enclave_relationships": "Enclave 'prison' (DB, linked to this site): power 2, d8, cohesion 2, trouble 3, goal 'Keep the uneasy truce'. Interest (prep note, not in the DB): Sgt. Kessler's guards are compiling a census of the living and collecting property records in the east-side houses; no DB Interest points yet. Nearest enclaves by DB link (distance and direction from this site): Bolton Hill (poi_075) 1.3 km NW, 220 people, Power 1; Reservoir Hill (poi_012) 2.6 km NW, 150 people, Power 1; M&T Bank Stadium (poi_004) 2.7 km SW, 900 people, Power 2. No documented link to any of them. Pop. context: region reg_nbhd_penn_fallsway has 2,493 residents but only 262 households, 79.8 percent without a vehicle, 61.7 percent poverty (data/geo/region_demographics.json); the gap suggests a large group-quarters population (inference, not in the file)."
           },
           "salvage": {
             "notes": "The enclave holds the stock (food 5,800 person-days, water 4,060, no fuel, no medicine; DB) and decides what is taken. Retail outside: Dunkin' at 840 Guilford Ave (239 m), R&R Convenient & Deli (283 m), Deli4life at 816 Guilford (280 m), Yung's Carry Out (277 m), Baskin-Robbins (233 m), Helping Up Mission at 603 E Chase St (288 m) [OSM]; all shuttered and 90-100 percent stripped (Campaign Notes v8 s06). [invented] The sentry post holds a bucket of water, a hand-cranked radio, a first-aid kit and a printed roster. The enclave's real lack is medicine.",
@@ -1716,7 +1835,7 @@
             "encumbrance": "Party starts with nothing (Louis ruling round 2): the enclave may lend a cart and sacks as a trade [invented]."
           },
           "interior": {
-            "note": "Interior built from the police_fire archetype and re-read as the walled complex: 8 zones (gatehouse, holding cells with the chained door to the sealed east block, locker room, control room, muster hall where the roster committee sits, stores closet, duty captain's office, sally port). Real layout and security are invented. Contents, locks and people invented."
+            "note": "Interior built from the police_fire archetype and re-read as the walled complex: 8 zones (gatehouse, holding cells with the chained door to the sealed east block, locker room, control room, muster hall where the roster desk sits, stores closet, duty captain's office, sally port). Real layout and security are invented. Contents, locks and people invented."
           },
           "secrets_leads": {
             "clues": [
@@ -1744,12 +1863,12 @@
             ],
             "gm_secrets": [
               {
-                "text": "The east block's service door was opened on Day 3 by a panicked roster clerk named Emmett Voss (invented; he now keeps to the kitchen); most of its occupants turned and were sealed in.",
+                "text": "The east block's service door was opened on Day 3 by a panicked night-shift guard named Emmett Voss (invented; he now keeps to the kitchen); most of its occupants turned and were sealed in.",
                 "invented": true
               },
               "The cause of the outbreak must not surface here; only ordinary institutional traces.",
               {
-                "text": "The roster committee has begun a census of the living in the east-side houses and wants property records to settle who holds what; it is the source of the 'living names' requests that turn up in poi_033, poi_041 and poi_022. Interest is a prep note only; the DB enclave record is unchanged (Interest {}).",
+                "text": "Sgt. Walt Kessler's guards, who ask for the names on his order, have begun a census of the living in the east-side houses and wants property records to settle who holds what; it is the source of the 'living names' requests that turn up in poi_033, poi_041 and poi_022. Interest is a prep note only; the DB enclave record is unchanged (Interest {}).",
                 "invented": true
               }
             ]
@@ -7088,6 +7207,28 @@
       "map_notes": [],
       "events": [
         {
+          "id": 1819,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_016_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
           "id": 1359,
           "day": 14,
           "cmd": "import_site_prep",
@@ -7242,7 +7383,7 @@
           "maintenance": true
         }
       ],
-      "event_count": 7,
+      "event_count": 8,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -7277,7 +7418,7 @@
         ],
         "status": "draft",
         "source": "gm/sites/prep_staging/poi_016.json (OSM Overpass 60 m, retrieved 2026-12-02; Wikipedia Baltimore_Convention_Center and Otakon via Wikipedia geosearch); data/geo/region_demographics.json reg_nbhd_downtown_west; gm/campaign.db; docs/Inside_695_Campaign_Notes_v8 s06 and Atlas v8",
-        "updated_at": "2026-12-03T03:26:17+00:00",
+        "updated_at": "2026-12-03T14:59:54+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "The city's big downtown exhibition hall, turned in the first days into a place people went for help, then abandoned: registers, aid records and the traces of a shelter that did not hold.",
@@ -7441,7 +7582,7 @@
               },
               {
                 "text": {
-                  "text": "A note: 'Hospital overflow full, Day 5. Do not send more there.'",
+                  "text": "A scrawled note: Overflow door, Day 5, shift lead Tomas Beal turned our bus away. 'Full, no more.' We walked back.",
                   "invented": true
                 },
                 "leads_to_site": "poi_001"
@@ -9718,6 +9859,28 @@
       "map_notes": [],
       "events": [
         {
+          "id": 1820,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_022_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
           "id": 1365,
           "day": 14,
           "cmd": "import_site_prep",
@@ -9949,7 +10112,7 @@
           "maintenance": true
         }
       ],
-      "event_count": 10,
+      "event_count": 11,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -9984,7 +10147,7 @@
         ],
         "status": "draft",
         "source": "gm/sites/prep_staging/poi_022.json (OSM Overpass way/337906761 Enoch Pratt Free Library and neighbours; Commons photos by Baltimore Heritage CC0 and Reading Tom CC-BY-2.0, file titles giving '1933; Clyde N. Friz, architect' and 'constructed 1931-1933'; census copied from data/geo/region_demographics.json reg_nbhd_downtown), retrieved 2026-12-02; gm/campaign.db; docs/Inside_695_Campaign_Notes_v8 s06 and Atlas v8. The staging nearest-Wikipedia hit ('Archdiocese of Baltimore') is NOT the library and was not used; no Wikipedia article for the library was collected.",
-        "updated_at": "2026-12-03T03:26:17+00:00",
+        "updated_at": "2026-12-03T14:59:54+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "The Enoch Pratt Free Library's Central Library on Cathedral Street: a marble-columned skylit hall, coffered ceilings and miles of stacks. Preserved knowledge and a few caretakers, with a message wall that has become the neighbourhood's post office.",
@@ -10137,7 +10300,7 @@
                 "trade": "A street map and local reference, candles and lamp oil, message passing; wants medicine, water, and an escort to the Walters or Peabody"
               }
             ],
-            "enclave_relationships": "No enclave is based at this site. Nearest enclaves by DB link (distance and direction from this site): Downtown correctional complex (poi_003) 0.9 km NE, 580 people, Power 2; Bolton Hill (poi_075) 1.4 km N, 220 people, Power 1; M&T Bank Stadium (poi_004) 1.9 km S, 900 people, Power 2. No documented link to this site. GM option: contact with the prison enclave's roster committee. Pop. context: region reg_nbhd_downtown has 5,888 residents, 4,300 households, 30.2 percent without a vehicle, 18.4 percent poverty (data/geo/region_demographics.json; staging census)."
+            "enclave_relationships": "No enclave is based at this site. Nearest enclaves by DB link (distance and direction from this site): Downtown correctional complex (poi_003) 0.9 km NE, 580 people, Power 2; Bolton Hill (poi_075) 1.4 km N, 220 people, Power 1; M&T Bank Stadium (poi_004) 1.9 km S, 900 people, Power 2. No documented link to this site. GM option: contact with Sgt. Walt Kessler (invented) at the prison enclave. Pop. context: region reg_nbhd_downtown has 5,888 residents, 4,300 households, 30.2 percent without a vehicle, 18.4 percent poverty (data/geo/region_demographics.json; staging census)."
           },
           "salvage": {
             "notes": "Library category: 'warehouses / libraries 0-40 percent removed; specialized stocks may remain' (Campaign Notes v8 s06 inventory table). The real prizes are information and paper: maps, reference books, newspapers, a copier's paper stock [invented]. Almost no food or water: it was not a supply building. Nearby real stops: My Sister's Place Women's Center (OSM node/3432416429 at 411 Cathedral St, tagged there as 'Our Daily Bread', hours tag 07:30-08:20, 73 m; Our Daily Bread's hot-meal site is at 725 Fallsway (OSM way/336352538 'Our Daily Bread Employment Center'; Catholic Charities listing, retrieved 2026-12-02); its older Cathedral St building was replaced. OSM's 'Our Daily Bread' node at 411 Cathedral St is stale: 411 Cathedral St is My Sister's Place Women's Center, which serves meals (Catholic Charities food resource list).), Basilica Mart convenience store (node/4756612187, 81 m), Hotel Indigo (node/2918406739, 30 W Franklin, 93 m), Ceremony Coffee Roasters (node/3859101802, 168 m). All likely stripped.",
@@ -15081,6 +15244,28 @@
       "map_notes": [],
       "events": [
         {
+          "id": 1821,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_033_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
           "id": 1373,
           "day": 14,
           "cmd": "import_site_prep",
@@ -15284,7 +15469,7 @@
           "maintenance": true
         }
       ],
-      "event_count": 9,
+      "event_count": 10,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -15319,7 +15504,7 @@
         ],
         "status": "draft",
         "source": "gm/sites/prep_staging/poi_033.json (Wikipedia Maryland_Center_for_History_and_Culture extract and Wikipedia geosearch within 300 m; Commons photos by Baltimore Heritage, CC0, with file titles giving '201 W. Monument Street'; census copied from data/geo/region_demographics.json reg_nbhd_mount_vernon), retrieved 2026-12-02; gm/campaign.db; docs/Inside_695_Campaign_Notes_v8 s06 and Atlas v8. OSM facts are a GAP: Overpass failed on both endpoints in staging and again in Stage 2 (one 300 m retry returned HTTP 200 but truncated; raw saved as gm/sites/prep_staging/raw/poi_033_overpass_stage2_near300m_attempt2_truncated.txt, first failure as ..._attempt1_http502.txt), so no street or tenant tags are cited and routes use Wikipedia/Commons facts and DB coordinates only.",
-        "updated_at": "2026-12-03T03:26:17+00:00",
+        "updated_at": "2026-12-03T14:59:55+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "The Maryland Center for History and Culture on Monument Street: the state's oldest cultural institution, its museum and library holding archival records. Its archivist has a request: preserve the neighbourhood's Day 3-13 history before it is lost.",
@@ -15440,7 +15625,7 @@
                 "invented": true
               },
               {
-                "text": "A rumour that the complex's roster committee wants the archive's property records (to settle who owns what)",
+                "text": "A rumour that Sgt. Walt Kessler's guards at the complex want the archive's property records (to settle who owns what)",
                 "invented": true
               },
               "Commons photo 02's description calls the King Gambrinus sculpture's claimed Swiss provenance dubious: a real detail a visiting scholar might fuss over."
@@ -15466,12 +15651,12 @@
                 "role": "Keeps the building open as a records refuge; copies neighbourhood registers into a daybook",
                 "want": "To preserve a record of who lived where and what happened on each block, Day 3 to Day 13, before it is lost",
                 "fear": "That the records will be used to evict or claim, and that her helper will not come back",
-                "secret": "She keeps two sets of books: one for visitors, and one with the names of the living the complex's roster committee asked her to list",
+                "secret": "She keeps two sets of books: one for visitors, and one with the names of the living that Sgt. Walt Kessler's guards (invented) asked her to list",
                 "attitude": "Scholarly and exacting; speaks in dates; refuses to hand over anything without a receipt",
                 "trade": "Property and street records, a map of the district, a night in the glazed wing; wants candles, water and a courier to other archives"
               }
             ],
-            "enclave_relationships": "No enclave is based at this site. Nearest enclaves by DB link (distance and direction from this site): Downtown correctional complex (poi_003) 0.9 km NE, 580 people, Power 2; Bolton Hill (poi_075) 1.1 km N, 220 people, Power 1; M&T Bank Stadium (poi_004) 2.1 km S, 900 people, Power 2. No documented link to this site. GM option: the archivist's second book (see secret) is the link to the prison enclave's roster committee census. Pop. context: region reg_nbhd_mount_vernon has 5,244 residents, 3,203 households, 44.3 percent without a vehicle, 21.3 percent poverty, 8,928 per km2 (data/geo/region_demographics.json; staging census), a dense district with many on foot."
+            "enclave_relationships": "No enclave is based at this site. Nearest enclaves by DB link (distance and direction from this site): Downtown correctional complex (poi_003) 0.9 km NE, 580 people, Power 2; Bolton Hill (poi_075) 1.1 km N, 220 people, Power 1; M&T Bank Stadium (poi_004) 2.1 km S, 900 people, Power 2. No documented link to this site. GM option: the archivist's second book (see secret) is the link to Sgt. Kessler's census at the prison enclave. Pop. context: region reg_nbhd_mount_vernon has 5,244 residents, 3,203 households, 44.3 percent without a vehicle, 21.3 percent poverty, 8,928 per km2 (data/geo/region_demographics.json; staging census), a dense district with many on foot."
           },
           "salvage": {
             "notes": "Archive category: 'warehouses / libraries 0-40 percent removed; specialized stocks may remain' (Campaign Notes v8 s06 inventory table). A museum-and-library holds paper, archival boxes, brown paper, cotton gloves, magnifiers, flat files, display lamps and a gift shop [invented contents]; almost no food or water. Real nearby stops not collected (OSM gap); Mount Vernon neighbours: Walters Art Museum (poi_028, 0.25 km by DB coordinates), Peabody Library (poi_029, 0.34 km), Central Library (poi_022, 0.29 km).",
@@ -15513,7 +15698,7 @@
               },
               {
                 "text": {
-                  "text": "A second daybook entry: 'roster committee asked for living names, east side, Day 9'.",
+                  "text": "A second daybook entry: 'Sgt. Kessler's men asked for living names, east side, Day 9'.",
                   "invented": true
                 },
                 "leads_to_site": "poi_003"
@@ -15521,7 +15706,7 @@
             ],
             "gm_secrets": [
               {
-                "text": "Lindqvist's second book lists living neighbours for the complex's roster committee; she believes it is for ration allocation.",
+                "text": "Lindqvist's second book lists living neighbours for Sgt. Walt Kessler's guards at the complex; she believes it is for ration allocation.",
                 "invented": true
               },
               {
@@ -18667,6 +18852,28 @@
       "map_notes": [],
       "events": [
         {
+          "id": 1822,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_041_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
           "id": 1380,
           "day": 14,
           "cmd": "import_site_prep",
@@ -18888,7 +19095,7 @@
           "maintenance": true
         }
       ],
-      "event_count": 11,
+      "event_count": 12,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -18923,7 +19130,7 @@
         ],
         "status": "draft",
         "source": "gm/sites/prep_staging/poi_041.json (Wikipedia Robert_G._Merrick_School_of_Business extract and geosearch; Commons photos by Eden, Janine and Jim CC-BY-2.0 and Mx. Granger CC0; census copied from data/geo/region_demographics.json reg_nbhd_mid_town_belvedere) and gm/sites/prep_staging/raw/poi_041_overpass_stage2_near300m.json (OSM Overpass within 300 m, re-run in Stage 2 to fill the staging osm gap; the staging JSON's osm is null), all retrieved 2026-12-02; gm/campaign.db; docs/Inside_695_Campaign_Notes_v8 s06 and Atlas v8",
-        "updated_at": "2026-12-03T03:26:17+00:00",
+        "updated_at": "2026-12-03T14:59:55+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "The University of Baltimore's compact campus on North Charles Street, between Mount Royal Avenue and Penn Station: a law centre, a business school and a library with unattended offices, and a claims board where law students are trying to record who owns what before anyone armed does.",
@@ -19098,7 +19305,7 @@
               },
               {
                 "text": {
-                  "text": "A note: 'ask the roster committee about the east-side houses'.",
+                  "text": "A note: 'ask Sgt. Kessler about the east-side houses'.",
                   "invented": true
                 },
                 "leads_to_site": "poi_003"
@@ -52225,6 +52432,28 @@
       "map_notes": [],
       "events": [
         {
+          "id": 1823,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_117_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
           "id": 936,
           "day": 14,
           "cmd": "import_site_prep",
@@ -52369,7 +52598,7 @@
           "maintenance": true
         }
       ],
-      "event_count": 7,
+      "event_count": 8,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -52404,7 +52633,7 @@
         ],
         "status": "draft",
         "source": "Wikimedia Commons file descriptions and photos 01, 02, 04 (boothy443 and Something Original, CC-BY-SA-3.0, retrieved 2026-12-02); data/geo/region_demographics.json reg_nbhd_greenmount_cemetery; gm/campaign.db sites brief; docs/Inside_695_Campaign_Notes_v8 s06",
-        "updated_at": "2026-12-03T01:19:28+00:00",
+        "updated_at": "2026-12-03T14:59:55+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "A walled Victorian cemetery in the Greenmount neighbourhood, well inside the I-695 ring, a candidate refuge that is quiet and defensible in a city with many unburied dead; a place to shelter, and a place where the dead are not all in the ground.",
@@ -52528,7 +52757,7 @@
                 "trade": "A guided route past the dormant, shelter, digging tools; wants help burying"
               }
             ],
-            "enclave_relationships": "No enclave is based at this site. Nearest enclaves by DB link (distance and direction from this site): Downtown correctional complex (poi_003) 1.0 km S, 580 people, Power 2; Bolton Hill (poi_075) 1.4 km W, 220 people, Power 1; Reservoir Hill (poi_012) 2.4 km W, 150 people, Power 1. No documented link to this site. The prison enclave's roster committee notes three families who moved here (see poi_003 clues). Pop. context: region reg_nbhd_greenmount_cemetery has 971 residents, 379 households, 30.6 percent without a vehicle, 20.7 percent poverty, 3,497/km2 (data/geo/region_demographics.json)."
+            "enclave_relationships": "No enclave is based at this site. Nearest enclaves by DB link (distance and direction from this site): Downtown correctional complex (poi_003) 1.0 km S, 580 people, Power 2; Bolton Hill (poi_075) 1.4 km W, 220 people, Power 1; Reservoir Hill (poi_012) 2.4 km W, 150 people, Power 1. No documented link to this site. Dana Rourke's roster desk at the prison enclave notes three families who moved here (see poi_003 clues). Pop. context: region reg_nbhd_greenmount_cemetery has 971 residents, 379 households, 30.6 percent without a vehicle, 20.7 percent poverty, 3,497/km2 (data/geo/region_demographics.json)."
           },
           "salvage": {
             "notes": "Residential/open-land category: modest stock, mostly uneven and relocated (Campaign Notes v8 s06). [invented] A groundskeeper's shed (shovels, tarps, rope, work gloves, lanterns, fuel for a mower), a chapel pantry from the camped group (a few cans, bottled water), blankets in the gatehouse. No OSM tenants were collected for the surrounding streets.",
@@ -53381,6 +53610,110 @@
       "map_notes": [],
       "events": [
         {
+          "id": 1838,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_120_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1837,
+          "day": 14,
+          "cmd": "import_descriptions",
+          "party": null,
+          "args": {
+            "file": "poi_120_descriptions.json",
+            "sha256": "7ca59540c64b463eff2db168b08288647b93ea4499b56810d92b92ba4a1b7659",
+            "zones": 17,
+            "replaced_rows": 17,
+            "untied_look_closer": 0
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1836,
+          "day": 14,
+          "cmd": "zombies_import_setup",
+          "party": null,
+          "args": {
+            "file": "poi_120_zombie_setup.json",
+            "sha256": "18bf92451cd209d192558f0731dfb811678b93b8093ada57ed3a0de068b45faf",
+            "provenance": "Set-piece house job 2026-12-02: standard Handbook wake rules; groups placed per the house story (Pete in the cellar bar, a neighbour on the stoop, two in the alley). Light canon 2026-12-03 (tools/fix_zombie_light.py): non-runner groups shelter by day in dark interiors; the moved groups carry an explicit id (their original zone-derived id) so a re-import keeps the ids the descriptions use.",
+            "earshot": 0,
+            "masks": 0,
+            "groups": [],
+            "scene_only": true,
+            "scene_features": [
+              {
+                "zone": "Y0",
+                "old": "Three scrubbed white marble steps, a painted screen in the parlor window and a neighbour in a folding chair beside the door.",
+                "new": "Three scrubbed white marble steps, a painted screen in the parlor window and an empty folding chair beside the door."
+              },
+              {
+                "zone": "Y2",
+                "old": "A narrow brick-paved alley behind the row, garage doors and back gates, a trash can on its side and two figures slumped against a wall.",
+                "new": "A narrow brick-paved alley behind the row, garage doors and back gates, a trash can on its side and two hollows in the dust against a wall."
+              },
+              {
+                "zone": "G2",
+                "old": "A narrow dining room with a table set for four and a plate with an untouched pierogi, a radio and Teresa Nowak at the table, awake.",
+                "new": "A narrow dining room with a table set for four and a plate with an untouched pierogi, a radio, Teresa Nowak at the table, awake, and an old man dozing under a blanket in the corner."
+              },
+              {
+                "zone": "G4",
+                "old": "A galley kitchen with a gas range, a pot of cold soup, a pantry shelf of canned goods and a back door with three locks.",
+                "new": "A galley kitchen with a gas range, a pot of cold soup, a pantry shelf of canned goods, a back door with three locks and two figures sitting in the dark behind the shelf."
+              }
+            ]
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1827,
+          "day": 14,
+          "cmd": "zombies_light_fix",
+          "party": null,
+          "args": {
+            "moves": [
+              {
+                "group": "zg_poi_120_Y0_1",
+                "site": "poi_120",
+                "from": "Y0",
+                "to": "G2",
+                "hops": 2,
+                "old_note": "Neighbour in a folding chair beside the front door; avoidable if the party uses the alley",
+                "new_note": "Neighbour in a folding chair beside the front door; avoidable if the party uses the alley [Light canon 2026-12-03: by day sheltering in Dining room (was in Marble steps and front stoop); out at dusk]"
+              },
+              {
+                "group": "zg_poi_120_Y2_1",
+                "site": "poi_120",
+                "from": "Y2",
+                "to": "G4",
+                "hops": 2,
+                "old_note": "Two former neighbours slumped against the alley wall",
+                "new_note": "Two former neighbours slumped against the alley wall [Light canon 2026-12-03: by day sheltering in Kitchen (was in Alley); out at dusk]"
+              }
+            ],
+            "canon": "zombies avoid light; by day sheltering in dark interiors"
+          },
+          "maintenance": true
+        },
+        {
           "id": 1535,
           "day": 14,
           "cmd": "import_site_prep",
@@ -53514,74 +53847,9 @@
             "untied_look_closer": 0
           },
           "maintenance": true
-        },
-        {
-          "id": 333,
-          "day": 14,
-          "cmd": "zombies_import_setup",
-          "party": null,
-          "args": {
-            "file": "poi_120_zombie_setup.json",
-            "sha256": "d599496daffa7c02e4659ce2691d0a7c9b0b365a472fc0315f33d870b20a8070",
-            "provenance": "Set-piece house job 2026-12-02: standard Handbook wake rules; groups placed per the house story (Pete in the cellar bar, a neighbour on the stoop, two in the alley).",
-            "earshot": 3,
-            "masks": 0,
-            "groups": [
-              "zg_poi_120_B3_1",
-              "zg_poi_120_Y0_1",
-              "zg_poi_120_Y2_1"
-            ],
-            "scene_features": []
-          },
-          "maintenance": true
-        },
-        {
-          "id": 332,
-          "day": 14,
-          "cmd": "zombies_group_add",
-          "party": null,
-          "args": {
-            "group": "zg_poi_120_Y2_1",
-            "zone": "Y2",
-            "profile": "dormant",
-            "count": 2,
-            "state": "dormant",
-            "note": "Two former neighbours slumped against the alley wall"
-          },
-          "maintenance": true
-        },
-        {
-          "id": 331,
-          "day": 14,
-          "cmd": "zombies_group_add",
-          "party": null,
-          "args": {
-            "group": "zg_poi_120_Y0_1",
-            "zone": "Y0",
-            "profile": "dormant",
-            "count": 1,
-            "state": "dormant",
-            "note": "Neighbour in a folding chair beside the front door; avoidable if the party uses the alley"
-          },
-          "maintenance": true
-        },
-        {
-          "id": 330,
-          "day": 14,
-          "cmd": "zombies_group_add",
-          "party": null,
-          "args": {
-            "group": "zg_poi_120_B3_1",
-            "zone": "B3",
-            "profile": "dormant",
-            "count": 1,
-            "state": "dormant",
-            "note": "Pete Nowak on the last bar stool; the family keeps him latched in the cellar"
-          },
-          "maintenance": true
         }
       ],
-      "event_count": 14,
+      "event_count": 18,
       "news": [],
       "salvage": [
         {
@@ -53721,7 +53989,7 @@
         ],
         "status": "draft",
         "source": "Set-piece houses job 2026-12-02: real block and house type (Patterson Park and Highlandtown Historic District, CHAP https://chap.baltimorecity.gov/node/3947; Baltimore Heritage anatomy of a rowhouse https://baltimoreheritage.org/resources/anatomy-of-a-rowhouse/; OpenStreetMap footprints); household invented",
-        "updated_at": "2026-12-03T05:37:02+00:00",
+        "updated_at": "2026-12-03T15:33:00+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "A family has barricaded itself in a Highlandtown formstone rowhouse behind scrubbed marble steps. The husband came home on Day 9 and sits in the basement bar. His wife keeps the cellar latched and tells everyone he is sleeping.",
@@ -53733,15 +54001,15 @@
             "parent_site": null
           },
           "approach": {
-            "exterior_read_aloud": "A row of gray stone-look rowhouses, every stoop scrubbed. Three white marble steps lead to this door; a painted screen in the parlor window shows a red-roofed cottage and a waterfall. An old man sits in a folding chair beside the door, chin on his chest. The block is silent.",
+            "exterior_read_aloud": "A row of gray stone-look rowhouses, every stoop scrubbed. Three white marble steps lead to this door; a painted screen in the parlor window shows a red-roofed cottage and a waterfall. A folding chair stands empty beside the door with a folded newspaper on its seat. The block is silent.",
             "routes": [
               {
-                "route": "Front: the marble steps and front door, past the man in the chair",
-                "blocked_by": "Bolted and braced from inside; the man in the chair is a risk if the door is forced"
+                "route": "Front: the marble steps and front door, past the empty folding chair",
+                "blocked_by": "Bolted and braced from inside; the old man sits indoors in the dining room by day and takes the chair at dusk"
               },
               {
                 "route": "Alley behind the row, then the plank gate into the yard and the kitchen door",
-                "blocked_by": "Two figures slumped against a garage wall in the alley; the kitchen door has three locks and a brace"
+                "blocked_by": "The alley is empty by day (two figures sit against a garage wall from dusk); the kitchen door has three locks and a brace, and the two sit just inside it"
               },
               {
                 "route": "Cellar hatch in the yard, down to the laundry and the club room",
@@ -53779,7 +54047,7 @@
             ]
           },
           "threats": {
-            "zombies": "Four dormant in three groups: Pete Nowak on the last bar stool in the cellar, a neighbour in a folding chair on the stoop, two former neighbours in the alley. The live page lists each group and its wake thresholds. Standard Handbook d6 waking; a woken group is Sprinters for the scene. By day: all four stay where they sit, in the cellar, on the stoop and in the alley. At dusk: the stoop and alley dead stir first. Dark interiors: the cellar, where Pete sits. Light: a flashlight on the cellar stairs makes Pete hesitate.",
+            "zombies": "Four dormant in three groups: Pete Nowak on the last bar stool in the cellar (B3), Mr. Eddie, a neighbour, in the dining-room corner (G2) by day, and two former neighbours behind the kitchen pantry shelf (G4) by day. The live page lists each group and its wake thresholds. Standard Handbook d6 waking; a woken group is Sprinters for the scene. By day: all four stay indoors in the dark (cellar, dining room, kitchen); the stoop and the alley are empty. At dusk: Mr. Eddie stirs toward the front door and the stoop chair, the pair toward the back door and the alley wall, and each goes out only if the door is opened. Dark interiors: the cellar, where Pete sits, the dining-room corner and behind the pantry shelf. Light: a flashlight on the cellar stairs makes Pete hesitate; a lantern in the dining room makes Mr. Eddie turn to the wall.",
             "hazards": [
               "The ninth cellar tread creaks loudly (Noticeable to the cellar group).",
               "The cellar-hatch bolt is rusty and squeals unless oiled.",
@@ -53863,7 +54131,7 @@
           },
           "consequences": {
             "loot": "Taking the pantry without asking ends Teresa's help; the bar stash is Pete's and quiet to take.",
-            "fight": "Loud noise in G2 reaches the cellar; a fight on the stoop wakes the alley only if it is Loud.",
+            "fight": "Loud noise in G2 reaches the cellar; noise in the dining room wakes Mr. Eddie and noise in the kitchen wakes the two behind the pantry shelf; a fight on the stoop at dusk wakes the alley only if it is Loud.",
             "noise": "Forcing the front door or kitchen door; the creaking ninth tread; the rusty cellar bolt.",
             "leave": "Leaving by the alley or the cellar hatch does not update the city map: run the citymap step.",
             "return": "Nothing resets; the family stays and Pete stays unless the party acts.",
@@ -55767,6 +56035,42 @@
       "map_notes": [],
       "events": [
         {
+          "id": 1826,
+          "day": 14,
+          "cmd": "import_descriptions",
+          "party": null,
+          "args": {
+            "file": "poi_125_descriptions.json",
+            "sha256": "6545c28196b276bf3daa90c4f70ebce0b206f16867f45a19db0b136078ae89f6",
+            "zones": 9,
+            "replaced_rows": 9,
+            "untied_look_closer": 18
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1825,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_125_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
           "id": 1443,
           "day": 14,
           "cmd": "import_site_prep",
@@ -55936,7 +56240,7 @@
           "maintenance": true
         }
       ],
-      "event_count": 9,
+      "event_count": 11,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -55971,13 +56275,13 @@
         ],
         "status": "draft",
         "source": "OSM API map call bbox around 39.2888,-76.56651 (2026-12-02; node/5000428783 DiPasquale's Italian Marketplace, retrieved from https://api.openstreetmap.org/api/0.6/map.json); data/geo/region_demographics.json reg_nbhd_highlandtown; Mapillary frame (mdroads, CC-BY-SA-4.0, 2018-04-27); gm/campaign.db; Campaign Notes v8 s06 and Mechanics Handbook v8 s02",
-        "updated_at": "2026-12-03T03:26:19+00:00",
+        "updated_at": "2026-12-03T15:00:24+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "A family Italian deli and marketplace in Highlandtown: cured meats, pasta, tins of tomatoes, olive oil. The best-kept dry goods anywhere in the east, but you cannot take it quietly.",
             "status": "looted",
             "held_by": {
-              "text": "Nobody known. The shutters are half-drawn; someone has been through, and a note on the shutter says the counter worker locked up and went home.",
+              "text": "Nobody. The shop is shut and empty: shutters locked, nobody inside or above. The family that ran it left before the cordon.",
               "invented": true
             },
             "threat_level": "low",
@@ -56043,12 +56347,12 @@
               }
             ],
             "survivors": {
-              "text": "None resident. A family in the rowhouse next door might still be sheltering; GM's call.",
+              "text": "None. The shop is shut and empty; the family that ran it left before the cordon.",
               "invented": true
             },
             "complications": [
               {
-                "text": "Carmela Fumo's cousins stayed in the flats above and see the party through the blinds; they may call out or hide",
+                "text": "Neighbours on the street watch from behind blinds and may call out or hide; nobody lives above the shop",
                 "invented": true
               },
               {
@@ -56068,42 +56372,29 @@
             ]
           },
           "people": {
-            "npcs": [
-              {
-                "name": {
-                  "text": "Carmela Fumo, counter worker in her 30s",
-                  "invented": true
-                },
-                "role": "Was on shift the morning of Day 4; locked up and left a note, then went home to her mother in the next block",
-                "want": "To know whether the neighbours she wrote to are still alive",
-                "fear": "The street at night and anyone knocking",
-                "secret": "She still holds a spare key on a string and has a hidden stash of hard cheese and dried pasta under the counter",
-                "attitude": "Guarded; speaks only through a door chain",
-                "trade": "The spare key and a cupboard of dry goods for help carrying her mother to a safer street"
-              }
-            ],
+            "npcs": [],
             "enclave_relationships": "No enclave is based at this site. Nearest enclaves by DB link (distance and direction from this site): Locust Point / port (poi_011) 3.19 km SW, 320 people, Power 2; Downtown correctional complex (poi_003) 3.88 km WNW, 580 people, Power 2; M&T Bank Stadium (poi_004) 4.98 km WSW, 900 people, Power 2. No documented link to this site. Region reg_nbhd_highlandtown has 3,304 residents, 20.2 percent households without a vehicle (data/geo/region_demographics.json), a dense foot-and-bus neighbourhood."
           },
           "salvage": {
-            "notes": "Specialty deli and market: smaller stock, but dry goods hold (pasta, olive oil, canned tomatoes, jarred sauces, a few bags of flour). Perishables (meats, cheese, fresh pasta) are spoiled since the local power and refrigeration failures around Day 9. Real neighbours as secondary stops per OSM: Koseli Grocery 152 m (node 12634535953), RoofTop HoT Local & Organic Market 128 m (node 12634535952), Grace Bakery 227 m (node 9579269203), Filippo's Pizzeria. Inside: (invented) tins of tomato on the back shelf, a few olive-oil tins, dry pasta, jars of artichokes, a cash drawer. Quantities (invented): shelf dry goods about five ration-days; olive-oil and tomato tins about three ration-days; Carmela's hidden stash about two ration-days; bottled water under the counter about four water person-days.",
+            "notes": "Specialty deli and market, shut and empty: smaller stock, but dry goods hold (pasta, olive oil, canned tomatoes, jarred sauces, a few bags of flour). Perishables (meats, cheese, fresh pasta) are spoiled since the local power and refrigeration failures around Day 9. Real neighbours as secondary stops per OSM: Koseli Grocery 152 m (node 12634535953), RoofTop HoT Local & Organic Market 128 m (node 12634535952), Grace Bakery 227 m (node 9579269203), Filippo's Pizzeria. Inside: (invented) tins of tomato on the back shelf, a few olive-oil tins, dry pasta, jars of artichokes, a cash drawer. Quantities (invented): shelf dry goods about five ration-days; olive-oil and tomato tins about three ration-days; bottled water under the counter about four water person-days.",
             "search": {
               "time": "One exploration turn for the front shop; one for the back storeroom and flat above",
-              "check": "Search for stock; Notice for hidden stash",
+              "check": "Search for stock; Notice for what the family left behind",
               "difficulty": {
-                "text": "Easy for dry pasta; Moderate for the stash; Hard for the sealed cellar",
+                "text": "Easy for dry pasta; Moderate for the back shelves; Hard for the sealed cellar",
                 "invented": true
               }
             },
             "encumbrance": "Party starts with nothing (Louis ruling round 2). Paper and cloth shopping bags are the first carry aids; tins are heavy (invented)."
           },
           "interior": {
-            "note": "Interior: 9 zones on one sheet (entrance hall, central aisle, west and east stalls, cafe corner, flower stall, back offices, cold storage, loading dock). Template market hall, invented; open the interior module. The flats stair from the cold storage and the flower stall ladder lead up to Carmela's retreat and the rooftop garden."
+            "note": "Interior: 9 zones on one sheet (entrance hall, central aisle, west and east stalls, cafe corner, flower stall, back offices, cold storage, loading dock). Template market hall, invented; open the interior module. The flats stair from the cold storage and the flower stall ladder lead up to the empty flats and the rooftop garden."
           },
           "secrets_leads": {
             "clues": [
               {
                 "text": {
-                  "text": "A note on the shutter, in a neat hand: 'Gone to Mother's, back Monday - L.'",
+                  "text": "A note taped inside the shutter: 'CLOSED. We have gone. Do not break the door.'",
                   "invented": true
                 },
                 "leads_to_site": null
@@ -56125,7 +56416,7 @@
             ],
             "gm_secrets": [
               {
-                "text": "Carmela Fumo's note is true: she locked up on Day 4 and went home to her mother on the next block. Nothing here says what became of the shop's owners and the sheet does not decide it.",
+                "text": "The shop is shut and empty. The family left before the cordon and nothing here names or decides what became of them; no harm comes to them in the fiction.",
                 "invented": true
               },
               "The outbreak cause must not surface here; only traces of neighbours coping."
@@ -66646,6 +66937,28 @@
       "map_notes": [],
       "events": [
         {
+          "id": 1824,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_148_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
           "id": 1463,
           "day": 14,
           "cmd": "import_site_prep",
@@ -66811,7 +67124,7 @@
           "maintenance": true
         }
       ],
-      "event_count": 9,
+      "event_count": 10,
       "news": [],
       "salvage": [],
       "zombies": null,
@@ -66846,7 +67159,7 @@
         ],
         "status": "draft",
         "source": "Nominatim search https://nominatim.openstreetmap.org/search?q=440+Simmons+Ave+Baltimore and OSM API map bbox call around 39.29101,-76.5273 (way/299149768 and neighbours, retrieved 2026-12-02); Mapillary Graph API frames 1081881772299311 and 651960718988440 (mdroads, CC-BY-SA-4.0, captured 2020-08-14, retrieved 2026-12-02); data/geo/inside695_boundary.geojson (distance to the ring computed); data/geo/region_demographics.json reg_tract_24005420500; gm/campaign.db Day-14 state; docs/Inside_695_Campaign_Notes_v8 s06/s07, Mechanics_Handbook_v8 s02. No Wikipedia or Wikidata article exists for this tank (searched 2026-12-02).",
-        "updated_at": "2026-12-03T03:26:20+00:00",
+        "updated_at": "2026-12-03T14:59:55+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "A white spheroid water tank on a single pedestal in Eastwood, Baltimore County, about 2 km inside the military line: when the local pumps feeding it stopped on Day 9 it became the neighbourhood's last gravity-fed water, and the people holding it are watching the east (invented).",
@@ -66936,7 +67249,7 @@
             },
             "complications": [
               {
-                "text": "A military patrol vehicle idles on Eastern Avenue toward the line and its crew sees anyone who climbs the tank",
+                "text": "A military helicopter or drone sweeps the east side every few hours and its crew sees anyone who climbs the tank; there are no ground patrols inside the I-695 line",
                 "invented": true
               },
               {
@@ -66979,7 +67292,7 @@
                   "invented": true
                 },
                 "fear": {
-                  "text": "The watch finding out how low the tank really is; soldiers drawn by noise at the gate",
+                  "text": "The watch finding out how low the tank really is; an overflight drawn by noise at the gate",
                   "invented": true
                 },
                 "secret": {
@@ -67064,7 +67377,7 @@
           "consequences": {
             "loot": "Water by the bucket, chlorine tablets and a hand pump if the party earns the watch's trust; nothing else of value. Taking the tablets by force kills the watch's water.",
             "fight": "Gunfire is loud sustained: the nearby rows wake on d6 <= 3, the Armored on d6 = 1. The watch's shotgun has no shells; its bow is the real threat at the gate.",
-            "noise": "A scene at the gate is Noticeable; climbing the tank is visible to the patrol vehicle on Eastern Avenue and a loud sustained disturbance if anything falls.",
+            "noise": "A scene at the gate is Noticeable; climbing the tank is visible to the helicopter or drone overflights and a loud sustained disturbance if anything falls.",
             "leave": "Leaving west along Eastern Avenue is a long open walk with no cover; the party carries water but not much else.",
             "return": "The tank is lower on a return; the watch is thinner; Gus may have left the gate.",
             "clocks": [
@@ -67076,7 +67389,7 @@
                 "invented": true
               },
               {
-                "text": "The military patrol on Eastern Avenue returns every few hours",
+                "text": "The military helicopter or drone overflight returns every few hours (air only; no ground patrols inside the line)",
                 "invented": true
               }
             ]
@@ -67120,7 +67433,7 @@
                 "way": "East toward the military line",
                 "leads_to_site": null,
                 "leads_to_text": "The I-695 closure about 2.1 km east; the line is the hard military limit and nothing beyond it is visitable",
-                "note": "Armed patrols; anyone who approaches is turned back"
+                "note": "The line is held from outside the ring; inside it only helicopter and drone overflights; anyone who approaches the line is turned back"
               }
             ]
           }
@@ -67713,6 +68026,91 @@
       "map_notes": [],
       "events": [
         {
+          "id": 1841,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_150_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1840,
+          "day": 14,
+          "cmd": "import_descriptions",
+          "party": null,
+          "args": {
+            "file": "poi_150_descriptions.json",
+            "sha256": "af2930acdcb42929c3a4b790b474247e151e9e3c6c154b2b8fd3810237d73602",
+            "zones": 14,
+            "replaced_rows": 14,
+            "untied_look_closer": 0
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1839,
+          "day": 14,
+          "cmd": "zombies_import_setup",
+          "party": null,
+          "args": {
+            "file": "poi_150_zombie_setup.json",
+            "sha256": "cce84333a29131626093cf6a2820f34bce8445aa10f94262b1cb1ca6a898eca2",
+            "provenance": "Set-piece house job 2026-12-02: standard Handbook wake rules; groups placed per the corner-store story (shoppers frozen at the Plexiglas counter, the clerk locked behind it, two in the alley). Light canon 2026-12-03 (tools/fix_zombie_light.py): non-runner groups shelter by day in dark interiors; the moved groups carry an explicit id (their original zone-derived id) so a re-import keeps the ids the descriptions use.",
+            "earshot": 0,
+            "masks": 0,
+            "groups": [],
+            "scene_only": true,
+            "scene_features": [
+              {
+                "zone": "Y2",
+                "old": "A narrow alley behind the row, with garage doors, trash cans and two figures slumped against a wall under a rusting fire escape ladder.",
+                "new": "A narrow alley behind the row, with garage doors, trash cans and two dents in the dust under a rusting fire escape ladder."
+              },
+              {
+                "zone": "B2",
+                "old": "A damp back cellar with a cold furnace, a hot-water tank, a stack of cardboard bales and a slanted steel bulkhead door to the yard.",
+                "new": "A damp back cellar with a cold furnace, a hot-water tank, a stack of cardboard bales, two figures sitting still behind them and a slanted steel bulkhead door to the yard."
+              }
+            ]
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1828,
+          "day": 14,
+          "cmd": "zombies_light_fix",
+          "party": null,
+          "args": {
+            "moves": [
+              {
+                "group": "zg_poi_150_Y2_1",
+                "site": "poi_150",
+                "from": "Y2",
+                "to": "B2",
+                "hops": 2,
+                "old_note": "Two former customers slumped against the alley wall",
+                "new_note": "Two former customers slumped against the alley wall [Light canon 2026-12-03: by day sheltering in Back cellar and bulkhead (was in Alley); out at dusk]"
+              }
+            ],
+            "canon": "zombies avoid light; by day sheltering in dark interiors"
+          },
+          "maintenance": true
+        },
+        {
           "id": 1538,
           "day": 14,
           "cmd": "import_site_prep",
@@ -67856,85 +68254,9 @@
             "note": "Two customers standing at the Plexiglas counter where the line froze on Day 1"
           },
           "maintenance": true
-        },
-        {
-          "id": 389,
-          "day": 14,
-          "cmd": "make_house_apply",
-          "party": null,
-          "args": {
-            "file": "poi_150_house.json",
-            "type": "corner_store_rowhouse",
-            "zones": [
-              "B1",
-              "B2",
-              "Y0",
-              "G1",
-              "G2",
-              "G3",
-              "G4",
-              "G5",
-              "Y1",
-              "Y2",
-              "U1",
-              "U2",
-              "U3",
-              "U4"
-            ],
-            "edges": 16,
-            "osm_way": 336241529
-          },
-          "maintenance": true
-        },
-        {
-          "id": 385,
-          "day": 14,
-          "cmd": "site_edit",
-          "party": null,
-          "args": {
-            "site": "poi_150",
-            "source": "Baltimore Magazine, Southeast Baltimore corner stores (baltimoremagazine.com); Wikipedia McElderry Park; OpenStreetMap"
-          },
-          "maintenance": true,
-          "before": {
-            "name": "McElderry Park corner-store rowhouse",
-            "brief": "Ground-floor corner grocery with Plexiglas counter and bars, owner's apartment above; a magnet for looters.",
-            "category": "Residential"
-          },
-          "after": {
-            "name": "McElderry Park corner-store rowhouse, E. McElderry Street at N. Ellwood Avenue",
-            "brief": "Rowhouse corner grocery with barred windows and a Plexiglas counter on the ground floor and the owner's apartment above, at the McElderry Street and Ellwood Avenue corner. A magnet for looters.",
-            "category": "Residential"
-          }
-        },
-        {
-          "id": 384,
-          "day": 14,
-          "cmd": "site_locate",
-          "party": null,
-          "args": {
-            "site": "poi_150",
-            "source": "OpenStreetMap building footprint (way 336241529) at the NW corner of E. McElderry Street and N. Ellwood Avenue, McElderry Park; Overpass 2026-12-02",
-            "osm": null,
-            "outside_ring": false
-          },
-          "maintenance": true
-        },
-        {
-          "id": 371,
-          "day": 14,
-          "cmd": "site_add",
-          "party": null,
-          "args": {
-            "site": "poi_150",
-            "source": "Provisional placement in the right neighbourhood; the house worker refines it with site-locate on the real block",
-            "osm": null,
-            "outside_ring": false
-          },
-          "maintenance": true
         }
       ],
-      "event_count": 12,
+      "event_count": 16,
       "news": [],
       "salvage": [
         {
@@ -68109,7 +68431,7 @@
         ],
         "status": "draft",
         "source": "Set-piece houses job 2026-12-02: real corner and house type (Baltimore Magazine on Southeast Baltimore corner stores https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/; McElderry Park https://en.wikipedia.org/wiki/McElderry_Park,_Baltimore; OpenStreetMap footprint); household and looters invented",
-        "updated_at": "2026-12-03T05:37:03+00:00",
+        "updated_at": "2026-12-03T15:33:00+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "A barred corner grocery on McElderry Street is the best-stocked building for ten blocks, and everyone knows it. The owner is holed up above with his granddaughter, whose leg is going bad. A wounded looter is hiding in the stockroom and his crew returns at dusk with a truck for the cellar.",
@@ -68133,7 +68455,7 @@
               },
               {
                 "route": "Alley behind the row, then the plank gate into the yard and the back kitchen",
-                "blocked_by": "Two figures slumped in the alley; the steel back door is barred from inside"
+                "blocked_by": "The alley is empty by day (the pair shelters in the back cellar and returns at dusk); the steel back door is barred from inside"
               },
               {
                 "route": "Bulkhead from the yard into the cellar",
@@ -68171,7 +68493,7 @@
             ]
           },
           "threats": {
-            "zombies": "Five dormant in three groups: two customers at the Plexiglas counter, the clerk locked behind it, two former customers in the alley. The live page lists each group and its wake thresholds. Standard Handbook d6 waking; a woken group is Sprinters for the scene. By day: the alley pair shelters in the dark of the alley doorway; the counter group and the locked clerk stay inside. At dusk: the alley pair comes out onto the sidewalk. Dark interiors: the shop behind the grate. Light: a lantern at the alley mouth makes the alley pair pass a morale check or turn away.",
+            "zombies": "Five dormant in three groups: two customers at the Plexiglas counter, the clerk locked behind it, two former customers in the back cellar by day and in the alley at dusk. The live page lists each group and its wake thresholds. Standard Handbook d6 waking; a woken group is Sprinters for the scene. By day: the alley pair shelters indoors in the back cellar (B2), among the cardboard bales; the counter group and the locked clerk stay inside. At dusk: the pair climbs out by the bulkhead onto the alley and the sidewalk. Dark interiors: the shop behind the grate and the back cellar. Light: a lantern at the bulkhead or the alley mouth makes the pair pass a morale check or turn away.",
             "hazards": [
               "Glass and loose cans on the shop floor are Noticeable if crossed carelessly.",
               "The cellar bulkhead hinges shriek if opened fast.",
@@ -68337,6 +68659,100 @@
       "map_notes": [],
       "events": [
         {
+          "id": 1844,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_151_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1843,
+          "day": 14,
+          "cmd": "import_descriptions",
+          "party": null,
+          "args": {
+            "file": "poi_151_descriptions.json",
+            "sha256": "e965c4d50f80ea7c9d5946dcf819cda89494b38515f2d8defa96ee63e1abb627",
+            "zones": 14,
+            "replaced_rows": 14,
+            "untied_look_closer": 0
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1842,
+          "day": 14,
+          "cmd": "zombies_import_setup",
+          "party": null,
+          "args": {
+            "file": "poi_151_zombie_setup.json",
+            "sha256": "6ae86f6aabfd66a0a24bf3ad2333479c7d44fe3d7599db72a8305e48df9891ec",
+            "provenance": "Set-piece house job 2026-12-02: standard Handbook wake rules; park-edge street groups only, the household inside is awake and uninfected. Light canon 2026-12-03 (tools/fix_zombie_light.py): non-runner groups shelter by day in dark interiors; the moved groups carry an explicit id (their original zone-derived id) so a re-import keeps the ids the descriptions use.",
+            "earshot": 0,
+            "masks": 0,
+            "groups": [],
+            "scene_only": true,
+            "scene_features": [
+              {
+                "zone": "G3",
+                "old": "A book-lined back parlor with a green-shaded lamp, a leather chair, a fireplace and a man with a double-barrelled shotgun across his knees.",
+                "new": "A book-lined back parlor with a green-shaded lamp, a leather chair, a fireplace, a man with a double-barrelled shotgun across his knees and, on the floor against the shelves, two people in running clothes sitting very still."
+              },
+              {
+                "zone": "B2",
+                "old": "A vaulted brick cellar with a coal bin, a wine rack of dusty bottles, a sealed hatch to the yard and the cool smell of stone.",
+                "new": "A vaulted brick cellar with a coal bin, a man in a bathrobe sitting against it, a wine rack of dusty bottles, a sealed hatch to the yard and the cool smell of stone."
+              }
+            ]
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1829,
+          "day": 14,
+          "cmd": "zombies_light_fix",
+          "party": null,
+          "args": {
+            "moves": [
+              {
+                "group": "zg_poi_151_Y0_1",
+                "site": "poi_151",
+                "from": "Y0",
+                "to": "G3",
+                "hops": 2,
+                "old_note": "Two park-goers in jogging clothes slumped against the stoop rail since Day 3; Lawrence fired once at one of them on Day 5",
+                "new_note": "Two park-goers in jogging clothes slumped against the stoop rail since Day 3; Lawrence fired once at one of them on Day 5 [Light canon 2026-12-03: by day sheltering in Library (was in Marble stoop and front steps); out at dusk]"
+              },
+              {
+                "group": "zg_poi_151_Y1_1",
+                "site": "poi_151",
+                "from": "Y1",
+                "to": "B2",
+                "hops": 1,
+                "old_note": "A neighbour from the row behind, sitting in the yard corner under the dead roses",
+                "new_note": "A neighbour from the row behind, sitting in the yard corner under the dead roses [Light canon 2026-12-03: by day sheltering in Coal and wine cellar (was in Rear yard); out at dusk]"
+              }
+            ],
+            "canon": "zombies avoid light; by day sheltering in dark interiors"
+          },
+          "maintenance": true
+        },
+        {
           "id": 1539,
           "day": 14,
           "cmd": "import_site_prep",
@@ -68475,85 +68891,9 @@
             "note": "Two park-goers in jogging clothes slumped against the stoop rail since Day 3; Lawrence fired once at one of them on Day 5"
           },
           "maintenance": true
-        },
-        {
-          "id": 435,
-          "day": 14,
-          "cmd": "make_house_apply",
-          "party": null,
-          "args": {
-            "file": "poi_151_house.json",
-            "type": "italianate_townhouse",
-            "zones": [
-              "B1",
-              "B2",
-              "Y0",
-              "G1",
-              "G2",
-              "G3",
-              "G4",
-              "Y1",
-              "U1",
-              "U2",
-              "U3",
-              "U4",
-              "T1",
-              "T2"
-            ],
-            "edges": 17,
-            "osm_way": 336258504
-          },
-          "maintenance": true
-        },
-        {
-          "id": 383,
-          "day": 14,
-          "cmd": "site_edit",
-          "party": null,
-          "args": {
-            "site": "poi_151",
-            "source": "Butchers Hill Historic District (NRHP 1982; MHT, msa.maryland.gov se16-3); Baltimore CHAP; OpenStreetMap"
-          },
-          "maintenance": true,
-          "before": {
-            "name": "Butchers Hill Italianate townhouse",
-            "brief": "An 1870s Italianate townhouse facing Patterson Park, three storeys and a basement, a well-off household.",
-            "category": "Residential"
-          },
-          "after": {
-            "name": "Butchers Hill Italianate townhouse, E. Baltimore Street facing Patterson Park",
-            "brief": "Three-storey Italianate rowhouse of the 1870s-80s on the north side of East Baltimore Street between N. Luzerne Ave and N. Glover St, its tall front windows looking south over Patterson Park; a well-off household's house.",
-            "category": "Residential"
-          }
-        },
-        {
-          "id": 382,
-          "day": 14,
-          "cmd": "site_locate",
-          "party": null,
-          "args": {
-            "site": "poi_151",
-            "source": "Block on the north side of East Baltimore Street facing Patterson Park (OSM street/park geometry; MHT/CHAP survey: 2300 block E. Baltimore St three-story three-bay Italianate rows with marble raised basements), Butchers Hill; between N. Luzerne Ave and N. Glover St; not a house",
-            "osm": null,
-            "outside_ring": false
-          },
-          "maintenance": true
-        },
-        {
-          "id": 372,
-          "day": 14,
-          "cmd": "site_add",
-          "party": null,
-          "args": {
-            "site": "poi_151",
-            "source": "Provisional placement in the right neighbourhood; the house worker refines it with site-locate on the real block",
-            "osm": null,
-            "outside_ring": false
-          },
-          "maintenance": true
         }
       ],
-      "event_count": 12,
+      "event_count": 16,
       "news": [],
       "salvage": [
         {
@@ -68742,7 +69082,7 @@
         ],
         "status": "draft",
         "source": "Set-piece houses job 2026-12-02: real block and house type (Butchers Hill Historic District, NRHP 1982 / Maryland Historical Trust https://msa.maryland.gov/megafile/msa/stagsere/se1/se16/000003/html/se16-3-0100.html; Baltimore Heritage anatomy of a rowhouse https://baltimoreheritage.org/resources/anatomy-of-a-rowhouse/; OpenStreetMap footprints and park geometry); household invented. The 1870s date is not confirmed for this specific block: the district was redeveloped from 1875 and one Maryland Historical Trust record dates a Patterson Park Avenue Italianate row to 1884.",
-        "updated_at": "2026-12-03T05:37:03+00:00",
+        "updated_at": "2026-12-03T15:33:00+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "An elderly couple and their grandson hold a tall Italianate townhouse on the north side of the street facing Patterson Park. From the third-floor windows the boy has logged everything that crosses the park since Day 1. Constance Ashby's heart tablets are down to two, and the household will trade its stores and its log for anyone who can find more.",
@@ -68754,15 +69094,15 @@
             "parent_site": null
           },
           "approach": {
-            "exterior_read_aloud": "A row of tall brick houses faces a long green park across the street. This one has seven marble steps up to a paneled door under a carved hood, and three storeys of narrow windows under a heavy cornice carried on scrolled brackets. A strip of cloth is knotted round the bell pull. Two people in running clothes sit slumped in the shadow of the carved hood, heads down. Thin smoke rises from somewhere behind the roofline. The street is silent.",
+            "exterior_read_aloud": "A row of tall brick houses faces a long green park across the street. This one has seven marble steps up to a paneled door under a carved hood, and three storeys of narrow windows under a heavy cornice carried on scrolled brackets. A strip of cloth is knotted round the bell pull. Two scuffed patches in the dust under the carved hood and a dropped water bottle mark where two joggers sat. Thin smoke rises from somewhere behind the roofline. The street is silent.",
             "routes": [
               {
-                "route": "Front: the marble stoop and paneled door, past the two figures at the rail",
-                "blocked_by": "The door is bolted and wedged from inside; the figures are the stoop group and the bell string in the hall alerts the household"
+                "route": "Front: the marble stoop and paneled door, past the marks at the rail",
+                "blocked_by": "The door is bolted and wedged from inside; the stoop is empty by day (the stoop group sits in the library) and the bell string in the hall alerts the household"
               },
               {
                 "route": "Service alley behind the row, then the plank gate into the rear yard and the dining-room door",
-                "blocked_by": "A neighbour sits slumped in the yard corner; the door is bolted and Lawrence covers the hall"
+                "blocked_by": "The yard corner is empty by day (the neighbour sits in the cellar); the door is bolted and Lawrence covers the hall"
               },
               {
                 "route": "Coal hatch in the rear yard down to the cellar",
@@ -68800,9 +69140,9 @@
             ]
           },
           "threats": {
-            "zombies": "Three dormant in two groups: two park-goers slumped in the shadow of the carved hood and one neighbour in the rear yard. The live page lists each group and its wake thresholds. Standard Handbook d6 waking; a woken group is Sprinters for the scene. Lawrence fired his shotgun once on Day 5; the sound is still the household's worst fear. By day: the two park-goers stay in the shadow of the carved hood, the rear yard one in the dark under the back porch. At dusk: they come out to the rail. Dark interiors: the porch hood and the cellar. Light: a lantern on the stoop makes them turn away.",
+            "zombies": "Three dormant in two groups: two park-goers and one neighbour. The live page lists each group and its wake thresholds. Standard Handbook d6 waking; a woken group is Sprinters for the scene. Lawrence fired his shotgun once on Day 5; the sound is still the household's worst fear. By day: the two park-goers sit on the library floor (G3) behind Lawrence and the neighbour sits by the coal bin in the cellar (B2); the stoop rail and the yard corner hold only their marks. At dusk: the two go toward the front door and the stoop rail, the neighbour toward the coal hatch and the yard corner, each leaving only if a door or hatch is opened. Dark interiors: the library and the cellar. Light: a lantern in the library makes the two turn to the shelves.",
             "hazards": [
-              "A string of brass bells across the stair foot jingles when crossed (Noticeable to the stoop).",
+              "A string of brass bells across the stair foot jingles when crossed (Noticeable to the library at the back of the hall).",
               "The coal hatch bolt is rusty and shrieks unless oiled.",
               "The tin roofs over the row ring under a boot."
             ],
@@ -68894,7 +69234,7 @@
           },
           "consequences": {
             "loot": "Taking stock without asking ends Dolores's help; the wine cellar is Lawrence's and he will trade it.",
-            "fight": "A shot or a struggle in G3 carries to the stoop and wakes the two at the rail; Lawrence defends Constance with the gun.",
+            "fight": "A shot or a struggle in G3 wakes the two park-goers sitting there; Lawrence defends Constance with the gun.",
             "noise": "The bell string in the hall; the coal hatch bolt; boots on the tin roof; breaking the parlor windows.",
             "leave": "Leaving by the rear or the cellar hatch does not update the city map: run the citymap step.",
             "return": "Nothing resets; the household stays and the stoop group stays unless the party acts.",
@@ -68902,7 +69242,7 @@
               "Constance's heart tablets run out within days of the party's arrival."
             ],
             "passive": [
-              "The stoop and yard groups stay dormant until disturbed."
+              "The library and cellar groups stay dormant until disturbed, and rise toward the stoop and yard at dusk."
             ]
           },
           "party_record": {
@@ -68974,6 +69314,110 @@
       "has_interior": true,
       "map_notes": [],
       "events": [
+        {
+          "id": 1847,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_152_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1846,
+          "day": 14,
+          "cmd": "import_descriptions",
+          "party": null,
+          "args": {
+            "file": "poi_152_descriptions.json",
+            "sha256": "12866e69ce2d5a26d9e53991dbefec0f53a35a2c810f6299fb8ab0d00da3fa25",
+            "zones": 13,
+            "replaced_rows": 13,
+            "untied_look_closer": 0
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1845,
+          "day": 14,
+          "cmd": "zombies_import_setup",
+          "party": null,
+          "args": {
+            "file": "poi_152_zombie_setup.json",
+            "sha256": "cda2ba125a892bbb9f92fa5b6d15206541d53b1da414bd562ce2b1ccf5ad8ffd",
+            "provenance": "Set-piece house job 2026-12-02: standard Handbook wake rules; Canton is dense, so the dormants here are neighbours caught in their own yards and on their own roofs. One in a lounge chair on the next roof, one on the rear patio. Light canon 2026-12-03 (tools/fix_zombie_light.py): non-runner groups shelter by day in dark interiors; the moved groups carry an explicit id (their original zone-derived id) so a re-import keeps the ids the descriptions use.",
+            "earshot": 0,
+            "masks": 0,
+            "groups": [],
+            "scene_only": true,
+            "scene_features": [
+              {
+                "zone": "R3",
+                "old": "A level roof of black tar beside the deck, with a plank bridging the parapet gap, a lounge chair and, in the chair, someone in a sun hat and sunglasses.",
+                "new": "A level roof of black tar beside the deck, with a plank bridging the parapet gap and a lounge chair with a sun hat and sunglasses on its arm."
+              },
+              {
+                "zone": "Y1",
+                "old": "A paved rear patio behind a steel gate on the alley, with a gas grill under a cover, a pad where a car once parked and a dying row of planters.",
+                "new": "A paved rear patio behind a steel gate on the alley, with a gas grill under a cover, a pad where a car once parked, a dog lead on the flags and a dying row of planters."
+              },
+              {
+                "zone": "G3",
+                "old": "A long open kitchen with a concrete counter, a six-burner range gone cold, a farm table with two stools and a back door with a pane of reeded glass.",
+                "new": "A long open kitchen with a concrete counter, a six-burner range gone cold, a farm table with two stools, two people standing very still beside the range and a back door with a pane of reeded glass."
+              },
+              {
+                "zone": "T2",
+                "old": "The stair ends under a square roof hatch with a steel ladder bolted to the brick; cold air and gull noise fall down the shaft.",
+                "new": "The stair ends under a square roof hatch with a steel ladder bolted to the brick; cold air and gull noise fall down the shaft, and a woman in a housecoat sits curled in the corner behind the ladder."
+              }
+            ]
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1830,
+          "day": 14,
+          "cmd": "zombies_light_fix",
+          "party": null,
+          "args": {
+            "moves": [
+              {
+                "group": "zg_poi_152_R3_1",
+                "site": "poi_152",
+                "from": "R3",
+                "to": "T2",
+                "hops": 3,
+                "old_note": "A neighbour in a lounge chair on the next roof, sun hat and glasses, facing the harbor; avoidable by crossing behind the chair",
+                "new_note": "A neighbour in a lounge chair on the next roof, sun hat and glasses, facing the harbor; avoidable by crossing behind the chair [Light canon 2026-12-03: by day sheltering in Top stair and hatch (was in Neighbouring roofs); out at dusk]"
+              },
+              {
+                "group": "zg_poi_152_Y1_1",
+                "site": "poi_152",
+                "from": "Y1",
+                "to": "G3",
+                "hops": 1,
+                "old_note": "Two neighbours who came into the patio from the alley on Day 4 and have stood among the planters since",
+                "new_note": "Two neighbours who came into the patio from the alley on Day 4 and have stood among the planters since [Light canon 2026-12-03: by day sheltering in Kitchen and dining (was in Rear patio and parking pad); out at dusk]"
+              }
+            ],
+            "canon": "zombies avoid light; by day sheltering in dark interiors"
+          },
+          "maintenance": true
+        },
         {
           "id": 1540,
           "day": 14,
@@ -69123,86 +69567,9 @@
             "note": "Two neighbours who came into the patio from the alley on Day 4 and have stood among the planters since"
           },
           "maintenance": true
-        },
-        {
-          "id": 478,
-          "day": 14,
-          "cmd": "zombies_group_add",
-          "party": null,
-          "args": {
-            "group": "zg_poi_152_R3_1",
-            "zone": "R3",
-            "profile": "dormant",
-            "count": 1,
-            "state": "dormant",
-            "note": "A neighbour in a lounge chair on the next roof, sun hat and glasses, facing the harbor; avoidable by crossing behind the chair"
-          },
-          "maintenance": true
-        },
-        {
-          "id": 477,
-          "day": 14,
-          "cmd": "make_house_apply",
-          "party": null,
-          "args": {
-            "file": "poi_152_house.json",
-            "type": "rehabbed_rowhouse",
-            "zones": [
-              "G1",
-              "G2",
-              "G3",
-              "Y1",
-              "U1",
-              "U2",
-              "U3",
-              "T1",
-              "T2",
-              "T3",
-              "R1",
-              "R2",
-              "R3"
-            ],
-            "edges": 13,
-            "osm_way": 336254735
-          },
-          "maintenance": true
-        },
-        {
-          "id": 476,
-          "day": 14,
-          "cmd": "site_edit",
-          "party": null,
-          "args": {
-            "site": "poi_152",
-            "source": "S. Lakewood Avenue block from OSM; Canton Historic District https://chap.baltimorecity.gov/node/3906"
-          },
-          "maintenance": true,
-          "before": {
-            "name": "Canton rehabbed rowhouse with roof deck",
-            "brief": "A rehabbed Canton rowhouse with a rooftop deck and harbor view; a young couple.",
-            "category": "Residential"
-          },
-          "after": {
-            "name": "Canton rehabbed rowhouse with roof deck, S. Lakewood Avenue",
-            "brief": "Rehabbed Canton rowhouse with a rooftop deck on S. Lakewood Avenue between Fait and Foster Avenues; a young couple holds out above the contiguous roofs.",
-            "category": "Residential"
-          }
-        },
-        {
-          "id": 475,
-          "day": 14,
-          "cmd": "site_locate",
-          "party": null,
-          "args": {
-            "site": "poi_152",
-            "source": "OSM map API footprints: S. Lakewood Avenue between Fait Avenue and Foster Avenue, Canton (a point on the block, not a house); Canton Historic District https://chap.baltimorecity.gov/node/3906",
-            "osm": null,
-            "outside_ring": false
-          },
-          "maintenance": true
         }
       ],
-      "event_count": 13,
+      "event_count": 17,
       "news": [],
       "salvage": [
         {
@@ -69377,7 +69744,7 @@
         ],
         "status": "draft",
         "source": "Set-piece houses job 2026-12-02: real block (S. Lakewood Avenue between Fait and Foster Avenues, Canton) and house type (Canton Historic District, CHAP https://chap.baltimorecity.gov/node/3906; Baltimore Magazine rowhome history https://baltimoremagazine.com/section/homegarden/baltimore-rowhome-architectural-history; OpenStreetMap footprints); household invented",
-        "updated_at": "2026-12-03T05:37:03+00:00",
+        "updated_at": "2026-12-03T15:33:00+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "A young couple holds out in a rehabbed Canton rowhouse with a rooftop deck. The deck gives them a lookout over the roofs of the whole row, with the masts of the marina showing beyond them (the water itself is hidden: the block lies about half a kilometre inland), and a road across those roofs. One of them has a cracked ankle, the other signals a boat that never answers, and the neighbour's roof hatch opens on a full pantry.",
@@ -69397,11 +69764,11 @@
               },
               {
                 "route": "Rear: the alley and the steel patio gate, then the kitchen door",
-                "blocked_by": "Two figures stand among the planters on the patio; the gate is locked with a bike lock"
+                "blocked_by": "The patio is empty by day (the two neighbours stand in the kitchen by the range and return to the planters at dusk); the gate is locked with a bike lock"
               },
               {
                 "route": "Roofs: from the neighbouring house by its roof hatch, across the level roofs to the deck",
-                "blocked_by": "Needs a neighbouring house; the roofs of the row are contiguous and level, and a woman sits in a lounge chair on the next roof"
+                "blocked_by": "Needs a neighbouring house; the roofs of the row are contiguous and level, and a lounge chair stands on the next roof (its owner sits in the dark on the couple's top landing by day)"
               }
             ],
             "sightlines": "The tall front windows and the deck see the whole street and the roofs; the rear bath window sees the patio. From the street, no one can see in. From the deck (three storeys plus the pilot house) the view southwest is over a long run of three-storey roofs: the harbor is not visible, only marina masts, slivers of water down the cross streets and the taller things above the roofline (the block is about 560 m inland; the specific glimpses are INVENTED, the landmarks real).",
@@ -69431,7 +69798,7 @@
             ]
           },
           "threats": {
-            "zombies": "Three dormant in two groups: a neighbour in a lounge chair in the shade of the next roof's stair enclosure, and two neighbours standing in the shade of the rear patio's overhang. The live page lists each group and its wake thresholds. Standard Handbook d6 waking; a woken group is Sprinters for the scene. By day: the three stay in shade and stay still. At dusk: they rise and move toward the stair and patio gate. Dark interiors: the stair and hatch. Light: a lantern on the deck holds the patio pair back at dusk.",
+            "zombies": "Three dormant in two groups: Mrs. Pell, the neighbour from the next roof, sits on the top landing under the couple's roof hatch (T2) by day, and two neighbours stand in the kitchen (G3) beside the range. The live page lists each group and its wake thresholds. Standard Handbook d6 waking; a woken group is Sprinters for the scene. By day: the three stay in the dark and stay still. At dusk: Mrs. Pell climbs back to her lounge chair on the next roof and the pair walk out to the planters on the rear patio, each only as far as the hatch and the back door allow. Dark interiors: the stair landing and the kitchen. Light: a lantern on the deck holds Mrs. Pell back at dusk; a lantern in the kitchen holds the pair.",
             "hazards": [
               "The glass-and-steel stair rings like a bell when anyone runs on it.",
               "Dropping something heavy on the deck carries to the next roof.",
@@ -69502,12 +69869,12 @@
             ],
             "gm_secrets": [
               "The green light is not a rescue; decide what it is (a survivor group, a trap, a stuck boat). Tessa suspects it is not what she told Jonah.",
-              "Mrs. Pell is dormant in her chair; the couple robbed her pantry on Day 10 and Jonah fell while fleeing her. Harming her is a moral question for him, not a combat."
+              "Mrs. Pell is dormant (in her chair at dusk, on the couple's top landing by day); the couple robbed her pantry on Day 10 and Jonah fell while fleeing her. Harming her is a moral question for him, not a combat."
             ]
           },
           "consequences": {
-            "loot": "Taking Tessa's mirror ends her signalling and her trust; taking the neighbour's pantry through the roof hatch passes behind the chair.",
-            "fight": "Loud noise on the deck wakes the woman in the chair; a fight in the kitchen reaches the patio.",
+            "loot": "Taking Tessa's mirror ends her signalling and her trust; taking the neighbour's pantry through the roof hatch passes behind the chair (empty by day).",
+            "fight": "Loud noise on the deck wakes Mrs. Pell, on the landing below by day; a fight in the kitchen wakes the two neighbours there and reaches the patio.",
             "noise": "Running on the stair, dropping something on the deck, the hatch lid, working the patio gate.",
             "leave": "Leaving by the roofs does not update the city map: run the citymap step.",
             "return": "Nothing resets; the couple stays unless the party acts.",
@@ -69593,6 +69960,86 @@
       "has_interior": true,
       "map_notes": [],
       "events": [
+        {
+          "id": 1850,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_153_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1849,
+          "day": 14,
+          "cmd": "import_descriptions",
+          "party": null,
+          "args": {
+            "file": "poi_153_descriptions.json",
+            "sha256": "b10ee0fa683d1571235a46d13b2bbfca4d2aa69af57b96db3721f7b96ee4740b",
+            "zones": 10,
+            "replaced_rows": 10,
+            "untied_look_closer": 0
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1848,
+          "day": 14,
+          "cmd": "zombies_import_setup",
+          "party": null,
+          "args": {
+            "file": "poi_153_zombie_setup.json",
+            "sha256": "ea37fb01dafb0b946bb30b10c3e8762906ecb40c65f3816454d8730d469fb257",
+            "provenance": "Set-piece house job 2026-12-02: standard Handbook wake rules; a vacant house draws people in, so dormant sleepers lie in the upper front room, one is pinned in the cellar debris, one sits against the fallen fence in the yard. Light canon 2026-12-03 (tools/fix_zombie_light.py): non-runner groups shelter by day in dark interiors; the moved groups carry an explicit id (their original zone-derived id) so a re-import keeps the ids the descriptions use.",
+            "earshot": 0,
+            "masks": 0,
+            "groups": [],
+            "scene_only": true,
+            "scene_features": [
+              {
+                "zone": "G3",
+                "old": "A gutted kitchen open to the sky at the back, where the rear wall has fallen out into a pile of brick and daylight pours over the broken floor.",
+                "new": "A gutted kitchen open to the sky at the back, where the rear wall has fallen out into a pile of brick and daylight pours over the broken floor; a man in work clothes sits in the shade of the stove corner."
+              }
+            ]
+          },
+          "maintenance": true
+        },
+        {
+          "id": 1831,
+          "day": 14,
+          "cmd": "zombies_light_fix",
+          "party": null,
+          "args": {
+            "moves": [
+              {
+                "group": "zg_poi_153_Y1_1",
+                "site": "poi_153",
+                "from": "Y1",
+                "to": "G3",
+                "hops": 1,
+                "old_note": "Hunched against the fallen fence in the weeds; rubble noise from the kitchen wakes him",
+                "new_note": "Hunched against the fallen fence in the weeds; rubble noise from the kitchen wakes him [Light canon 2026-12-03: by day sheltering in Rear kitchen (was in Back yard); out at dusk]"
+              }
+            ],
+            "canon": "zombies avoid light; by day sheltering in dark interiors"
+          },
+          "maintenance": true
+        },
         {
           "id": 1572,
           "day": 14,
@@ -69737,89 +70184,9 @@
             "note": "Two men on mattresses under coats in the front bedroom, former squatters who did not leave"
           },
           "maintenance": true
-        },
-        {
-          "id": 401,
-          "day": 14,
-          "cmd": "make_house_apply",
-          "party": null,
-          "args": {
-            "file": "poi_153_house.json",
-            "type": "vacant_rowhouse",
-            "zones": [
-              "B1",
-              "B2",
-              "Y0",
-              "G1",
-              "G2",
-              "G3",
-              "Y1",
-              "U1",
-              "U2",
-              "U3"
-            ],
-            "edges": 10,
-            "osm_way": 336283705
-          },
-          "maintenance": true
-        },
-        {
-          "id": 388,
-          "day": 14,
-          "cmd": "site_edit",
-          "party": null,
-          "args": {
-            "site": "poi_153",
-            "source": "Baltimore DHCD Reinvest Baltimore Annual Report 2024; OSM Nominatim street check"
-          },
-          "maintenance": true,
-          "before": {
-            "name": "Vacant boarded rowhouse, E. Hoffman Street (Broadway East)",
-            "brief": "One of Broadway East's boarded vacant rowhouses on the 1100s-block-style row of E. Hoffman Street between N. Washington and N. Chester Streets; rotten floors, a collapsed rear wall, squatters.",
-            "category": "Residential"
-          },
-          "after": {
-            "name": "Vacant boarded rowhouse, E. Hoffman Street (Broadway East)",
-            "brief": "A boarded vacant rowhouse on E. Hoffman Street between N. Washington and N. Chester Streets, Broadway East: rotten floors, a collapsed rear wall, squatters.",
-            "category": "Residential"
-          }
-        },
-        {
-          "id": 387,
-          "day": 14,
-          "cmd": "site_edit",
-          "party": null,
-          "args": {
-            "site": "poi_153",
-            "source": "Baltimore DHCD Reinvest Baltimore Annual Report 2024 (Broadway East Impact Investment Area; VBNs fell from over 16,000 to under 13,000); OSM Nominatim street check"
-          },
-          "maintenance": true,
-          "before": {
-            "name": "Broadway East vacant rowhouse",
-            "brief": "A boarded vacant rowhouse with squatters or a hiding survivor and structural hazards.",
-            "category": "Residential"
-          },
-          "after": {
-            "name": "Vacant boarded rowhouse, E. Hoffman Street (Broadway East)",
-            "brief": "One of Broadway East's boarded vacant rowhouses on the 1100s-block-style row of E. Hoffman Street between N. Washington and N. Chester Streets; rotten floors, a collapsed rear wall, squatters.",
-            "category": "Residential"
-          }
-        },
-        {
-          "id": 386,
-          "day": 14,
-          "cmd": "site_locate",
-          "party": null,
-          "args": {
-            "site": "poi_153",
-            "source": "OpenStreetMap / Nominatim reverse geocode: East Hoffman Street, Broadway East (block point, not a house); Baltimore DHCD Reinvest Baltimore Annual Report 2024",
-            "osm": null,
-            "outside_ring": false
-          },
-          "maintenance": true
         }
       ],
-      "event_count": 13,
+      "event_count": 17,
       "news": [],
       "salvage": [
         {
@@ -69917,7 +70284,7 @@
         ],
         "status": "draft",
         "source": "Set-piece houses job 2026-12-02: real street and house type (Baltimore DHCD Reinvest Baltimore Annual Report 2024 https://dhcd.maryland.gov/Reinvest-Baltimore/Documents/Reinvest-Baltimore-Annual-Report-2024.pdf; Baltimore Brew 2025-04-28 https://baltimore.baltimorebrew.com/2025/04/28/on-baltimores-eastside-rehabbing-not-razing-a-blighted-block/; Wikipedia, Broadway East, Baltimore; OpenStreetMap footprints and Nominatim street check); occupants invented",
-        "updated_at": "2026-12-03T05:43:32+00:00",
+        "updated_at": "2026-12-03T15:33:00+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "The classic dangerous empty house: a boarded Broadway East rowhouse with rotten floors, a back wall that fell into the yard and two sleepers upstairs. A scrapper and his nephew live in it by chalking the safe boards, and they know the way across the roofs. Baltimore's own vacant building notices (DHCD, Reinvest Baltimore Annual Report 2024: down from over 16,000 to under 13,000, of which 895 city-owned and 12,174 private) are why a block like this exists.",
@@ -69937,7 +70304,7 @@
               },
               {
                 "route": "Rear: climb the slope of fallen brick from the yard into the kitchen",
-                "blocked_by": "Loose brick is Noticeable; a former squatter sits against the fallen fence in the weeds"
+                "blocked_by": "Loose brick is Noticeable and wakes the former squatter who sits in the kitchen's stove corner by day (the fence at dusk)"
               },
               {
                 "route": "Roofs: climb from a neighbouring house or the knotted rope onto the contiguous roofs, then to the skylight ladder",
@@ -69975,7 +70342,7 @@
             ]
           },
           "threats": {
-            "zombies": "Four dormant in three groups: two sleepers on mattresses in the front bedroom (U1), one pinned under the coal chute debris in the flooded cellar (B1), one against the fallen fence in the yard (Y1). Standard Handbook d6 waking; a woken group is Sprinters for the scene. The live page lists the groups and thresholds. City data: Baltimore has a recorded count of vacant building notices (DHCD 2024: under 13,000 citywide, 12,174 private-owned) and Broadway East is an Impact Investment Area. By day: the front-bedroom sleepers and the pinned zombies stay where they are in the dark. At dusk: the yard dead stirs. Dark interiors: the front bedroom and the flooded cellar. Light: a flashlight on the cellar stairs makes the cellar dead hesitate.",
+            "zombies": "Four dormant in three groups: two sleepers on mattresses in the front bedroom (U1), one pinned under the coal chute debris in the flooded cellar (B1), one in the stove corner of the ruined kitchen (G3) by day and against the fallen fence in the yard (Y1) at dusk. Standard Handbook d6 waking; a woken group is Sprinters for the scene. The live page lists the groups and thresholds. City data: Baltimore has a recorded count of vacant building notices (DHCD 2024: under 13,000 citywide, 12,174 private-owned) and Broadway East is an Impact Investment Area. By day: the front-bedroom sleepers and the pinned zombies stay where they are in the dark, and the former squatter shelters in the stove corner of the kitchen. At dusk: the kitchen dead stirs and walks down the rubble to the fence. Dark interiors: the front bedroom, the flooded cellar and the shaded stove corner of the kitchen. Light: a flashlight on the cellar stairs makes the cellar dead hesitate.",
             "hazards": [
               "Rotten floor under the front window, in the kitchen near the broken wall, in the middle of the front bedroom and by the rear window: falling through is a Loud event and drops a character one storey (1d6).",
               "The stair has two missing treads and a hole beside it drops to the flooded cellar.",

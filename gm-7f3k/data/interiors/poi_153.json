@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T06:31:07+00:00",
+  "generated_at": "2026-12-03T15:33:51+00:00",
   "site_id": "poi_153",
   "title": "Boarded vacant rowhouse, Broadway East",
   "site": {
@@ -270,7 +270,7 @@
       {
         "id": "G3",
         "name": "Rear kitchen",
-        "scene_feature": "A gutted kitchen open to the sky at the back, where the rear wall has fallen out into a pile of brick and daylight pours over the broken floor.",
+        "scene_feature": "A gutted kitchen open to the sky at the back, where the rear wall has fallen out into a pile of brick and daylight pours over the broken floor; a man in work clothes sits in the shade of the stove corner.",
         "layout": {
           "x": 850,
           "y": 235,
@@ -620,7 +620,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T06:31:07+00:00",
+    "generated_at": "2026-12-03T15:33:51+00:00",
     "site_id": "poi_153",
     "title": "Boarded vacant rowhouse, Broadway East",
     "zones": [
@@ -944,8 +944,8 @@
         "id": "G3",
         "name": "Rear kitchen",
         "walk_order": 4,
-        "scene_feature": "A gutted kitchen open to the sky at the back, where the rear wall has fallen out into a pile of brick and daylight pours over the broken floor.",
-        "read_aloud": "Where the back wall should be there is only daylight. The rear of the house has fallen out in a slope of loose brick that runs down to a weedy yard, and sun lies across the floor like a spill. A cast-iron sink hangs by one pipe and a bare stove stands against the party wall, stripped of everything useful. A milk crate holds a camp pot and a roll of tape. The boards near the opening are dark and soft, and wind moves the weeds below. Everything seems to lean toward the open gap.",
+        "scene_feature": "A gutted kitchen open to the sky at the back, where the rear wall has fallen out into a pile of brick and daylight pours over the broken floor; a man in work clothes sits in the shade of the stove corner.",
+        "read_aloud": "Where the back wall should be there is only daylight. The rear of the house has fallen out in a slope of loose brick that runs down to a weedy yard, and sun lies across the floor like a spill. A cast-iron sink hangs by one pipe and a bare stove stands against the party wall, stripped of everything useful. In the shade of the stove corner, where what is left of the back room's floor still roofs the kitchen, a man in work clothes sits on the boards with his head bowed, very still. A milk crate holds a camp pot and a roll of tape. The boards near the opening are dark and soft, and wind moves the weeds below. Everything seems to lean toward the open gap.",
         "look_closer": [
           {
             "text": "A long slope of brick and weeds runs from the broken wall down to the yard.",
@@ -1014,9 +1014,46 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_153_Y1_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Hunched against the fallen fence in the weeds; rubble noise from the kitchen wakes him [Light canon 2026-12-03: by day sheltering in Rear kitchen (was in Back yard); out at dusk]",
+              "wake": [
+                {
+                  "from": "G3",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "U3",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "G2",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "Y1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
-            "Noticeable (1 on d6): brick rolling down the slope; heard in Y1.",
+            "Noticeable (1 on d6): brick rolling down the slope, or any scuffle in this room, wakes the man in the stove corner (zg_poi_153_Y1_1); heard in Y1.",
             "Loud: falling through the rotten boards to the cellar; heard in B1 and G2."
           ],
           "locks": [],
@@ -1025,7 +1062,8 @@
           "notes": [
             "The collapse is the squatters' real back door.",
             "The party can cross the rubble slowly without a roll if they take their time.",
-            "The rice is Lamont's; he will notice it gone."
+            "The rice is Lamont's; he will notice it gone.",
+            "The former squatter (zg_poi_153_Y1_1) sits in the stove corner by day, the only shade the open kitchen has; he came through the gap at the back on Day 6. From dusk he walks back down the rubble to the fence."
           ],
           "complication": "A loose brick slides from the pile and clacks down the slope into the yard.",
           "sources": [],
@@ -1062,7 +1100,7 @@
         "name": "Back yard",
         "walk_order": 5,
         "scene_feature": "A back yard of weeds waist-high, a collapsed fence, a slope of fallen brick against the rear of the house and a shopping cart on its side.",
-        "read_aloud": "A back yard gone entirely to weeds, waist-high and bright green against the gray brick. A shopping cart lies on its side filled with twisted pipe, and the fence at the far end has fallen flat. The back of the house rises above, a ragged hole in it where the kitchen wall slid out, and above that a rope with a knot every foot hangs from an upper window. Against the fallen fence, a man in work clothes sits very still with his head bowed, like someone waiting for a bus that stopped running. Flies work the air around him.",
+        "read_aloud": "A back yard gone entirely to weeds, waist-high and bright green against the gray brick. A shopping cart lies on its side filled with twisted pipe, and the fence at the far end has fallen flat. The back of the house rises above, a ragged hole in it where the kitchen wall slid out, and above that a rope with a knot every foot hangs from an upper window. Against the fallen fence the weeds are pressed flat in the shape of a man who has sat there for days, a dented lunch pail on its side beside the dent. Flies work the air over it.",
         "look_closer": [
           {
             "text": "A knotted rope hangs from an upper window and is tied off round a rusted bar.",
@@ -1089,7 +1127,7 @@
             }
           },
           {
-            "text": "The man by the fence wears work clothes, hands in his lap and head down.",
+            "text": "The weeds by the fence are flattened in a seated shape, with a dented lunch pail beside it.",
             "discoverable": {
               "id": "be_yard_figure",
               "player_text": "A man in work clothes sits hunched against the fallen fence under the weeds, hands in his lap.",
@@ -1126,40 +1164,9 @@
           }
         ],
         "gm_only": {
-          "groups": [
-            {
-              "id": "zg_poi_153_Y1_1",
-              "profile_id": "dormant",
-              "profile": "Dormant",
-              "count": 1,
-              "state": "dormant",
-              "phase": "dormant",
-              "ac": null,
-              "note": "Hunched against the fallen fence in the weeds; rubble noise from the kitchen wakes him",
-              "wake": [
-                {
-                  "from": "Y1",
-                  "level": "noticeable",
-                  "d6": 1,
-                  "via": "same zone"
-                },
-                {
-                  "from": "G3",
-                  "level": "extreme",
-                  "d6": 5,
-                  "via": "adjacent (extreme only)"
-                },
-                {
-                  "from": "U3",
-                  "level": "extreme",
-                  "d6": 5,
-                  "via": "adjacent (extreme only)"
-                }
-              ]
-            }
-          ],
+          "groups": [],
           "noise": [
-            "Noticeable (1 on d6): thrashing through the weeds or bringing down brick from G3.",
+            "By day the yard is empty: the former squatter (zg_poi_153_Y1_1) sits in the shade of the ruined kitchen (G3). From dusk he is back against the fence, and thrashing through the weeds or bringing down brick from G3 is Noticeable (1 on d6).",
             "Quiet: moving slowly along the rubble line."
           ],
           "locks": [],
@@ -1167,7 +1174,7 @@
           "survivor": null,
           "notes": [
             "The yard has no alley; it runs to a chain-link line and a vacant lot.",
-            "The man by the fence is a former squatter; he stays down unless the brick noise reaches him.",
+            "The former squatter (zg_poi_153_Y1_1; the id keeps his yard post) sits in the shade of the stove corner in the kitchen by day and goes back to the fence at dusk; he stays down unless the brick noise reaches him.",
             "The rope is the escape from U3 and a way up for a rescuer."
           ],
           "complication": "The cart's wheel ticks round in the breeze with a small dry click.",
@@ -1749,7 +1756,7 @@
             "He will trade the roof route for help with Tavon; he turns hostile if Tavon is threatened.",
             "The rope runs down to the yard and can be climbed up as well."
           ],
-          "complication": "The curtain lifts in a draught and shows, for a second, the whole yard and the hunched man at the fence.",
+          "complication": "The curtain lifts in a draught and shows, for a second, the whole yard and the flattened weeds by the fence.",
           "sources": [],
           "earshot_out": [
             {

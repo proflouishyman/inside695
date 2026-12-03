@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T06:31:07+00:00",
+  "generated_at": "2026-12-03T15:33:51+00:00",
   "site_id": "poi_151",
   "title": "Butchers Hill Italianate townhouse",
   "site": {
@@ -76,7 +76,7 @@
       {
         "id": "B2",
         "name": "Coal and wine cellar",
-        "scene_feature": "A vaulted brick cellar with a coal bin, a wine rack of dusty bottles, a sealed hatch to the yard and the cool smell of stone.",
+        "scene_feature": "A vaulted brick cellar with a coal bin, a man in a bathrobe sitting against it, a wine rack of dusty bottles, a sealed hatch to the yard and the cool smell of stone.",
         "layout": {
           "x": 310,
           "y": 90,
@@ -261,7 +261,7 @@
       {
         "id": "G3",
         "name": "Library",
-        "scene_feature": "A book-lined back parlor with a green-shaded lamp, a leather chair, a fireplace and a man with a double-barrelled shotgun across his knees.",
+        "scene_feature": "A book-lined back parlor with a green-shaded lamp, a leather chair, a fireplace, a man with a double-barrelled shotgun across his knees and, on the floor against the shelves, two people in running clothes sitting very still.",
         "layout": {
           "x": 850,
           "y": 235,
@@ -770,7 +770,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T06:31:07+00:00",
+    "generated_at": "2026-12-03T15:33:51+00:00",
     "site_id": "poi_151",
     "title": "Butchers Hill Italianate townhouse",
     "zones": [
@@ -779,7 +779,7 @@
         "name": "Marble stoop and front steps",
         "walk_order": 1,
         "scene_feature": "Tall marble steps climb to a high stoop and a paneled door under a carved hood, facing the park across the street.",
-        "read_aloud": "Seven marble steps climb the face of a tall brick house, each one dished by a century of boots. Above them a paneled door sits under a carved hood, and above that three storeys of narrow windows stretch up to a heavy cornice carried on scrolled brackets. Across the street the park begins in a long green fall of lawn and trees. Two people in running clothes lean against the iron rail, heads bowed and hands slack, as if they had stopped to catch their breath. A cloth is knotted round the bell pull beside the door.",
+        "read_aloud": "Seven marble steps climb the face of a tall brick house, each one dished by a century of boots. Above them a paneled door sits under a carved hood, and above that three storeys of narrow windows stretch up to a heavy cornice carried on scrolled brackets. Across the street the park begins in a long green fall of lawn and trees. Two scuffed patches in the dust at the foot of the iron rail, and a dropped water bottle, show where two joggers stopped to catch their breath and never left. A cloth is knotted round the bell pull beside the door.",
         "look_closer": [
           {
             "text": "The marble is scrubbed white along the middle of each step, as though someone sweeps it every morning.",
@@ -833,40 +833,9 @@
           }
         ],
         "gm_only": {
-          "groups": [
-            {
-              "id": "zg_poi_151_Y0_1",
-              "profile_id": "dormant",
-              "profile": "Dormant",
-              "count": 2,
-              "state": "dormant",
-              "phase": "dormant",
-              "ac": null,
-              "note": "Two park-goers in jogging clothes slumped against the stoop rail since Day 3; Lawrence fired once at one of them on Day 5",
-              "wake": [
-                {
-                  "from": "Y0",
-                  "level": "noticeable",
-                  "d6": 1,
-                  "via": "same zone"
-                },
-                {
-                  "from": "G1",
-                  "level": "loud",
-                  "d6": 3,
-                  "via": "earshot"
-                },
-                {
-                  "from": "G1",
-                  "level": "extreme",
-                  "d6": 5,
-                  "via": "adjacent (extreme only)"
-                }
-              ]
-            }
-          ],
+          "groups": [],
           "noise": [
-            "Loud (1-3 on d6): shouting, breaking glass or a slammed door wakes the two on the rail (earshot G1 to Y0).",
+            "By day the stoop is empty: the two park-goers (zg_poi_151_Y0_1) sit in the library (G3). From dusk they are back at the rail, and then shouting, breaking glass or a slammed door is Loud (1-3 on d6; earshot G1 to Y0) and wakes them.",
             "A soft knock is Quiet; the bell is tied."
           ],
           "locks": [],
@@ -874,7 +843,7 @@
           "survivor": null,
           "notes": [
             "The stoop is in view of the park's whole edge; anyone standing here is seen from across the street.",
-            "The two figures on the rail are the stoop group; the rear route (Y1, G4) never passes them.",
+            "The stoop group (zg_poi_151_Y0_1; the id keeps their stoop post) sits in the library by day and only their marks are on the rail; the rear route (Y1, G4) passes neither the stoop nor the library.",
             "Real-place note: marble steps, pressed brick and bracketed cornices are documented Butchers Hill / Patterson Park traditions; the household is invented."
           ],
           "complication": "A breeze lifts a strip of litter from the gutter and drags it across the street with a dry rasp.",
@@ -1146,8 +1115,8 @@
         "id": "G3",
         "name": "Library",
         "walk_order": 4,
-        "scene_feature": "A book-lined back parlor with a green-shaded lamp, a leather chair, a fireplace and a man with a double-barrelled shotgun across his knees.",
-        "read_aloud": "A book-lined back room with a green-shaded lamp that has long gone dark, a worn leather chair and a cold fireplace. Floor-to-ceiling shelves hold law reports in matching calf. A harbor chart of the Chesapeake hangs over the mantel, a pencil line running down the Bay. An old man in a cardigan sits in the leather chair with a double-barreled shotgun across his knees, its muzzle resting on the arm. He has been watching the door since you came into the hall, and he does not raise his voice.",
+        "scene_feature": "A book-lined back parlor with a green-shaded lamp, a leather chair, a fireplace, a man with a double-barrelled shotgun across his knees and, on the floor against the shelves, two people in running clothes sitting very still.",
+        "read_aloud": "A book-lined back room with a green-shaded lamp that has long gone dark, a worn leather chair and a cold fireplace. Floor-to-ceiling shelves hold law reports in matching calf. A harbor chart of the Chesapeake hangs over the mantel, a pencil line running down the Bay. An old man in a cardigan sits in the leather chair with a double-barreled shotgun across his knees, its muzzle resting on the arm. He has been watching the door since you came into the hall, and he does not raise his voice. Two people in running clothes sit on the floor against the shelves behind him, heads bowed and hands slack; he has not turned his head to them once.",
         "look_closer": [
           {
             "text": "The framed chart over the mantel has a pencil route marked down the Bay toward the open sea.",
@@ -1221,9 +1190,46 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_151_Y0_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 2,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Two park-goers in jogging clothes slumped against the stoop rail since Day 3; Lawrence fired once at one of them on Day 5 [Light canon 2026-12-03: by day sheltering in Library (was in Marble stoop and front steps); out at dusk]",
+              "wake": [
+                {
+                  "from": "G3",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "G1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "G2",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "G4",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
-            "Loud (1-3 on d6): a shot, raised voices or a struggle in the library carries to the hall and the stoop.",
+            "Loud (1-3 on d6): a shot, raised voices or a struggle in the library carries to the hall and wakes the two park-goers (zg_poi_151_Y0_1) sitting against the shelves.",
             "Talking calmly is Quiet."
           ],
           "locks": [],
@@ -1237,7 +1243,8 @@
           "notes": [
             "Lawrence Ashby: courtly, tired, armed; he holds the gun but will not shoot a calm stranger.",
             "He trades park intelligence and food for heart medicine for Constance.",
-            "If threatened he fires; the shot wakes the stoop group (Y0) at once."
+            "The two park-goers (zg_poi_151_Y0_1; the id keeps their stoop post) came in with Lawrence on Day 3 asking for water; he fired once at one of them on Day 5 and it did not stop, and he has kept the gun on the door since. At dusk they rise toward the front door and the stoop rail, and he will not stop them leaving.",
+            "If threatened he fires; the shot wakes the two park-goers in the room (zg_poi_151_Y0_1) at once."
           ],
           "complication": "His hand flexes on the stock as a board creaks overhead, and he speaks without turning his head.",
           "sources": [
@@ -1407,7 +1414,7 @@
         "name": "Rear yard",
         "walk_order": 6,
         "scene_feature": "A small walled brick yard with a trellis of dead roses, an iron privy-sink drain, a coal chute and a plank gate onto the service alley.",
-        "read_aloud": "A small walled brick yard behind the house, hemmed in by the backs of the neighbouring row. A trellis of dead roses clings to the wall, and a bucket of earth holds a single heavy tomato plant. A slanted iron hatch lies against the foundation, and a plank gate hangs half-open on a service alley. In the corner, a man in a bathrobe sits slumped against the bricks with his chin on his chest, one slipper off. The yard smells of damp soot and rot. Above you the rear windows of the house look down, two of them open a hand's width.",
+        "read_aloud": "A small walled brick yard behind the house, hemmed in by the backs of the neighbouring row. A trellis of dead roses clings to the wall, and a bucket of earth holds a single heavy tomato plant. A slanted iron hatch lies against the foundation, and a plank gate hangs half-open on a service alley. In the corner, a single slipper lies on its side beside a flattened patch of dust where someone sat against the bricks for days. The yard smells of damp soot and rot. Above you the rear windows of the house look down, two of them open a hand's width.",
         "look_closer": [
           {
             "text": "The tomato in the bucket is ripe and has been left untouched on the vine.",
@@ -1471,59 +1478,16 @@
           }
         ],
         "gm_only": {
-          "groups": [
-            {
-              "id": "zg_poi_151_Y1_1",
-              "profile_id": "dormant",
-              "profile": "Dormant",
-              "count": 1,
-              "state": "dormant",
-              "phase": "dormant",
-              "ac": null,
-              "note": "A neighbour from the row behind, sitting in the yard corner under the dead roses",
-              "wake": [
-                {
-                  "from": "Y1",
-                  "level": "noticeable",
-                  "d6": 1,
-                  "via": "same zone"
-                },
-                {
-                  "from": "B2",
-                  "level": "noticeable",
-                  "d6": 1,
-                  "via": "earshot"
-                },
-                {
-                  "from": "G4",
-                  "level": "noticeable",
-                  "d6": 1,
-                  "via": "earshot"
-                },
-                {
-                  "from": "B2",
-                  "level": "extreme",
-                  "d6": 5,
-                  "via": "adjacent (extreme only)"
-                },
-                {
-                  "from": "G4",
-                  "level": "extreme",
-                  "d6": 5,
-                  "via": "adjacent (extreme only)"
-                }
-              ]
-            }
-          ],
+          "groups": [],
           "noise": [
-            "Noticeable (1 on d6): working the gate chain or the hatch carelessly wakes the man in the corner.",
+            "By day the corner is empty: the man in the bathrobe (zg_poi_151_Y1_1) sits in the cellar (B2). From dusk he is back in the corner, and working the gate chain or the hatch carelessly wakes him (Noticeable, 1 on d6).",
             "Quiet: lifting the chain and setting it down."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "The neighbour in the corner is a dormant group; the alley is the next problem.",
+            "By day only the slipper marks the corner; the dormant neighbour (zg_poi_151_Y1_1) is in the cellar. The alley is the next problem.",
             "Windows of the rear bedroom (U4) overlook the yard; Theo can see anyone here.",
             "The cellar hatch is the quiet way in if oiled."
           ],
@@ -1681,8 +1645,8 @@
         "id": "B2",
         "name": "Coal and wine cellar",
         "walk_order": 8,
-        "scene_feature": "A vaulted brick cellar with a coal bin, a wine rack of dusty bottles, a sealed hatch to the yard and the cool smell of stone.",
-        "read_aloud": "A vaulted brick cellar, cool as stone and quiet as a church. A coal bin fills one corner, its sacks slumped and grey. A wooden rack of dusty bottles stands behind a lattice with a brass padlock, and glass carboys of water sit in the coldest corner, each marked with a grease-pencil date. A slanted iron hatch in the far wall lets a thread of daylight fall across the brick, and its bolt is rust-brown. The air smells of damp coal and old wine. Somewhere above, a faint step passes over the vaulting.",
+        "scene_feature": "A vaulted brick cellar with a coal bin, a man in a bathrobe sitting against it, a wine rack of dusty bottles, a sealed hatch to the yard and the cool smell of stone.",
+        "read_aloud": "A vaulted brick cellar, cool as stone and quiet as a church. A coal bin fills one corner, its sacks slumped and grey, and a man in a bathrobe sits against it with his chin on his chest, one slipper off. A wooden rack of dusty bottles stands behind a lattice with a brass padlock, and glass carboys of water sit in the coldest corner, each marked with a grease-pencil date. A slanted iron hatch in the far wall lets a thread of daylight fall across the brick, and its bolt is rust-brown. The air smells of damp coal and old wine. Somewhere above, a faint step passes over the vaulting.",
         "look_closer": [
           {
             "text": "The wine rack is locked behind a lattice, with a brass padlock on the door.",
@@ -1746,9 +1710,40 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_151_Y1_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "A neighbour from the row behind, sitting in the yard corner under the dead roses [Light canon 2026-12-03: by day sheltering in Coal and wine cellar (was in Rear yard); out at dusk]",
+              "wake": [
+                {
+                  "from": "B2",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "B1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "Y1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
-            "Noticeable (1 on d6): drawing the rusted bolt without oil is heard in the yard (earshot B2 to Y1).",
+            "Noticeable (1 on d6): drawing the rusted bolt without oil is heard in the yard (earshot B2 to Y1) and wakes the man by the coal bin.",
             "Quiet: oiled bolt and slow hands."
           ],
           "locks": [],
@@ -1757,7 +1752,8 @@
           "notes": [
             "The water carboys are the household's reserve; Dolores guards them.",
             "The lamp oil on the range shelf will quiet the bolt.",
-            "The cellar is the quietest approach to the rest of the house."
+            "The cellar is the quietest approach to the rest of the house.",
+            "The neighbour in the bathrobe (zg_poi_151_Y1_1; the id keeps his yard post) went down the coal chute on Day 6 and has sat by the bin since; from dusk he goes to the hatch and, if it is unbolted, out to the yard corner."
           ],
           "complication": "A carboy lid clicks as the cellar cools, loud as a dropped coin.",
           "sources": [
@@ -2114,7 +2110,7 @@
         "name": "Rear bedroom",
         "walk_order": 12,
         "scene_feature": "A rear bedroom with a high iron bed, a nursery rocking horse in the corner and two windows over a brick yard and the service alley.",
-        "read_aloud": "A rear bedroom with a high iron bed and a cedar chest at its foot, two windows over a brick yard and a service alley and a nursery rocking horse in the corner, its mane worn bald. Wool blankets are folded in stacks along one wall and a pitcher of water stands on the washstand. The late light is flat and grey on the walls. From the windows, the backs of the neighbouring row and the strip of alley are laid out below, with one slumped shape in the yard corner. The house is very quiet here.",
+        "read_aloud": "A rear bedroom with a high iron bed and a cedar chest at its foot, two windows over a brick yard and a service alley and a nursery rocking horse in the corner, its mane worn bald. Wool blankets are folded in stacks along one wall and a pitcher of water stands on the washstand. The late light is flat and grey on the walls. From the windows, the backs of the neighbouring row and the strip of alley are laid out below, with a single slipper lying in the yard corner. The house is very quiet here.",
         "look_closer": [
           {
             "text": "A cedar chest at the bed foot holds wool blankets and feather quilts.",

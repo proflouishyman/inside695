@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T06:31:07+00:00",
+  "generated_at": "2026-12-03T15:33:51+00:00",
   "site_id": "poi_150",
   "title": "McElderry Park corner-store rowhouse",
   "site": {
@@ -57,7 +57,7 @@
       {
         "id": "B2",
         "name": "Back cellar and bulkhead",
-        "scene_feature": "A damp back cellar with a cold furnace, a hot-water tank, a stack of cardboard bales and a slanted steel bulkhead door to the yard.",
+        "scene_feature": "A damp back cellar with a cold furnace, a hot-water tank, a stack of cardboard bales, two figures sitting still behind them and a slanted steel bulkhead door to the yard.",
         "layout": {
           "x": 310,
           "y": 90,
@@ -410,7 +410,7 @@
       {
         "id": "Y2",
         "name": "Alley",
-        "scene_feature": "A narrow alley behind the row, with garage doors, trash cans and two figures slumped against a wall under a rusting fire escape ladder.",
+        "scene_feature": "A narrow alley behind the row, with garage doors, trash cans and two dents in the dust under a rusting fire escape ladder.",
         "layout": {
           "x": 850,
           "y": 90,
@@ -724,7 +724,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T06:31:07+00:00",
+    "generated_at": "2026-12-03T15:33:51+00:00",
     "site_id": "poi_150",
     "title": "McElderry Park corner-store rowhouse",
     "zones": [
@@ -1578,8 +1578,8 @@
         "id": "Y2",
         "name": "Alley",
         "walk_order": 8,
-        "scene_feature": "A narrow alley behind the row, with garage doors, trash cans and two figures slumped against a wall under a rusting fire escape ladder.",
-        "read_aloud": "A narrow alley runs behind the row, floored with old cobbles gone to potholes. Garage doors with faded spray paint line one side, and overturned trash cans lie across the far mouth of the alley, bags torn open. Two figures lean against the wall beneath a rusting fire-escape ladder, a man in a delivery uniform and a woman with a grocery bag in her lap, heads down. Fresh wheel tracks have cut a groove through the dust to the plank gate of the yard, and a pair of bolt cutters lies abandoned by the fence.",
+        "scene_feature": "A narrow alley behind the row, with garage doors, trash cans and two dents in the dust under a rusting fire escape ladder.",
+        "read_aloud": "A narrow alley runs behind the row, floored with old cobbles gone to potholes. Garage doors with faded spray paint line one side, and overturned trash cans lie across the far mouth of the alley, bags torn open. Against the wall beneath a rusting fire-escape ladder lie two dents in the dust, a crushed grocery bag and a delivery-company cap, where a man and a woman sat for days. Fresh wheel tracks have cut a groove through the dust to the plank gate of the yard, and a pair of bolt cutters lies abandoned by the fence.",
         "look_closer": [
           {
             "text": "The trash cans lie in a line across the alley mouth, their bags torn.",
@@ -1621,50 +1621,19 @@
           }
         ],
         "gm_only": {
-          "groups": [
-            {
-              "id": "zg_poi_150_Y2_1",
-              "profile_id": "dormant",
-              "profile": "Dormant",
-              "count": 2,
-              "state": "dormant",
-              "phase": "dormant",
-              "ac": null,
-              "note": "Two former customers slumped against the alley wall",
-              "wake": [
-                {
-                  "from": "Y2",
-                  "level": "noticeable",
-                  "d6": 1,
-                  "via": "same zone"
-                },
-                {
-                  "from": "Y1",
-                  "level": "noticeable",
-                  "d6": 1,
-                  "via": "earshot"
-                },
-                {
-                  "from": "Y1",
-                  "level": "extreme",
-                  "d6": 5,
-                  "via": "adjacent (extreme only)"
-                }
-              ]
-            }
-          ],
+          "groups": [],
           "noise": [
-            "Noticeable: noise at the gate wakes the pair at the wall.",
+            "By day the alley is empty: the pair (zg_poi_150_Y2_1) shelter in the back cellar (B2). From dusk they are back at the wall, and noise at the gate wakes them (Noticeable).",
             "Quiet: stepping between the tracks."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "The two slumped figures are former customers; the delivery uniform and the grocery bag are texture.",
+            "The two are former customers; the delivery cap and the grocery bag are texture. By day they sit in the back cellar (B2) among the cardboard bales, and at dusk they push up the bulkhead and out into the alley.",
             "The looters' truck path comes up this alley at dusk."
           ],
-          "complication": "A rat runs between the trash cans and the pair at the wall do not stir.",
+          "complication": "A rat runs between the trash cans and stops at the two dents by the wall.",
           "sources": [
             "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)"
           ],
@@ -1799,11 +1768,11 @@
         "id": "B2",
         "name": "Back cellar and bulkhead",
         "walk_order": 10,
-        "scene_feature": "A damp back cellar with a cold furnace, a hot-water tank, a stack of cardboard bales and a slanted steel bulkhead door to the yard.",
-        "read_aloud": "A smaller back cellar, even damper than the front, with a cold iron furnace, a rusted hot-water tank and flattened cardboard bales piled against one wall. A workbench carries a pegboard of tools, a pry bar and a hand truck leaning beside it. In the back wall a slanted steel bulkhead rises to a square of grey daylight, barred on the inside with a length of pipe. The floor drain gurgles. Dry mouse droppings lie in the dust, and the cold air smells of rust and old coal.",
+        "scene_feature": "A damp back cellar with a cold furnace, a hot-water tank, a stack of cardboard bales, two figures sitting still behind them and a slanted steel bulkhead door to the yard.",
+        "read_aloud": "A smaller back cellar, even damper than the front, with a cold iron furnace, a rusted hot-water tank and flattened cardboard bales piled against one wall. Between the bales and the furnace two figures sit on the floor with their legs out in front of them, heads down, perfectly still. A workbench carries a pegboard of tools, a pry bar and a hand truck leaning beside it. In the back wall a slanted steel bulkhead rises to a square of grey daylight, held shut with a length of pipe that sits half out of its brackets. The floor drain gurgles. Dry mouse droppings lie in the dust, and the cold air smells of rust and old coal.",
         "look_closer": [
           {
-            "text": "The bulkhead door is barred with a length of pipe laid across the brackets.",
+            "text": "The bulkhead door is held shut with a length of pipe that sits half out of its brackets.",
             "discoverable": {
               "id": "mc_back_bulkhead",
               "player_text": "A slanted steel bulkhead door leads up to the back yard, barred on the inside with a length of pipe.",
@@ -1864,9 +1833,40 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_150_Y2_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 2,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Two former customers slumped against the alley wall [Light canon 2026-12-03: by day sheltering in Back cellar and bulkhead (was in Alley); out at dusk]",
+              "wake": [
+                {
+                  "from": "B2",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "B1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "Y1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
-            "Noticeable: the rusted bulkhead shrieks if lifted fast; it carries to Y1 and Y2.",
+            "Noticeable: the rusted bulkhead shrieks if lifted fast; it carries to Y1 and Y2 and wakes the pair sitting in this room (zg_poi_150_Y2_1).",
             "Quiet: lifting it an inch at a time."
           ],
           "locks": [],
@@ -1874,7 +1874,8 @@
           "survivor": null,
           "notes": [
             "The quiet entry for anyone who knows the bulkhead; Imani hides in the bale hollow when the looters come.",
-            "The hand truck cuts the cage stock into two trips."
+            "The hand truck cuts the cage stock into two trips.",
+            "The pair (zg_poi_150_Y2_1; the id keeps their alley post) came down the bulkhead on Day 3 and sit by the bales by day; from dusk they push the bulkhead up and climb out toward the alley."
           ],
           "complication": "The pipe across the bulkhead brackets rolls an inch and clanks.",
           "sources": [

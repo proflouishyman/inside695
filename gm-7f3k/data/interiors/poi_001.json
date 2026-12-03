@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T06:31:07+00:00",
+  "generated_at": "2026-12-03T15:33:51+00:00",
   "site_id": "poi_001",
   "title": "Johns Hopkins Hospital",
   "site": {
@@ -125,12 +125,83 @@
             "id": "personal_phones",
             "player_text": "Personal phones: missed messages, date and time, uneven connection.",
             "gm_note": "The city suffered a disaster; families may be outside or inside."
+          },
+          {
+            "id": "bag_marcellus_weatherly_phone",
+            "player_text": "A phone in the bag lights with a message: \"Marcellus, it's Ray. They're saying stay off the road and I'm saying it too. Call me from any phone you can find. Day 5, 7:42 a.m.\"",
+            "gm_note": "Sender: entry 1 of Marcellus's important-people list. Invented message; no outbreak cause."
+          },
+          {
+            "id": "bag_nico_petrakis_phone",
+            "player_text": "A phone in the bag lights with a message: \"Nico where ARE you? The landlady says the Avenue is shut and nobody is allowed in or out. Come to mine, I'll leave the porch light on. Day 4, 9:15 p.m.\"",
+            "gm_note": "Sender: entry 1 of Nico's important-people list. Invented message; no outbreak cause."
+          },
+          {
+            "id": "bag_marisol_vega_phone",
+            "player_text": "A phone in the bag lights with a message: \"Mija, stay where you are. Beto drove up from the Shore and he's here with me at the house. Eat something and call when you can. Day 6, 6:30 a.m.\"",
+            "gm_note": "Sender: entry 1 of Daniela's important-people list. Invented message; no outbreak cause."
+          },
+          {
+            "id": "bag_curtis_hollins_phone",
+            "player_text": "A phone in the bag lights with a message: \"Curtis, our girl is home from Morgan State and safe, and I am not going anywhere. Stay where they put you. Love, L. Day 5, 12:05 p.m.\"",
+            "gm_note": "Sender: entry 1 of Curtis's important-people list. Invented message; no outbreak cause."
+          },
+          {
+            "id": "bag_gwen_marshall_phone",
+            "player_text": "A phone in the bag lights with a message: \"Mom the buses stopped running and I'm at Aunt's in Belair-Edison. Do NOT try to drive in. Call me when you wake up. Day 4, 4:50 p.m.\"",
+            "gm_note": "Sender: entry 1 of Gwen's important-people list. Invented message; no outbreak cause."
+          },
+          {
+            "id": "bag_andre_pruitt_phone",
+            "player_text": "A phone in the bag lights with a message: \"Dre, the parents came and got every kid from the gym. Everyone's home. Stay put and I'll find you. Day 5, 10:20 a.m.\"",
+            "gm_note": "Sender: entry 1 of Andre's important-people list. Invented message; no outbreak cause."
+          },
+          {
+            "id": "bag_josie_calloway_phone",
+            "player_text": "A phone in the bag lights with a message: \"Josephine, come when you can. Pastor opened the church basement for the neighbours. Eat something, baby. Day 6, 8:10 a.m.\"",
+            "gm_note": "Sender: entry 1 of Josie's important-people list. Invented message; no outbreak cause."
           }
         ],
         "inventory": [
           {
-            "item": "personal bags (clothing, ID, keys, wallet, phone if appropriate)",
-            "qty": 6,
+            "item": "personal bag, Marcellus Weatherly: leather satchel with reading glasses, a jeweler's loupe, a roll of watchmaker's screwdrivers, a notebook with pawn-ticket stubs, wallet and ID, house keys; personal item: a brass pocket watch he was mid-repair on, stopped at ten past three",
+            "qty": 1,
+            "unit": "bag",
+            "provisional": true
+          },
+          {
+            "item": "personal bag, Nico Petrakis: canvas gig bag with a gimmicked deck of cards, a compact multitool, canvas work gloves, a crew pass for a downtown theater, wallet and ID, room keys; personal item: a bridge-size deck with one card signed by his sister, held shut with a rubber band",
+            "qty": 1,
+            "unit": "bag",
+            "provisional": true
+          },
+          {
+            "item": "personal bag, Daniela Vega: nylon duffel with kitchen clogs, a folded apron, a side towel, wallet and ID, house keys, a hunting licence card; personal item: a laminated photo of her uncle Beto holding up a whitetail rack",
+            "qty": 1,
+            "unit": "bag",
+            "provisional": true
+          },
+          {
+            "item": "personal bag, Curtis Hollins: gym bag with a security-officer uniform shirt, a hospital staff badge on a lanyard, a small flashlight, wallet and ID, house keys; personal item: a Marine Corps challenge coin worn smooth on one face",
+            "qty": 1,
+            "unit": "bag",
+            "provisional": true
+          },
+          {
+            "item": "personal bag, Gwen Marshall: canvas tote with a transit operator badge on a lanyard, a folded route timetable with her pencil notes, a steel thermos, wallet and ID, house keys; personal item: a small St. Christopher medal her daughter gave her",
+            "qty": 1,
+            "unit": "bag",
+            "provisional": true
+          },
+          {
+            "item": "personal bag, Andre Pruitt: duffel bag with hand wraps, a mouthguard, a cornerman's kit (gauze, adhesive tape, petroleum jelly), wallet and ID, gym keys; personal item: a pair of cracked red leather amateur gloves from his first fight",
+            "qty": 1,
+            "unit": "bag",
+            "provisional": true
+          },
+          {
+            "item": "personal bag, Josie Calloway: shoulder bag with folded sheet music, a choir set-list, a pocket tuning fork, wallet and ID, house keys; personal item: a hymn card with her grandmother's handwriting on the back",
+            "qty": 1,
             "unit": "bag",
             "provisional": true
           }
@@ -1199,7 +1270,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T06:31:07+00:00",
+    "generated_at": "2026-12-03T15:33:51+00:00",
     "site_id": "poi_001",
     "title": "Johns Hopkins Hospital",
     "zones": [
@@ -1541,12 +1612,12 @@
             }
           },
           {
-            "text": "The bags hold clothing, ID, keys and a wallet. Ordinary things only; no professional gear unless the GM approves it.",
+            "text": "Seven of the bags are tagged with the names of volunteers and hold that person's own things: clothes, ID, keys, a wallet, one personal item and a phone with a message from home. The GM reads the contents from the stock list; only the bags of the volunteers who actually wake matter.",
             "discoverable": null,
             "item": {
               "id": 6,
-              "name": "personal bags (clothing, ID, keys, wallet, phone if appropriate)",
-              "qty": 6,
+              "name": "personal bag, Marcellus Weatherly: leather satchel with reading glasses, a jeweler's loupe, a roll of watchmaker's screwdrivers, a notebook with pawn-ticket stubs, wallet and ID, house keys; personal item: a brass pocket watch he was mid-repair on, stopped at ten past three",
+              "qty": 1,
               "unit": "bag",
               "taken": 0
             },
@@ -1603,8 +1674,50 @@
           "inventory": [
             {
               "id": 6,
-              "name": "personal bags (clothing, ID, keys, wallet, phone if appropriate)",
-              "qty": 6,
+              "name": "personal bag, Marcellus Weatherly: leather satchel with reading glasses, a jeweler's loupe, a roll of watchmaker's screwdrivers, a notebook with pawn-ticket stubs, wallet and ID, house keys; personal item: a brass pocket watch he was mid-repair on, stopped at ten past three",
+              "qty": 1,
+              "unit": "bag",
+              "taken": 0
+            },
+            {
+              "id": 190,
+              "name": "personal bag, Nico Petrakis: canvas gig bag with a gimmicked deck of cards, a compact multitool, canvas work gloves, a crew pass for a downtown theater, wallet and ID, room keys; personal item: a bridge-size deck with one card signed by his sister, held shut with a rubber band",
+              "qty": 1,
+              "unit": "bag",
+              "taken": 0
+            },
+            {
+              "id": 191,
+              "name": "personal bag, Daniela Vega: nylon duffel with kitchen clogs, a folded apron, a side towel, wallet and ID, house keys, a hunting licence card; personal item: a laminated photo of her uncle Beto holding up a whitetail rack",
+              "qty": 1,
+              "unit": "bag",
+              "taken": 0
+            },
+            {
+              "id": 192,
+              "name": "personal bag, Curtis Hollins: gym bag with a security-officer uniform shirt, a hospital staff badge on a lanyard, a small flashlight, wallet and ID, house keys; personal item: a Marine Corps challenge coin worn smooth on one face",
+              "qty": 1,
+              "unit": "bag",
+              "taken": 0
+            },
+            {
+              "id": 193,
+              "name": "personal bag, Gwen Marshall: canvas tote with a transit operator badge on a lanyard, a folded route timetable with her pencil notes, a steel thermos, wallet and ID, house keys; personal item: a small St. Christopher medal her daughter gave her",
+              "qty": 1,
+              "unit": "bag",
+              "taken": 0
+            },
+            {
+              "id": 194,
+              "name": "personal bag, Andre Pruitt: duffel bag with hand wraps, a mouthguard, a cornerman's kit (gauze, adhesive tape, petroleum jelly), wallet and ID, gym keys; personal item: a pair of cracked red leather amateur gloves from his first fight",
+              "qty": 1,
+              "unit": "bag",
+              "taken": 0
+            },
+            {
+              "id": 195,
+              "name": "personal bag, Josie Calloway: shoulder bag with folded sheet music, a choir set-list, a pocket tuning fork, wallet and ID, house keys; personal item: a hymn card with her grandmother's handwriting on the back",
+              "qty": 1,
               "unit": "bag",
               "taken": 0
             }

@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-03T06:31:07+00:00",
+  "generated_at": "2026-12-03T15:33:51+00:00",
   "site_id": "poi_120",
   "title": "Highlandtown formstone rowhouse",
   "site": {
@@ -181,7 +181,7 @@
       {
         "id": "Y0",
         "name": "Marble steps and front stoop",
-        "scene_feature": "Three scrubbed white marble steps, a painted screen in the parlor window and a neighbour in a folding chair beside the door.",
+        "scene_feature": "Three scrubbed white marble steps, a painted screen in the parlor window and an empty folding chair beside the door.",
         "layout": {
           "x": 595,
           "y": 525,
@@ -254,7 +254,7 @@
       {
         "id": "G2",
         "name": "Dining room",
-        "scene_feature": "A narrow dining room with a table set for four and a plate with an untouched pierogi, a radio and Teresa Nowak at the table, awake.",
+        "scene_feature": "A narrow dining room with a table set for four and a plate with an untouched pierogi, a radio, Teresa Nowak at the table, awake, and an old man dozing under a blanket in the corner.",
         "layout": {
           "x": 850,
           "y": 380,
@@ -335,7 +335,7 @@
       {
         "id": "G4",
         "name": "Kitchen",
-        "scene_feature": "A galley kitchen with a gas range, a pot of cold soup, a pantry shelf of canned goods and a back door with three locks.",
+        "scene_feature": "A galley kitchen with a gas range, a pot of cold soup, a pantry shelf of canned goods, a back door with three locks and two figures sitting in the dark behind the shelf.",
         "layout": {
           "x": 595,
           "y": 235,
@@ -416,7 +416,7 @@
       {
         "id": "Y2",
         "name": "Alley",
-        "scene_feature": "A narrow brick-paved alley behind the row, garage doors and back gates, a trash can on its side and two figures slumped against a wall.",
+        "scene_feature": "A narrow brick-paved alley behind the row, garage doors and back gates, a trash can on its side and two hollows in the dust against a wall.",
         "layout": {
           "x": 595,
           "y": 90,
@@ -771,7 +771,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-03T06:31:07+00:00",
+    "generated_at": "2026-12-03T15:33:51+00:00",
     "site_id": "poi_120",
     "title": "Highlandtown formstone rowhouse",
     "zones": [
@@ -779,8 +779,8 @@
         "id": "Y0",
         "name": "Marble steps and front stoop",
         "walk_order": 1,
-        "scene_feature": "Three scrubbed white marble steps, a painted screen in the parlor window and a neighbour in a folding chair beside the door.",
-        "read_aloud": "Three white marble steps rise to a narrow front door, each one scrubbed so clean it nearly glows against the gray stone-look siding. In the parlor window a painted screen shows a red-roofed cottage beside a blue lake and a waterfall, cheerful as a postcard. A brass knocker shaped like a hand hangs at eye level. Beside the steps an old man sits in a folding lawn chair with a folded newspaper on his lap and his chin on his chest, facing the street as if he were enjoying the evening. He has not moved since you came into view.",
+        "scene_feature": "Three scrubbed white marble steps, a painted screen in the parlor window and an empty folding chair beside the door.",
+        "read_aloud": "Three white marble steps rise to a narrow front door, each one scrubbed so clean it nearly glows against the gray stone-look siding. In the parlor window a painted screen shows a red-roofed cottage beside a blue lake and a waterfall, cheerful as a postcard. A brass knocker shaped like a hand hangs at eye level. Beside the steps a folding lawn chair stands empty, facing the street, a folded newspaper on its seat and the cushion dented as though someone sits there every evening. Nothing else moves on the block.",
         "look_closer": [
           {
             "text": "The steps are real Baltimore marble, scrubbed daily by habit, each worn into a shallow dish in the middle.",
@@ -807,7 +807,7 @@
             }
           },
           {
-            "text": "The man in the chair is a neighbour; the newspaper is dated the second day.",
+            "text": "The chair is a neighbour's; the newspaper on its seat is dated the second day and the cushion is worn to the shape of a man.",
             "discoverable": {
               "id": "hl_steps_chair",
               "player_text": "A neighbour in a lawn chair sits beside the door with a newspaper folded in his lap and his chin on his chest.",
@@ -834,40 +834,9 @@
           }
         ],
         "gm_only": {
-          "groups": [
-            {
-              "id": "zg_poi_120_Y0_1",
-              "profile_id": "dormant",
-              "profile": "Dormant",
-              "count": 1,
-              "state": "dormant",
-              "phase": "dormant",
-              "ac": null,
-              "note": "Neighbour in a folding chair beside the front door; avoidable if the party uses the alley",
-              "wake": [
-                {
-                  "from": "Y0",
-                  "level": "noticeable",
-                  "d6": 1,
-                  "via": "same zone"
-                },
-                {
-                  "from": "G1",
-                  "level": "loud",
-                  "d6": 3,
-                  "via": "earshot"
-                },
-                {
-                  "from": "G1",
-                  "level": "extreme",
-                  "d6": 5,
-                  "via": "adjacent (extreme only)"
-                }
-              ]
-            }
-          ],
+          "groups": [],
           "noise": [
-            "Loud (1-3 on d6): breaking the parlor window or forcing the door is heard on the stoop (earshot G1 to Y0) and wakes Mr. Eddie.",
+            "Loud (1-3 on d6): breaking the parlor window or forcing the door is heard on the stoop (earshot G1 to Y0). By day the stoop is empty; from dusk Mr. Eddie is back in the chair and this wakes him.",
             "Knocking calmly is Quiet."
           ],
           "locks": [],
@@ -875,7 +844,7 @@
           "survivor": null,
           "notes": [
             "The stoop is in view of the whole block; anyone on the steps is seen by whatever is in the street.",
-            "Mr. Eddie (zg_poi_120_Y0_1) is avoidable: the alley route (Y2, Y1, G4) never touches the stoop.",
+            "By day Mr. Eddie (zg_poi_120_Y0_1; the id keeps his old stoop post) sits indoors in the dining room (G2), so the stoop is empty. At dusk he goes to the front door and, if it is opened, out to the chair. The alley route (Y2, Y1, G4) never touches the stoop but by day passes the two sitters indoors in G4.",
             "Real-place note: Formstone, marble steps and painted screens are documented Highlandtown traditions (see sources); the household and the man in the chair are invented."
           ],
           "complication": "A breeze lifts the newspaper's corner and flips a page with a soft dry snap.",
@@ -1011,8 +980,8 @@
         "id": "G2",
         "name": "Dining room",
         "walk_order": 3,
-        "scene_feature": "A narrow dining room with a table set for four and a plate with an untouched pierogi, a radio and Teresa Nowak at the table, awake.",
-        "read_aloud": "A narrow dining room with a table set for four. A woman in an apron sits at one end with a kitchen knife flat in her lap and a hand-crank radio hushed to a hiss. Three of the places have plates; the fourth, at the head, has a coffee cup filled to the brim and skinned over, a folded napkin, and a fork laid straight. She raises her head when you appear and says, flatly, that she has nothing to give you and that you should say who you are before you come one step closer.",
+        "scene_feature": "A narrow dining room with a table set for four and a plate with an untouched pierogi, a radio, Teresa Nowak at the table, awake, and an old man dozing under a blanket in the corner.",
+        "read_aloud": "A narrow dining room with a table set for four. A woman in an apron sits at one end with a kitchen knife flat in her lap and a hand-crank radio hushed to a hiss. Three of the places have plates; the fourth, at the head, has a coffee cup filled to the brim and skinned over, a folded napkin, and a fork laid straight. In the corner by the sideboard an old man in a cardigan sits under a crocheted blanket, a folded newspaper on his lap, chin on his chest. She raises her head when you appear and says, flatly, that she has nothing to give you and that you should say who you are before you come one step closer.",
         "look_closer": [
           {
             "text": "A full cup of coffee has been set for a man who is not in the chair.",
@@ -1086,10 +1055,48 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_120_Y0_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Neighbour in a folding chair beside the front door; avoidable if the party uses the alley [Light canon 2026-12-03: by day sheltering in Dining room (was in Marble steps and front stoop); out at dusk]",
+              "wake": [
+                {
+                  "from": "G2",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "G1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "G3",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "G4",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
             "Loud (1-3 on d6): a fight in G2 carries to the cellar bar (earshot G2 to B3) and wakes Pete.",
-            "Talk at conversational volume is Quiet."
+            "Talk at conversational volume is Quiet.",
+            "Noticeable (1 on d6): a raised voice or a scuffle in G2 wakes Mr. Eddie in the corner."
           ],
           "locks": [],
           "keys": [],
@@ -1102,7 +1109,8 @@
           "notes": [
             "Teresa Nowak: practical, tough, tired; defends her family. She will bargain: food and a safe night for insulin for Halina.",
             "If told the truth about Pete she goes still and quiet; if the party goes down the cellar stairs without asking, she turns hostile.",
-            "Do not play Teresa as a fool; she knows the cellar door is latched for a reason."
+            "Do not play Teresa as a fool; she knows the cellar door is latched for a reason.",
+            "Mr. Eddie (zg_poi_120_Y0_1), a neighbour, sits in the corner by the sideboard by day: Teresa let him in on Day 2, already sick, and keeps him under a blanket, calling him 'resting'. From dusk he stirs toward the front door and the stoop chair; the door is barred, so he leaves only if it is opened."
           ],
           "complication": "Her hand tightens on the knife as the radio crackles with a half-word, then dies to hiss.",
           "sources": [],
@@ -1223,8 +1231,8 @@
         "id": "G4",
         "name": "Kitchen",
         "walk_order": 5,
-        "scene_feature": "A galley kitchen with a gas range, a pot of cold soup, a pantry shelf of canned goods and a back door with three locks.",
-        "read_aloud": "A galley kitchen with a gas range that has gone cold and a sink full of rinsed jars. A pantry shelf runs along one wall, crowded with tinned tomatoes, a crock under a cloth, boxes of pasta and rows of preserves in old mayonnaise jars. A magnetic strip by the window holds a carving knife and a cleaver. The back door has a deadbolt, a chain and a broomstick braced under the knob. Through the window over the sink you see a brick-walled yard, tomato vines, and the plank gate to an alley.",
+        "scene_feature": "A galley kitchen with a gas range, a pot of cold soup, a pantry shelf of canned goods, a back door with three locks and two figures sitting in the dark behind the shelf.",
+        "read_aloud": "A galley kitchen with a gas range that has gone cold and a sink full of rinsed jars. A pantry shelf runs along one wall, crowded with tinned tomatoes, a crock under a cloth, boxes of pasta and rows of preserves in old mayonnaise jars. A magnetic strip by the window holds a carving knife and a cleaver. Behind the pantry shelf two figures in house clothes sit on the floor in the dark with their legs out in front of them, not moving. The back door has a deadbolt, a chain and a broomstick braced under the knob. Through the window over the sink you see a brick-walled yard, tomato vines, and the plank gate to an alley.",
         "look_closer": [
           {
             "text": "The pantry shelf has tinned tomatoes, sauerkraut, a crock of sausage and several boxes of pasta.",
@@ -1288,9 +1296,40 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_120_Y2_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 2,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Two former neighbours slumped against the alley wall [Light canon 2026-12-03: by day sheltering in Kitchen (was in Alley); out at dusk]",
+              "wake": [
+                {
+                  "from": "G4",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "G2",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "Y1",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
-            "Noticeable (1 on d6): working all three locks and the chain without care, heard in the yard and alley (earshot Y1 to Y2).",
+            "Noticeable (1 on d6): working all three locks and the chain without care wakes the two dormants behind the pantry shelf (zg_poi_120_Y2_1) and is heard in the yard (earshot Y1 to Y2).",
             "Quiet: slow, oiled movement."
           ],
           "locks": [],
@@ -1299,7 +1338,8 @@
           "notes": [
             "The pantry is the largest food stock in the house and Teresa's to share, not to loot.",
             "Gas ran out on Day 9; the stove is useless.",
-            "The back door is the quiet exit to the alley."
+            "The back door is the quiet exit to the alley.",
+            "By day the two former neighbours (zg_poi_120_Y2_1; the id keeps their alley post) sit behind the pantry shelf: they came in at the back door on Day 4 and Teresa shut the pocket doors on them. From dusk they drift back out through the yard to the garage wall of the alley, if the back door is opened."
           ],
           "complication": "A jar rolls on the shelf and clinks against its neighbour, ringing in the tiled quiet.",
           "sources": [],
@@ -1365,7 +1405,7 @@
           {
             "zone_id": "Y2",
             "zone": "Alley",
-            "text": "A dry scrape, as of cloth on brick, in the alley."
+            "text": "Wind pushing a can along the brick in the alley."
           }
         ],
         "exits": [
@@ -1425,8 +1465,8 @@
         "id": "Y2",
         "name": "Alley",
         "walk_order": 7,
-        "scene_feature": "A narrow brick-paved alley behind the row, garage doors and back gates, a trash can on its side and two figures slumped against a wall.",
-        "read_aloud": "A narrow brick-paved alley runs behind the whole row, lined with plank gates, back steps and the blank flanks of garages. Trash cans lie overturned and the smell of weeks of garbage hangs in the heat. Two figures in house clothes sit slumped against a garage wall a few yards along with their legs out in front of them, as though they had stopped to rest and never got up. Flies crawl over them without hurry. At one end a bar of daylight shows a cross street; at the other, a chain-link fence and a dumpster.",
+        "scene_feature": "A narrow brick-paved alley behind the row, garage doors and back gates, a trash can on its side and two hollows in the dust against a wall.",
+        "read_aloud": "A narrow brick-paved alley runs behind the whole row, lined with plank gates, back steps and the blank flanks of garages. Trash cans lie overturned and the smell of weeks of garbage hangs in the heat. Against a garage wall a few yards along, two shallow hollows in the dust and a pair of bedroom slippers show where two people sat with their legs out in front of them, as though they had stopped to rest and never got up. The flies have moved on. At one end a bar of daylight shows a cross street; at the other, a chain-link fence and a dumpster.",
         "look_closer": [
           {
             "text": "The cans were knocked over on the second day and never righted; there is nothing useful here.",
@@ -1468,50 +1508,19 @@
           }
         ],
         "gm_only": {
-          "groups": [
-            {
-              "id": "zg_poi_120_Y2_1",
-              "profile_id": "dormant",
-              "profile": "Dormant",
-              "count": 2,
-              "state": "dormant",
-              "phase": "dormant",
-              "ac": null,
-              "note": "Two former neighbours slumped against the alley wall",
-              "wake": [
-                {
-                  "from": "Y2",
-                  "level": "noticeable",
-                  "d6": 1,
-                  "via": "same zone"
-                },
-                {
-                  "from": "Y1",
-                  "level": "noticeable",
-                  "d6": 1,
-                  "via": "earshot"
-                },
-                {
-                  "from": "Y1",
-                  "level": "extreme",
-                  "d6": 5,
-                  "via": "adjacent (extreme only)"
-                }
-              ]
-            }
-          ],
+          "groups": [],
           "noise": [
-            "Noticeable (1 on d6): any shout or scuffle in the alley wakes the group (two dormants).",
+            "By day the alley is empty: the two dormants (zg_poi_120_Y2_1) shelter indoors in the kitchen (G4). From dusk they are back against the garage wall, and then any shout or scuffle in the alley is Noticeable (1 on d6) and wakes them.",
             "Alley noise carries to Y1 (earshot Y1 to Y2)."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "The alley is the quiet way in or out but the two sitters (zg_poi_120_Y2_1) are in it. Pete came in this way on Day 9.",
+            "By day the alley is the quiet way in or out: the two sitters (zg_poi_120_Y2_1) are indoors in G4 and only their hollows and slippers mark the wall. After dusk they are back in it. Pete came in this way on Day 9.",
             "Baltimore alleys run behind every row and give access to the back of every house in the block."
           ],
-          "complication": "A dry leaf skitters across the brick and strikes a can; one of the seated figures seems to turn its head.",
+          "complication": "A dry leaf skitters across the brick and strikes a can; the slippers by the wall are turned toward the Nowaks' gate.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [
@@ -2239,7 +2248,7 @@
         "name": "Rear bedroom and bath",
         "walk_order": 15,
         "scene_feature": "A back room with a clawfoot tub brim-full of stale water, stockpots lined along the wall and a window over the yard.",
-        "read_aloud": "A back room fitted as a bath and sickroom, a big clawfoot tub dominating it, brimming to the rim with water under a gray bed sheet. Stockpots and a stewing kettle stand in a line against the wall, each filled and covered with a plate. A window over the yard shows tomato vines, the plank gate, and the long brick alley beyond, where two figures sit against a garage wall. A towel hangs on a hook, a toothbrush stands in a glass, and the room has the heavy damp quiet of a place everyone has been careful with.",
+        "read_aloud": "A back room fitted as a bath and sickroom, a big clawfoot tub dominating it, brimming to the rim with water under a gray bed sheet. Stockpots and a stewing kettle stand in a line against the wall, each filled and covered with a plate. A window over the yard shows tomato vines, the plank gate, and the long brick alley beyond, empty in the heat. A towel hangs on a hook, a toothbrush stands in a glass, and the room has the heavy damp quiet of a place everyone has been careful with.",
         "look_closer": [
           {
             "text": "The tub and stockpots hold a household's water store, stale and needing a boil.",
@@ -2254,7 +2263,7 @@
             }
           },
           {
-            "text": "The back window overlooks the yard and the alley and the two seated shapes.",
+            "text": "The back window overlooks the yard and the alley, and at dusk the two seated shapes.",
             "discoverable": {
               "id": "hl_rear_window",
               "player_text": "From the window the yard and alley are visible, the two shapes against the wall.",
@@ -2291,7 +2300,7 @@
           "survivor": null,
           "notes": [
             "The household's water: 5 person-days.",
-            "Vantage over the alley: a look-out for the two sitters."
+            "Vantage over the alley: at dusk the two sitters (zg_poi_120_Y2_1) can be watched coming back out to the garage wall."
           ],
           "complication": "A slow drop falls from the faucet into the tub and a ring spreads across the sheet.",
           "sources": [],
