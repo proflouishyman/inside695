@@ -57,4 +57,24 @@
 .fp-ncircle { fill: var(--paper2); stroke: var(--ink); stroke-width: .12; }
 .fp-narrow { fill: var(--ink); }
 .fp-nt { font: 700 1.5px Georgia, serif; fill: var(--ink); }
+
+/* House sheets (ui_scale < 1): the house's walls stay heavy; neighbours are thin and pale; yards are open ground. */
+.fp-house .fp-room { stroke-width: .3; }
+.fp-house .fp-foot.own { stroke: #9c8a62; stroke-width: .09; }
+.fp-house .fp-leaf { stroke-width: .1; }
+.fp-house .fp-swing { stroke-dasharray: none; stroke-width: .05; }
+.fp-house .fp-foot.ctx { stroke: #b9a778; stroke-width: .09; }
+.fp-house .fp-street { stroke: #ebdfbb; }
+.fp-house .fp-zone.outdoor .fp-room { fill: #e9e1bb; stroke: var(--ink2); stroke-width: .12; stroke-dasharray: .5 .3; }
+.fp-house .fp-zone.neigh .fp-room { fill: #ece2c6; stroke: var(--ink2); stroke-width: .12; stroke-dasharray: .5 .3; }
+.fp-house .fp-zone.selected .fp-room { stroke-width: .45; }
+.fp-slideline { stroke: var(--ink); stroke-width: .12; }
+.fp-slidearrow { fill: none; stroke: var(--ink2); stroke-width: .07; }
+.fp-legh { fill: var(--ink2); font-family: "SF Mono", Menlo, monospace; letter-spacing: .08em; }
+.fp-legrow { fill: var(--ink); font-family: Georgia, serif; }
+.fp-legz { fill: var(--zb); font-family: "SF Mono", Menlo, monospace; font-weight: 700; }
+.fp-stripline { stroke: var(--grid5); stroke-width: .08; }
+.fp-leader { stroke: var(--ink2); stroke-width: .06; stroke-dasharray: .15 .12; }
+.fp-callcirc { fill: var(--paper2); stroke: var(--ink2); stroke-width: .08; }
+.callout.zb .fp-callcirc { fill: var(--zb); stroke: #fff4d6; }
 @media print { .fp-tabs { display: none; } .fp-body { border: 0; } .fp-svg { max-height: none; } }
