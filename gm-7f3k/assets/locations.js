@@ -192,6 +192,7 @@
     card.appendChild(h("p", "", sub + " · " + cur.category));
     card.appendChild(h("p", "hint", cur.brief));
     var row = h("p", "actions");
+    row.appendChild(link("Open table map", "table.html?site=" + encodeURIComponent(cur.id), "btn"));
     row.appendChild(link("Open the run sheet", "#" + cur.id, "btn"));
     if (cur.has_interior) {
       row.appendChild(link("Open the interior module" + (d.party.zone ? " at room " + d.party.zone : ""), "#" + cur.id + (d.party.zone ? "/" + d.party.zone : ""), "btn"));
@@ -272,6 +273,7 @@
     var toc = h("nav", "toc"); toc.setAttribute("aria-label", "Run sheet sections");
     data.locations.sections.forEach(function (x, i) { toc.appendChild(link((i + 1) + " " + x.title, "#" + s.id + "/sec-" + x.key, "")); });
     main.appendChild(toc);
+    var tmRow = h("p", "actions"); tmRow.appendChild(link("Open table map", "table.html?site=" + encodeURIComponent(s.id), "btn")); main.appendChild(tmRow);
     var P = s.prep.sections;
     // 1 At a glance
     var a = sec(main, "at_a_glance", 1, "At a glance", secStatus(s, "at_a_glance")), cols = h("div", "glance"), left = h("div"), mapBox = h("div", "locmap");
@@ -354,6 +356,7 @@
     if (s.has_interior) {
       if (P.interior) it.appendChild(para("", P.interior.note));
       var lk = h("p", "actions");
+      lk.appendChild(link("Open table map", "table.html?site=" + encodeURIComponent(s.id), "btn"));
       lk.appendChild(link("Open interior full-screen", "interior.html?site=" + encodeURIComponent(s.id), "btn"));
       lk.appendChild(link("Print room cards", "rooms.html?site=" + encodeURIComponent(s.id), "btn"));
       it.appendChild(lk);

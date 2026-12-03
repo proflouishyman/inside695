@@ -81,6 +81,7 @@
   function render(d) {
     document.title = d.title;
     document.getElementById("title").textContent = d.title;
+    document.getElementById("tablemap").href = "table.html?site=" + encodeURIComponent(d.site_id);
     document.getElementById("clock").textContent = "Day " + d.day + " · " + d.time_of_day;
     var by = {};
     d.zones.forEach(function (z) { by[z.id] = z; });

@@ -4,7 +4,7 @@
 // All text goes through textContent (never innerHTML).
 (function () {
   "use strict";
-  var SCHEMAS = { characters: "inside695.gm.characters/1", enclaves: "inside695.gm.enclaves/1", log: "inside695.gm.log/1", ward: "inside695.gm.ward/1", news: "inside695.gm.news/1", bestiary: "inside695.gm.bestiary/1", house_rules: "inside695.gm.house_rules/1", turns: "inside695.gm.turns/1" };
+  var SCHEMAS = { characters: "inside695.gm.characters/1", enclaves: "inside695.gm.enclaves/1", log: "inside695.gm.log/1", ward: "inside695.gm.ward/1", news: "inside695.gm.news/1", bestiary: "inside695.gm.bestiary/1", house_rules: "inside695.gm.house_rules/1", turns: "inside695.gm.turns/1", weather: "inside695.gm.weather/1" };
   var UNKNOWN = "—unknown—";
   var ATTRS = ["str", "dex", "con", "int", "wis", "cha"];
   var SAVES = ["physical", "evasion", "mental", "luck"];
@@ -134,6 +134,30 @@
     }), [1, 2, 3]));
   }
 
+  // Today card (weather.json, real Baltimore weather for the campaign date): conditions, sun, twilight, moon, a 3-day
+  // look-ahead and the hourly strip. An unloaded table shows a visible warning; a malformed export throws.
+  function clk(iso) { if (iso === null) return "none"; var m = /T(\d\d):(\d\d)/.exec(iso); need(m, "weather: bad time " + iso); var hh = +m[1]; return ((hh % 12) || 12) + ":" + m[2] + (hh < 12 ? " am" : " pm"); }
+  function weatherPanel(w) {
+    var p = panel("Today: Day " + w.day);
+    if (!w.loaded) { p.appendChild(h("p", "bad", "No weather loaded. Run tools/weather.py fetch && tools/weather.py load, then publish.")); return; }
+    var t = w.today;
+    need(t && t.day === w.day && typeof t.summary === "string" && Array.isArray(w.lookahead) && w.lookahead.length === 3 && Array.isArray(w.hours) && w.hours.length >= 23, "weather.json: today/lookahead/hours malformed");
+    p.appendChild(h("p", "lead", t.weekday + " " + t.date + " · " + t.summary));
+    p.appendChild(table(["Hi / lo", "Rain", "Wind / gust", "Cloud", "Sunrise", "Sunset", "Civil twilight", "Nautical twilight", "Moon", "Moonrise / set"], [[
+      Math.round(t.hi_f) + " / " + Math.round(t.lo_f) + " °F", t.precip_in.toFixed(2) + " in", Math.round(t.wind_mph) + " / " + Math.round(t.gust_mph) + " mph", t.cloud_pct + "%",
+      clk(t.sunrise), clk(t.sunset), clk(t.civil_dawn) + " to " + clk(t.civil_dusk), clk(t.nautical_dawn) + " to " + clk(t.nautical_dusk),
+      t.moon_phase + ", " + t.moon_illum_pct + "% lit", clk(t.moonrise) + " / " + clk(t.moonset)]]));
+    p.appendChild(h("h3", "", "Next 3 days"));
+    p.appendChild(table(["Day", "Date", "Summary", "Hi / lo °F", "Rain in", "Sunset", "Moon"], w.lookahead.map(function (d) {
+      return [String(d.day), d.weekday.slice(0, 3) + " " + d.date, d.summary, Math.round(d.hi_f) + " / " + Math.round(d.lo_f), d.precip_in.toFixed(2), clk(d.sunset), d.moon_phase + " " + d.moon_illum_pct + "%"];
+    }), [0, 4]));
+    p.appendChild(h("h3", "", "Hour by hour"));
+    p.appendChild(table(["Time", "°F", "Feels", "Sky", "Cloud %", "Rain in", "Wind / gust mph", "Humidity %"], w.hours.map(function (r) {
+      return [clk(r.time), String(Math.round(r.temp_f)), String(Math.round(r.apparent_f)), r.weather_text, String(Math.round(r.cloud_pct)), r.precip_in.toFixed(2), Math.round(r.wind_mph) + " / " + Math.round(r.wind_gust_mph), String(Math.round(r.humidity_pct))];
+    }), [1, 2, 4, 5, 7]));
+    p.appendChild(h("p", "hint", "Source: " + w.provenance.source + "; retrieved " + w.provenance.retrieved + "; sky by " + w.provenance.astro_method + ". Campaign day N = 2025-09-01 + N-1."));
+  }
+
   // House rules (gm/rules_config.json house_rules): each rule with its source. Shown on the dashboard and above the Bestiary.
   function houseRulesPanel(d) {
     var p = panel("House rules");
@@ -164,6 +188,8 @@
         "morale " + z.morale, "skill " + z.skill, "save " + z.save].filter(Boolean).join(" · ");
       card.appendChild(h("p", "lead", stat));
       card.appendChild(h("p", "", z.text));
+      need(typeof z.behaviour === "string" && z.behaviour, "bestiary: no behaviour note for " + z.id);
+      card.appendChild(h("p", "hint", "Behaviour: " + z.behaviour));
       grid.appendChild(card);
     });
     p.appendChild(grid);
@@ -172,6 +198,12 @@
   function dashboard(e, log, ward, newsEx, turnsEx) {
     var k = mainParty(ward).knowledge;
     setClock(ward, "party in " + k.party_location + " (" + zoneName(ward, k.site_id, k.party_location) + ")");
+
+    var here = panel("Current location");
+    here.appendChild(h("p", "lead", k.site_id + " · room " + k.party_location + " (" + zoneName(ward, k.site_id, k.party_location) + ")"));
+    var tm = h("a", "", "Open table map"); tm.href = "table.html?site=" + encodeURIComponent(k.site_id);
+    tm.style.cssText = "display:inline-block;background:var(--gm);color:#1a1200;font:700 1rem 'SF Mono',Menlo,monospace;padding:10px 18px;text-decoration:none";
+    here.appendChild(tm);
 
     var pc = panel("Outside clocks (0–" + CLOCK_MAX + ")", true);
     Object.keys(e.external.clocks).forEach(function (name) {
@@ -399,13 +431,13 @@
 
   // ---------------- boot ----------------
   var page = document.body.getAttribute("data-page");
-  var jobs = { index: ["enclaves", "log", "ward", "news", "turns", "bestiary", "house_rules"], characters: ["characters", "ward"] }[page];
+  var jobs = { index: ["enclaves", "log", "ward", "news", "turns", "bestiary", "house_rules", "weather"], characters: ["characters", "ward"] }[page];
   if (!jobs) { fail("unknown page " + page); return; }
   Promise.all(jobs.map(getJSON)).then(function (r) {
     var by = {};
     jobs.forEach(function (n, i) { by[n] = r[i]; });
     need(Array.isArray(by.ward.sites) && Array.isArray(by.ward.parties), "ward.json: sites/parties missing");
-    if (page === "index") { validateEnclaves(by.enclaves); need(Array.isArray(by.log.events) && Array.isArray(by.log.rolls), "log.json: events/rolls missing"); need(Array.isArray(by.turns.enclave_months) && Array.isArray(by.turns.outside_weeks) && Array.isArray(by.turns.clock_history), "turns.json: enclave_months/outside_weeks/clock_history missing"); dashboard(by.enclaves, by.log, by.ward, by.news, by.turns); need(Array.isArray(by.bestiary.profiles), "bestiary.json: profiles missing"); bestiaryPanel(by.bestiary); need(Array.isArray(by.house_rules.rules), "house_rules.json: rules missing"); houseRulesPanel(by.house_rules); }
+    if (page === "index") { validateEnclaves(by.enclaves); need(Array.isArray(by.log.events) && Array.isArray(by.log.rolls), "log.json: events/rolls missing"); need(Array.isArray(by.turns.enclave_months) && Array.isArray(by.turns.outside_weeks) && Array.isArray(by.turns.clock_history), "turns.json: enclave_months/outside_weeks/clock_history missing"); weatherPanel(by.weather); dashboard(by.enclaves, by.log, by.ward, by.news, by.turns); need(Array.isArray(by.bestiary.profiles), "bestiary.json: profiles missing"); bestiaryPanel(by.bestiary); need(Array.isArray(by.house_rules.rules), "house_rules.json: rules missing"); houseRulesPanel(by.house_rules); }
     else if (page === "characters") { need(Array.isArray(by.characters.characters), "characters.json: characters missing"); return Portrait.load("../data/portraits.json").then(function (p) { portraits = p; characters(by.characters, by.ward); }); }
     else fail("unknown page " + page);
   }).catch(function (e) { fail(e.message); });

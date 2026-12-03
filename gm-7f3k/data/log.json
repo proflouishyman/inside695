@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.log/1",
-  "generated_at": "2026-12-03T01:47:18+00:00",
+  "generated_at": "2026-12-03T03:52:32+00:00",
   "events": [
     {
       "id": 1,
@@ -39158,6 +39158,4237 @@
       "party": null,
       "site_id": "poi_172",
       "legacy_line": null
+    },
+    {
+      "id": 1333,
+      "ts": "2026-12-03T02:52:41+00:00",
+      "day": 14,
+      "cmd": "add_pregens",
+      "args": {
+        "file": "gm/pregens_magician.json",
+        "ids": [
+          "nico_petrakis"
+        ]
+      },
+      "before": null,
+      "after": {
+        "nico_petrakis": 2
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1334,
+      "ts": "2026-12-03T02:52:41+00:00",
+      "day": 14,
+      "cmd": "set_identities",
+      "args": {
+        "count": 1,
+        "source": "manager default, changeable by Louis or the player"
+      },
+      "before": {
+        "nico_petrakis": {
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        }
+      },
+      "after": {
+        "nico_petrakis": {
+          "gender": "man",
+          "pronouns": "he/him",
+          "race_ethnicity": "white (Greek American)",
+          "appearance": null
+        }
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1335,
+      "ts": "2026-12-03T02:52:56+00:00",
+      "day": 14,
+      "cmd": "fix_pregen",
+      "args": {
+        "id": "nico_petrakis",
+        "why": "manager ruling: age 30, white, cash-strapped hook; skill fix"
+      },
+      "before": {
+        "age": 36,
+        "skills": {
+          "Exert": 0,
+          "Fix": 0,
+          "Notice": 0,
+          "Perform": 0,
+          "Sneak": 0,
+          "Talk": 0
+        },
+        "race_ethnicity": "white (Greek American)"
+      },
+      "after": {
+        "age": 36,
+        "skills": {
+          "Exert": 0,
+          "Fix": 0,
+          "Notice": 0,
+          "Perform": 0,
+          "Sneak": 0,
+          "Talk": 0
+        },
+        "race_ethnicity": "white"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1336,
+      "ts": "2026-12-03T02:53:02+00:00",
+      "day": 14,
+      "cmd": "fix_pregen",
+      "args": {
+        "id": "nico_petrakis",
+        "why": "manager ruling: age 30, white, cash-strapped hook; skill fix"
+      },
+      "before": {
+        "age": 36,
+        "skills": {
+          "Exert": 0,
+          "Fix": 0,
+          "Notice": 0,
+          "Perform": 0,
+          "Sneak": 0,
+          "Talk": 0
+        },
+        "race_ethnicity": "white"
+      },
+      "after": {
+        "age": 30,
+        "skills": {
+          "Fix": 0,
+          "Notice": 0,
+          "Perform": 1,
+          "Sneak": 0,
+          "Talk": 0
+        },
+        "race_ethnicity": "white"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1337,
+      "ts": "2026-12-03T02:54:25+00:00",
+      "day": 14,
+      "cmd": "set_art",
+      "args": {
+        "kind": "character",
+        "ref_id": "nico_petrakis",
+        "image_size": [
+          1024,
+          1024
+        ]
+      },
+      "before": null,
+      "after": {
+        "path": "site/assets/img/portraits/nico_petrakis.jpg",
+        "meta": {
+          "model": "black-forest-labs/FLUX.1-schnell",
+          "revision": "741f7c3ce8b383c54771c7003378a50191e9efe9",
+          "seed": 6951,
+          "steps": 4,
+          "quantize": 8,
+          "mflux_version": "0.24.0",
+          "prompt_sha256": "28b88ec84647170534a9af1e1330002c7e6e654970f03664a0c6d125abafce1b",
+          "label": "AI-generated illustration",
+          "source_png": "previews/art/portraits/nico_petrakis_s1.png"
+        }
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1338,
+      "ts": "2026-12-03T02:54:59+00:00",
+      "day": 14,
+      "cmd": "fix_pregen",
+      "args": {
+        "id": "nico_petrakis",
+        "why": "manager ruling: age 30, white, cash-strapped hook; skill fix"
+      },
+      "before": {
+        "age": 30,
+        "skills": {
+          "Fix": 0,
+          "Notice": 0,
+          "Perform": 1,
+          "Sneak": 0,
+          "Talk": 0
+        },
+        "race_ethnicity": "white"
+      },
+      "after": {
+        "age": 30,
+        "skills": {
+          "Fix": 0,
+          "Notice": 0,
+          "Perform": 1,
+          "Sneak": 0,
+          "Talk": 0
+        },
+        "race_ethnicity": "white"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1339,
+      "ts": "2026-12-03T03:06:03+00:00",
+      "day": 14,
+      "cmd": "weather_load",
+      "args": {
+        "file": "data/weather/raw/archive_2025-09-01_2026-12-02_2026-12-03T030603Z.json"
+      },
+      "before": null,
+      "after": {
+        "days": 457,
+        "hours": 10969,
+        "first": "2025-09-01",
+        "last": "2026-12-01",
+        "retrieved": "2026-12-03T03:06:03+00:00",
+        "raw_sha256": "77bc732b96aa0f100fe5f76744cf2516a4fec5f20eda08d1e426c68e91314eed"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1340,
+      "ts": "2026-12-03T03:06:13+00:00",
+      "day": 14,
+      "cmd": "weather_load",
+      "args": {
+        "file": "data/weather/raw/archive_2025-09-01_2026-12-02_2026-12-03T030603Z.json"
+      },
+      "before": null,
+      "after": {
+        "days": 457,
+        "hours": 10969,
+        "first": "2025-09-01",
+        "last": "2026-12-01",
+        "retrieved": "2026-12-03T03:06:03+00:00",
+        "raw_sha256": "77bc732b96aa0f100fe5f76744cf2516a4fec5f20eda08d1e426c68e91314eed"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1341,
+      "ts": "2026-12-03T03:09:47+00:00",
+      "day": 14,
+      "cmd": "import_house_tables",
+      "args": {
+        "file": "gm/house_tables.json",
+        "sha256": "f96e5156dec48abf9296dd05ca8e6123d11a23e63c503cdb33e51775d98a5099",
+        "tables": [
+          "types",
+          "looted",
+          "states",
+          "households",
+          "first_names",
+          "surnames",
+          "loot",
+          "traps",
+          "trap_chance",
+          "dog",
+          "survivor",
+          "hooks",
+          "dressing",
+          "room_read",
+          "room_filler",
+          "exit_text",
+          "lead_cats",
+          "nearby_words",
+          "zone_w",
+          "layouts"
+        ],
+        "layouts": {
+          "rh2": 30,
+          "rh3": 30,
+          "end": 30,
+          "apt": 30,
+          "store": 30,
+          "rehab": 30
+        }
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1342,
+      "ts": "2026-12-03T03:10:07+00:00",
+      "day": 14,
+      "cmd": "import_house_tables",
+      "args": {
+        "file": "gm/house_tables.json",
+        "sha256": "c4a4347040277c77da03c3587bb82a08b09632ccdec8f7c235fa2565e9d65e4b",
+        "tables": [
+          "types",
+          "looted",
+          "states",
+          "households",
+          "first_names",
+          "surnames",
+          "loot",
+          "traps",
+          "trap_chance",
+          "dog",
+          "survivor",
+          "hooks",
+          "dressing",
+          "room_read",
+          "room_filler",
+          "exit_text",
+          "lead_cats",
+          "nearby_words",
+          "zone_w",
+          "layouts"
+        ],
+        "layouts": {
+          "rh2": 30,
+          "rh3": 30,
+          "end": 30,
+          "apt": 30,
+          "store": 30,
+          "rehab": 30
+        }
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1343,
+      "ts": "2026-12-03T03:10:14+00:00",
+      "day": 14,
+      "cmd": "import_house_tables",
+      "args": {
+        "file": "gm/house_tables.json",
+        "sha256": "8e6f458139ee9a32e0afe48c6affb598e9210d3faeedcf194b6f9f3c8c5768e0",
+        "tables": [
+          "types",
+          "looted",
+          "states",
+          "households",
+          "first_names",
+          "surnames",
+          "loot",
+          "traps",
+          "trap_chance",
+          "dog",
+          "survivor",
+          "hooks",
+          "dressing",
+          "room_read",
+          "room_filler",
+          "exit_text",
+          "lead_cats",
+          "nearby_words",
+          "zone_w",
+          "layouts"
+        ],
+        "layouts": {
+          "rh2": 30,
+          "rh3": 30,
+          "end": 30,
+          "apt": 30,
+          "store": 30,
+          "rehab": 30
+        }
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1344,
+      "ts": "2026-12-03T03:14:15+00:00",
+      "day": 14,
+      "cmd": "import_house_tables",
+      "args": {
+        "file": "gm/house_tables.json",
+        "sha256": "05fa3720b2577a12c0321e64ce17df7c3bed7b00c28952dcbf44788f785bc1b1",
+        "tables": [
+          "types",
+          "looted",
+          "states",
+          "households",
+          "first_names",
+          "surnames",
+          "loot",
+          "traps",
+          "trap_chance",
+          "dog",
+          "survivor",
+          "hooks",
+          "dressing",
+          "room_read",
+          "room_filler",
+          "exit_text",
+          "lead_cats",
+          "nearby_words",
+          "zone_w",
+          "layouts"
+        ],
+        "layouts": {
+          "rh2": 30,
+          "rh3": 30,
+          "end": 30,
+          "apt": 30,
+          "store": 30,
+          "rehab": 30
+        }
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1345,
+      "ts": "2026-12-03T03:15:25+00:00",
+      "day": 14,
+      "cmd": "set_calendar_anchor",
+      "args": {
+        "anchor": {
+          "day": 14,
+          "weekday": "Sunday",
+          "season": "mid September 2025 (autumn)",
+          "exact_date": "2025-09-14"
+        }
+      },
+      "before": {
+        "day": 14,
+        "weekday": "Monday",
+        "season": "early September start proposed",
+        "exact_date": null
+      },
+      "after": {
+        "day": 14,
+        "weekday": "Sunday",
+        "season": "mid September 2025 (autumn)",
+        "exact_date": "2025-09-14"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1346,
+      "ts": "2026-12-03T03:15:55+00:00",
+      "day": 14,
+      "cmd": "import_house_tables",
+      "args": {
+        "file": "gm/house_tables.json",
+        "sha256": "cb543965d6983c6ecdf6745cbdfce09fd92bf62ba0be54b580977cc301f2d62e",
+        "tables": [
+          "types",
+          "looted",
+          "states",
+          "households",
+          "first_names",
+          "surnames",
+          "loot",
+          "traps",
+          "trap_chance",
+          "dog",
+          "survivor",
+          "hooks",
+          "dressing",
+          "room_read",
+          "room_filler",
+          "exit_text",
+          "lead_cats",
+          "nearby_words",
+          "zone_w",
+          "layouts"
+        ],
+        "layouts": {
+          "rh2": 30,
+          "rh3": 30,
+          "end": 30,
+          "apt": 30,
+          "store": 30,
+          "rehab": 30
+        }
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1347,
+      "ts": "2026-12-03T03:26:16+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_003_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_003",
+      "legacy_line": null
+    },
+    {
+      "id": 1348,
+      "ts": "2026-12-03T03:26:16+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_004_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_004",
+      "legacy_line": null
+    },
+    {
+      "id": 1349,
+      "ts": "2026-12-03T03:26:16+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_005_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_005",
+      "legacy_line": null
+    },
+    {
+      "id": 1350,
+      "ts": "2026-12-03T03:26:16+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_006_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_006",
+      "legacy_line": null
+    },
+    {
+      "id": 1351,
+      "ts": "2026-12-03T03:26:16+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_007_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_007",
+      "legacy_line": null
+    },
+    {
+      "id": 1352,
+      "ts": "2026-12-03T03:26:16+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_008_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_008",
+      "legacy_line": null
+    },
+    {
+      "id": 1353,
+      "ts": "2026-12-03T03:26:16+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_009_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_009",
+      "legacy_line": null
+    },
+    {
+      "id": 1354,
+      "ts": "2026-12-03T03:26:16+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_011_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_011",
+      "legacy_line": null
+    },
+    {
+      "id": 1355,
+      "ts": "2026-12-03T03:26:16+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_012_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_012",
+      "legacy_line": null
+    },
+    {
+      "id": 1356,
+      "ts": "2026-12-03T03:26:16+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_013_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_013",
+      "legacy_line": null
+    },
+    {
+      "id": 1357,
+      "ts": "2026-12-03T03:26:16+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_014_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_014",
+      "legacy_line": null
+    },
+    {
+      "id": 1358,
+      "ts": "2026-12-03T03:26:16+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_015_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_015",
+      "legacy_line": null
+    },
+    {
+      "id": 1359,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_016_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_016",
+      "legacy_line": null
+    },
+    {
+      "id": 1360,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_017_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_017",
+      "legacy_line": null
+    },
+    {
+      "id": 1361,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_018_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_018",
+      "legacy_line": null
+    },
+    {
+      "id": 1362,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_019_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_019",
+      "legacy_line": null
+    },
+    {
+      "id": 1363,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_020_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_020",
+      "legacy_line": null
+    },
+    {
+      "id": 1364,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_021_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_021",
+      "legacy_line": null
+    },
+    {
+      "id": 1365,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_022_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_022",
+      "legacy_line": null
+    },
+    {
+      "id": 1366,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_025_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_025",
+      "legacy_line": null
+    },
+    {
+      "id": 1367,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_027_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_027",
+      "legacy_line": null
+    },
+    {
+      "id": 1368,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_028_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_028",
+      "legacy_line": null
+    },
+    {
+      "id": 1369,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_029_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_029",
+      "legacy_line": null
+    },
+    {
+      "id": 1370,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_030_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_030",
+      "legacy_line": null
+    },
+    {
+      "id": 1371,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_031_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_031",
+      "legacy_line": null
+    },
+    {
+      "id": 1372,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_032_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_032",
+      "legacy_line": null
+    },
+    {
+      "id": 1373,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_033_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_033",
+      "legacy_line": null
+    },
+    {
+      "id": 1374,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_034_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_034",
+      "legacy_line": null
+    },
+    {
+      "id": 1375,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_035_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_035",
+      "legacy_line": null
+    },
+    {
+      "id": 1376,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_037_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_037",
+      "legacy_line": null
+    },
+    {
+      "id": 1377,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_038_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_038",
+      "legacy_line": null
+    },
+    {
+      "id": 1378,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_039_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_039",
+      "legacy_line": null
+    },
+    {
+      "id": 1379,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_040_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_040",
+      "legacy_line": null
+    },
+    {
+      "id": 1380,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_041_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_041",
+      "legacy_line": null
+    },
+    {
+      "id": 1381,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_042_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_042",
+      "legacy_line": null
+    },
+    {
+      "id": 1382,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_043_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_043",
+      "legacy_line": null
+    },
+    {
+      "id": 1383,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_045_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_045",
+      "legacy_line": null
+    },
+    {
+      "id": 1384,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_048_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_048",
+      "legacy_line": null
+    },
+    {
+      "id": 1385,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_050_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_050",
+      "legacy_line": null
+    },
+    {
+      "id": 1386,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_051_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_051",
+      "legacy_line": null
+    },
+    {
+      "id": 1387,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_052_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_052",
+      "legacy_line": null
+    },
+    {
+      "id": 1388,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_053_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_053",
+      "legacy_line": null
+    },
+    {
+      "id": 1389,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_054_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_054",
+      "legacy_line": null
+    },
+    {
+      "id": 1390,
+      "ts": "2026-12-03T03:26:17+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_055_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_055",
+      "legacy_line": null
+    },
+    {
+      "id": 1391,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_056_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_056",
+      "legacy_line": null
+    },
+    {
+      "id": 1392,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_057_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_057",
+      "legacy_line": null
+    },
+    {
+      "id": 1393,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_058_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_058",
+      "legacy_line": null
+    },
+    {
+      "id": 1394,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_059_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_059",
+      "legacy_line": null
+    },
+    {
+      "id": 1395,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_061_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_061",
+      "legacy_line": null
+    },
+    {
+      "id": 1396,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_062_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_062",
+      "legacy_line": null
+    },
+    {
+      "id": 1397,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_063_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_063",
+      "legacy_line": null
+    },
+    {
+      "id": 1398,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_064_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_064",
+      "legacy_line": null
+    },
+    {
+      "id": 1399,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_065_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_065",
+      "legacy_line": null
+    },
+    {
+      "id": 1400,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_066_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_066",
+      "legacy_line": null
+    },
+    {
+      "id": 1401,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_067_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_067",
+      "legacy_line": null
+    },
+    {
+      "id": 1402,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_068_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_068",
+      "legacy_line": null
+    },
+    {
+      "id": 1403,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_069_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_069",
+      "legacy_line": null
+    },
+    {
+      "id": 1404,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_070_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_070",
+      "legacy_line": null
+    },
+    {
+      "id": 1405,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_071_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_071",
+      "legacy_line": null
+    },
+    {
+      "id": 1406,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_072_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_072",
+      "legacy_line": null
+    },
+    {
+      "id": 1407,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_073_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_073",
+      "legacy_line": null
+    },
+    {
+      "id": 1408,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_074_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_074",
+      "legacy_line": null
+    },
+    {
+      "id": 1409,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_078_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_078",
+      "legacy_line": null
+    },
+    {
+      "id": 1410,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_079_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_079",
+      "legacy_line": null
+    },
+    {
+      "id": 1411,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_080_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_080",
+      "legacy_line": null
+    },
+    {
+      "id": 1412,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_081_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_081",
+      "legacy_line": null
+    },
+    {
+      "id": 1413,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_083_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_083",
+      "legacy_line": null
+    },
+    {
+      "id": 1414,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_085_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_085",
+      "legacy_line": null
+    },
+    {
+      "id": 1415,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_087_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_087",
+      "legacy_line": null
+    },
+    {
+      "id": 1416,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_088_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_088",
+      "legacy_line": null
+    },
+    {
+      "id": 1417,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_092_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_092",
+      "legacy_line": null
+    },
+    {
+      "id": 1418,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_093_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_093",
+      "legacy_line": null
+    },
+    {
+      "id": 1419,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_094_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_094",
+      "legacy_line": null
+    },
+    {
+      "id": 1420,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_095_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_095",
+      "legacy_line": null
+    },
+    {
+      "id": 1421,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_096_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_096",
+      "legacy_line": null
+    },
+    {
+      "id": 1422,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_097_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_097",
+      "legacy_line": null
+    },
+    {
+      "id": 1423,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_098_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_098",
+      "legacy_line": null
+    },
+    {
+      "id": 1424,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_100_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_100",
+      "legacy_line": null
+    },
+    {
+      "id": 1425,
+      "ts": "2026-12-03T03:26:18+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_101_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_101",
+      "legacy_line": null
+    },
+    {
+      "id": 1426,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_104_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_104",
+      "legacy_line": null
+    },
+    {
+      "id": 1427,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_105_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_105",
+      "legacy_line": null
+    },
+    {
+      "id": 1428,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_106_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_106",
+      "legacy_line": null
+    },
+    {
+      "id": 1429,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_107_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_107",
+      "legacy_line": null
+    },
+    {
+      "id": 1430,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_108_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_108",
+      "legacy_line": null
+    },
+    {
+      "id": 1431,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_109_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_109",
+      "legacy_line": null
+    },
+    {
+      "id": 1432,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_110_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_110",
+      "legacy_line": null
+    },
+    {
+      "id": 1433,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_111_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_111",
+      "legacy_line": null
+    },
+    {
+      "id": 1434,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_113_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_113",
+      "legacy_line": null
+    },
+    {
+      "id": 1435,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_114_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_114",
+      "legacy_line": null
+    },
+    {
+      "id": 1436,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_115_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_115",
+      "legacy_line": null
+    },
+    {
+      "id": 1437,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_116_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_116",
+      "legacy_line": null
+    },
+    {
+      "id": 1438,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_120_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_120",
+      "legacy_line": null
+    },
+    {
+      "id": 1439,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_121_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_121",
+      "legacy_line": null
+    },
+    {
+      "id": 1440,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_122_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_122",
+      "legacy_line": null
+    },
+    {
+      "id": 1441,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_123_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_123",
+      "legacy_line": null
+    },
+    {
+      "id": 1442,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_124_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_124",
+      "legacy_line": null
+    },
+    {
+      "id": 1443,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_125_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_125",
+      "legacy_line": null
+    },
+    {
+      "id": 1444,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_126_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_126",
+      "legacy_line": null
+    },
+    {
+      "id": 1445,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_127_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_127",
+      "legacy_line": null
+    },
+    {
+      "id": 1446,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_128_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_128",
+      "legacy_line": null
+    },
+    {
+      "id": 1447,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_129_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_129",
+      "legacy_line": null
+    },
+    {
+      "id": 1448,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_130_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_130",
+      "legacy_line": null
+    },
+    {
+      "id": 1449,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_131_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_131",
+      "legacy_line": null
+    },
+    {
+      "id": 1450,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_132_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_132",
+      "legacy_line": null
+    },
+    {
+      "id": 1451,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_133_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_133",
+      "legacy_line": null
+    },
+    {
+      "id": 1452,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_134_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_134",
+      "legacy_line": null
+    },
+    {
+      "id": 1453,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_135_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_135",
+      "legacy_line": null
+    },
+    {
+      "id": 1454,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_136_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_136",
+      "legacy_line": null
+    },
+    {
+      "id": 1455,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_137_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_137",
+      "legacy_line": null
+    },
+    {
+      "id": 1456,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_139_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_139",
+      "legacy_line": null
+    },
+    {
+      "id": 1457,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_140_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_140",
+      "legacy_line": null
+    },
+    {
+      "id": 1458,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_141_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_141",
+      "legacy_line": null
+    },
+    {
+      "id": 1459,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_143_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_143",
+      "legacy_line": null
+    },
+    {
+      "id": 1460,
+      "ts": "2026-12-03T03:26:19+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_145_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_145",
+      "legacy_line": null
+    },
+    {
+      "id": 1461,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_146_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_146",
+      "legacy_line": null
+    },
+    {
+      "id": 1462,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_147_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_147",
+      "legacy_line": null
+    },
+    {
+      "id": 1463,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_148_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_148",
+      "legacy_line": null
+    },
+    {
+      "id": 1464,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_149_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_149",
+      "legacy_line": null
+    },
+    {
+      "id": 1465,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_150_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_150",
+      "legacy_line": null
+    },
+    {
+      "id": 1466,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_151_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_151",
+      "legacy_line": null
+    },
+    {
+      "id": 1467,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_152_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_152",
+      "legacy_line": null
+    },
+    {
+      "id": 1468,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_153_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_153",
+      "legacy_line": null
+    },
+    {
+      "id": 1469,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_154_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_154",
+      "legacy_line": null
+    },
+    {
+      "id": 1470,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_155_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_155",
+      "legacy_line": null
+    },
+    {
+      "id": 1471,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_156_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_156",
+      "legacy_line": null
+    },
+    {
+      "id": 1472,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_158_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_158",
+      "legacy_line": null
+    },
+    {
+      "id": 1473,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_159_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_159",
+      "legacy_line": null
+    },
+    {
+      "id": 1474,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_160_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_160",
+      "legacy_line": null
+    },
+    {
+      "id": 1475,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_161_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_161",
+      "legacy_line": null
+    },
+    {
+      "id": 1476,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_163_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_163",
+      "legacy_line": null
+    },
+    {
+      "id": 1477,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_164_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_164",
+      "legacy_line": null
+    },
+    {
+      "id": 1478,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_165_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_165",
+      "legacy_line": null
+    },
+    {
+      "id": 1479,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_166_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_166",
+      "legacy_line": null
+    },
+    {
+      "id": 1480,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_167_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_167",
+      "legacy_line": null
+    },
+    {
+      "id": 1481,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_168_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_168",
+      "legacy_line": null
+    },
+    {
+      "id": 1482,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_171_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_171",
+      "legacy_line": null
+    },
+    {
+      "id": 1483,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_172_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_172",
+      "legacy_line": null
+    },
+    {
+      "id": 1484,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_174_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_174",
+      "legacy_line": null
+    },
+    {
+      "id": 1485,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_176_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_176",
+      "legacy_line": null
+    },
+    {
+      "id": 1486,
+      "ts": "2026-12-03T03:26:20+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_177_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_177",
+      "legacy_line": null
+    },
+    {
+      "id": 1487,
+      "ts": "2026-12-03T03:29:57+00:00",
+      "day": 14,
+      "cmd": "import_house_tables",
+      "args": {
+        "file": "gm/house_tables.json",
+        "sha256": "5ea2e1a66d0ff18601000f15945340edf5a8865294480a193307726db9fc9815",
+        "tables": [
+          "types",
+          "looted",
+          "states",
+          "households",
+          "first_names",
+          "surnames",
+          "loot",
+          "traps",
+          "trap_chance",
+          "dog",
+          "survivor",
+          "hooks",
+          "dressing",
+          "room_read",
+          "room_filler",
+          "exit_text",
+          "lead_cats",
+          "nearby_words",
+          "zone_w",
+          "layouts"
+        ],
+        "layouts": {
+          "rh2": 30,
+          "rh3": 30,
+          "end": 30,
+          "apt": 30,
+          "store": 30,
+          "rehab": 30
+        }
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1488,
+      "ts": "2026-12-03T03:32:41+00:00",
+      "day": 14,
+      "cmd": "import_house_tables",
+      "args": {
+        "file": "gm/house_tables.json",
+        "sha256": "5ea2e1a66d0ff18601000f15945340edf5a8865294480a193307726db9fc9815",
+        "tables": [
+          "types",
+          "looted",
+          "states",
+          "households",
+          "first_names",
+          "surnames",
+          "loot",
+          "traps",
+          "trap_chance",
+          "dog",
+          "survivor",
+          "hooks",
+          "dressing",
+          "room_read",
+          "room_filler",
+          "exit_text",
+          "lead_cats",
+          "nearby_words",
+          "zone_w",
+          "layouts"
+        ],
+        "layouts": {
+          "rh2": 30,
+          "rh3": 30,
+          "end": 30,
+          "apt": 30,
+          "store": 30,
+          "rehab": 30
+        }
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 1489,
+      "ts": "2026-12-03T03:47:00+00:00",
+      "day": 14,
+      "cmd": "house_polish",
+      "args": {
+        "seed": 105,
+        "model": "Qwen2.5-32B-Instruct-4bit",
+        "elapsed_s": 103.5,
+        "tables_sha": "6f5d6cb8168cbf8ff6513fa930b4b3051b5bc5745081f106918d36f096e70a87"
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
     }
   ],
   "rolls": [
@@ -39458,6 +43689,21 @@
       "label": "HP level 1: Josie Calloway",
       "character_id": "josie_calloway",
       "seed": 14005,
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
+    },
+    {
+      "id": 21,
+      "ts": "2026-12-03T02:52:41+00:00",
+      "expr": "1d6",
+      "dice": [
+        2
+      ],
+      "total": 2,
+      "label": "HP level 1: Nico Petrakis",
+      "character_id": "nico_petrakis",
+      "seed": 14006,
       "source": "script",
       "tag": null,
       "tag_reason": null

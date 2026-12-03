@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Table map</title>
+<link rel="stylesheet" href="assets/characters.css">
+<link rel="stylesheet" href="assets/nav.css">
+<link rel="stylesheet" href="assets/floorplan.css">
+<link rel="stylesheet" href="assets/table.css">
+</head>
+<body class="tbl" data-mode="player" data-root="">
+<nav class="sitenav" aria-label="Site"><a href="index.html">Home</a><a href="characters.html">Characters</a><a href="map.html">Map</a><a href="places.html" aria-current="page">Places</a><a href="news.html">News</a><a href="recaps.html">Recaps</a><a href="dice.html">Dice</a><a href="guide.html">Player Guide</a></nav>
+<header>
+  <h1 id="title">Table map</h1>
+  <select id="sitepick" aria-label="Place"></select>
+  <span id="sheets" role="group" aria-label="Sheets"></span>
+</header>
+<div id="error" role="alert" hidden></div>
+<p id="warn" role="status" hidden></p>
+<div class="bar2">
+  <select id="addwhat" aria-label="Token to add"></select>
+  <input type="text" id="addname" placeholder="NPC name" aria-label="NPC name">
+  <button type="button" id="btn-add">Add token</button>
+  <button type="button" id="btn-del">Remove selected</button>
+  <button type="button" id="btn-here">Move to this sheet</button>
+  <span class="sep"></span>
+  <button type="button" id="btn-ruler">Ruler</button>
+  <button type="button" id="z-in" aria-label="Zoom in">+</button><button type="button" id="z-out" aria-label="Zoom out">&minus;</button>
+  <button type="button" id="z-fit">Fit sheet</button><button type="button" id="z-tok">Focus tokens</button>
+  <span class="sep"></span>
+  <button type="button" id="btn-export">Export JSON</button>
+  <label class="btn">Import JSON<input type="file" id="file-import" accept="application/json,.json" hidden></label>
+  <button type="button" id="btn-reset">Reset</button>
+  <a id="dl" class="btn disabled">Download for Owlbear (70 px grid)</a>
+  <button type="button" id="btn-tv">TV mode</button>
+</div>
+<div id="mapwrap"><div id="plan"></div><div id="hud"></div><button type="button" id="tvback">Show controls</button></div>
+<details class="how"><summary>Use this map in Owlbear Rodeo, Roll20 or another virtual tabletop</summary>
+  <p>Owlbear Rodeo cannot open a link, so this is a file hand-off: press <b>Download for Owlbear (70 px grid)</b>, drag the PNG into Owlbear Rodeo (Maps), set the grid to <b>70 px</b> per square, done. Every square is 5 ft. Roll20 and most other tables take the same file at 70 px. Tokens are not in the image; place them in Owlbear.</p>
+  <p>Here, drag a token to move it (it snaps to a square), drag empty space to pan, wheel or +/&minus; to zoom. Positions are saved in this browser for each place; Export JSON / Import JSON moves a setup to another device.</p>
+</details>
+<script src="assets/floorplan.js"></script>
+<script src="assets/table.js"></script>
+</body>
+</html>

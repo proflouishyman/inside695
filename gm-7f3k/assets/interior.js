@@ -21,6 +21,7 @@
     var party = d.parties.filter(function (p) { return p.id === "main"; })[0];
     document.getElementById("clock").textContent = d.site_id + " · " + d.site.zones.length + " rooms" + (party && party.knowledge.party_location ? " · party in " + party.knowledge.party_location : "");
     document.getElementById("runsheet").href = "locations.html#" + d.site_id;
+    document.getElementById("tablemap").href = "table.html?site=" + encodeURIComponent(d.site_id);
     document.getElementById("printcards").href = "rooms.html?site=" + encodeURIComponent(d.site_id);
     var inner = document.createElement("div"), host = document.createElement("section");
     host.className = "panel"; host.appendChild(inner); main.appendChild(host);

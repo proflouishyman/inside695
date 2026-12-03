@@ -17,6 +17,18 @@
   // Trauma Die (bk 45). Same name list as campaign.py NONLETHAL_WEAPONS.
   var NONLETHAL_WEAPONS = ["unarmed attack", "club", "big club", "tl4 club", "tl 4 club", "grenade, gas"];
   var HEADSHOT_PENALTY = 4; // house rule headshots_kill_zombies: called head shot, -4 to hit
+  var DARK_PENALTY = 4, DIM_FAR_PENALTY = 2; // house rule darkness_and_light: Dark -4 on attacks; Dim -2 on ranged attacks beyond 30 ft
+
+  // Mirrors campaign.py light_modifier: {pen, text} for light "bright"|"dim"|"dark". targetLit is only valid in the Dark and
+  // far (ranged beyond 30 ft) only in Dim; anything else throws, never ignored.
+  function lightModifier(light, targetLit, far) {
+    req(light === "bright" || light === "dim" || light === "dark", "light must be bright, dim or dark");
+    req(!targetLit || light === "dark", "target lit only applies in the Dark");
+    req(!far || light === "dim", "ranged beyond 30 ft only applies in Dim light");
+    if (light === "dark") return { pen: DARK_PENALTY, text: " DARK (-" + DARK_PENALTY + (targetLit ? ", target lit" : "") + ")" };
+    if (light === "dim") return far ? { pen: DIM_FAR_PENALTY, text: " DIM (-" + DIM_FAR_PENALTY + ", ranged beyond 30 ft)" } : { pen: 0, text: " DIM (no attack penalty)" };
+    return { pen: 0, text: "" };
+  }
   var SKILL_MOD_CAP = 2; // bk 39: no combination of modifiers adds more than +2 or -2 to a skill check
 
   function req(cond, msg) { if (!cond) throw new Error(msg); }
@@ -144,15 +156,20 @@
   // -4 to hit, needs o.targetKind "zombie" or "armored" (helmeted). A hit on a zombie kills it (result kill:true, no damage or
   // Trauma Die rolled); an armored zombie's helmet stops it unless the d20 is a natural 20 or o.visor (shot through the visor).
   // A no-AC zombie is auto-hit, so the -4 changes nothing and the hit kills.
+  // House rule "darkness_and_light": o.light "bright" (default) | "dim" | "dark"; Dark -4 to hit; Dim -2 only with o.far; a headshot in
+  // the Dark throws unless o.targetLit (the -4 still applies).
   function attack(o, rng) {
+    var lm = lightModifier(o.light === undefined || o.light === null ? "bright" : o.light, !!o.targetLit, !!o.far);
+    req(!(o.headshot && o.light === "dark" && !o.targetLit), "no headshot in the Dark unless the target is lit");
     req(o.targetKind === undefined || o.targetKind === null || o.targetKind === "zombie" || o.targetKind === "armored",
       "targetKind must be zombie or armored");
     req(!o.headshot || o.targetKind, "a headshot needs a zombie target (pick Zombie or Armored zombie)");
     req(!o.visor || (o.headshot && o.targetKind === "armored"), "visor only applies to a headshot at an armored zombie");
     var hs = o.headshot ? " HEADSHOT (-" + HEADSHOT_PENALTY + (o.visor ? ", through the visor" : "") + ")" : "";
+    hs += lm.text;
     var noAC = o.autoHit === true || o.targetAC === null || o.targetAC === undefined;
     req(isInt(o.attackBonus) && (noAC || isInt(o.targetAC)), "attackBonus and targetAC must be integers (or no AC for an auto-hit)");
-    var mod = (o.mod || 0) - (o.headshot ? HEADSHOT_PENALTY : 0), bonus = o.attackBonus + mod;
+    var mod = (o.mod || 0) - lm.pen - (o.headshot ? HEADSHOT_PENALTY : 0), bonus = o.attackBonus + mod;
     var nonlethal = isNonLethalWeapon(o.weaponName || "") && o.lethal !== true;
     var haveShock = o.shock !== null && o.shock !== undefined;
     var shock = haveShock ? parseShock(o.shock) : null;

@@ -22,6 +22,9 @@
         var li = h("li"), a = h("a", "", p.title);
         a.href = "interior.html?site=" + encodeURIComponent(p.site_id);
         li.appendChild(a);
+        var tm = h("a", "tag", "Open table map"); tm.href = "table.html?site=" + encodeURIComponent(p.site_id);
+        tm.style.cssText = "background:var(--accent);color:#05140c;font-weight:700;padding:4px 12px;margin-left:12px;text-decoration:none";
+        li.appendChild(tm);
         if (p.current) li.appendChild(h("span", "tag", "you are here"));
         li.appendChild(h("p", "sub", p.visited + " room" + (p.visited === 1 ? "" : "s") + " entered" + (p.seen ? ", " + p.seen + " glimpsed" : "")));
         ul.appendChild(li);
