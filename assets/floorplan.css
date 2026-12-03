@@ -78,3 +78,8 @@
 .fp-callcirc { fill: var(--paper2); stroke: var(--ink2); stroke-width: .08; }
 .callout.zb .fp-callcirc { fill: var(--zb); stroke: #fff4d6; }
 @media print { .fp-tabs { display: none; } .fp-body { border: 0; } .fp-svg { max-height: none; } }
+
+/* Clean battle-map mode (table.js, tools/battlemap.py): drop everything that is not map. No party token, zombie or found badges, scale bar,
+   north arrow or house-sheet legend strip (tokens and a VTT grid replace them). Room names, doors and the 5 ft grid stay. */
+.fp-clean .fp-token, .fp-clean .fp-badge, .fp-clean .fp-zbadge, .fp-clean .fp-zbadgen, .fp-clean .fp-found, .fp-clean .callout.zb,
+.fp-clean .fp-scale, .fp-clean .fp-north, .fp-clean .fp-legendstrip, .fp-clean .fp-tabs, .fp-clean .fp-legend { display: none; }
