@@ -538,6 +538,11 @@ function renderScene() {
     if (!at) throw new Error("this scene has no map image to centre the token on");
     await OBR.scene.items.addItems(partyToken(at));
   })]);
+  // Players' background pages move their own cameras (focus.js); this re-sends the request, e.g. after a player zoomed away or joined late.
+  row("Moves every player's camera onto the party token.", [btn("Bring players to party", "bring", async () => {
+    const { broadcastFocus } = await import("./focus.js");
+    await broadcastFocus();
+  })]);
 }
 
 async function attachScene() {

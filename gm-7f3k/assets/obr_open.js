@@ -57,7 +57,7 @@
       function onAck(ev) {
         var d = ev.data;
         if (ev.origin !== ORIGIN || !d || d.site_id !== siteId || d.sheet !== sheet) return;
-        if (d.type === 'inside695/loaded') finish(true, 'Loaded: ' + d.label + ' (' + d.party + ')', d);
+        if (d.type === 'inside695/loaded') finish(true, 'Loaded: ' + d.label + ' (' + d.party + '; players: ' + (d.focus === 'sent' ? 'camera sent to the party' : (d.focus || 'no focus reported')) + ')', d);
         else if (d.type === 'inside695/error') finish(false, 'FAILED: ' + d.reason, d);
       }
       try { rw = roomWindow(roomUrl()); } catch (e) { onStatus('FAILED: ' + e.message, 'fail'); reject(e); return; }

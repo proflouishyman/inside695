@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.locations/1",
-  "generated_at": "2026-12-04T20:13:17+00:00",
+  "generated_at": "2026-12-04T20:38:03+00:00",
   "party": {
     "id": "main",
     "site_id": "poi_001",
@@ -78050,279 +78050,311 @@
       "map_notes": [],
       "events": [
         {
-          "id": 1817,
-          "day": 14,
-          "cmd": "import_site_prep",
-          "party": null,
-          "args": {
-            "file": "gm/sites/poi_162_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
-          },
-          "maintenance": true
-        },
-        {
-          "id": 1816,
+          "id": 2605,
           "day": 14,
           "cmd": "import_descriptions",
           "party": null,
           "args": {
             "file": "poi_162_descriptions.json",
-            "sha256": "c462d391483b56717444598aa11e4fd37ac9e53d24a676ba872d46f7ae98c28d",
+            "sha256": "f5e32f23656e1ac846d3167dc44ce44d802c3eb1c1d8bec8999142bf0ee0f022",
             "zones": 55,
-            "replaced_rows": 0,
-            "untied_look_closer": 110
+            "replaced_rows": 55,
+            "untied_look_closer": 106
           },
           "maintenance": true
         },
         {
-          "id": 1815,
+          "id": 2604,
           "day": 14,
-          "cmd": "zombies_import_setup",
+          "cmd": "populate_apply_preset",
           "party": null,
           "args": {
-            "file": "poi_162_zombie_setup.json",
-            "sha256": "051e7a11d22eb2aaee8cca5c3846e983451fcea2b0a3ee41c68ef9a58a97950d",
-            "provenance": "Real-plan interior job 2026-12-03: standard Handbook wake rules; by day every group sits in a dark interior room (zombies avoid light); lit rooms and outdoor spaces hold none.",
-            "earshot": 6,
-            "masks": 0,
-            "groups": [
-              "zg_poi_162_GL_1",
-              "zg_poi_162_GBH_1",
-              "zg_poi_162_F2S_1",
-              "zg_poi_162_FL_1",
-              "zg_poi_162_BVC_1",
-              "zg_poi_162_BM_1"
-            ],
-            "scene_features": []
-          },
-          "maintenance": true
-        },
-        {
-          "id": 1814,
-          "day": 14,
-          "cmd": "zombies_group_add",
-          "party": null,
-          "args": {
-            "group": "zg_poi_162_BM_1",
-            "zone": "BM",
-            "profile": "dormant",
-            "count": 1,
-            "state": "dormant",
-            "note": "One by the boilers"
-          },
-          "maintenance": true
-        },
-        {
-          "id": 1813,
-          "day": 14,
-          "cmd": "zombies_group_add",
-          "party": null,
-          "args": {
-            "group": "zg_poi_162_BVC_1",
-            "zone": "BVC",
-            "profile": "dormant",
-            "count": 1,
-            "state": "dormant",
-            "note": "One among the vault doors"
-          },
-          "maintenance": true
-        },
-        {
-          "id": 1812,
-          "day": 14,
-          "cmd": "zombies_group_add",
-          "party": null,
-          "args": {
-            "group": "zg_poi_162_FL_1",
-            "zone": "FL",
-            "profile": "dormant",
-            "count": 2,
-            "state": "dormant",
-            "note": "Two near the dead elevators"
-          },
-          "maintenance": true
-        },
-        {
-          "id": 1811,
-          "day": 14,
-          "cmd": "zombies_group_add",
-          "party": null,
-          "args": {
-            "group": "zg_poi_162_F2S_1",
-            "zone": "F2S",
-            "profile": "dormant",
-            "count": 5,
-            "state": "dormant",
-            "note": "Behind the red tape: the people Mags sealed in on Day 4"
-          },
-          "maintenance": true
-        },
-        {
-          "id": 1810,
-          "day": 14,
-          "cmd": "zombies_group_add",
-          "party": null,
-          "args": {
-            "group": "zg_poi_162_GBH_1",
+            "preset": "office",
             "zone": "GBH",
-            "profile": "dormant",
-            "count": 4,
-            "state": "dormant",
-            "note": "Four behind the teller cages in the boarded banking hall"
-          },
-          "maintenance": true
-        },
-        {
-          "id": 1809,
-          "day": 14,
-          "cmd": "zombies_group_add",
-          "party": null,
-          "args": {
-            "group": "zg_poi_162_GL_1",
-            "zone": "GL",
-            "profile": "dormant",
-            "count": 4,
-            "state": "dormant",
-            "note": "The Day 6 crowd that fell back from the stairs, resting in the dark lobby"
-          },
-          "maintenance": true
-        },
-        {
-          "id": 1808,
-          "day": 14,
-          "cmd": "make_building_apply",
-          "party": null,
-          "args": {
-            "archetype": "real_plan",
-            "size": 230,
-            "floors": 4,
-            "orientation": "S",
-            "zones": [
-              "FS",
-              "CS",
-              "WL",
-              "GN",
-              "GNW",
-              "GV",
-              "GNE",
-              "GN2",
-              "GIN",
-              "GSN",
-              "GIN2",
-              "GL",
-              "GEN",
-              "GES",
-              "GEN2",
-              "GES2",
-              "GS",
-              "GS2",
-              "GSW",
-              "GSE",
-              "GF",
-              "GS3",
-              "GWH",
-              "GBH",
-              "GLC",
-              "BVC",
-              "BOV",
-              "BM",
-              "FN",
-              "FNW",
-              "FNE",
-              "F2N",
-              "FIN",
-              "FSN",
-              "F2I",
-              "FL",
-              "FEN",
-              "FES",
-              "F2E",
-              "F2",
-              "F2S",
-              "FS2",
-              "FSW",
-              "FSE",
-              "FF",
-              "FS3",
-              "F5L",
-              "F5S",
-              "FHW",
-              "FHE",
-              "F5N",
-              "FOW",
-              "FOE",
-              "F5",
-              "FC"
-            ],
-            "edges": 111,
-            "locks": [
-              "poi_162_lock_bov"
+            "seed": 4,
+            "with_items": true,
+            "with_people": false,
+            "with_zombies": false,
+            "add": false,
+            "props": [
+              {
+                "id": "pr_poi_162_gbh_cabinet_1",
+                "type": "cabinet",
+                "x": 20,
+                "y": 42,
+                "rot": 0,
+                "label": "Filing cabinet"
+              },
+              {
+                "id": "pr_poi_162_gbh_cabinet_2",
+                "type": "cabinet",
+                "x": 20,
+                "y": 34,
+                "rot": 0,
+                "label": "Filing cabinet"
+              },
+              {
+                "id": "pr_poi_162_gbh_shelf_1",
+                "type": "shelf",
+                "x": 21,
+                "y": 40,
+                "rot": 0,
+                "label": "Bookshelf"
+              },
+              {
+                "id": "pr_poi_162_gbh_desk_1",
+                "type": "desk",
+                "x": 22,
+                "y": 34,
+                "rot": 0,
+                "label": "Desk"
+              },
+              {
+                "id": "pr_poi_162_gbh_desk_2",
+                "type": "desk",
+                "x": 23,
+                "y": 40,
+                "rot": 90,
+                "label": "Desk"
+              },
+              {
+                "id": "pr_poi_162_gbh_safe_1",
+                "type": "safe",
+                "x": 24,
+                "y": 42,
+                "rot": 0,
+                "label": "Wall safe"
+              }
             ]
           },
           "maintenance": true
         },
         {
-          "id": 1807,
+          "id": 2603,
           "day": 14,
-          "cmd": "make_building_reset",
+          "cmd": "populate_item_add",
           "party": null,
           "args": {
-            "deleted": {
-              "zone_descriptions": 55,
-              "zombie_disturbances": 0,
-              "zombie_turns": 0,
-              "zombie_groups": 6,
-              "zombie_earshot": 6,
-              "zombie_masks": 0,
-              "locks": 1,
-              "zone_exits": 0,
-              "zone_npcs": 0,
-              "zone_hazards": 0,
-              "items": 0,
-              "discoverables": 0,
-              "zone_edges": 111,
-              "zones": 55
-            }
+            "id": 281,
+            "name": "a letter opener, a flashlight and a spool of tape",
+            "qty": 1,
+            "unit": "item",
+            "category": "tools",
+            "prop": "pr_poi_162_gbh_cabinet_2",
+            "zone": "GBH"
           },
           "maintenance": true
         },
         {
-          "id": 1795,
+          "id": 2602,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_item_add",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_162_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
+            "id": 280,
+            "name": "a petty-cash tin with about $30",
+            "qty": 1,
+            "unit": "item",
+            "category": "valuables",
+            "prop": "pr_poi_162_gbh_safe_1",
+            "zone": "GBH"
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2601,
+          "day": 14,
+          "cmd": "populate_item_add",
+          "party": null,
+          "args": {
+            "id": 279,
+            "name": "a ledger and a ring of office keys in a drawer",
+            "qty": 1,
+            "unit": "item",
+            "category": "keys_docs",
+            "prop": "pr_poi_162_gbh_cabinet_1",
+            "zone": "GBH"
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2600,
+          "day": 14,
+          "cmd": "populate_item_add",
+          "party": null,
+          "args": {
+            "id": 278,
+            "name": "a blotter calendar with the last week of appointments crossed off",
+            "qty": 1,
+            "unit": "item",
+            "category": "keys_docs",
+            "prop": "pr_poi_162_gbh_desk_1",
+            "zone": "GBH"
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2599,
+          "day": 14,
+          "cmd": "populate_prop_add",
+          "party": null,
+          "args": {
+            "id": "pr_poi_162_gbh_safe_1",
+            "site_id": "poi_162",
+            "zone_id": "GBH",
+            "type_id": "safe",
+            "x": 24,
+            "y": 42,
+            "rot": 0,
+            "label": "Wall safe",
+            "note": null
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2598,
+          "day": 14,
+          "cmd": "populate_prop_add",
+          "party": null,
+          "args": {
+            "id": "pr_poi_162_gbh_desk_2",
+            "site_id": "poi_162",
+            "zone_id": "GBH",
+            "type_id": "desk",
+            "x": 23,
+            "y": 40,
+            "rot": 90,
+            "label": "Desk",
+            "note": null
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2597,
+          "day": 14,
+          "cmd": "populate_prop_add",
+          "party": null,
+          "args": {
+            "id": "pr_poi_162_gbh_desk_1",
+            "site_id": "poi_162",
+            "zone_id": "GBH",
+            "type_id": "desk",
+            "x": 22,
+            "y": 34,
+            "rot": 0,
+            "label": "Desk",
+            "note": null
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2596,
+          "day": 14,
+          "cmd": "populate_prop_add",
+          "party": null,
+          "args": {
+            "id": "pr_poi_162_gbh_shelf_1",
+            "site_id": "poi_162",
+            "zone_id": "GBH",
+            "type_id": "shelf",
+            "x": 21,
+            "y": 40,
+            "rot": 0,
+            "label": "Bookshelf",
+            "note": null
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2595,
+          "day": 14,
+          "cmd": "populate_prop_add",
+          "party": null,
+          "args": {
+            "id": "pr_poi_162_gbh_cabinet_2",
+            "site_id": "poi_162",
+            "zone_id": "GBH",
+            "type_id": "cabinet",
+            "x": 20,
+            "y": 34,
+            "rot": 0,
+            "label": "Filing cabinet",
+            "note": null
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2594,
+          "day": 14,
+          "cmd": "populate_prop_add",
+          "party": null,
+          "args": {
+            "id": "pr_poi_162_gbh_cabinet_1",
+            "site_id": "poi_162",
+            "zone_id": "GBH",
+            "type_id": "cabinet",
+            "x": 20,
+            "y": 42,
+            "rot": 0,
+            "label": "Filing cabinet",
+            "note": null
           },
           "maintenance": true
         }
       ],
-      "event_count": 61,
+      "event_count": 125,
       "news": [],
-      "salvage": [],
+      "salvage": [
+        {
+          "zone": "GBH",
+          "item": "a blotter calendar with the last week of appointments crossed off",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "GBH",
+          "item": "a ledger and a ring of office keys in a drawer",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "GBH",
+          "item": "a petty-cash tin with about $30",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "GBH",
+          "item": "a letter opener, a flashlight and a spool of tape",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "GNW",
+          "item": "a stack of carbon-copy invoices under a rubber stamp",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "GNW",
+          "item": "a petty-cash tin with about $30",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "GNW",
+          "item": "a letter opener, a flashlight and a spool of tape",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        }
+      ],
       "zombies": {
         "groups": 6,
         "dormant": 17,
@@ -78343,6 +78375,7 @@
         ],
         "derived_sections": [
           "threats",
+          "salvage",
           "interior",
           "party_record"
         ],
