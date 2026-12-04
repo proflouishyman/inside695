@@ -79,11 +79,14 @@ export async function loadSheet(siteId, sheetNo) {
   const mine = tokens.filter((i) => i.metadata && i.metadata[PARTY_TAG]);
   let party = "kept the existing vision token(s)";
   if (mine.length && at) {
+    // Not updateItems: Dynamic Fog vetoes a position change whose path crosses a wall (found live: the token silently stayed put), so the
+    // token is replaced by a fresh one at the start point (a new item has no path).
     const ids = [...mine.map((i) => i.id), ...before.filter((i) => mine.some((t) => t.id === i.attachedTo)).map((i) => i.id)];
-    await OBR.scene.items.updateItems(ids, (its) => {
-      for (const it of its) it.position = it.type === "TEXT" ? { x: at.x - SCENE_DPI / 2, y: at.y - SCENE_DPI / 2 } : { ...at };
-    });
-    party = `moved the party token to the start of the floor (${m.start.zone})`;
+    const pt = partyToken(at);
+    pt[0].metadata = { ...pt[0].metadata, [PARTY_TAG]: true };
+    await OBR.scene.items.addItems(pt);
+    await OBR.scene.items.deleteItems(ids);
+    party = `put the party token at the start of the floor (${m.start.zone})`;
   } else if (!tokens.some(hasVision)) {
     if (!at) throw new Error(`${siteId} sheet ${sheetNo} has no start point in the index and the scene has no vision token`);
     const pt = partyToken(at);
