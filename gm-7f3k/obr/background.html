@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Inside 695 Maps (GM) background</title>
+</head>
+<body>
+<p>Inside 695 loader (background page, no controls).</p>
+<!-- Background page of the GM extension (manifest background_url): receives "Open in Owlbear" requests from the GM site and builds the map in the open scene. No UI. -->
+<script type="application/json" id="bgcfg">{"lists":[{"label":"GM maps (every site)","url":"../assets/maps/index.json","gmOnly":true}]}</script>
+<script type="module">
+import { startBackground } from "../../obr/loader.js";
+startBackground();
+</script>
+</body>
+</html>

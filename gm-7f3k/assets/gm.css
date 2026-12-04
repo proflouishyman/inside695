@@ -42,3 +42,9 @@ body.gm .sitenav .badge { margin-right: 6px; }
 .bestiary { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
 .beast { border: 1px solid var(--line); padding: 10px; }
 .beast h3 { margin: 4px 0; }
+
+/* Open in Owlbear (assets/obr_open.js) */
+.obropen { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.obropen .btn { cursor: pointer; }
+.obrstatus { font: 0.9rem 'SF Mono', Menlo, monospace; }
+.obrstatus.busy { color: var(--gm); } .obrstatus.ok { color: #7bd88f; } .obrstatus.fail { color: #ff7b7b; white-space: normal; max-width: 60em; }

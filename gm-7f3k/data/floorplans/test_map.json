@@ -1,0 +1,612 @@
+{
+  "schema": "inside695.gm.floorplan/1",
+  "site_id": "test_map",
+  "name": "TEST MAP – feature check",
+  "generated_at": "2026-12-04T00:00:00Z",
+  "provenance": {
+    "source": "synthetic fixture tools/fixtures/test_map.floorplan.json: not a real place, not in the database"
+  },
+  "grid": {
+    "ft_per_square": 5,
+    "m_per_square": 1.524,
+    "x_axis": "east",
+    "y_axis": "south"
+  },
+  "osm": {},
+  "sheets": [
+    {
+      "id": "s1",
+      "order": 1,
+      "title": "Floor 1: corridor, rooms, door, archway, locked door, stair",
+      "building": "TEST MAP (synthetic, not a real place)",
+      "level_note": "Test floor 1",
+      "invented_interior": true,
+      "north": "up",
+      "view": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 16
+      },
+      "footprints": [],
+      "streets": []
+    },
+    {
+      "id": "s2",
+      "order": 2,
+      "title": "Floor 2: hall, corridor, landing",
+      "building": "TEST MAP (synthetic, not a real place)",
+      "level_note": "Test floor 2",
+      "invented_interior": true,
+      "north": "up",
+      "view": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 16
+      },
+      "footprints": [],
+      "streets": []
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "A",
+      "sheet": "s1",
+      "level": "test floor",
+      "polygons": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            1,
+            7
+          ]
+        ]
+      ],
+      "label_at": [
+        6.0,
+        4.0
+      ],
+      "name": "Great Hall (large room)",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "B",
+      "sheet": "s1",
+      "level": "test floor",
+      "polygons": [
+        [
+          [
+            11,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            11,
+            7
+          ]
+        ]
+      ],
+      "label_at": [
+        13.5,
+        4.0
+      ],
+      "name": "Closed-Door Room",
+      "zombies": 3,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "T",
+      "sheet": "s1",
+      "level": "test floor",
+      "polygons": [
+        [
+          [
+            16,
+            5
+          ],
+          [
+            18,
+            5
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            16,
+            7
+          ]
+        ]
+      ],
+      "label_at": [
+        17.0,
+        6.0
+      ],
+      "name": "Closet (tiny)",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "S",
+      "sheet": "s1",
+      "level": "test floor",
+      "polygons": [
+        [
+          [
+            18,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            18,
+            7
+          ]
+        ]
+      ],
+      "label_at": [
+        20.5,
+        4.0
+      ],
+      "name": "Stair Room",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "C",
+      "sheet": "s1",
+      "level": "test floor",
+      "polygons": [
+        [
+          [
+            1,
+            7
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            1,
+            9
+          ]
+        ]
+      ],
+      "label_at": [
+        12.0,
+        8.0
+      ],
+      "name": "Long Corridor",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "F",
+      "sheet": "s1",
+      "level": "test floor",
+      "polygons": [
+        [
+          [
+            1,
+            9
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            1,
+            15
+          ]
+        ]
+      ],
+      "label_at": [
+        5.0,
+        12.0
+      ],
+      "name": "Dead-End Room",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "G",
+      "sheet": "s1",
+      "level": "test floor",
+      "polygons": [
+        [
+          [
+            9,
+            9
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            9,
+            15
+          ]
+        ]
+      ],
+      "label_at": [
+        12.0,
+        12.0
+      ],
+      "name": "Locked Room",
+      "zombies": 1,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "H",
+      "sheet": "s1",
+      "level": "test floor",
+      "polygons": [
+        [
+          [
+            15,
+            9
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            23,
+            15
+          ],
+          [
+            15,
+            15
+          ]
+        ]
+      ],
+      "label_at": [
+        19.0,
+        12.0
+      ],
+      "name": "Archway Room",
+      "zombies": 6,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "U",
+      "sheet": "s2",
+      "level": "test floor",
+      "polygons": [
+        [
+          [
+            18,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            18,
+            7
+          ]
+        ]
+      ],
+      "label_at": [
+        20.5,
+        4.0
+      ],
+      "name": "Upper Landing",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "V",
+      "sheet": "s2",
+      "level": "test floor",
+      "polygons": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            1,
+            7
+          ]
+        ]
+      ],
+      "label_at": [
+        9.5,
+        4.0
+      ],
+      "name": "Upper Hall (large)",
+      "zombies": 2,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    },
+    {
+      "zone_id": "K",
+      "sheet": "s2",
+      "level": "test floor",
+      "polygons": [
+        [
+          [
+            1,
+            7
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            1,
+            9
+          ]
+        ]
+      ],
+      "label_at": [
+        12.0,
+        8.0
+      ],
+      "name": "Upper Corridor",
+      "zombies": 0,
+      "discoverables": {
+        "total": 0,
+        "found": 0
+      }
+    }
+  ],
+  "doors": [
+    {
+      "id": "d_AC",
+      "zone_a": "A",
+      "zone_b": "C",
+      "sheet": "s1",
+      "at": [
+        4,
+        7
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open archway into the corridor",
+      "lock_open": null
+    },
+    {
+      "id": "d_BC",
+      "zone_a": "B",
+      "zone_b": "C",
+      "sheet": "s1",
+      "at": [
+        13,
+        7
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "door",
+      "lock": null,
+      "label": "Closed door (opens with Dynamic Fog's door tool)",
+      "lock_open": null
+    },
+    {
+      "id": "d_TC",
+      "zone_a": "T",
+      "zone_b": "C",
+      "sheet": "s1",
+      "at": [
+        17,
+        7
+      ],
+      "axis": "h",
+      "width": 1.0,
+      "kind": "door",
+      "lock": null,
+      "label": "Closet door",
+      "lock_open": null
+    },
+    {
+      "id": "d_SC",
+      "zone_a": "S",
+      "zone_b": "C",
+      "sheet": "s1",
+      "at": [
+        20.5,
+        7
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "door",
+      "lock": null,
+      "label": "Stair room door",
+      "lock_open": null
+    },
+    {
+      "id": "d_FC",
+      "zone_a": "F",
+      "zone_b": "C",
+      "sheet": "s1",
+      "at": [
+        5,
+        9
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "door",
+      "lock": null,
+      "label": "Dead-end room door",
+      "lock_open": null
+    },
+    {
+      "id": "d_GC",
+      "zone_a": "G",
+      "zone_b": "C",
+      "sheet": "s1",
+      "at": [
+        12,
+        9
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "locked",
+      "lock": "lock_test",
+      "label": "Locked door (the GM enforces the lock)",
+      "lock_open": null
+    },
+    {
+      "id": "d_HC",
+      "zone_a": "H",
+      "zone_b": "C",
+      "sheet": "s1",
+      "at": [
+        19,
+        9
+      ],
+      "axis": "h",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open archway into the east room",
+      "lock_open": null
+    },
+    {
+      "id": "d_UK",
+      "zone_a": "U",
+      "zone_b": "K",
+      "sheet": "s2",
+      "at": [
+        20.5,
+        7
+      ],
+      "axis": "h",
+      "width": 1.5,
+      "kind": "door",
+      "lock": null,
+      "label": "Landing door",
+      "lock_open": null
+    },
+    {
+      "id": "d_VK",
+      "zone_a": "V",
+      "zone_b": "K",
+      "sheet": "s2",
+      "at": [
+        9,
+        7
+      ],
+      "axis": "h",
+      "width": 2.0,
+      "kind": "archway",
+      "lock": null,
+      "label": "Open archway into the upper corridor",
+      "lock_open": null
+    }
+  ],
+  "transitions": [
+    {
+      "id": "t_SU",
+      "kind": "stairs",
+      "zone_a": "S",
+      "zone_b": "U",
+      "sheet_from": "s1",
+      "sheet_to": "s2",
+      "at_a": [
+        20.5,
+        3
+      ],
+      "at_b": [
+        20.5,
+        3
+      ],
+      "label": "Stair up",
+      "lock": null,
+      "lock_open": null
+    }
+  ],
+  "openings": [],
+  "party": {
+    "id": "main",
+    "zone": null,
+    "sheet": null
+  }
+}

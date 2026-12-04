@@ -266,7 +266,14 @@
     var s = sheetById(id), u = new URL(location.href); u.searchParams.set('site', S.site); u.searchParams.set('sheet', String(s.order));
     history.replaceState(null, '', u.pathname + u.search);
     setMapLinks(s);
+    obrOpen(s);
     if (S.st && S.st.tokens.some(function (t) { return t.sheet === id; })) focusTokens(); else setVB();
+  }
+  /* GM table page only: the one-click "Open in Owlbear" floor buttons for this place (assets/obr_open.js; shown only when the maps index has the place). */
+  function obrOpen(s) {
+    var host = $('obropen'); if (!GM || !host || !window.Inside695Obr) return;
+    host.innerHTML = ''; host.hidden = true;
+    window.Inside695Obr.attach(host, S.site, s.order).then(function (box) { host.hidden = !box && !host.firstChild; });
   }
   function setMapLinks(s) {
     var a = $('dl'), base = 'assets/maps/' + S.site + '_s' + s.order;

@@ -12,13 +12,14 @@
 <link rel="stylesheet" href="../assets/table.css">
 </head>
 <body class="tbl" data-mode="gm" data-root="../">
-<nav class="sitenav" aria-label="GM"><span class="badge">GM</span><a href="index.html">Dashboard</a><a href="locations.html">Locations</a><a href="characters.html">Characters</a><a href="map.html">Map</a><a href="encounter.html">Encounters</a></nav>
+<nav class="sitenav" aria-label="GM"><span class="badge">GM</span><a href="index.html">Dashboard</a><a href="locations.html">Locations</a><a href="characters.html">Characters</a><a href="map.html">Map</a><a href="encounter.html">Encounters</a><a href="people.html">People</a></nav>
 <header>
   <h1 id="title">Table map <span class="badge">GM</span></h1>
   <select id="sitepick" aria-label="Place"></select>
   <span id="sheets" role="group" aria-label="Sheets"></span>
 </header>
 <div id="error" role="alert" hidden></div>
+<div id="obropen" class="bar2" hidden></div>
 <p id="warn" role="status" hidden></p>
 <div class="bar2">
   <select id="addwhat" aria-label="Token to add"></select>
@@ -44,6 +45,7 @@
   <p>Here, drag a token to move it (it snaps to a square), drag empty space to pan, wheel or +/&minus; to zoom. Positions are saved in this browser for each place; Export JSON / Import JSON moves a setup to another device.</p>
 </details>
 <script src="../assets/floorplan.js"></script>
+<script src="assets/obr_open.js"></script>
 <script src="../assets/table.js"></script>
 </body>
 </html>

@@ -15,7 +15,7 @@
 </style>
 </head>
 <body class="gm" data-page="floorplan">
-<nav class="sitenav" aria-label="GM"><span class="badge">GM</span><a href="index.html">Dashboard</a><a href="locations.html">Locations</a><a href="characters.html">Characters</a><a href="map.html">Map</a><a href="encounter.html">Encounters</a></nav>
+<nav class="sitenav" aria-label="GM"><span class="badge">GM</span><a href="index.html">Dashboard</a><a href="locations.html">Locations</a><a href="characters.html">Characters</a><a href="map.html">Map</a><a href="encounter.html">Encounters</a><a href="people.html">People</a></nav>
 <header>
   <h1 id="title">Floor plans <span class="badge">GM</span></h1>
   <p class="meta"><span id="sub">preview page: tabs, party token, click a room</span></p>
@@ -29,7 +29,7 @@
   var q = new URLSearchParams(location.search), site = q.get('site'), view = q.get('view') === 'player' ? 'player' : 'gm';
   var err = document.getElementById('error');
   function fail(msg) { err.hidden = false; err.textContent = 'FAILED: ' + msg; throw new Error(msg); }
-  if (!site || !/^poi_[0-9]{3}$/.test(site)) fail('floorplan.html needs ?site=poi_NNN');
+  if (!site || !/^(poi_[0-9]{3}|test_map)$/.test(site)) fail('floorplan.html needs ?site=poi_NNN (or test_map)');
   var url = (view === 'player' ? '../data/floorplans/' : 'data/floorplans/') + site + '.json';
   fetch(url, { cache: 'no-store' }).then(function (r) {
     if (!r.ok) fail(url + ': HTTP ' + r.status + ' (run tools/floorplan.py export or publish.py)');

@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.log/1",
-  "generated_at": "2026-12-04T01:51:36+00:00",
+  "generated_at": "2026-12-04T03:26:33+00:00",
   "events": [
     {
       "id": 1,
@@ -59187,6 +59187,25 @@
       "party": null,
       "site_id": "poi_177",
       "legacy_line": null
+    },
+    {
+      "id": 2016,
+      "ts": "2026-12-04T03:22:21+00:00",
+      "day": 14,
+      "cmd": "populate_import_catalog",
+      "args": {
+        "file": "gm/people_types.json"
+      },
+      "before": null,
+      "after": {
+        "people_types": 12,
+        "surnames": 26,
+        "item_categories": 9,
+        "prop_types": 20
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
     }
   ],
   "rolls": [
@@ -59517,6 +59536,36 @@
       "label": "HP level 1: Marcellus Weatherly",
       "character_id": "marcellus_weatherly",
       "seed": 20061,
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
+    },
+    {
+      "id": 23,
+      "ts": "2026-12-04T03:22:21+00:00",
+      "expr": "1d5",
+      "dice": [
+        2
+      ],
+      "total": 2,
+      "label": "first name for looter",
+      "character_id": null,
+      "seed": 3,
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
+    },
+    {
+      "id": 24,
+      "ts": "2026-12-04T03:22:21+00:00",
+      "expr": "1d26",
+      "dice": [
+        19
+      ],
+      "total": 19,
+      "label": "surname for looter",
+      "character_id": null,
+      "seed": 3,
       "source": "script",
       "tag": null,
       "tag_reason": null
