@@ -191,6 +191,7 @@
       card.appendChild(h("p", "", z.text));
       need(typeof z.behaviour === "string" && z.behaviour, "bestiary: no behaviour note for " + z.id);
       card.appendChild(h("p", "hint", "Behaviour: " + z.behaviour));
+      card.appendChild(h("p", "hint", "In light: " + BestiaryLink.lightLine(z)));
       grid.appendChild(card);
     });
     p.appendChild(grid);

@@ -83,7 +83,7 @@
     var dl = h("dl");
     [["HD / HP", hdhp(p)], ["AC", acText(p)], ["Attack", isNil(p.atk) ? "-" : "+" + p.atk], ["Damage", val(p.dmg)], ["Trauma", val(p.trauma)],
      ["Move", isNil(p.move_m) ? "-" : p.move_m + " m"], ["Morale", val(p.morale)], ["Skill", val(p.skill)], ["Save", val(p.save)],
-     ["Specials", specials(p.specials)], ["Behaviour", p.behaviour], ["What it is", p.text], ["Book", p.book_page]].forEach(function (r) {
+     ["Specials", specials(p.specials)], ["Behaviour", p.behaviour], ["In light", BestiaryLink.lightLine(p)], ["What it is", p.text], ["Book", p.book_page]].forEach(function (r) {
       if (isNil(r[1])) return;
       dl.appendChild(h("dt", "", r[0])); dl.appendChild(h("dd", "", String(r[1])));
     });
@@ -121,7 +121,21 @@
       "Blocking: a horde fills streets and doorways, so a shut door or a barricade holds it for a while (the Roadblock special on the stat block is the same idea from its side).",
       "Running: get out of its way before it arrives. The far_horde clock below gives the party minutes of warning.",
       "Hiding in the dark: quiet, unlit, out of the street or inside a building, a passing horde usually does not notice you (see the contact rule below)."]]);
-    sec("Light and morale", ["House rule for all zombies, hordes included: they avoid light and see only in the dark, so a bright beam or open flame forces a morale check, not damage. The stat blocks list Morale 12 for every horde. A horde pushed from behind still shoves through at the front even after backing off, so light buys time, not safety. By day a horde is packed into a dark building; it spills out together at dusk."]);
+    sec("Light and morale", ["House rule for all zombies, hordes included: they avoid light and see only in the dark, so a bright beam or open flame forces a morale check, not damage. The stat blocks keep Morale 12 for every horde; light does not change it. Instead the check takes a penalty by how strong the light is: roll 2d6, and the horde fails (backs off or turns away) when the roll is higher than Morale minus the penalty. A horde pushed from behind still shoves through at the front even after backing off, so light buys time, not safety. By day a horde is packed into a dark building; it spills out together at dusk."]);
+    var lm = hordes[0] && hordes[0].light_morale;
+    if (!lm || !lm.tiers) throw new Error("horde profile " + (hordes[0] && hordes[0].id) + " has no light_morale data");
+    if (lm.draft) ex.appendChild(h("p", "legend", "DRAFT: these penalties are a first guess for Louis to tune (gm/rules_config.json light_morale)."));
+    var lt = h("table"), lh = h("tr");
+    ["Light", "Penalty", "Morale for the check", "Fails on 2d6", "Fail chance"].forEach(function (c) { lh.appendChild(h("th", "", c)); }); lt.appendChild(lh);
+    hordes.forEach(function (hp) {
+      if (hp.morale !== hordes[0].morale) throw new Error("hordes list different Morale; the explainer table assumes one value");
+    });
+    lm.tiers.forEach(function (t) {
+      var tr = h("tr");
+      [t.label, "-" + t.penalty, String(hordes[0].morale) + " - " + t.penalty + " = " + t.morale, t.fail_on === null ? "never" : t.fail_on + " or more", t.fail_pct + "%"].forEach(function (c) { tr.appendChild(h("td", "", c)); });
+      lt.appendChild(tr);
+    });
+    ex.appendChild(lt);
     sec("How our encounters use it", [
       "On the street-encounter page a horde shows up as the far_horde event, only at dusk, night or dawn and only in medium-density or denser places. It is a clock, not an attack: it is heard a block over and will cross the next street in a rolled number of minutes (10 to 60). When the clock runs out the street is full of it for about ten minutes, one exploration turn.",
       "Which size: a small horde at medium density, a medium horde at dense or packed density.",

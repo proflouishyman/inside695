@@ -31,5 +31,14 @@ var BestiaryLink = (function () {
     }).catch(function (e) { broken(a, e.message); });
     return a;
   }
-  return { link: link, load: load };
+  // "In light" line for a stat block: morale check per light strength, from the profile's light_morale field (rules_config.light_morale).
+  // The listed Morale is not changed; the penalty is subtracted for the check. Missing data FAILS (never a blank).
+  function lightLine(p) {
+    var lm = p && p.light_morale;
+    if (!lm || !Array.isArray(lm.tiers) || !lm.tiers.length) throw new Error("bestiary: no light_morale for " + (p && p.id));
+    return (lm.draft ? "DRAFT numbers. " : "") + "Morale check at a penalty (2d6, fails above Morale minus penalty): " + lm.tiers.map(function (t) {
+      return t.label.toLowerCase() + " -" + t.penalty + " (morale " + t.morale + ", " + (t.fail_on === null ? "never fails" : "fails on " + t.fail_on + "+, " + t.fail_pct + "%") + ")";
+    }).join("; ") + ". A failed check: it backs off or turns away.";
+  }
+  return { link: link, load: load, lightLine: lightLine };
 })();

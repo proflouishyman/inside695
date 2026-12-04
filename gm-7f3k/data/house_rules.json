@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.house_rules/1",
-  "generated_at": "2026-12-04T14:16:33+00:00",
+  "generated_at": "2026-12-04T15:06:09+00:00",
   "rules": [
     {
       "id": "headshots_kill_zombies",
@@ -21,6 +21,11 @@
       "id": "minimum_hit_points",
       "rule": "Every PC has at least 3 maximum HP. A level-1 HP roll (1d6, +2 Hard To Kill, plus CON modifier) that comes out below 3 is raised to 3; the character builder enforces this, and sheets that rolled lower were raised to 3 (current HP raised by the same amount).",
       "source": "Louis 2026-12-04"
+    },
+    {
+      "id": "zombie_light_morale",
+      "rule": "DRAFT numbers, Louis to tune. Every zombie profile keeps its listed Morale (12 for all); light never changes it. When a zombie or horde is hit by bright light or fire it checks morale at a PENALTY: roll 2d6 and it fails when the roll is higher than Morale minus the penalty. Penalty by strength of light: flashlight beam -2, strong beam or floodlight -4, open fire or daylight -6. Examples at Morale 12: -2 fails on 11+ (8%), -4 fails on 9+ (28%), -6 fails on 7+ (58%). A failed check means it backs off or turns away; a cornered, frenzied or Sprinter zombie may still push through, and a horde pressed from behind shoves through at the front. By day hordes stay packed in dark buildings. Light does no damage. Applies to all zombies, hordes included, because the avoid-light rule does.",
+      "source": "Louis 2026-12-04 (hordes should not be in light: a morale penalty in light, not a changed Morale); tier numbers are a draft"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.log/1",
-  "generated_at": "2026-12-04T14:16:33+00:00",
+  "generated_at": "2026-12-04T15:06:09+00:00",
   "events": [
     {
       "id": 1,
@@ -71529,6 +71529,212 @@
       "party": null,
       "site_id": null,
       "legacy_line": null
+    },
+    {
+      "id": 2521,
+      "ts": "2026-12-04T14:59:55+00:00",
+      "day": 14,
+      "cmd": "char claim",
+      "args": {
+        "char": "gwen_marshall",
+        "player": "Weston"
+      },
+      "before": {
+        "player": null,
+        "status": "unclaimed"
+      },
+      "after": {
+        "player": "Weston",
+        "status": "pc"
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2522,
+      "ts": "2026-12-04T15:03:31+00:00",
+      "day": 14,
+      "cmd": "add_pregens",
+      "args": {
+        "file": "gm/pregens_reentry.json",
+        "ids": [
+          "lowell_pruett",
+          "roland_bledsoe"
+        ]
+      },
+      "before": null,
+      "after": {
+        "lowell_pruett": 4,
+        "roland_bledsoe": 5
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2523,
+      "ts": "2026-12-04T15:03:47+00:00",
+      "day": 14,
+      "cmd": "add_papa_pregens",
+      "args": {
+        "why": "Louis 2026-12-04: two alternative pregens for Papa (both unclaimed); identity and Room-D bags",
+        "bags": [
+          {
+            "character_id": "lowell_pruett",
+            "item_id": 266,
+            "discoverable": "bag_lowell_pruett_phone"
+          },
+          {
+            "character_id": "roland_bledsoe",
+            "item_id": 267,
+            "discoverable": "bag_roland_bledsoe_phone"
+          }
+        ]
+      },
+      "before": {
+        "lowell_pruett": {
+          "status": "unclaimed",
+          "player": null,
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        },
+        "roland_bledsoe": {
+          "status": "unclaimed",
+          "player": null,
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        }
+      },
+      "after": {
+        "lowell_pruett": {
+          "status": "unclaimed",
+          "gender": "man",
+          "pronouns": "he/him",
+          "race_ethnicity": "white",
+          "appearance": "Gaunt and stooped, about six feet tall, with long unwashed grey hair, an uneven grey beard, deep-set watchful eyes and worn thrift-store clothes."
+        },
+        "roland_bledsoe": {
+          "status": "unclaimed",
+          "gender": "man",
+          "pronouns": "he/him",
+          "race_ethnicity": "Black",
+          "appearance": "Heavyset, soft-handed and stooped slightly from a bad knee, close-cropped greying hair, a warm practised smile and a donated charcoal suit a size too large."
+        }
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 2524,
+      "ts": "2026-12-04T15:03:51+00:00",
+      "day": 14,
+      "cmd": "import_descriptions",
+      "args": {
+        "file": "poi_001_descriptions.json",
+        "sha256": "a3e01f7205428ce53efe12f707eb0f64253d4f527370a753bb5ca9ee7ca9046c",
+        "zones": 21,
+        "replaced_rows": 21,
+        "untied_look_closer": 2
+      },
+      "before": null,
+      "after": {
+        "zones": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U"
+        ]
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 2525,
+      "ts": "2026-12-04T15:05:23+00:00",
+      "day": 14,
+      "cmd": "set_art",
+      "args": {
+        "kind": "character",
+        "ref_id": "lowell_pruett",
+        "image_size": [
+          1024,
+          1024
+        ]
+      },
+      "before": null,
+      "after": {
+        "path": "site/assets/img/portraits/lowell_pruett.jpg",
+        "meta": {
+          "model": "black-forest-labs/FLUX.1-schnell",
+          "revision": "741f7c3ce8b383c54771c7003378a50191e9efe9",
+          "seed": 22001,
+          "steps": 4,
+          "quantize": 8,
+          "mflux_version": "0.24.0",
+          "prompt_sha256": "d231a8d7f0fa9df034e625fc31562c0367fb9912baa0c8edafd13ed389bc0775",
+          "label": "AI-generated illustration",
+          "source_png": "previews/art/portraits/lowell_pruett_s1.png"
+        }
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2526,
+      "ts": "2026-12-04T15:05:23+00:00",
+      "day": 14,
+      "cmd": "set_art",
+      "args": {
+        "kind": "character",
+        "ref_id": "roland_bledsoe",
+        "image_size": [
+          1024,
+          1024
+        ]
+      },
+      "before": null,
+      "after": {
+        "path": "site/assets/img/portraits/roland_bledsoe.jpg",
+        "meta": {
+          "model": "black-forest-labs/FLUX.1-schnell",
+          "revision": "741f7c3ce8b383c54771c7003378a50191e9efe9",
+          "seed": 23001,
+          "steps": 4,
+          "quantize": 8,
+          "mflux_version": "0.24.0",
+          "prompt_sha256": "0e29bad878cff1fd304d385b68e0902b919b7d3495bde7b842c8cb68adfb3e42",
+          "label": "AI-generated illustration",
+          "source_png": "previews/art/portraits/roland_bledsoe_s1.png"
+        }
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
     }
   ],
   "rolls": [
@@ -72249,6 +72455,36 @@
       "label": "HP level 1: Michael Ironside",
       "character_id": "michael_ironside",
       "seed": 14008,
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
+    },
+    {
+      "id": 49,
+      "ts": "2026-12-04T15:03:31+00:00",
+      "expr": "1d6+2",
+      "dice": [
+        2
+      ],
+      "total": 4,
+      "label": "HP level 1: Lowell Pruett",
+      "character_id": "lowell_pruett",
+      "seed": 14022,
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
+    },
+    {
+      "id": 50,
+      "ts": "2026-12-04T15:03:31+00:00",
+      "expr": "1d6",
+      "dice": [
+        5
+      ],
+      "total": 5,
+      "label": "HP level 1: Roland Bledsoe",
+      "character_id": "roland_bledsoe",
+      "seed": 14023,
       "source": "script",
       "tag": null,
       "tag_reason": null

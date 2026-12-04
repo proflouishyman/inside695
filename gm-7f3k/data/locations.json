@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.locations/1",
-  "generated_at": "2026-12-04T14:17:38+00:00",
+  "generated_at": "2026-12-04T15:07:19+00:00",
   "party": {
     "id": "main",
     "site_id": "poi_001",
@@ -101,6 +101,42 @@
       "has_interior": true,
       "map_notes": [],
       "events": [
+        {
+          "id": 2524,
+          "day": 14,
+          "cmd": "import_descriptions",
+          "party": null,
+          "args": {
+            "file": "poi_001_descriptions.json",
+            "sha256": "a3e01f7205428ce53efe12f707eb0f64253d4f527370a753bb5ca9ee7ca9046c",
+            "zones": 21,
+            "replaced_rows": 21,
+            "untied_look_closer": 2
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2523,
+          "day": 14,
+          "cmd": "add_papa_pregens",
+          "party": null,
+          "args": {
+            "why": "Louis 2026-12-04: two alternative pregens for Papa (both unclaimed); identity and Room-D bags",
+            "bags": [
+              {
+                "character_id": "lowell_pruett",
+                "item_id": 266,
+                "discoverable": "bag_lowell_pruett_phone"
+              },
+              {
+                "character_id": "roland_bledsoe",
+                "item_id": 267,
+                "discoverable": "bag_roland_bledsoe_phone"
+              }
+            ]
+          },
+          "maintenance": true
+        },
         {
           "id": 2507,
           "day": 14,
@@ -280,40 +316,6 @@
           "maintenance": true
         },
         {
-          "id": 2469,
-          "day": 14,
-          "cmd": "populate_prop_add",
-          "party": null,
-          "args": {
-            "id": "pr_poi_001_s_crate_1",
-            "site_id": "poi_001",
-            "zone_id": "S",
-            "type_id": "crate",
-            "x": 113,
-            "y": 67,
-            "rot": 0,
-            "label": "Shrink-wrapped box from the pallet",
-            "note": null
-          },
-          "maintenance": true
-        },
-        {
-          "id": 2468,
-          "day": 14,
-          "cmd": "populate_item_add",
-          "party": null,
-          "args": {
-            "id": 256,
-            "name": "van jack and tire iron",
-            "qty": 1,
-            "unit": "item",
-            "category": "tools",
-            "prop": "pr_poi_001_s_van_1",
-            "zone": "S"
-          },
-          "maintenance": true
-        },
-        {
           "id": 4,
           "day": 14,
           "cmd": "find",
@@ -344,7 +346,7 @@
           "maintenance": false
         }
       ],
-      "event_count": 279,
+      "event_count": 281,
       "news": [],
       "salvage": [
         {
@@ -455,6 +457,20 @@
         {
           "zone": "D",
           "item": "personal bag, Michael Ironside: rolling dice-case duffel with a floor-length midnight-blue wizard's robe and a tall pointed hat, folded, three bags of polyhedral dice, a case of painted miniatures, a sealed vintage module in its shrink-wrap, a collapsible wooden staff, wallet and a certified copy of a legal name-change order; personal item: a worn red-box rulebook with a convention badge holder clipped to the cover",
+          "qty": 1,
+          "unit": "bag",
+          "taken": 0
+        },
+        {
+          "zone": "D",
+          "item": "personal bag, Lowell Pruett: clear plastic reentry-program property bag with thrift-store work trousers and a flannel shirt, three black-and-white composition books filled with calculations, a box of drafting pencils, an engineer's scale, a whetstone, a hand-ground blade wrapped in a grey sock, his release papers and $41 in small bills; personal item: the oldest composition book, its cover soft from handling, with a bridge cross-section sketched on the first page",
+          "qty": 1,
+          "unit": "bag",
+          "taken": 0
+        },
+        {
+          "zone": "D",
+          "item": "personal bag, Roland Bledsoe: halfway-house laundry bag with a donation-bin charcoal suit and a clip-on tie, a worn pocket Bible with names written in its margins, a halfway-house ID card, his release papers and $23; personal item: a laminated programme from the Harvest Gate Fellowship's tenth anniversary service, soft at the folds",
           "qty": 1,
           "unit": "bag",
           "taken": 0

@@ -60,7 +60,7 @@
     var rows = [["HD / HP", (p.hd !== null && p.hd !== undefined ? "HD " + p.hd : "") + (p.hp !== null && p.hp !== undefined ? (p.hd !== null && p.hd !== undefined ? ", " : "") + p.hp + " HP" : "") || "-"],
       ["AC", p.ac === null || p.ac === undefined ? "none (hits automatically)" : p.ac], ["Attack", p.atk === null || p.atk === undefined ? "-" : "+" + p.atk], ["Damage", val(p.dmg)],
       ["Trauma", val(p.trauma)], ["Move", p.move_m === null || p.move_m === undefined ? "-" : p.move_m + " m"], ["Morale", val(p.morale)], ["Skill", val(p.skill)], ["Save", val(p.save)]];
-    if (kind === "profile") rows.push(["Specials", specials(p.specials)], ["Behaviour", p.behaviour], ["What it is", p.text], ["Book", p.book_page]);
+    if (kind === "profile") rows.push(["Specials", specials(p.specials)], ["Behaviour", p.behaviour], ["In light", BestiaryLink.lightLine(p)], ["What it is", p.text], ["Book", p.book_page]);
     else rows.push(["Gear", p.gear], ["Wants", p.want], ["Behaviour", p.behaviour], ["Look", p.look]);
     box.appendChild(kv(rows));
     return box;
