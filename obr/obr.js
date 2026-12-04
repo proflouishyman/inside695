@@ -160,7 +160,8 @@ export async function sheetBytes(list, m) {
   }
   try { return await sizeCache.get(url); } catch (e) { sizeCache.delete(url); throw e; }
 }
-const mb = (bytes) => (bytes / 1048576).toFixed(bytes < 1048576 * 10 ? 2 : 1);
+// Human size: KB under 1 MB (the small player-view maps are a few KB), else MB with 1 decimal.
+const fmtSize = (bytes) => (bytes < 1048576 ? `${Math.max(1, Math.round(bytes / 1024))} KB` : `${(bytes / 1048576).toFixed(1)} MB`);
 
 // ---- "This scene" panel (GM only) --------------------------------------------------------------------------------------------------------
 // Works on the open scene through OBR.scene.items, so the GM does not dig through context menus. Items are found by the names the import
@@ -363,9 +364,9 @@ function render(list) {
       d.dataset.sized = "1";
       try {
         const sizes = await Promise.all(sizeSpans.map(([m]) => sheetBytes(list, m)));
-        sizeSpans.forEach(([, el], i) => { el.textContent = ` · ${mb(sizes[i])} MB`; });
+        sizeSpans.forEach(([, el], i) => { el.textContent = ` · ${fmtSize(sizes[i])}`; });
         const sum = sizes.reduce((a, b) => a + b, 0);
-        total.textContent = `Total ${mb(sum)} MB (${(sum / 1048576 / FREE_STORAGE_MB * 100).toFixed(1)}% of the ${FREE_STORAGE_MB} MB free-tier storage; Owlbear keeps every uploaded map in your account until you delete it).`;
+        total.textContent = `Total ${fmtSize(sum)} (${(sum / 1048576 / FREE_STORAGE_MB * 100).toFixed(1)}% of the ${FREE_STORAGE_MB} MB free-tier storage; Owlbear keeps every uploaded map in your account until you delete it).`;
         total.dataset.bytes = String(sum);
       } catch (e) {
         d.dataset.sized = "";
