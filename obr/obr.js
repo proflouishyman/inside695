@@ -313,9 +313,21 @@ let unsubItems = null;
 // ---- Quick drop ------------------------------------------------------------------------------------------------------------------------------
 // The middle of the GM's view, snapped to the centre of a whole square (scene units; the map's origin is a whole number of squares).
 export function snapToSquare(p) { return { x: Math.floor(p.x / SCENE_DPI) * SCENE_DPI + SCENE_DPI / 2, y: Math.floor(p.y / SCENE_DPI) * SCENE_DPI + SCENE_DPI / 2 }; }
+// The nearest square (spiralling out from `at`) that no marker or token already stands on, so repeated drops do not stack.
+export function freeSquare(at, items) {
+  const used = new Set(items.filter((i) => i.layer === "CHARACTER" && i.type !== "TEXT").map((i) => `${Math.round(i.position.x)},${Math.round(i.position.y)}`));
+  for (let r = 0; r < 12; r++) {
+    for (let dx = -r; dx <= r; dx++) for (let dy = -r; dy <= r; dy++) {
+      if (Math.max(Math.abs(dx), Math.abs(dy)) !== r) continue;
+      const p = { x: at.x + dx * SCENE_DPI, y: at.y + dy * SCENE_DPI };
+      if (!used.has(`${Math.round(p.x)},${Math.round(p.y)}`)) return p;
+    }
+  }
+  throw new Error("no free square near the middle of the view");
+}
 async function viewCentreSquare() {
   const [w, h, pos, scale] = await Promise.all([OBR.viewport.getWidth(), OBR.viewport.getHeight(), OBR.viewport.getPosition(), OBR.viewport.getScale()]);
-  return snapToSquare({ x: (w / 2 - pos.x) / scale, y: (h / 2 - pos.y) / scale });
+  return freeSquare(snapToSquare({ x: (w / 2 - pos.x) / scale, y: (h / 2 - pos.y) / scale }), await OBR.scene.items.getItems());
 }
 // A purple marker for repertoire type `id`, with a first name from the type's five and a surname from the shared list (not logged: use
 // tools/populate.py for a placement that belongs in the campaign record).
