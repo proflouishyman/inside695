@@ -409,6 +409,11 @@
     roster.id = "roster"; sheet.id = "sheet";
     main.appendChild(roster); main.appendChild(sheet);
     var cards = [];
+    // Claimed PCs first, then NPCs, then unclaimed; export order kept within each group.
+    var rank = { pc: 0, npc: 1, unclaimed: 2 };
+    cs.characters = cs.characters.map(function (c, i) { return [c, i]; }).sort(function (a, b) {
+      return ((rank[a[0].status] ?? 3) - (rank[b[0].status] ?? 3)) || (a[1] - b[1]);
+    }).map(function (p) { return p[0]; });
     cs.characters.forEach(function (c) {
       need(typeof c.id === "string" && c.attributes && c.hp && c.saves && c.location && c.gm_secrets !== undefined, "character " + c.id + " lacks required GM fields");
       var b = h("button", "card");
