@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-04T04:38:12+00:00",
+  "generated_at": "2026-12-04T05:30:45+00:00",
   "site_id": "poi_137",
   "title": "St. Casimir Catholic Church (interior)",
   "site": {
@@ -36,7 +36,20 @@
           "h": 210
         },
         "discoverables": [],
-        "inventory": [],
+        "inventory": [
+          {
+            "item": "silver chalices (one overturned)",
+            "qty": 3,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "ring of keys: sacristy, vestry, bell tower and parish office",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
         "gm_notes": "church template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
         "hazards": [],
         "npcs": [],
@@ -70,7 +83,20 @@
           "h": 210
         },
         "discoverables": [],
-        "inventory": [],
+        "inventory": [
+          {
+            "item": "pierogi-sale cash box, about $480",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "parish baptismal and marriage registers (the originals)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
         "gm_notes": "church template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
         "hazards": [],
         "npcs": [],
@@ -104,7 +130,20 @@
           "h": 210
         },
         "discoverables": [],
-        "inventory": [],
+        "inventory": [
+          {
+            "item": "a purse under a pew: a rosary, tissues and about $20",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "a packet of crackers and a tin of mints in a coat pocket on a pew",
+            "qty": 1,
+            "unit": "ration-day",
+            "provisional": true
+          }
+        ],
         "gm_notes": "church template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
         "hazards": [],
         "npcs": [],
@@ -121,7 +160,14 @@
           "h": 210
         },
         "discoverables": [],
-        "inventory": [],
+        "inventory": [
+          {
+            "item": "unburnt votive candles, about two dozen (box under the rack)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
         "gm_notes": "church template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
         "hazards": [],
         "npcs": [],
@@ -138,7 +184,14 @@
           "h": 210
         },
         "discoverables": [],
-        "inventory": [],
+        "inventory": [
+          {
+            "item": "coil of electrical cord",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
         "gm_notes": "church template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
         "hazards": [],
         "npcs": [],
@@ -155,7 +208,14 @@
           "h": 210
         },
         "discoverables": [],
-        "inventory": [],
+        "inventory": [
+          {
+            "item": "parish envelopes and a donor ledger",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
         "gm_notes": "church template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
         "hazards": [],
         "npcs": [],
@@ -172,7 +232,20 @@
           "h": 435
         },
         "discoverables": [],
-        "inventory": [],
+        "inventory": [
+          {
+            "item": "pipe wrench and jars of screws",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "a stub of candle",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
         "gm_notes": "church template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
         "hazards": [],
         "npcs": [],
@@ -206,7 +279,14 @@
           "h": 435
         },
         "discoverables": [],
-        "inventory": [],
+        "inventory": [
+          {
+            "item": "dried pierogi flour and a tin of lard from the half-emptied cupboards",
+            "qty": 1,
+            "unit": "ration-day",
+            "provisional": true
+          }
+        ],
         "gm_notes": "church template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
         "hazards": [],
         "npcs": [],
@@ -355,7 +435,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-04T04:38:12+00:00",
+    "generated_at": "2026-12-04T05:30:45+00:00",
     "site_id": "poi_137",
     "title": "St. Casimir Catholic Church (interior)",
     "zones": [
@@ -434,17 +514,29 @@
         "read_aloud": "A cramped room smelling of wax, wool and mildew. Vestments hang in a cupboard, gold-threaded and heavy. Chalices stand in a row on a counter, one overturned. On a table sits a ring of keys beside a cold cup of tea and a thick missal, its ribbon marking a page. The only window is shuttered. Fresh scratches mark the inside of the cupboard door. Someone has been here, and lately. The air does not move at all.",
         "look_closer": [
           {
-            "text": "Look more closely at sacristy: scuffs, scattered belongings and signs of who passed through.",
+            "text": "Chalice counter: silver chalices (one overturned)",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 243,
+              "name": "silver chalices (one overturned)",
+              "qty": 3,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
           },
           {
-            "text": "Dust and grime show which way people ran; the trail leads on toward the next room.",
+            "text": "Table with the ring of keys and the missal: ring of keys: sacristy, vestry, bell tower and parish office",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 244,
+              "name": "ring of keys: sacristy, vestry, bell tower and parish office",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
@@ -465,7 +557,32 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_137_SAC_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Shut in the vestment cupboard; fresh scratches inside the door. Wakes on a noticeable noise.",
+              "wake": [
+                {
+                  "from": "SAC",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "CHA",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
             "Forcing doors or knocking over furniture carries through stone and brick to adjoining rooms."
           ],
@@ -473,14 +590,30 @@
           "keys": [],
           "survivor": null,
           "notes": [
-            "Generated interior; creatures and loot per the run sheet."
+            "Generated interior; creatures and loot per the run sheet.",
+            "Populate trial: group zg_poi_137_SAC_1 is 1 x dormant (see the zone's group note in the DB)."
           ],
           "complication": "Something loose rattles or falls at the worst moment.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
           "mask": null,
-          "inventory": []
+          "inventory": [
+            {
+              "id": 243,
+              "name": "silver chalices (one overturned)",
+              "qty": 3,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 244,
+              "name": "ring of keys: sacristy, vestry, bell tower and parish office",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
         }
       },
       {
@@ -558,17 +691,29 @@
         "read_aloud": "A small office behind the altar, with an old oak desk and a shelf of registers bound in green and black. A safe in the corner stands shut, its dial smeared with fingerprints. A kettle, two mugs, a tin of Polish biscuits half eaten. A crucifix on the wall hangs askew. On the blotter, a handwritten list of names with tick marks, some crossed out in a shaking hand. The room feels recently held breath.",
         "look_closer": [
           {
-            "text": "Look more closely at vestry: scuffs, scattered belongings and signs of who passed through.",
+            "text": "Parish safe (shut): pierogi-sale cash box, about $480",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 245,
+              "name": "pierogi-sale cash box, about $480",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
           },
           {
-            "text": "Dust and grime show which way people ran; the trail leads on toward the next room.",
+            "text": "Parish safe (shut): parish baptismal and marriage registers (the originals)",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 246,
+              "name": "parish baptismal and marriage registers (the originals)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
@@ -604,7 +749,22 @@
           "earshot_out": [],
           "earshot_in": [],
           "mask": null,
-          "inventory": []
+          "inventory": [
+            {
+              "id": 245,
+              "name": "pierogi-sale cash box, about $480",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 246,
+              "name": "parish baptismal and marriage registers (the originals)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
         }
       },
       {
@@ -672,17 +832,29 @@
         "read_aloud": "The nave rises in height and gloom, a great hall of stone and painted ceiling, the pews in long ranks under the vault. Light drops in weak columns from the clerestory, gold where it hits the dust. In the rows you can make out figures that do not move: a woman with a scarf, a man in a work jacket, an old couple leaning on each other. Candles gone cold at every pew. A single dry cough of settling stone.",
         "look_closer": [
           {
-            "text": "Look more closely at nave: scuffs, scattered belongings and signs of who passed through.",
+            "text": "Pew: a purse under a pew: a rosary, tissues and about $20",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 241,
+              "name": "a purse under a pew: a rosary, tissues and about $20",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
           },
           {
-            "text": "Dust and grime show which way people ran; the trail leads on toward the next room.",
+            "text": "Pew: a packet of crackers and a tin of mints in a coat pocket on a pew",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 242,
+              "name": "a packet of crackers and a tin of mints in a coat pocket on a pew",
+              "qty": 1,
+              "unit": "ration-day",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
@@ -718,7 +890,50 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_137_NAV_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 7,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "The shelter crowd: a woman in a scarf, a man in a work jacket, an old couple leaning on each other and others in the pews; they never left.",
+              "wake": [
+                {
+                  "from": "NAV",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "CHA",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "NA",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "NAR",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "SA",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
             "Forcing doors or knocking over furniture carries through stone and brick to adjoining rooms."
           ],
@@ -726,14 +941,30 @@
           "keys": [],
           "survivor": null,
           "notes": [
-            "Generated interior; creatures and loot per the run sheet."
+            "Generated interior; creatures and loot per the run sheet.",
+            "Populate trial: group zg_poi_137_NAV_1 is 7 x dormant (see the zone's group note in the DB)."
           ],
           "complication": "Something loose rattles or falls at the worst moment.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
           "mask": null,
-          "inventory": []
+          "inventory": [
+            {
+              "id": 241,
+              "name": "a purse under a pew: a rosary, tissues and about $20",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 242,
+              "name": "a packet of crackers and a tin of mints in a coat pocket on a pew",
+              "qty": 1,
+              "unit": "ration-day",
+              "taken": 0
+            }
+          ]
         }
       },
       {
@@ -744,17 +975,29 @@
         "read_aloud": "The south aisle smells of old wax and something sweeter underneath it. Rows of votive candles stand burnt down to puddles in their red glass. A small confessional door hangs ajar, its curtain torn half down. Prayer cards lie scattered across the floor like leaves, trodden into the grime. Somewhere in the high ceiling a bird shifts and settles. The pews are empty here, but the kneelers are all down. A smell of old sweat hangs on everything.",
         "look_closer": [
           {
-            "text": "Look more closely at south aisle: scuffs, scattered belongings and signs of who passed through.",
+            "text": "Votive candle rack.",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 247,
+              "name": "unburnt votive candles, about two dozen (box under the rack)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
           },
           {
-            "text": "Dust and grime show which way people ran; the trail leads on toward the next room.",
+            "text": "Votive candle rack: unburnt votive candles, about two dozen (box under the rack)",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 247,
+              "name": "unburnt votive candles, about two dozen (box under the rack)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
@@ -790,7 +1033,15 @@
           "earshot_out": [],
           "earshot_in": [],
           "mask": null,
-          "inventory": []
+          "inventory": [
+            {
+              "id": 247,
+              "name": "unburnt votive candles, about two dozen (box under the rack)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
         }
       },
       {
@@ -801,17 +1052,29 @@
         "read_aloud": "A narrow closet crowds under the stair, close and airless. Bell ropes hang in a dusty cluster, their woolen grips worn dark by hands. A wooden ladder leans against the wall, one rung snapped. Mop buckets, a rusted tin of floor wax and a coil of electrical cord have been shoved into the corner. The door's inside latch has been scratched at, not recently. Above you, the stair turns up into the dark.",
         "look_closer": [
           {
-            "text": "Look more closely at bell-rope closet: scuffs, scattered belongings and signs of who passed through.",
+            "text": "Mop bucket and floor-wax tin.",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 248,
+              "name": "coil of electrical cord",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
           },
           {
-            "text": "Dust and grime show which way people ran; the trail leads on toward the next room.",
+            "text": "Mop bucket and floor-wax tin: coil of electrical cord",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 248,
+              "name": "coil of electrical cord",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
@@ -837,7 +1100,38 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_137_BC_1",
+              "profile_id": "caller",
+              "profile": "Caller",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Shut in by the parishioners; scratches on the inside of the latch. A Caller: if it wakes it screams and the nave wakes with it.",
+              "wake": [
+                {
+                  "from": "BC",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "BS",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "NAR",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
             "Forcing doors or knocking over furniture carries through stone and brick to adjoining rooms."
           ],
@@ -845,14 +1139,23 @@
           "keys": [],
           "survivor": null,
           "notes": [
-            "Generated interior; creatures and loot per the run sheet."
+            "Generated interior; creatures and loot per the run sheet.",
+            "Populate trial: group zg_poi_137_BC_1 is 1 x caller (see the zone's group note in the DB)."
           ],
           "complication": "Something loose rattles or falls at the worst moment.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
           "mask": null,
-          "inventory": []
+          "inventory": [
+            {
+              "id": 248,
+              "name": "coil of electrical cord",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
         }
       },
       {
@@ -863,17 +1166,29 @@
         "read_aloud": "A cramped office, its blinds half down. A desk calendar stopped on a Thursday, a mug with a skin of mold, a stack of parish envelopes held with a rubber band. Filing cabinet drawers hang open and the folders have been tipped out in a hurry. A corkboard still advertises a pierogi sale. The phone sits dead on its cradle. The air is stale and warm, and the floor creaks under every step.",
         "look_closer": [
           {
-            "text": "Look more closely at parish office: scuffs, scattered belongings and signs of who passed through.",
+            "text": "Parish desk.",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 249,
+              "name": "parish envelopes and a donor ledger",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
           },
           {
-            "text": "Dust and grime show which way people ran; the trail leads on toward the next room.",
+            "text": "Parish desk: parish envelopes and a donor ledger",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 249,
+              "name": "parish envelopes and a donor ledger",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
@@ -909,7 +1224,15 @@
           "earshot_out": [],
           "earshot_in": [],
           "mask": null,
-          "inventory": []
+          "inventory": [
+            {
+              "id": 249,
+              "name": "parish envelopes and a donor ledger",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
         }
       },
       {
@@ -920,17 +1243,29 @@
         "read_aloud": "Down here the dark is total beyond your light. A hulking iron boiler squats in the middle, cold and silent, ringed with pipes wrapped in cracked lagging. The floor is gritty with old coal dust and damp. Water drips somewhere, slow and regular. A workbench holds jars of screws, a pipe wrench and a stub of candle. The ceiling is low enough to make you duck, and it presses the quiet in.",
         "look_closer": [
           {
-            "text": "Look more closely at boiler room: scuffs, scattered belongings and signs of who passed through.",
+            "text": "Workbench: pipe wrench and jars of screws",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 250,
+              "name": "pipe wrench and jars of screws",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
           },
           {
-            "text": "Dust and grime show which way people ran; the trail leads on toward the next room.",
+            "text": "Workbench: a stub of candle",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 251,
+              "name": "a stub of candle",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
@@ -966,7 +1301,22 @@
           "earshot_out": [],
           "earshot_in": [],
           "mask": null,
-          "inventory": []
+          "inventory": [
+            {
+              "id": 250,
+              "name": "pipe wrench and jars of screws",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 251,
+              "name": "a stub of candle",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
         }
       },
       {
@@ -1018,7 +1368,19 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_137_PH_1",
+              "profile_id": "shambler",
+              "profile": "Shambler",
+              "count": 2,
+              "state": "active",
+              "phase": "active",
+              "ac": null,
+              "note": "At the dark far end of the hall by the stage; they shelter there by day; the doll on the chair faces the door.",
+              "wake": []
+            }
+          ],
           "noise": [
             "Forcing doors or knocking over furniture carries through stone and brick to adjoining rooms."
           ],
@@ -1026,7 +1388,8 @@
           "keys": [],
           "survivor": null,
           "notes": [
-            "Generated interior; creatures and loot per the run sheet."
+            "Generated interior; creatures and loot per the run sheet.",
+            "Populate trial: group zg_poi_137_PH_1 is 2 x shambler (see the zone's group note in the DB)."
           ],
           "complication": "Something loose rattles or falls at the worst moment.",
           "sources": [],
@@ -1044,17 +1407,29 @@
         "read_aloud": "A big church kitchen, steel counters gone dull. Heavy pots stand stacked on the stove, a ladle still hooked over one rim. Through the pass-through hatch you can see the hall's folding tables, empty. Cupboards stand open and half emptied, a flour bin overturned, mouse tracks through the spill. The taps give a cough of air and nothing more. It smells of grease, cold soup and old bleach. Nothing here has been touched in days, except by hurried hands.",
         "look_closer": [
           {
-            "text": "Look more closely at church kitchen: scuffs, scattered belongings and signs of who passed through.",
+            "text": "Steel counter.",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 253,
+              "name": "dried pierogi flour and a tin of lard from the half-emptied cupboards",
+              "qty": 1,
+              "unit": "ration-day",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
           },
           {
-            "text": "Dust and grime show which way people ran; the trail leads on toward the next room.",
+            "text": "Steel counter: dried pierogi flour and a tin of lard from the half-emptied cupboards",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 253,
+              "name": "dried pierogi flour and a tin of lard from the half-emptied cupboards",
+              "qty": 1,
+              "unit": "ration-day",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
@@ -1090,7 +1465,15 @@
           "earshot_out": [],
           "earshot_in": [],
           "mask": null,
-          "inventory": []
+          "inventory": [
+            {
+              "id": 253,
+              "name": "dried pierogi flour and a tin of lard from the half-emptied cupboards",
+              "qty": 1,
+              "unit": "ration-day",
+              "taken": 0
+            }
+          ]
         }
       },
       {

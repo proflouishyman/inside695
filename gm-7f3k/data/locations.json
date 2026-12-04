@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.locations/1",
-  "generated_at": "2026-12-04T04:39:14+00:00",
+  "generated_at": "2026-12-04T05:31:47+00:00",
   "party": {
     "id": "main",
     "site_id": "poi_001",
@@ -102,306 +102,212 @@
       "map_notes": [],
       "events": [
         {
-          "id": 1835,
+          "id": 2477,
           "day": 14,
-          "cmd": "room_d_bags_fix_gm_notes",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "rows": [
-              {
-                "id": "bag_marcellus_weatherly_phone",
-                "old": "Sender is on the sheet's important-people list: former partner on the pawn and evidence unit. Invented message; no outbreak cause.",
-                "new": "Sender: entry 1 of Marcellus's important-people list. Invented message; no outbreak cause."
-              },
-              {
-                "id": "bag_nico_petrakis_phone",
-                "old": "Sender is on the sheet's important-people list: sister in Hampden. Invented message; no outbreak cause.",
-                "new": "Sender: entry 1 of Nico's important-people list. Invented message; no outbreak cause."
-              },
-              {
-                "id": "bag_marisol_vega_phone",
-                "old": "Sender is on the sheet's important-people list: Mother in Highlandtown. Invented message; no outbreak cause.",
-                "new": "Sender: entry 1 of Daniela's important-people list. Invented message; no outbreak cause."
-              },
-              {
-                "id": "bag_curtis_hollins_phone",
-                "old": "Sender is on the sheet's important-people list: Wife Loretta in Hamilton. Invented message; no outbreak cause.",
-                "new": "Sender: entry 1 of Curtis's important-people list. Invented message; no outbreak cause."
-              },
-              {
-                "id": "bag_gwen_marshall_phone",
-                "old": "Sender is on the sheet's important-people list: Daughter in Belair-Edison. Invented message; no outbreak cause.",
-                "new": "Sender: entry 1 of Gwen's important-people list. Invented message; no outbreak cause."
-              },
-              {
-                "id": "bag_andre_pruitt_phone",
-                "old": "Sender is on the sheet's important-people list: Sister in Oliver. Invented message; no outbreak cause.",
-                "new": "Sender: entry 1 of Andre's important-people list. Invented message; no outbreak cause."
-              },
-              {
-                "id": "bag_josie_calloway_phone",
-                "old": "Sender is on the sheet's important-people list: Grandmother in Waverly. Invented message; no outbreak cause.",
-                "new": "Sender: entry 1 of Josie's important-people list. Invented message; no outbreak cause."
-              }
-            ]
+            "id": "pr_poi_001_u_couch_2",
+            "site_id": "poi_001",
+            "zone_id": "U",
+            "type_id": "couch",
+            "x": 22,
+            "y": 20,
+            "rot": 0,
+            "label": "Lobby bench",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 1833,
+          "id": 2476,
           "day": 14,
-          "cmd": "import_descriptions",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "file": "poi_001_descriptions.json",
-            "sha256": "6724c3e24b8389f9e18dc27d059a8f1c0da3dba03aed98fbad2667d6656f69e5",
-            "zones": 21,
-            "replaced_rows": 21,
-            "untied_look_closer": 2
+            "id": "pr_poi_001_u_couch_1",
+            "site_id": "poi_001",
+            "zone_id": "U",
+            "type_id": "couch",
+            "x": 16,
+            "y": 20,
+            "rot": 0,
+            "label": "Lobby bench",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 1832,
+          "id": 2475,
           "day": 14,
-          "cmd": "room_d_bags_apply",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "generic": {
-              "id": 6,
-              "name": "personal bags (clothing, ID, keys, wallet, phone if appropriate)",
-              "qty": 6
-            },
-            "bags": [
-              {
-                "character_id": "marcellus_weatherly",
-                "item_id": 6,
-                "discoverable": "bag_marcellus_weatherly_phone"
-              },
-              {
-                "character_id": "nico_petrakis",
-                "item_id": 190,
-                "discoverable": "bag_nico_petrakis_phone"
-              },
-              {
-                "character_id": "marisol_vega",
-                "item_id": 191,
-                "discoverable": "bag_marisol_vega_phone"
-              },
-              {
-                "character_id": "curtis_hollins",
-                "item_id": 192,
-                "discoverable": "bag_curtis_hollins_phone"
-              },
-              {
-                "character_id": "gwen_marshall",
-                "item_id": 193,
-                "discoverable": "bag_gwen_marshall_phone"
-              },
-              {
-                "character_id": "andre_pruitt",
-                "item_id": 194,
-                "discoverable": "bag_andre_pruitt_phone"
-              },
-              {
-                "character_id": "josie_calloway",
-                "item_id": 195,
-                "discoverable": "bag_josie_calloway_phone"
-              }
-            ]
+            "id": "pr_poi_001_u_counter_1",
+            "site_id": "poi_001",
+            "zone_id": "U",
+            "type_id": "counter",
+            "x": 19,
+            "y": 20,
+            "rot": 0,
+            "label": "Circular information desk",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 1713,
+          "id": 2474,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_item_add",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_001_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "exits"
-            ]
+            "id": 257,
+            "name": "ambulance jump bag: trauma dressings, a tourniquet and a pulse oximeter",
+            "qty": 1,
+            "unit": "item",
+            "category": "medicine",
+            "prop": "pr_poi_001_t_ambulance_1",
+            "zone": "T"
           },
           "maintenance": true
         },
         {
-          "id": 299,
+          "id": 2473,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_001_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "exits"
-            ]
+            "id": "pr_poi_001_t_ambulance_1",
+            "site_id": "poi_001",
+            "zone_id": "T",
+            "type_id": "ambulance",
+            "x": 134,
+            "y": 140,
+            "rot": 0,
+            "label": "Ambulance (back doors open)",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 255,
+          "id": 2472,
           "day": 14,
-          "cmd": "import_descriptions",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "file": "poi_001_descriptions.json",
-            "sha256": "1f499be1c08bf7f9b8190c1da01c6973e7468b5ddc5f31d137f8063e5ea6cfd1",
-            "zones": 21,
-            "replaced_rows": 21,
-            "untied_look_closer": 2
+            "id": "pr_poi_001_t_car_2",
+            "site_id": "poi_001",
+            "zone_id": "T",
+            "type_id": "car",
+            "x": 127,
+            "y": 135,
+            "rot": 0,
+            "label": "Abandoned car",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 254,
+          "id": 2471,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_001_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "exits"
-            ]
+            "id": "pr_poi_001_t_car_1",
+            "site_id": "poi_001",
+            "zone_id": "T",
+            "type_id": "car",
+            "x": 127,
+            "y": 133,
+            "rot": 0,
+            "label": "Abandoned car",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 253,
+          "id": 2470,
           "day": 14,
-          "cmd": "import_descriptions",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "file": "poi_001_descriptions.json",
-            "sha256": "3cc5e7df04a6ba0c667a2b29b4627419909fbf3131019ce337caff90b5b7f155",
-            "zones": 21,
-            "replaced_rows": 21,
-            "untied_look_closer": 2
+            "id": "pr_poi_001_s_crate_2",
+            "site_id": "poi_001",
+            "zone_id": "S",
+            "type_id": "crate",
+            "x": 119,
+            "y": 66,
+            "rot": 0,
+            "label": "Shrink-wrapped box from the pallet",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 251,
+          "id": 2469,
           "day": 14,
-          "cmd": "opening_six_apply",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "zone_A": {
-              "old": [
-                "Thirteen awake volunteers in a high-ceilinged room on an upper floor of the old Phipps building; quiet hum; status display.",
-                "Thirteen A1 volunteers awaken with memory intact; immunity is secret. Ordinary clinical furniture; no useful weapons by default."
-              ],
-              "new": [
-                "Six awake volunteers in a high-ceilinged room on an upper floor of the old Phipps building; quiet hum; status display.",
-                "The six PCs the players chose awaken with memory intact; immunity is secret. The other pregens are not in the ward (the roster is a menu). Ordinary clinical furniture; no useful weapons by default."
-              ]
-            },
-            "items": [
-              {
-                "zone": "A",
-                "name": "hospital gowns",
-                "old": 13,
-                "new": 6
-              },
-              {
-                "zone": "A",
-                "name": "bedding sets",
-                "old": 13,
-                "new": 6
-              },
-              {
-                "zone": "D",
-                "name": "personal bags (clothing, ID, keys, wallet, phone if appropriate)",
-                "old": 13,
-                "new": 6
-              }
-            ]
+            "id": "pr_poi_001_s_crate_1",
+            "site_id": "poi_001",
+            "zone_id": "S",
+            "type_id": "crate",
+            "x": 113,
+            "y": 67,
+            "rot": 0,
+            "label": "Shrink-wrapped box from the pallet",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 240,
+          "id": 2468,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_item_add",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_001_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "exits"
-            ]
+            "id": 256,
+            "name": "van jack and tire iron",
+            "qty": 1,
+            "unit": "item",
+            "category": "tools",
+            "prop": "pr_poi_001_s_van_1",
+            "zone": "S"
           },
           "maintenance": true
         },
         {
-          "id": 214,
+          "id": 2467,
           "day": 14,
-          "cmd": "site_edit",
+          "cmd": "populate_item_add",
           "party": null,
           "args": {
-            "site": "poi_001",
-            "source": "manager 2026-12-02: real name, matches hospital_real job"
+            "id": 255,
+            "name": "delivery manifest on a clipboard",
+            "qty": 1,
+            "unit": "item",
+            "category": "keys_docs",
+            "prop": "pr_poi_001_s_van_1",
+            "zone": "S"
           },
-          "maintenance": true,
-          "before": {
-            "name": "JHU medical campus",
-            "brief": "Opening ward / Group B aftermath; logs, missing staff, sleepers",
-            "category": "Core / legacy"
-          },
-          "after": {
-            "name": "Johns Hopkins Hospital",
-            "brief": "Opening ward / Group B aftermath; logs, missing staff, sleepers",
-            "category": "Core / legacy"
-          }
+          "maintenance": true
         },
         {
-          "id": 213,
+          "id": 2466,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_001_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "exits"
-            ]
+            "id": "pr_poi_001_s_van_1",
+            "site_id": "poi_001",
+            "zone_id": "S",
+            "type_id": "van",
+            "x": 115,
+            "y": 70,
+            "rot": 0,
+            "label": "Delivery van (driver's door open, keys gone)",
+            "note": null
           },
           "maintenance": true
         },
@@ -436,7 +342,7 @@
           "maintenance": false
         }
       ],
-      "event_count": 38,
+      "event_count": 277,
       "news": [],
       "salvage": [
         {
@@ -451,6 +357,13 @@
           "item": "bedding sets",
           "qty": 6,
           "unit": "set",
+          "taken": 0
+        },
+        {
+          "zone": "A",
+          "item": "sterile gauze rolls (supply cabinet)",
+          "qty": 6,
+          "unit": "item",
           "taken": 0
         },
         {
@@ -472,6 +385,13 @@
           "item": "sealed drinks",
           "qty": 8,
           "unit": "potable person-day",
+          "taken": 0
+        },
+        {
+          "zone": "C",
+          "item": "wall first-aid kit (half used: tape, scissors, two burn dressings)",
+          "qty": 1,
+          "unit": "item",
           "taken": 0
         },
         {
@@ -538,6 +458,20 @@
           "taken": 0
         },
         {
+          "zone": "E",
+          "item": "staff directory with extension numbers (some crossed out)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "E",
+          "item": "stapler, pens and a roll of packing tape",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
           "zone": "G",
           "item": "fire axe (in a wall case; glass intact; the case key hangs on the security pegboard (P))",
           "qty": 1,
@@ -548,6 +482,13 @@
           "zone": "G",
           "item": "mop handles (wooden, in a janitor's closet, serviceable improvised clubs)",
           "qty": 3,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "G",
+          "item": "rubber gloves, one bottle of bleach and a bag of zip ties",
+          "qty": 1,
           "unit": "item",
           "taken": 0
         },
@@ -566,6 +507,13 @@
           "taken": 0
         },
         {
+          "zone": "H",
+          "item": "tubes of antibiotic ointment (last ones in the cabinet)",
+          "qty": 2,
+          "unit": "item",
+          "taken": 0
+        },
+        {
           "zone": "I",
           "item": "cookies and fruit from bedside lockers (stale or soft but edible)",
           "qty": 3,
@@ -577,6 +525,13 @@
           "item": "bottled water from bedside lockers (sealed)",
           "qty": 4,
           "unit": "potable person-day",
+          "taken": 0
+        },
+        {
+          "zone": "I",
+          "item": "a patient's own blood-pressure tablets in a pill organizer (bedside locker)",
+          "qty": 1,
+          "unit": "item",
           "taken": 0
         },
         {
@@ -608,6 +563,27 @@
           "taken": 0
         },
         {
+          "zone": "J",
+          "item": "trauma shears and a penlight (locker)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "J",
+          "item": "ibuprofen, one bottle of about twenty tablets (locker)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "J",
+          "item": "a nurse's lanyard with a deactivated badge (locker)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
           "zone": "K",
           "item": "cereal cups and granola bars (sealed, in date)",
           "qty": 4,
@@ -619,6 +595,13 @@
           "item": "bottled water and juice cases (sealed)",
           "qty": 8,
           "unit": "potable person-day",
+          "taken": 0
+        },
+        {
+          "zone": "K",
+          "item": "cash drawer, about $210 in small bills",
+          "qty": 1,
+          "unit": "item",
           "taken": 0
         },
         {
@@ -643,6 +626,20 @@
           "taken": 0
         },
         {
+          "zone": "L",
+          "item": "meat cleaver (prep counter drawer)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "L",
+          "item": "propane cylinders for the range (about half full)",
+          "qty": 2,
+          "unit": "item",
+          "taken": 0
+        },
+        {
           "zone": "M",
           "item": "wedged vending snacks (sealed; some past best-before)",
           "qty": 4,
@@ -657,6 +654,13 @@
           "taken": 0
         },
         {
+          "zone": "M",
+          "item": "tourist maps of Baltimore and the Inner Harbor",
+          "qty": 6,
+          "unit": "item",
+          "taken": 0
+        },
+        {
           "zone": "N",
           "item": "over-the-counter pain relief bottles (mostly empty; locked cabinet)",
           "qty": 3,
@@ -666,6 +670,20 @@
         {
           "zone": "N",
           "item": "adhesive bandage boxes (locked cabinet; unopened)",
+          "qty": 2,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "O",
+          "item": "gauze rolls and elastic bandages from the spilled drawers",
+          "qty": 6,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "O",
+          "item": "tourniquets, sealed (under the spilled drawers)",
           "qty": 2,
           "unit": "item",
           "taken": 0
@@ -713,6 +731,20 @@
           "taken": 0
         },
         {
+          "zone": "P",
+          "item": "pepper spray canister (expired, about half full)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "P",
+          "item": "AA batteries, loose",
+          "qty": 6,
+          "unit": "item",
+          "taken": 0
+        },
+        {
           "zone": "Q",
           "item": "granola bars, instant coffee and crackers (sealed; the survivor's own stash)",
           "qty": 5,
@@ -748,6 +780,20 @@
           "taken": 0
         },
         {
+          "zone": "R",
+          "item": "maintenance toolbox: screwdrivers, pliers, adjustable wrenches, duct tape",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "R",
+          "item": "ID badge lanyard (MAINT) and a folded shift note: 'if you read this, generator 1 is the one that runs'",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
           "zone": "S",
           "item": "sealed meal trays and boxed milk (unopened pallet; in date)",
           "qty": 6,
@@ -760,12 +806,47 @@
           "qty": 6,
           "unit": "potable person-day",
           "taken": 0
+        },
+        {
+          "zone": "S",
+          "item": "delivery manifest on a clipboard",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "S",
+          "item": "van jack and tire iron",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "T",
+          "item": "fire extinguisher (full)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "T",
+          "item": "ambulance jump bag: trauma dressings, a tourniquet and a pulse oximeter",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "U",
+          "item": "an abandoned purse: wallet and about $60",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
         }
       ],
       "zombies": {
-        "groups": 11,
-        "dormant": 34,
-        "awake": 1
+        "groups": 14,
+        "dormant": 35,
+        "awake": 4
       },
       "prep": {
         "authored_sections": [
@@ -47850,252 +47931,281 @@
       "map_notes": [],
       "events": [
         {
-          "id": 1946,
+          "id": 2480,
           "day": 14,
-          "cmd": "rename_zones",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "mapping": {
-              "yard": "YAR",
-              "loading_dock": "LD",
-              "records_room": "RR",
-              "office_closet": "OC",
-              "front_office": "FO",
-              "warehouse_floor": "WF"
-            },
-            "db_rows": {
-              "zone_edges.a": 6,
-              "zone_edges.b": 6,
-              "zone_descriptions.zone_id": 6,
-              "zones.id": 6
-            }
+            "id": "pr_poi_100_wf_van_1",
+            "site_id": "poi_100",
+            "zone_id": "WF",
+            "type_id": "van",
+            "x": 38,
+            "y": 28,
+            "rot": 0,
+            "label": "Bus on jacks, engine cover open",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 1579,
+          "id": 2479,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_100_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
+            "id": "pr_poi_100_yar_car_2",
+            "site_id": "poi_100",
+            "zone_id": "YAR",
+            "type_id": "car",
+            "x": 43,
+            "y": 42,
+            "rot": 0,
+            "label": "Staff pickup",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 1424,
+          "id": 2478,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_100_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
+            "id": "pr_poi_100_yar_car_1",
+            "site_id": "poi_100",
+            "zone_id": "YAR",
+            "type_id": "car",
+            "x": 35,
+            "y": 42,
+            "rot": 0,
+            "label": "Staff car",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 1136,
+          "id": 2425,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_prop_remove",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_100_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
+            "id": "pr_poi_100_wf_van_1"
           },
           "maintenance": true
         },
         {
-          "id": 1122,
+          "id": 2424,
+          "day": 14,
+          "cmd": "populate_prop_remove",
+          "party": null,
+          "args": {
+            "id": "pr_poi_100_oc_crate_1"
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2423,
+          "day": 14,
+          "cmd": "populate_prop_remove",
+          "party": null,
+          "args": {
+            "id": "pr_poi_100_yar_car_2"
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2422,
+          "day": 14,
+          "cmd": "populate_prop_remove",
+          "party": null,
+          "args": {
+            "id": "pr_poi_100_yar_car_1"
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2421,
+          "day": 14,
+          "cmd": "populate_prop_remove",
+          "party": null,
+          "args": {
+            "id": "pr_poi_100_yar_van_11"
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2420,
+          "day": 14,
+          "cmd": "populate_prop_remove",
+          "party": null,
+          "args": {
+            "id": "pr_poi_100_yar_van_4"
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2369,
           "day": 14,
           "cmd": "import_descriptions",
           "party": null,
           "args": {
             "file": "poi_100_descriptions.json",
-            "sha256": "fbf93242f45372087510b30acfcae9927dbf2c40de4b07b394185a8ffb94cdb6",
+            "sha256": "df6e348d167e3a18072219103a1574005665ca7b60ec7457fc995ac22072da08",
             "zones": 6,
             "replaced_rows": 6,
-            "untied_look_closer": 12
+            "untied_look_closer": 0
           },
           "maintenance": true
         },
         {
-          "id": 1114,
+          "id": 2291,
           "day": 14,
-          "cmd": "import_descriptions",
+          "cmd": "zombies_group_add",
           "party": null,
           "args": {
-            "file": "poi_100_descriptions.json",
-            "sha256": "b32edfb3aac1ccda3cb44f3bbfcb970cb8b588d35fee8e2b6196473be75c9e57",
-            "zones": 6,
-            "replaced_rows": 6,
-            "untied_look_closer": 12
+            "group": "zg_poi_100_LD_1",
+            "zone": "LD",
+            "profile": "armored_riot",
+            "count": 2,
+            "state": "dormant",
+            "note": "Two riot-geared officers who died aboard the bus parked in the wash tunnel (buses carried police during the evacuation); slumped in the rear seats."
           },
           "maintenance": true
         },
         {
-          "id": 1111,
+          "id": 2290,
           "day": 14,
-          "cmd": "import_descriptions",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "file": "poi_100_descriptions.json",
-            "sha256": "b32edfb3aac1ccda3cb44f3bbfcb970cb8b588d35fee8e2b6196473be75c9e57",
-            "zones": 6,
-            "replaced_rows": 0,
-            "untied_look_closer": 12
-          },
-          "maintenance": true
-        },
-        {
-          "id": 1073,
-          "day": 14,
-          "cmd": "make_building_apply",
-          "party": null,
-          "args": {
-            "archetype": "warehouse",
-            "size": "200x120 ft",
-            "floors": 1,
-            "orientation": "S",
-            "zones": [
-              "yard",
-              "loading_dock",
-              "records_room",
-              "office_closet",
-              "front_office",
-              "warehouse_floor"
-            ],
-            "edges": 6,
-            "locks": []
-          },
-          "maintenance": true
-        },
-        {
-          "id": 502,
-          "day": 14,
-          "cmd": "import_site_prep",
-          "party": null,
-          "args": {
-            "file": "gm/sites/poi_100_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
-          },
-          "maintenance": true
-        },
-        {
-          "id": 324,
-          "day": 14,
-          "cmd": "import_site_prep",
-          "party": null,
-          "args": {
-            "file": "gm/sites/poi_100_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
-          },
-          "maintenance": true
-        },
-        {
-          "id": 250,
-          "day": 14,
-          "cmd": "import_site_prep",
-          "party": null,
-          "args": {
-            "file": "gm/sites/poi_100_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
-          },
-          "maintenance": true
-        },
-        {
-          "id": 239,
-          "day": 14,
-          "cmd": "import_site_prep",
-          "party": null,
-          "args": {
-            "file": "gm/sites/poi_100_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
+            "id": "pr_poi_100_ld_body_1",
+            "site_id": "poi_100",
+            "zone_id": "LD",
+            "type_id": "body",
+            "x": null,
+            "y": null,
+            "rot": 0,
+            "label": "Heap under a tarp beneath the rollers (dead)",
+            "note": "A worker who died during the evacuation; not a zombie."
           },
           "maintenance": true
         }
       ],
-      "event_count": 14,
+      "event_count": 98,
       "news": [],
-      "salvage": [],
-      "zombies": null,
+      "salvage": [
+        {
+          "zone": "FO",
+          "item": "route maps and the Friday duty roster",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "FO",
+          "item": "key rings for the spare buses",
+          "qty": 3,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "LD",
+          "item": "drum of diesel, about a quarter full, with a hand pump",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "OC",
+          "item": "box of road flares",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "OC",
+          "item": "first-aid kit (high shelf, behind the rags)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "RR",
+          "item": "a driver's jacket with a transit pass and about $12 (locker)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "RR",
+          "item": "trail mix and crackers (locker)",
+          "qty": 2,
+          "unit": "ration-day",
+          "taken": 0
+        },
+        {
+          "zone": "RR",
+          "item": "a driver's first-aid pouch (locker)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "WF",
+          "item": "air impact wrench and socket set",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "WF",
+          "item": "pry bars and a long-handled tire iron",
+          "qty": 2,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "WF",
+          "item": "five-gallon can of diesel (about full)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "YAR",
+          "item": "a driver's lunch bag: canned tuna and crackers (under a seat)",
+          "qty": 2,
+          "unit": "ration-day",
+          "taken": 0
+        },
+        {
+          "zone": "YAR",
+          "item": "bus first-aid kit (under the front seat)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "YAR",
+          "item": "bus key rings on a lanyard, 'Bus 4417' and 'Bus 4422' (dash of an open bus)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "YAR",
+          "item": "gate key ring and the daily gate log",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        }
+      ],
+      "zombies": {
+        "groups": 4,
+        "dormant": 3,
+        "awake": 3
+      },
       "prep": {
         "authored_sections": [
           "at_a_glance",
@@ -48110,6 +48220,8 @@
           "exits"
         ],
         "derived_sections": [
+          "threats",
+          "salvage",
           "interior",
           "party_record"
         ],
@@ -65170,189 +65282,283 @@
       "map_notes": [],
       "events": [
         {
-          "id": 1982,
+          "id": 2504,
           "day": 14,
-          "cmd": "rename_zones",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "mapping": {
-              "narthex": "NAR",
-              "sacristy": "SAC",
-              "chancel": "CHA",
-              "vestry": "VES",
-              "north_aisle": "NA",
-              "nave": "NAV",
-              "south_aisle": "SA",
-              "bell_closet": "BC",
-              "parish_office": "PO",
-              "boiler_room": "BR",
-              "parish_hall": "PH",
-              "church_kitchen": "CK",
-              "basement_stair": "BS",
-              "hall_lobby": "HL",
-              "church_storage": "CS"
-            },
-            "db_rows": {
-              "zone_edges.a": 14,
-              "zone_edges.b": 14,
-              "zone_descriptions.zone_id": 15,
-              "zones.id": 15
-            }
+            "id": "pr_poi_137_cha_counter_1",
+            "site_id": "poi_137",
+            "zone_id": "CHA",
+            "type_id": "counter",
+            "x": 25,
+            "y": 20,
+            "rot": 0,
+            "label": "Altar (cloth rucked and stained)",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 1455,
+          "id": 2503,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_prop_remove",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_137_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
+            "id": "pr_poi_137_cs_bed_1"
           },
           "maintenance": true
         },
         {
-          "id": 902,
+          "id": 2502,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_prop_remove",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_137_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
+            "id": "pr_poi_137_cha_table_1"
           },
           "maintenance": true
         },
         {
-          "id": 894,
+          "id": 2487,
           "day": 14,
-          "cmd": "import_descriptions",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "file": "poi_137_descriptions.json",
-            "sha256": "e3672c1fefa19a17c14c8d8e75f22b9af7642d154e66a3eb6e979fc06fafdadb",
-            "zones": 15,
-            "replaced_rows": 0,
-            "untied_look_closer": 30
+            "id": "pr_poi_137_hl_table_1",
+            "site_id": "poi_137",
+            "zone_id": "HL",
+            "type_id": "table",
+            "x": 28,
+            "y": 42,
+            "rot": 0,
+            "label": "Knocked-over donations table",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 846,
+          "id": 2486,
           "day": 14,
-          "cmd": "make_building_apply",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "archetype": "church",
-            "size": "60x120 ft",
-            "floors": 1,
-            "orientation": "S",
-            "zones": [
-              "narthex",
-              "sacristy",
-              "chancel",
-              "vestry",
-              "north_aisle",
-              "nave",
-              "south_aisle",
-              "bell_closet",
-              "parish_office",
-              "boiler_room",
-              "parish_hall",
-              "church_kitchen",
-              "basement_stair",
-              "hall_lobby",
-              "church_storage"
-            ],
-            "edges": 14,
-            "locks": []
+            "id": "pr_poi_137_ph_table_3",
+            "site_id": "poi_137",
+            "zone_id": "PH",
+            "type_id": "table",
+            "x": 27,
+            "y": 31,
+            "rot": 0,
+            "label": "Folding tables pushed together",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 462,
+          "id": 2485,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_137_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
+            "id": "pr_poi_137_ph_table_2",
+            "site_id": "poi_137",
+            "zone_id": "PH",
+            "type_id": "table",
+            "x": 24,
+            "y": 33,
+            "rot": 0,
+            "label": "Folding tables pushed together",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 378,
+          "id": 2484,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_137_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
+            "id": "pr_poi_137_ph_table_1",
+            "site_id": "poi_137",
+            "zone_id": "PH",
+            "type_id": "table",
+            "x": 24,
+            "y": 31,
+            "rot": 0,
+            "label": "Folding tables pushed together",
+            "note": null
           },
           "maintenance": true
         },
         {
-          "id": 356,
+          "id": 2483,
           "day": 14,
-          "cmd": "site_add",
+          "cmd": "populate_prop_add",
           "party": null,
           "args": {
-            "site": "poi_137",
-            "source": "OSM via Overpass/OSM API 2026-12-02 (gm/sites/prep_staging/east_candidates.md)",
-            "osm": "way/177620354",
-            "outside_ring": false
+            "id": "pr_poi_137_br_generator_2",
+            "site_id": "poi_137",
+            "zone_id": "BR",
+            "type_id": "generator",
+            "x": 21,
+            "y": 27,
+            "rot": 0,
+            "label": "Iron boiler (cold), south half",
+            "note": null
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2482,
+          "day": 14,
+          "cmd": "populate_prop_add",
+          "party": null,
+          "args": {
+            "id": "pr_poi_137_br_generator_1",
+            "site_id": "poi_137",
+            "zone_id": "BR",
+            "type_id": "generator",
+            "x": 21,
+            "y": 26,
+            "rot": 0,
+            "label": "Iron boiler (cold), north half",
+            "note": null
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2481,
+          "day": 14,
+          "cmd": "populate_prop_add",
+          "party": null,
+          "args": {
+            "id": "pr_poi_137_po_cabinet_1",
+            "site_id": "poi_137",
+            "zone_id": "PO",
+            "type_id": "cabinet",
+            "x": 30,
+            "y": 40,
+            "rot": 0,
+            "label": "Filing cabinet (drawers open)",
+            "note": null
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2419,
+          "day": 14,
+          "cmd": "populate_prop_remove",
+          "party": null,
+          "args": {
+            "id": "pr_poi_137_hl_table_1"
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2418,
+          "day": 14,
+          "cmd": "populate_prop_remove",
+          "party": null,
+          "args": {
+            "id": "pr_poi_137_ph_table_3"
           },
           "maintenance": true
         }
       ],
-      "event_count": 8,
+      "event_count": 108,
       "news": [],
-      "salvage": [],
-      "zombies": null,
+      "salvage": [
+        {
+          "zone": "BC",
+          "item": "coil of electrical cord",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "BR",
+          "item": "pipe wrench and jars of screws",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "BR",
+          "item": "a stub of candle",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "CK",
+          "item": "dried pierogi flour and a tin of lard from the half-emptied cupboards",
+          "qty": 1,
+          "unit": "ration-day",
+          "taken": 0
+        },
+        {
+          "zone": "NAV",
+          "item": "a purse under a pew: a rosary, tissues and about $20",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "NAV",
+          "item": "a packet of crackers and a tin of mints in a coat pocket on a pew",
+          "qty": 1,
+          "unit": "ration-day",
+          "taken": 0
+        },
+        {
+          "zone": "PO",
+          "item": "parish envelopes and a donor ledger",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "SA",
+          "item": "unburnt votive candles, about two dozen (box under the rack)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "SAC",
+          "item": "silver chalices (one overturned)",
+          "qty": 3,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "SAC",
+          "item": "ring of keys: sacristy, vestry, bell tower and parish office",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "VES",
+          "item": "pierogi-sale cash box, about $480",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "VES",
+          "item": "parish baptismal and marriage registers (the originals)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        }
+      ],
+      "zombies": {
+        "groups": 4,
+        "dormant": 9,
+        "awake": 2
+      },
       "prep": {
         "authored_sections": [
           "at_a_glance",
@@ -65367,6 +65573,8 @@
           "exits"
         ],
         "derived_sections": [
+          "threats",
+          "salvage",
           "interior",
           "party_record"
         ],
@@ -71909,237 +72117,145 @@
       "map_notes": [],
       "events": [
         {
-          "id": 1841,
+          "id": 2501,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_item_add",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_150_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
+            "id": 260,
+            "name": "antibiotic tablets for Imani's leg, one bottle (floor safe)",
+            "qty": 1,
+            "unit": "item",
+            "category": "medicine",
+            "prop": null,
+            "zone": "G3"
           },
           "maintenance": true
         },
         {
-          "id": 1840,
+          "id": 2500,
           "day": 14,
-          "cmd": "import_descriptions",
+          "cmd": "populate_item_add",
           "party": null,
           "args": {
-            "file": "poi_150_descriptions.json",
-            "sha256": "af2930acdcb42929c3a4b790b474247e151e9e3c6c154b2b8fd3810237d73602",
-            "zones": 14,
-            "replaced_rows": 14,
-            "untied_look_closer": 0
+            "id": 259,
+            "name": "Calvin's cash, about $1,400 in rubber-banded bundles (floor safe; combination is on a card in U1)",
+            "qty": 1,
+            "unit": "item",
+            "category": "valuables",
+            "prop": null,
+            "zone": "G3"
           },
           "maintenance": true
         },
         {
-          "id": 1839,
+          "id": 2499,
           "day": 14,
-          "cmd": "zombies_import_setup",
+          "cmd": "populate_item_add",
           "party": null,
           "args": {
-            "file": "poi_150_zombie_setup.json",
-            "sha256": "cce84333a29131626093cf6a2820f34bce8445aa10f94262b1cb1ca6a898eca2",
-            "provenance": "Set-piece house job 2026-12-02: standard Handbook wake rules; groups placed per the corner-store story (shoppers frozen at the Plexiglas counter, the clerk locked behind it, two in the alley). Light canon 2026-12-03 (tools/fix_zombie_light.py): non-runner groups shelter by day in dark interiors; the moved groups carry an explicit id (their original zone-derived id) so a re-import keeps the ids the descriptions use.",
-            "earshot": 0,
-            "masks": 0,
-            "groups": [],
-            "scene_only": true,
-            "scene_features": [
-              {
-                "zone": "Y2",
-                "old": "A narrow alley behind the row, with garage doors, trash cans and two figures slumped against a wall under a rusting fire escape ladder.",
-                "new": "A narrow alley behind the row, with garage doors, trash cans and two dents in the dust under a rusting fire escape ladder."
-              },
-              {
-                "zone": "B2",
-                "old": "A damp back cellar with a cold furnace, a hot-water tank, a stack of cardboard bales and a slanted steel bulkhead door to the yard.",
-                "new": "A damp back cellar with a cold furnace, a hot-water tank, a stack of cardboard bales, two figures sitting still behind them and a slanted steel bulkhead door to the yard."
-              }
-            ]
+            "id": 258,
+            "name": "rolls of lottery scratch-off tickets (barter), in the display by the counter",
+            "qty": 2,
+            "unit": "item",
+            "category": "valuables",
+            "prop": null,
+            "zone": "G1"
           },
           "maintenance": true
         },
         {
-          "id": 1828,
+          "id": 2498,
           "day": 14,
-          "cmd": "zombies_light_fix",
+          "cmd": "populate_prop_remove",
           "party": null,
           "args": {
-            "moves": [
-              {
-                "group": "zg_poi_150_Y2_1",
-                "site": "poi_150",
-                "from": "Y2",
-                "to": "B2",
-                "hops": 2,
-                "old_note": "Two former customers slumped against the alley wall",
-                "new_note": "Two former customers slumped against the alley wall [Light canon 2026-12-03: by day sheltering in Back cellar and bulkhead (was in Alley); out at dusk]"
-              }
-            ],
-            "canon": "zombies avoid light; by day sheltering in dark interiors"
+            "id": "pr_poi_150_u4_cabinet_1"
           },
           "maintenance": true
         },
         {
-          "id": 1538,
+          "id": 2497,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_prop_remove",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_150_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
+            "id": "pr_poi_150_u1_couch_1"
           },
           "maintenance": true
         },
         {
-          "id": 1465,
+          "id": 2496,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_prop_remove",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_150_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
+            "id": "pr_poi_150_b2_crate_1"
           },
           "maintenance": true
         },
         {
-          "id": 395,
+          "id": 2495,
           "day": 14,
-          "cmd": "import_site_prep",
+          "cmd": "populate_prop_remove",
           "party": null,
           "args": {
-            "file": "gm/sites/poi_150_prep.json",
-            "filled": [
-              "at_a_glance",
-              "approach",
-              "threats",
-              "people",
-              "salvage",
-              "interior",
-              "secrets_leads",
-              "consequences",
-              "party_record",
-              "exits"
-            ]
+            "id": "pr_poi_150_b2_fridge_1"
           },
           "maintenance": true
         },
         {
-          "id": 394,
+          "id": 2494,
           "day": 14,
-          "cmd": "import_descriptions",
+          "cmd": "populate_prop_remove",
           "party": null,
           "args": {
-            "file": "poi_150_descriptions.json",
-            "sha256": "6e4631533f2879ab09e9f2255b592159c63f8edda5f04ab30bea3f5ed53d0b89",
-            "zones": 14,
-            "replaced_rows": 0,
-            "untied_look_closer": 0
+            "id": "pr_poi_150_b2_generator_1"
           },
           "maintenance": true
         },
         {
-          "id": 393,
+          "id": 2493,
           "day": 14,
-          "cmd": "zombies_import_setup",
+          "cmd": "populate_prop_remove",
           "party": null,
           "args": {
-            "file": "poi_150_zombie_setup.json",
-            "sha256": "f0c33ac7a0c8e8260f45d2c3d6f12dc3fcf9e99ef1d9ca0f42f7e1577dcd596a",
-            "provenance": "Set-piece house job 2026-12-02: standard Handbook wake rules; groups placed per the corner-store story (shoppers frozen at the Plexiglas counter, the clerk locked behind it, two in the alley).",
-            "earshot": 4,
-            "masks": 0,
-            "groups": [
-              "zg_poi_150_G1_1",
-              "zg_poi_150_G2_1",
-              "zg_poi_150_Y2_1"
-            ],
-            "scene_features": []
+            "id": "pr_poi_150_g5_sink_1"
           },
           "maintenance": true
         },
         {
-          "id": 392,
+          "id": 2492,
           "day": 14,
-          "cmd": "zombies_group_add",
+          "cmd": "populate_prop_remove",
           "party": null,
           "args": {
-            "group": "zg_poi_150_Y2_1",
-            "zone": "Y2",
-            "profile": "dormant",
-            "count": 2,
-            "state": "dormant",
-            "note": "Two former customers slumped against the alley wall"
+            "id": "pr_poi_150_g3_safe_1"
           },
           "maintenance": true
         },
         {
-          "id": 391,
+          "id": 2491,
           "day": 14,
-          "cmd": "zombies_group_add",
+          "cmd": "populate_prop_remove",
           "party": null,
           "args": {
-            "group": "zg_poi_150_G2_1",
-            "zone": "G2",
-            "profile": "dormant",
-            "count": 1,
-            "state": "dormant",
-            "note": "The clerk, Darnell, on his stool behind the glass; locked in by the owner"
+            "id": "pr_poi_150_g1_crate_2"
           },
           "maintenance": true
         },
         {
-          "id": 390,
+          "id": 2490,
           "day": 14,
-          "cmd": "zombies_group_add",
+          "cmd": "populate_item_remove",
           "party": null,
           "args": {
-            "group": "zg_poi_150_G1_1",
-            "zone": "G1",
-            "profile": "dormant",
-            "count": 2,
-            "state": "dormant",
-            "note": "Two customers standing at the Plexiglas counter where the line froze on Day 1"
+            "id": "223"
           },
           "maintenance": true
         }
       ],
-      "event_count": 16,
+      "event_count": 78,
       "news": [],
       "salvage": [
         {
@@ -72154,6 +72270,13 @@
           "item": "canned vegetables and soup, cases (on a pallet inside the cage)",
           "qty": 10,
           "unit": "ration-day",
+          "taken": 0
+        },
+        {
+          "zone": "B1",
+          "item": "cases of beer, about ten (barter)",
+          "qty": 10,
+          "unit": "item",
           "taken": 0
         },
         {
@@ -72182,6 +72305,13 @@
           "item": "bottled water, single bottles (bottom shelf of the cooler)",
           "qty": 3,
           "unit": "potable person-day",
+          "taken": 0
+        },
+        {
+          "zone": "G1",
+          "item": "rolls of lottery scratch-off tickets (barter), in the display by the counter",
+          "qty": 2,
+          "unit": "item",
           "taken": 0
         },
         {
@@ -72223,6 +72353,20 @@
           "zone": "G3",
           "item": "batteries, assorted (shelf by the door)",
           "qty": 8,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "G3",
+          "item": "Calvin's cash, about $1,400 in rubber-banded bundles (floor safe; combination is on a card in U1)",
+          "qty": 1,
+          "unit": "item",
+          "taken": 0
+        },
+        {
+          "zone": "G3",
+          "item": "antibiotic tablets for Imani's leg, one bottle (floor safe)",
+          "qty": 1,
           "unit": "item",
           "taken": 0
         },

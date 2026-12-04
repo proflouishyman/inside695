@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-04T04:38:12+00:00",
+  "generated_at": "2026-12-04T05:30:45+00:00",
   "site_id": "poi_100",
   "title": "Kirk Avenue Bus Division (MTA) (interior)",
   "site": {
@@ -19,7 +19,32 @@
           "h": 955
         },
         "discoverables": [],
-        "inventory": [],
+        "inventory": [
+          {
+            "item": "a driver's lunch bag: canned tuna and crackers (under a seat)",
+            "qty": 2,
+            "unit": "ration-day",
+            "provisional": true
+          },
+          {
+            "item": "bus first-aid kit (under the front seat)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "bus key rings on a lanyard, 'Bus 4417' and 'Bus 4422' (dash of an open bus)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "gate key ring and the daily gate log",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
         "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
         "hazards": [],
         "npcs": [],
@@ -36,7 +61,14 @@
           "h": 955
         },
         "discoverables": [],
-        "inventory": [],
+        "inventory": [
+          {
+            "item": "drum of diesel, about a quarter full, with a hand pump",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
         "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
         "hazards": [],
         "npcs": [],
@@ -53,7 +85,26 @@
           "h": 955
         },
         "discoverables": [],
-        "inventory": [],
+        "inventory": [
+          {
+            "item": "a driver's jacket with a transit pass and about $12 (locker)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "trail mix and crackers (locker)",
+            "qty": 2,
+            "unit": "ration-day",
+            "provisional": true
+          },
+          {
+            "item": "a driver's first-aid pouch (locker)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
         "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
         "hazards": [],
         "npcs": [],
@@ -70,7 +121,20 @@
           "h": 955
         },
         "discoverables": [],
-        "inventory": [],
+        "inventory": [
+          {
+            "item": "box of road flares",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "first-aid kit (high shelf, behind the rags)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
         "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
         "hazards": [],
         "npcs": [],
@@ -87,7 +151,20 @@
           "h": 955
         },
         "discoverables": [],
-        "inventory": [],
+        "inventory": [
+          {
+            "item": "route maps and the Friday duty roster",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "key rings for the spare buses",
+            "qty": 3,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
         "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
         "hazards": [],
         "npcs": [],
@@ -104,7 +181,26 @@
           "h": 955
         },
         "discoverables": [],
-        "inventory": [],
+        "inventory": [
+          {
+            "item": "air impact wrench and socket set",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "pry bars and a long-handled tire iron",
+            "qty": 2,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "five-gallon can of diesel (about full)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
         "gm_notes": "warehouse template (tools/make_building.py): placeholder zone; the writer expands it in the run sheet and descriptions.",
         "hazards": [],
         "npcs": [],
@@ -170,7 +266,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-04T04:38:12+00:00",
+    "generated_at": "2026-12-04T05:30:45+00:00",
     "site_id": "poi_100",
     "title": "Kirk Avenue Bus Division (MTA) (interior)",
     "zones": [
@@ -182,17 +278,57 @@
         "read_aloud": "A fenced lot the size of a city block holds row after row of white-and-blue buses nosed in tight, their doors folded open like waiting mouths. Several have flat tyres and smashed windows; one has a long dark smear down the side. The sliding gate is chained but the chain has been cut. A guard hut stands with its door hanging. Overhead, the sky is a flat grey. A route sign still reads MONDAWMIN on one bus. Nothing runs; the only motion is a plastic bag cartwheeling slowly across the asphalt. Diesel has soaked the ground and the smell is thick.",
         "look_closer": [
           {
-            "text": "One bus holds a dozen blankets and a little food, a makeshift shelter long abandoned.",
+            "text": "Bus: a driver's lunch bag: canned tuna and crackers (under a seat)",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 226,
+              "name": "a driver's lunch bag: canned tuna and crackers (under a seat)",
+              "qty": 2,
+              "unit": "ration-day",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
           },
           {
-            "text": "A hand-painted sign on the fence reads: BUSES ARE DEAD, DON'T WASTE YOUR TIME.",
+            "text": "Bus: bus first-aid kit (under the front seat)",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 227,
+              "name": "bus first-aid kit (under the front seat)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bus: bus key rings on a lanyard, 'Bus 4417' and 'Bus 4422' (dash of an open bus)",
+            "discoverable": null,
+            "item": {
+              "id": 228,
+              "name": "bus key rings on a lanyard, 'Bus 4417' and 'Bus 4422' (dash of an open bus)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Guard hut: gate key ring and the daily gate log",
+            "discoverable": null,
+            "item": {
+              "id": 229,
+              "name": "gate key ring and the daily gate log",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
@@ -218,7 +354,19 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_100_YAR_1",
+              "profile_id": "sprinter",
+              "profile": "Sprinter",
+              "count": 1,
+              "state": "active",
+              "phase": "active",
+              "ac": 15,
+              "note": "A runner that moves between the parked buses; by day it keeps to the shade under the bus bodies and the dark inside them.",
+              "wake": []
+            }
+          ],
           "noise": [
             "Forcing doors or knocking over stock carries to adjoining rooms."
           ],
@@ -226,14 +374,44 @@
           "keys": [],
           "survivor": null,
           "notes": [
-            "Generated interior; creatures and loot per the run sheet."
+            "Generated interior; creatures and loot per the run sheet.",
+            "Populate trial: group zg_poi_100_YAR_1 is 1 x sprinter (see the zone's group note in the DB)."
           ],
           "complication": "The cut chain swings and clangs.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
           "mask": null,
-          "inventory": []
+          "inventory": [
+            {
+              "id": 226,
+              "name": "a driver's lunch bag: canned tuna and crackers (under a seat)",
+              "qty": 2,
+              "unit": "ration-day",
+              "taken": 0
+            },
+            {
+              "id": 227,
+              "name": "bus first-aid kit (under the front seat)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 228,
+              "name": "bus key rings on a lanyard, 'Bus 4417' and 'Bus 4422' (dash of an open bus)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 229,
+              "name": "gate key ring and the daily gate log",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
         }
       },
       {
@@ -244,17 +422,29 @@
         "read_aloud": "The dispatch office has a counter, a wall of route maps and a console of dead radio gear. A cork board still holds the day's duty roster, names in marker. A calendar is open to some Friday. Coffee in a mug has grown a grey skin. The window looks out over the lot, where the buses stand in rows. A desk drawer has been forced and rifled, and a ring of keys is missing from its hook. The smell is of burnt coffee, floor polish and diesel. A chair has been shoved against the door to the yard and then pushed aside.",
         "look_closer": [
           {
-            "text": "A route map has a path highlighted in yellow, running out toward the beltway.",
+            "text": "Forced desk drawer 2: route maps and the Friday duty roster",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 230,
+              "name": "route maps and the Friday duty roster",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
           },
           {
-            "text": "The roster notes drivers who did not return, with a red note: 'NO ONE LEAVES THE YARD'.",
+            "text": "Key cabinet (one ring missing): key rings for the spare buses",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 231,
+              "name": "key rings for the spare buses",
+              "qty": 3,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
@@ -295,7 +485,22 @@
           "earshot_out": [],
           "earshot_in": [],
           "mask": null,
-          "inventory": []
+          "inventory": [
+            {
+              "id": 230,
+              "name": "route maps and the Friday duty roster",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 231,
+              "name": "key rings for the spare buses",
+              "qty": 3,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
         }
       },
       {
@@ -306,17 +511,43 @@
         "read_aloud": "The maintenance bay is a long, high hall of floor pits, lifts and wall-mounted tool boards under dark steel trusses. A bus sits half-raised on jacks with its engine cover open and an air hose still attached. Tyres stack to the ceiling along one wall. Dark pits yawn in the concrete, edged with yellow paint. The air is cold, greasy and heavy with rubber. Light falls from high windows in dusty shafts. Your footsteps ring on the concrete, and something in the rear of the hall, beyond the lifts, answers with a slow dragging scrape.",
         "look_closer": [
           {
-            "text": "The raised bus has a full fuel tank and a cracked battery.",
+            "text": "Workbench: air impact wrench and socket set",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 237,
+              "name": "air impact wrench and socket set",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
           },
           {
-            "text": "A parts cage in the corner is padlocked, and the padlock has been cut.",
+            "text": "Mechanic's roller cabinet: pry bars and a long-handled tire iron",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 238,
+              "name": "pry bars and a long-handled tire iron",
+              "qty": 2,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Oil and diesel cans by the compressor 4: five-gallon can of diesel (about full)",
+            "discoverable": null,
+            "item": {
+              "id": 239,
+              "name": "five-gallon can of diesel (about full)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
@@ -342,7 +573,19 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_100_WF_1",
+              "profile_id": "shambler",
+              "profile": "Shambler",
+              "count": 2,
+              "state": "active",
+              "phase": "active",
+              "ac": null,
+              "note": "Two shamblers beyond the lifts at the rear of the bay, the slow dragging scrape; they shelter in the dark rear corner by day.",
+              "wake": []
+            }
+          ],
           "noise": [
             "Forcing doors or knocking over stock carries to adjoining rooms."
           ],
@@ -350,14 +593,37 @@
           "keys": [],
           "survivor": null,
           "notes": [
-            "Generated interior; creatures and loot per the run sheet."
+            "Generated interior; creatures and loot per the run sheet.",
+            "Populate trial: group zg_poi_100_WF_1 is 2 x shambler (see the zone's group note in the DB)."
           ],
           "complication": "A fall into a pit is a real risk in the dark.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
           "mask": null,
-          "inventory": []
+          "inventory": [
+            {
+              "id": 237,
+              "name": "air impact wrench and socket set",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 238,
+              "name": "pry bars and a long-handled tire iron",
+              "qty": 2,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 239,
+              "name": "five-gallon can of diesel (about full)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
         }
       },
       {
@@ -368,17 +634,29 @@
         "read_aloud": "The fuel and wash bays: two diesel pumps under a canopy, a drive-through wash tunnel with brushes hanging like dead kelp, and ranks of chemical drums along the wall. The floor is wet and rainbow-streaked, with a sour chemical smell that stings. The pump displays are dead. A hose sprawls across the concrete. In the wash tunnel, a bus stands with its doors open and a heap of something wrapped in a tarp lies beneath the rollers. A cracked drum has drained a pale puddle that you step round.",
         "look_closer": [
           {
-            "text": "The pumps still hold diesel, but the nozzle locks are tight.",
+            "text": "Chemical drum.",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 240,
+              "name": "drum of diesel, about a quarter full, with a hand pump",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
           },
           {
-            "text": "The tarp covers a body that was dead before the day the lights went.",
+            "text": "Chemical drum: drum of diesel, about a quarter full, with a hand pump",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 240,
+              "name": "drum of diesel, about a quarter full, with a hand pump",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
@@ -404,7 +682,38 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_100_LD_1",
+              "profile_id": "armored_riot",
+              "profile": "Armored zombie (riot gear)",
+              "count": 2,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": 14,
+              "note": "Two riot-geared officers who died aboard the bus parked in the wash tunnel (buses carried police during the evacuation); slumped in the rear seats.",
+              "wake": [
+                {
+                  "from": "LD",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "RR",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "WF",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
             "Forcing doors or knocking over stock carries to adjoining rooms."
           ],
@@ -412,14 +721,23 @@
           "keys": [],
           "survivor": null,
           "notes": [
-            "Generated interior; creatures and loot per the run sheet."
+            "Generated interior; creatures and loot per the run sheet.",
+            "Populate trial: group zg_poi_100_LD_1 is 2 x armored_riot (see the zone's group note in the DB)."
           ],
           "complication": "Fumes can sicken anyone lingering.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
           "mask": null,
-          "inventory": []
+          "inventory": [
+            {
+              "id": 240,
+              "name": "drum of diesel, about a quarter full, with a hand pump",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
         }
       },
       {
@@ -430,17 +748,43 @@
         "read_aloud": "The drivers' room is a windowless space of green lockers, a long table and a coffee machine. Rosters and union notices layer the corkboard. Lockers stand open, uniform jackets hanging in some, and one has a lunchbox with a sandwich gone to dust. A radio sits on the table, tuned to nothing. A mattress has been dragged into the corner under a pile of coats, and a bucket stands by it. The air smells of body, tobacco and stale food. A hand-lettered sign reads: QUIET, SOME OF US ARE TRYING TO SLEEP.",
         "look_closer": [
           {
-            "text": "A locker holds a driver's spare keys and a thermos of cold soup.",
+            "text": "Green locker: a driver's jacket with a transit pass and about $12 (locker)",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 232,
+              "name": "a driver's jacket with a transit pass and about $12 (locker)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
           },
           {
-            "text": "The mattress hides a cache of canned food behind a loose wall panel.",
+            "text": "Green locker 2: trail mix and crackers (locker)",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 233,
+              "name": "trail mix and crackers (locker)",
+              "qty": 2,
+              "unit": "ration-day",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Green locker 3: a driver's first-aid pouch (locker)",
+            "discoverable": null,
+            "item": {
+              "id": 234,
+              "name": "a driver's first-aid pouch (locker)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
@@ -466,7 +810,38 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_100_RR_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "A driver curled on the dragged-in mattress under the coats; the sign says some of us are trying to sleep.",
+              "wake": [
+                {
+                  "from": "RR",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "LD",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "OC",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
             "Forcing doors or knocking over stock carries to adjoining rooms."
           ],
@@ -474,14 +849,37 @@
           "keys": [],
           "survivor": null,
           "notes": [
-            "Generated interior; creatures and loot per the run sheet."
+            "Generated interior; creatures and loot per the run sheet.",
+            "Populate trial: group zg_poi_100_RR_1 is 1 x dormant (see the zone's group note in the DB)."
           ],
           "complication": "Someone sleeps lightly here.",
           "sources": [],
           "earshot_out": [],
           "earshot_in": [],
           "mask": null,
-          "inventory": []
+          "inventory": [
+            {
+              "id": 232,
+              "name": "a driver's jacket with a transit pass and about $12 (locker)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 233,
+              "name": "trail mix and crackers (locker)",
+              "qty": 2,
+              "unit": "ration-day",
+              "taken": 0
+            },
+            {
+              "id": 234,
+              "name": "a driver's first-aid pouch (locker)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
         }
       },
       {
@@ -492,17 +890,29 @@
         "read_aloud": "A narrow closet of steel shelves stacked with filters, belts, hoses and bottles of fluid, lit by a thin line under the door. A mop bucket stands in the corner with a grey mop. There is a smell of rubber and ammonia. On a high shelf, a box of flares and a first-aid kit are tucked behind a sack of rags. The floor has been swept in a clean arc by the door, as though someone often came and went. A hand-written shelf label says SPARES, and below it someone has added 'AND US'.",
         "look_closer": [
           {
-            "text": "The first-aid kit is stocked and unopened.",
+            "text": "Spares shelf (AND US): box of road flares",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 235,
+              "name": "box of road flares",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
           },
           {
-            "text": "A narrow gap behind the shelving hides a bed roll.",
+            "text": "Spares shelf (AND US): first-aid kit (high shelf, behind the rags)",
             "discoverable": null,
-            "item": null,
+            "item": {
+              "id": 236,
+              "name": "first-aid kit (high shelf, behind the rags)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
             "gate": {
               "kind": "none"
             }
@@ -543,7 +953,22 @@
           "earshot_out": [],
           "earshot_in": [],
           "mask": null,
-          "inventory": []
+          "inventory": [
+            {
+              "id": 235,
+              "name": "box of road flares",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 236,
+              "name": "first-aid kit (high shelf, behind the rags)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
         }
       }
     ]
