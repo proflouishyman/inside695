@@ -171,6 +171,20 @@ const fmtSize = (bytes) => (bytes < 1048576 ? `${Math.max(1, Math.round(bytes / 
 // Vision = Dynamic Fog's own light metadata, copied from what its "Add Light" menu writes (found live 2026-12-03, docs/tools/owlbear.md).
 export const DF_LIGHT_KEY = "rodeo.owlbear.dynamic-fog/light";
 export const DF_LIGHT = { attenuationRadius: 900, sourceRadius: 25, falloff: 0.2 };   // the extension's defaults: 900 units = 6 squares
+// Light presets for "Give vision": reach = attenuationRadius (150 units = 1 square = 5 ft); falloff 0..1 softens the edge. Dynamic Fog light is
+// lit or unlit (no real "dim" band), so presets differ in reach and edge only. Measured in docs/tools/owlbear.md ("Lighting findings").
+export const LIGHT_PRESETS = {
+  Flashlight: { attenuationRadius: 1200, sourceRadius: 25, falloff: 0.2 },   // 8 squares (40 ft), near-hard edge
+  Lantern: { attenuationRadius: 750, sourceRadius: 50, falloff: 0.5 },       // 5 squares (25 ft), soft edge
+  Candle: { attenuationRadius: 300, sourceRadius: 25, falloff: 1.0 },        // 2 squares (10 ft), long soft fade
+};
+export const isDoorItem = (i) => !!(i.metadata && i.metadata[DF_DOORS_KEY]);
+// A door item's name carries "LOCKED" for locked doors (Dynamic Fog has no lock; the GM enforces it).
+export const doorLocked = (i) => /LOCKED/.test(i.name || "");
+// Sets the open flag of the given door items (every door entry of each item).
+export async function setDoors(ids, open) {
+  await OBR.scene.items.updateItems(ids, (its) => { for (const it of its) for (const d of it.metadata[DF_DOORS_KEY]) d.open = open; });
+}
 const TOKEN_LAYERS = new Set(["CHARACTER", "MOUNT", "PROP"]);   // layers a player token can live on (not MAP, FOG, TEXT, NOTE, DRAWING...)
 
 const isGmMap = (i) => i.type === "IMAGE" && i.name.startsWith("GM map –");
@@ -299,6 +313,26 @@ function renderScene() {
     [btn("Give vision to selected", "vision", () => OBR.scene.items.updateItems(sel.map((i) => i.id), (its) => {
       for (const it of its) it.metadata[DF_LIGHT_KEY] = { ...DF_LIGHT };
     }), !sel.length)]);
+  row("Light preset for the selected token(s):", Object.entries(LIGHT_PRESETS).map(([name, light]) =>
+    btn(name, "preset", () => OBR.scene.items.updateItems(sel.map((i) => i.id), (its) => { for (const it of its) it.metadata[DF_LIGHT_KEY] = { ...light }; }), !sel.length)));
+
+  // Doors: Dynamic Fog blocks tokens at closed doors (for the GM too). Open/close from here or with the Fog tool's door icons.
+  const doors = items.filter(isDoorItem);
+  if (doors.length) {
+    const sd = document.createElement("div");
+    sd.className = "sub"; sd.textContent = `Doors (${doors.length}): a token cannot pass a closed door`;
+    root.append(sd);
+    const unlocked = doors.filter((d) => !doorLocked(d));
+    row(`${doors.filter((d) => d.metadata[DF_DOORS_KEY].some((x) => x.open)).length} open`, [
+      btn("Open all unlocked doors", "dooropenall", () => setDoors(unlocked.map((d) => d.id), true), !unlocked.length),
+      btn("Close all doors", "doorcloseall", () => setDoors(doors.map((d) => d.id), false))]);
+    if (doors.length <= 12) {
+      for (const d of doors) {
+        const open = d.metadata[DF_DOORS_KEY].some((x) => x.open);
+        row(`${d.name.replace(/^Door /, "")}: ${open ? "OPEN" : "closed"}`, [btn(open ? "Close" : "Open", "door", () => setDoors([d.id], !open))]).dataset.door = d.id;
+      }
+    } else row(`${doors.length} doors: use the two buttons above, or click a door icon with the Fog tool.`, []);
+  }
   row("A token with vision lets players see through the fog.", [btn("Add party token", "party", async () => {
     const at = sceneCentre(await OBR.scene.items.getItems());
     if (!at) throw new Error("this scene has no map image to centre the token on");
