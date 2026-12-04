@@ -418,6 +418,98 @@
     return svg;
   }
 
+  /* ---- room label placement (plans drawn at full scale; houses use their own placement in drawHouseSheet).
+   * A label block (code, wrapped name, "found a/b") is tried at 0.5-square offsets around the room's label_at, nearest first (ties: down,
+   * then left), and taken where its padded box lies wholly inside the room and clear of the obstacle boxes (transition icon + "-> sheet n"
+   * text, door swings, padlocks, exterior openings) and of the labels already placed. Rooms go smallest first (area, then id) so cramped
+   * rooms keep their default spot. If nothing is clear at full size the same search repeats with a smaller name, then with the code alone
+   * (LBL_STEPS). A room that still has no spot is drawn code-only at label_at and reported in problems(). Sizes and the box arithmetic
+   * are mirrored by tools/battlemap.py label_layouts()/label_box(): change both together (tools/test_label_layout.py checks parity). */
+  var LBL_STEPS = [[1, 1, true], [1, .8, true], [.85, .7, true], [1, 1, false], [.8, 1, false], [.65, 1, false]];   // [code scale, name scale, keep name]
+  function labelSpec(z, b, step, gm) {
+    var name = z.name || '', cx = z.label_at[0], thin = Math.min(b.w, b.h) < 4;
+    var fsL0 = thin ? 1.3 : Math.min(2.1, Math.max(1.4, Math.min(b.w, b.h) / 4.2)), fsN0 = thin ? 1.05 : Math.max(.85, Math.min(1.2, fsL0 * .6, b.h / 7.5));
+    var fsL = fsL0 * step[0], fsN = step[2] ? Math.max(.6, fsN0 * step[1]) : fsN0;
+    var fnd = step[2] && gm && z.discoverables && z.discoverables.total > 0 ? 'found ' + z.discoverables.found + '/' + z.discoverables.total : null;
+    var lines = thin || !step[2] ? [] : wrap(name, fsN, Math.max(4, 2 * Math.min(cx - b.x0, b.x1 - cx) - 3.2)).slice(0, 6);
+    var thinTxt = thin && step[2] ? '  ' + name + (fnd ? '  (' + z.discoverables.found + '/' + z.discoverables.total + ' found)' : '') : '';
+    return { thin: thin, fsL: fsL, fsN: fsN, lines: lines, fnd: fnd, nm: step[2], zid: z.zone_id, thinTxt: thinTxt };
+  }
+  function labelBox(sp, cx, cy) {                 // [x0, y0, x1, y1], padded by 0.2
+    if (sp.thin) {
+      var half = (sp.zid.length * sp.fsL * .65 + sp.thinTxt.length * sp.fsN * .52) / 2;
+      return [cx - half - .2, cy + .38 - sp.fsL - .2, cx + half + .2, cy + .38 + .3 + .2];
+    }
+    var rows = sp.lines.concat(sp.fnd ? [sp.fnd] : []), n = rows.length, total = sp.fsL + n * sp.fsN * 1.15, y = cy - total / 2 + sp.fsL * .85 - .5;
+    var top = y - sp.fsL * .85, bottom = y + sp.fsL * .25 + n * sp.fsN * 1.15 + (n ? sp.fsN * .25 : sp.fsL * .2);
+    var half2 = Math.max.apply(null, [sp.zid.length * sp.fsL * .65].concat(rows.map(function (t) { return t.length * sp.fsN * .52; }))) / 2;
+    return [cx - half2 - .2, top - .2, cx + half2 + .2, bottom + .2];
+  }
+  function localBox(axis, at, l) {                // a box given in a door/icon's local frame (wall along x, swing toward -y) -> sheet squares
+    return axis === 'v' ? [at[0] - l[3], at[1] + l[0], at[0] - l[1], at[1] + l[2]] : [at[0] + l[0], at[1] + l[1], at[0] + l[2], at[1] + l[3]];
+  }
+  function doorLocal(kind, w) {                   // keep-out of the symbol: leaf + quarter-circle swing (door/locked), two half swings (double)
+    var h = w / 2;
+    if (kind === 'double') return [-h - .15, -h - .15, h + .15, .3];
+    if (kind === 'archway') return [-h - .1, -.6, h + .1, .6];
+    if (kind === 'window' || kind === 'grille' || kind === 'secret') return [-h - .1, -.4, h + .1, .4];
+    return [-h - .15, -w - .15, Math.max(h, .45) + .15, kind === 'locked' ? .65 : .3];
+  }
+  function obstacleBoxes(data, sheet) {
+    var out = [];
+    data.doors.forEach(function (d) { if (d.sheet === sheet.id) out.push(localBox(d.axis, d.at, doorLocal(d.kind, d.width))); });
+    data.openings.forEach(function (o) { if (o.sheet === sheet.id) out.push(localBox(o.axis, o.at, o.kind === 'window' ? [-1.1, -.4, 1.1, .4] : doorLocal(o.kind === 'double' ? 'double' : 'door', 2))); });
+    var orderOf = {}; data.sheets.forEach(function (s) { orderOf[s.id] = s.order; });
+    data.transitions.forEach(function (t) {
+      [[t.sheet_from, t.at_a, t.sheet_to, t.zone_b], [t.sheet_to, t.at_b, t.sheet_from, t.zone_a]].forEach(function (e) {
+        if (e[0] !== sheet.id) return;
+        var at = e[1], txt = '→ ' + (e[2] === sheet.id ? e[3] : 'sheet ' + orderOf[e[2]]);
+        out.push([at[0] - (t.lock ? 1.4 : 1.05), at[1] - .9, at[0] + 1.05, at[1] + .9]);                 // icon (and its padlock)
+        out.push([at[0] + 1.05, at[1] - .8, at[0] + 1.15 + txt.length * .6 + .3, at[1] + .8]);            // the "-> sheet n" text
+      });
+    });
+    return out;
+  }
+  function boxesTouch(a, b) { return Math.min(a[2], b[2]) - Math.max(a[0], b[0]) > 1e-6 && Math.min(a[3], b[3]) - Math.max(a[1], b[1]) > 1e-6; }
+  function boxInPolys(bx, polys) {
+    return polys.some(function (pl) {
+      var mx = (bx[0] + bx[2]) / 2, my = (bx[1] + bx[3]) / 2;
+      var pts8 = [[bx[0], bx[1]], [bx[2], bx[1]], [bx[2], bx[3]], [bx[0], bx[3]], [mx, bx[1]], [mx, bx[3]], [bx[0], my], [bx[2], my]];
+      return pts8.every(function (p) { return inPoly(p, pl); }) && !pl.some(function (v) { return v[0] > bx[0] && v[0] < bx[2] && v[1] > bx[1] && v[1] < bx[3]; });
+    });
+  }
+  function layoutLabels(data, sheet, zs, gm) {
+    var obs = obstacleBoxes(data, sheet), placed = [], by = {}, problems = [];
+    var order = zs.map(function (z) { var b = bbox(z.polygons); return { z: z, b: b, area: b.w * b.h }; });
+    order.sort(function (p, q) { return p.area - q.area || (p.z.zone_id < q.z.zone_id ? -1 : p.z.zone_id > q.z.zone_id ? 1 : 0); });
+    order.forEach(function (o) {
+      var z = o.z, b = o.b, cx0 = z.label_at[0], cy0 = z.label_at[1], hit = null, i, k;
+      var offs = [];
+      for (var dx = Math.ceil((b.x0 - cx0) * 2) / 2; dx <= b.x1 - cx0; dx += .5) for (var dy = Math.ceil((b.y0 - cy0) * 2) / 2; dy <= b.y1 - cy0; dy += .5) offs.push([dx, dy]);
+      offs.sort(function (p, q) { return (p[0] * p[0] + p[1] * p[1]) - (q[0] * q[0] + q[1] * q[1]) || q[1] - p[1] || p[0] - q[0]; });
+      for (i = 0; i < LBL_STEPS.length && !hit; i++) {
+        var sp = labelSpec(z, b, LBL_STEPS[i], gm);
+        for (k = 0; k < offs.length; k++) {
+          var cx = cx0 + offs[k][0], cy = cy0 + offs[k][1], bx = labelBox(sp, cx, cy);
+          if (boxInPolys(bx, z.polygons) && !obs.some(function (r) { return boxesTouch(bx, r); }) && !placed.some(function (r) { return boxesTouch(bx, r); })) { hit = { spec: sp, cx: cx, cy: cy, box: bx }; break; }
+        }
+      }
+      if (!hit) {
+        var sp2 = labelSpec(z, b, LBL_STEPS[LBL_STEPS.length - 1], gm);
+        hit = { spec: sp2, cx: cx0, cy: cy0, box: labelBox(sp2, cx0, cy0) };
+        problems.push('sheet ' + sheet.id + ': room ' + z.zone_id + ' has no clear spot for its label (drawn code-only at its default point)');
+      }
+      placed.push(hit.box); by[z.zone_id] = hit;
+    });
+    return { by: by, problems: problems };
+  }
+  /* A street name is kept wholly inside the sheet: its centre is clamped so the rotated text (about 1.05 squares per letter) fits. */
+  function streetLabelAt(st, V, name) {
+    var a = (st.label_angle || 0) * Math.PI / 180, w = name.length * 1.05, hx = Math.abs(Math.cos(a)) * w / 2 + Math.abs(Math.sin(a)) * 1, hy = Math.abs(Math.sin(a)) * w / 2 + Math.abs(Math.cos(a)) * 1;
+    var x = Math.min(Math.max(st.label_at[0], V.x + hx + .3), V.x + V.w - hx - .3), y = Math.min(Math.max(st.label_at[1], V.y + hy + .3), V.y + V.h - hy - .3);
+    return [hx * 2 + .6 > V.w ? V.x + V.w / 2 : x, hy * 2 + .6 > V.h ? V.y + V.h / 2 : y];
+  }
+
   function drawSheet(host, data, sheet, opts, state) {
     if ((sheet.ui_scale || 1) < 1) return drawHouseSheet(host, data, sheet, opts, state);   // houses: see above
     var view = opts.view, gm = view === 'gm', V = sheet.view, K = sheet.ui_scale || 1;   // K < 1: small plans (houses) shrink labels and symbols
@@ -435,7 +527,9 @@
       el('polyline', { points: pts(st.polyline), class: 'fp-street' }, svg);
     });
     (sheet.streets || []).forEach(function (st) {
-      if (st.label_at) el('text', { x: st.label_at[0], y: st.label_at[1], class: 'fp-streetname', 'text-anchor': 'middle', transform: 'rotate(' + st.label_angle + ' ' + st.label_at[0] + ' ' + st.label_at[1] + ')' }, svg, st.name.toUpperCase());
+      if (!st.label_at) return;
+      var sl = streetLabelAt(st, V, st.name);
+      el('text', { x: sl[0], y: sl[1], class: 'fp-streetname', 'text-anchor': 'middle', transform: 'rotate(' + st.label_angle + ' ' + sl[0] + ' ' + sl[1] + ')' }, svg, st.name.toUpperCase());
     });
     // building footprints: hatched "not modelled" interior, heavy outline
     (sheet.footprints || []).forEach(function (f) {
@@ -475,34 +569,29 @@
       }
       if (gm && o.label) el('title', {}, g, o.label);
     });
-    // labels
+    // labels: placed by layoutLabels() (clear of walls, door swings, stair/elevator icons and each other), drawn where it says
+    var lay = layoutLabels(data, sheet, zones.filter(function (z) { return gm || z.state === 'visited'; }), gm);
+    lay.problems.forEach(function (p) { state.problems.push(p); });
     zones.forEach(function (z) {
       var known = gm || z.state === 'visited';
       if (!known) return;
-      var b = bbox(z.polygons), cx = z.label_at[0], cy = z.label_at[1];
-      var name = (gm ? z.name : z.name) || '';
+      var L = lay.by[z.zone_id], sp = L.spec, cx = L.cx, cy = L.cy, b = bbox(z.polygons), fsL = sp.fsL, fsN = sp.fsN, lines = sp.lines, fnd = sp.fnd, name = z.name || '';
       var g = el('g', { class: 'fp-label', 'pointer-events': 'none' }, svg);
-      var small = K < 1, thin = !small && Math.min(b.w, b.h) < 4;
-      var fsL = small ? Math.min(.8, Math.min(b.w, b.h) / 2.2) : thin ? 1.3 : Math.min(2.1, Math.max(1.4, Math.min(b.w, b.h) / 4.2)), fsN = small ? Math.min(.5, Math.max(.32, fsL * .6)) : thin ? 1.05 : Math.max(.85, Math.min(1.2, fsL * .6, b.h / 7.5));
-      var fnd = gm && z.discoverables && z.discoverables.total > 0 ? 'found ' + z.discoverables.found + '/' + z.discoverables.total : null;
-      var lines = thin ? [] : small ? (b.w >= 2.5 && b.h >= 2 ? wrap(name, fsN, b.w - .5).slice(0, 4) : []) : wrap(name, fsN, Math.max(4, 2 * Math.min(cx - b.x0, b.x1 - cx) - 3.2)).slice(0, 6);
-      if (small && (b.w < 2.5 || b.h < 2)) fnd = null;
-      if (thin) {
+      if (sp.thin) {
         var tt = el('text', { x: cx, y: cy + .38, class: 'fp-name', 'text-anchor': 'middle', 'font-size': fsN }, g);
         el('tspan', { class: 'fp-zid', 'font-size': fsL }, tt, z.zone_id);
-        tt.appendChild(document.createTextNode('  ' + name + (fnd ? '  (' + z.discoverables.found + '/' + z.discoverables.total + ' found)' : '')));
+        if (sp.nm) tt.appendChild(document.createTextNode('  ' + name + (fnd ? '  (' + z.discoverables.found + '/' + z.discoverables.total + ' found)' : '')));
       } else {
         var total = fsL + (lines.length + (fnd ? 1 : 0)) * fsN * 1.15, y = cy - total / 2 + fsL * .85 - .5;
-        if (small && !lines.length && !fnd) y = cy + fsL * .35;   // id-only label of a small room: centre it
-        el('text', { x: cx, y: y, class: 'fp-zid', 'text-anchor': 'middle', 'font-size': fsL, style: small ? 'font-size:' + fsL + 'px' : null }, g, z.zone_id);
-        lines.forEach(function (ln, i) { el('text', { x: cx, y: y + fsL * .25 + (i + 1) * fsN * 1.15, class: 'fp-name', 'text-anchor': 'middle', 'font-size': fsN, style: small ? 'font-size:' + fsN + 'px' : null }, g, ln); });
-        if (fnd) el('text', { x: cx, y: y + fsL * .25 + (lines.length + 1) * fsN * 1.15, class: 'fp-found' + (z.discoverables.found === z.discoverables.total ? ' all' : ''), 'text-anchor': 'middle', style: small ? 'font-size:' + (fsN * .9) + 'px' : null }, g, fnd);
+        el('text', { x: cx, y: y, class: 'fp-zid', 'text-anchor': 'middle', 'font-size': fsL }, g, z.zone_id);
+        lines.forEach(function (ln, i) { el('text', { x: cx, y: y + fsL * .25 + (i + 1) * fsN * 1.15, class: 'fp-name', 'text-anchor': 'middle', 'font-size': fsN }, g, ln); });
+        if (fnd) el('text', { x: cx, y: y + fsL * .25 + (lines.length + 1) * fsN * 1.15, class: 'fp-found' + (z.discoverables.found === z.discoverables.total ? ' all' : ''), 'text-anchor': 'middle' }, g, fnd);
       }
       if (gm) {                                   // live overlays: zombies (red) and discoverables found/total (amber)
         if (z.zombies > 0) {
-          var cn = thin ? [b.x0 + 1.2, (b.y0 + b.y1) / 2] : cornerInside(z, b), zx = cn[0], zy = cn[1];
+          var cn = sp.thin ? [b.x0 + 1.2, (b.y0 + b.y1) / 2] : cornerInside(z, b), zx = cn[0], zy = cn[1];
           el('circle', { cx: zx, cy: zy, r: .75 * K, class: 'fp-zbadge' }, g);
-          el('text', { x: zx, y: zy + .33 * K, class: 'fp-zbadgen', 'text-anchor': 'middle', style: K < 1 ? 'font-size:' + K + 'px' : null }, g, z.zombies);
+          el('text', { x: zx, y: zy + .33 * K, class: 'fp-zbadgen', 'text-anchor': 'middle' }, g, z.zombies);
         }
       }
     });
@@ -613,5 +702,5 @@
              current: function () { return { sheet: state.sheet, zone: state.zone }; }, problems: function () { return state.problems.slice(); }, destroy: function () { container.innerHTML = ''; } };
   }
 
-  global.FloorPlan = { render: render, SCHEMAS: SCHEMAS };
+  global.FloorPlan = { render: render, SCHEMAS: SCHEMAS, layoutLabels: layoutLabels };   // layoutLabels: exposed for tools/test_label_layout.py
 })(window);
