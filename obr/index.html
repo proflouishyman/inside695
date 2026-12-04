@@ -12,6 +12,11 @@
   input { width: 100%; box-sizing: border-box; padding: 6px; margin: 6px 0; }
   details { border-bottom: 1px solid #33333d; padding: 4px 0; } summary { cursor: pointer; }
   button.sheet { display: block; width: 100%; text-align: left; margin: 4px 0 4px 12px; padding: 6px; max-width: calc(100% - 12px); cursor: pointer; }
+  details.guide { background: #25252e; border-radius: 4px; padding: 6px 8px; margin: 8px 0; } details.guide ol { margin: 6px 0 2px; padding-left: 20px; }
+  #scene { border: 1px solid #33333d; border-radius: 4px; padding: 4px 8px 8px; margin: 8px 0; } #scene h2 { margin: 6px 0; }
+  #scene .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 4px 0; } #scene .sub { margin: 8px 0 2px; color: #b8b8c4; font-weight: 600; }
+  #scene button, button.importall { padding: 5px 8px; cursor: pointer; } button.importall { display: block; width: 100%; margin: 6px 0; font-weight: 600; }
+  .size { color: #8a8a96; } .total { margin: 4px 0 4px 12px; color: #b8b8c4; font-size: 12px; }
   a { color: #8cb8ff; } code { background: #2c2c36; padding: 1px 4px; border-radius: 3px; user-select: all; }
 </style>
 </head>
@@ -20,6 +25,15 @@
 <div id="who"></div>
 <div id="error" role="alert" hidden></div>
 <div id="status" aria-live="polite"></div>
+<details class="guide" id="guide"><summary>How to run a site (5 steps)</summary>
+<ol>
+<li>Open a place below and press <b>Import all levels</b>; in Owlbear's folder dialog click <b>Default</b> once.</li>
+<li>Open the first level from your Assets (Scenes tab), then reopen this panel.</li>
+<li>In <b>This scene</b> press <b>Add party token</b> (or select your tokens and <b>Give vision to selected</b>): without vision players see only fog.</li>
+<li><b>Show GM map</b> reveals the GM overlay for you; players never see it. Reveal a zombie marker when the group is met, <b>Hide all</b> afterwards.</li>
+<li>Open and close doors with Dynamic Fog's door tool; the next level is the next scene in your Assets.</li>
+</ol></details>
+<section id="scene" hidden></section>
 <div id="standalone" hidden>
   <p>This page runs inside Owlbear Rodeo. To install it, open Owlbear Rodeo, then <b>Profile menu &rarr; Extensions &rarr; Add Extension</b>, paste this address and accept:</p>
   <p><code>https://proflouishyman.github.io/inside695/obr/manifest.json</code></p>
