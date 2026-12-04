@@ -3,12 +3,12 @@
 // builds that sheet's map straight into the open scene from URLs (nothing is uploaded) and acks {type:"inside695/loaded"|"inside695/error", ...}.
 // Contract and design: docs/tools/owlbear.md ("One-click loader"). Loud failure: every refusal and error goes back as an error ack with the reason.
 import OBR, { buildImage } from "https://cdn.jsdelivr.net/npm/@owlbear-rodeo/sdk@3.1.0/+esm";
+import { TAG, PARTY_TAG, broadcastFocus, startPlayerFollow } from "./focus.js";
 import { loadList, loadTokens, gmItems, partyToken, hasVision, DF_LIGHT_KEY, SCENE_DPI, GM_Z } from "./obr.js";
 
 export const ALLOWED_ORIGIN = "https://proflouishyman.github.io";   // the only origin whose messages are acted on (the GM site page)
 export const MSG_LOAD = "inside695/load", MSG_OK = "inside695/loaded", MSG_ERR = "inside695/error";
-export const TAG = "inside695/placed";          // item metadata on everything a load placed: {site_id, sheet}; the next load deletes these
-export const PARTY_TAG = "inside695/party";     // item metadata on the party token this loader created (the only token it may move)
+export { TAG, PARTY_TAG };   // defined in focus.js (item metadata: TAG = {site_id, sheet} on everything a load placed, the next load deletes these; PARTY_TAG = the party token this loader created)
 const BASE_Z = 1e14;                            // above any older map (an upload stamps ~1.8e12), below the GM overlay (GM_Z)
 
 // Shape check of an incoming message; returns the problem text, or null when the message is exactly the documented shape.
@@ -97,7 +97,11 @@ export async function loadSheet(siteId, sheetNo) {
 
   const w = (m.width_px / m.px_per_square) * SCENE_DPI, h = (m.height_px / m.px_per_square) * SCENE_DPI;
   await OBR.viewport.animateToBounds({ min: { x: 0, y: 0 }, max: { x: w, y: h }, width: w, height: h, center: { x: w / 2, y: h / 2 } });
-  return { label, items: items.length, replaced: oldIds.length, party };
+  // Bring every player's camera to the party (their background pages move their own cameras, see focus.js). A failed broadcast does not undo the
+  // load, but it is reported in the ack, never swallowed.
+  let focus;
+  try { await broadcastFocus(); focus = "sent"; } catch (e) { console.error("inside695 focus broadcast FAILED", e); focus = `FAILED: ${e && e.message ? e.message : e}`; }
+  return { label, items: items.length, replaced: oldIds.length, party, focus };
 }
 
 let busy = null;   // "site/sheet" being loaded: a retry of the same request while it runs is dropped (the GM page re-posts every second until acked)
@@ -117,7 +121,7 @@ export async function onMessage(ev) {
   busy = key;
   try {
     const r = await loadSheet(d.site_id, d.sheet);
-    reply({ type: MSG_OK, site_id: d.site_id, sheet: d.sheet, label: r.label, items: r.items, replaced: r.replaced, party: r.party });
+    reply({ type: MSG_OK, site_id: d.site_id, sheet: d.sheet, label: r.label, items: r.items, replaced: r.replaced, party: r.party, focus: r.focus });
   } catch (e) {
     console.error("inside695 loader FAILED", d, e);
     reply({ type: MSG_ERR, site_id: d.site_id, sheet: d.sheet, reason: e && e.message ? e.message : String(e) });
@@ -128,5 +132,7 @@ export async function onMessage(ev) {
 
 export function startBackground() {
   window.addEventListener("message", onMessage);
+  // This background page also runs in every PLAYER's browser: there it moves that player's camera to the party (no-op for the GM).
+  startPlayerFollow().catch((e) => console.error("inside695 player focus FAILED to start", e));
   document.body.dataset.ready = "1";
 }
