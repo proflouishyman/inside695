@@ -40,23 +40,13 @@ export function gmList() {
 
 // Items of one sheet: the PLAYER image as the visible map (MAP layer, locked), then the hidden GM overlay, hidden zombie markers and the
 // Dynamic Fog walls/doors from gmItems (reused as is), all tagged so the next load can replace them.
-// The scene origin shift (whole squares) that puts the start point at the scene origin: a viewer who joins or reloads lands with the scene origin in
-// the middle of the screen at scale 1 (found live 2026-12-04), so the party is in view without any panning. Whole squares keep the grid aligned.
-export function originShift(m) {
-  return m.start ? { x: Math.floor(m.start.x), y: Math.floor(m.start.y) } : { x: 0, y: 0 };
-}
-
 export function sheetItems(list, site, m, tk) {
   const label = `${site.name} – ${m.title}`;
   const grid = { dpi: m.px_per_square, offset: { x: 0, y: 0 } };
   const base = buildImage({ width: m.width_px, height: m.height_px, url: new URL(m.player_file, list.base).href, mime: "image/png" }, grid)
     .name(`Map – ${label}`).position({ x: 0, y: 0 }).layer("MAP").zIndex(BASE_Z).locked(true).build();
   const items = [base, ...gmItems(list, m, label, tk)];
-  const o = originShift(m);
-  for (const it of items) {
-    it.position = { x: it.position.x - o.x * SCENE_DPI, y: it.position.y - o.y * SCENE_DPI };   // every item (TEXT positions are absolute too)
-    it.metadata = { ...it.metadata, [TAG]: { site_id: site.site_id, sheet: m.sheet, origin: o } };
-  }
+  for (const it of items) it.metadata = { ...it.metadata, [TAG]: { site_id: site.site_id, sheet: m.sheet } };
   return { label, items };
 }
 
@@ -84,8 +74,7 @@ export async function loadSheet(siteId, sheetNo) {
   await OBR.scene.fog.setFilled(true);
 
   // Party token: only when the scene has no vision token. A token this loader made earlier follows to the new floor's start point.
-  const o = originShift(m);
-  const at = m.start ? { x: Math.round((m.start.x - o.x) * SCENE_DPI), y: Math.round((m.start.y - o.y) * SCENE_DPI) } : null;   // start point in the shifted scene
+  const at = m.start ? { x: Math.round(m.start.x * SCENE_DPI), y: Math.round(m.start.y * SCENE_DPI) } : null;
   const tokens = before.filter((i) => !oldIds.includes(i.id) && i.layer === "CHARACTER");
   const mine = tokens.filter((i) => i.metadata && i.metadata[PARTY_TAG]);
   let party = "kept the existing vision token(s)";
@@ -107,8 +96,7 @@ export async function loadSheet(siteId, sheetNo) {
   }
 
   const w = (m.width_px / m.px_per_square) * SCENE_DPI, h = (m.height_px / m.px_per_square) * SCENE_DPI;
-  const x0 = -o.x * SCENE_DPI, y0 = -o.y * SCENE_DPI;
-  await OBR.viewport.animateToBounds({ min: { x: x0, y: y0 }, max: { x: x0 + w, y: y0 + h }, width: w, height: h, center: { x: x0 + w / 2, y: y0 + h / 2 } });
+  await OBR.viewport.animateToBounds({ min: { x: 0, y: 0 }, max: { x: w, y: h }, width: w, height: h, center: { x: w / 2, y: h / 2 } });
   return { label, items: items.length, replaced: oldIds.length, party };
 }
 
