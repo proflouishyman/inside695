@@ -48,3 +48,7 @@ body.gm .sitenav .badge { margin-right: 6px; }
 .obropen .btn { cursor: pointer; }
 .obrstatus { font: 0.9rem 'SF Mono', Menlo, monospace; }
 .obrstatus.busy { color: var(--gm); } .obrstatus.ok { color: #7bd88f; } .obrstatus.fail { color: #ff7b7b; white-space: normal; max-width: 60em; }
+
+/* links to the zombie stat blocks (bestiary_link.js), used on every GM page */
+a.beastlink { color: var(--accent, #ffb000); text-decoration: underline dotted; }
+a.beastlink.beastmissing { color: #fff; background: #a01020; padding: 0 4px; text-decoration: none; font-weight: 700; }

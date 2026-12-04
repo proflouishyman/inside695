@@ -171,6 +171,7 @@
   // Bestiary: every zombie profile (GM only) with its AI illustration when one is recorded. Click an image to enlarge.
   function bestiaryPanel(b) {
     var p = panel("Bestiary (zombie profiles)");
+    var more = h("p", "hint"), ml = h("a", "", "Full stat blocks, comparison table and what a horde is: Zombies page"); ml.href = "zombies.html"; more.appendChild(ml); p.appendChild(more);
     var grid = h("div", "bestiary");
     b.profiles.forEach(function (z) {
       need(typeof z.id === "string" && typeof z.name === "string" && "art" in z, "bestiary: bad profile " + z.id);
@@ -182,7 +183,7 @@
         fig.addEventListener("click", function () { Portrait.lightbox(z.art, "", z.name); });
         card.appendChild(fig);
       }
-      card.appendChild(h("h3", "", z.name + " (" + z.kind + ")"));
+      var ct = h("h3"); ct.appendChild(BestiaryLink.link(z.id, z.name)); ct.appendChild(document.createTextNode(" (" + z.kind + ")")); card.appendChild(ct);
       var stat = [z.hd !== null ? "HD " + z.hd : null, z.hp !== null ? "HP " + z.hp : null, "AC " + (z.ac === null ? "none" : z.ac),
         z.atk === null ? "no attack" : "atk " + signed(z.atk) + " " + z.dmg, "trauma " + z.trauma, z.move_m === null ? null : "move " + z.move_m + " m",
         "morale " + z.morale, "skill " + z.skill, "save " + z.save].filter(Boolean).join(" · ");

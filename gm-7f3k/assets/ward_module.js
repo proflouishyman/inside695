@@ -345,7 +345,7 @@
           if (q.wake && q.wake.length) wake.textContent = q.wake.map(function (w) { return w.d6 + " " + w.level + " from " + w.from + (w.via === "same zone" ? "" : " (" + w.via + ")"); }).join("; ");
           else wake.textContent = q.state === "dormant" ? "none recorded" : "already awake";
           var stc = h("td"); stc.appendChild(tag(q.phase === "dormant" ? "dim" : "bad", q.phase === "dormant" ? "dormant" : "AWAKE: " + q.phase));
-          [q.profile, String(q.count), stc, q.ac ? String(q.ac) : "none"].forEach(function (c) { var td = h("td"); if (c instanceof Node) td.appendChild(c); else td.textContent = c; tr.appendChild(td); });
+          [BestiaryLink.link(q.profile), String(q.count), stc, q.ac ? String(q.ac) : "none"].forEach(function (c) { var td = h("td"); if (c instanceof Node) td.appendChild(c); else td.textContent = c; tr.appendChild(td); });
           tr.appendChild(wake); tb.appendChild(tr);
           if (q.note) { var nr = h("tr"), nt = h("td", "wm-note", q.note); nt.colSpan = 5; nr.appendChild(nt); tb.appendChild(nr); }
         });

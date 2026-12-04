@@ -22,7 +22,7 @@
   function panel(title) { var p = h("section", "hpanel"); p.appendChild(h("h2", "", title)); return p; }
   function kv(rows) {
     var dl = h("dl", "kv");
-    rows.forEach(function (r) { if (r[1] === null || r[1] === undefined || r[1] === "") return; dl.appendChild(h("dt", "", r[0])); dl.appendChild(h("dd", "", String(r[1]))); });
+    rows.forEach(function (r) { if (r[1] === null || r[1] === undefined || r[1] === "") return; dl.appendChild(h("dt", "", r[0])); var dd = h("dd"); if (r[1] instanceof Node) dd.appendChild(r[1]); else dd.textContent = String(r[1]); dl.appendChild(dd); });
     return dl;
   }
   function stat(p) {
@@ -33,6 +33,10 @@
     if (p.atk !== null && p.atk !== undefined) b.push("atk +" + p.atk);
     if (p.dmg) b.push(p.dmg);
     return b.join(", ");
+  }
+  // "Name - HD 5, atk +5, 1d6" with the name linked to its block on zombies.html
+  function profileRow(prof) {
+    var s = h("span"); s.appendChild(BestiaryLink.link(prof.id, prof.name)); s.appendChild(document.createTextNode(" - " + stat(prof) + " (full stat block below)")); return s;
   }
   function val(v) { return v === null || v === undefined || v === "" ? "-" : String(v); }
   function specials(sp) {
@@ -49,7 +53,10 @@
     if (!p) throw new Error(kind + " " + JSON.stringify(id) + " is missing from the " + (kind === "profile" ? "bestiary" : "people") + " export");
     var box = h("div", "sblock");
     box.setAttribute("data-" + kind, id);
-    box.appendChild(h("h3", "", (count ? count + " x " : "") + p.name + (kind === "profile" ? " (" + p.kind + ")" : " (" + p.stance + ")")));
+    var title = h("h3", "", (count ? count + " x " : ""));
+    if (kind === "profile") { title.appendChild(BestiaryLink.link(id, p.name)); title.appendChild(document.createTextNode(" (" + p.kind + ")")); }
+    else title.appendChild(document.createTextNode(p.name + " (" + p.stance + ")"));
+    box.appendChild(title);
     var rows = [["HD / HP", (p.hd !== null && p.hd !== undefined ? "HD " + p.hd : "") + (p.hp !== null && p.hp !== undefined ? (p.hd !== null && p.hd !== undefined ? ", " : "") + p.hp + " HP" : "") || "-"],
       ["AC", p.ac === null || p.ac === undefined ? "none (hits automatically)" : p.ac], ["Attack", p.atk === null || p.atk === undefined ? "-" : "+" + p.atk], ["Damage", val(p.dmg)],
       ["Trauma", val(p.trauma)], ["Move", p.move_m === null || p.move_m === undefined ? "-" : p.move_m + " m"], ["Morale", val(p.morale)], ["Skill", val(p.skill)], ["Save", val(p.save)]];
@@ -198,7 +205,7 @@
       var prof = e.profile ? profiles[e.profile] : null;
       p1.appendChild(kv([
         ["What", e.label], ["Kind", e.kind + " (" + e.category + ")"],
-        ["Number", e.count], ["Clock", e.clock_min ? "about " + e.clock_min + " minutes (" + (Math.round(e.clock_min / 10 * 10) / 10) + " ten-minute turns) until it arrives" : null], ["Contact", e.contact], ["Profile", prof ? prof.name + " - " + stat(prof) : null], ["State", e.state],
+        ["Number", e.count], ["Clock", e.clock_min ? "about " + e.clock_min + " minutes (" + (Math.round(e.clock_min / 10 * 10) / 10) + " ten-minute turns) until it arrives" : null], ["Contact", e.contact], ["Profile", prof ? profileRow(prof) : null], ["State", e.state],
         ["Waking", e.wake ? ({ woken: "woken by your noise: they rise as Sprinters", stirs: "stirring: the next noise wakes them", unaware: "at rest, unaware of you" })[e.wake] : null],
         ["Faction", e.faction], ["Attitude", e.attitude], ["Armed", e.armed === null ? null : (e.armed ? "yes" : "no")],
         ["Find", e.find ? e.find.qty + " x " + e.find.kind + " (" + e.find.unit + ")" : null],

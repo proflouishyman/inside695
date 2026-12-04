@@ -196,7 +196,7 @@
     rp.appendChild(ul);
     if (q.picked_over) rp.appendChild(h("p", "legend", q.picked_over + " thing(s) that would be here have already been taken (looted)."));
     rl.threats.zombies.filter(function (z) { return z.room === sel; }).forEach(function (z) {
-      rp.appendChild(h("p", "zbad", "Zombies here: " + z.count + " x " + (profiles[z.profile] ? profiles[z.profile].name : z.profile) + " (" + z.state + ")"));
+      var zp = h("p", "zbad", "Zombies here: " + z.count + " x "); zp.appendChild(BestiaryLink.link(z.profile, profiles[z.profile] ? profiles[z.profile].name : z.profile)); zp.appendChild(document.createTextNode(" (" + z.state + ")")); rp.appendChild(zp);
     });
     [["trap", "Trap"], ["dog", "Dog"]].forEach(function (k) { if (rl.threats[k[0]] && rl.threats[k[0]].room === sel) rp.appendChild(h("p", "", k[1] + ": " + rl.threats[k[0]].text)); });
     if (rl.threats.survivor && rl.threats.survivor.room === sel) rp.appendChild(h("p", "", "Survivor here: " + rl.threats.survivor.name));
@@ -214,7 +214,7 @@
     var tul = h("ul");
     rl.threats.zombies.forEach(function (z) {
       var p = profiles[z.profile];
-      tul.appendChild(h("li", "zbad", z.count + " x " + (p ? p.name : z.profile) + " in " + z.room + " (" + byId[z.room].name + "), " + z.state + (p ? " [" + profileLine(p) + "]" : "")));
+      var zli = h("li", "zbad", z.count + " x "); zli.appendChild(BestiaryLink.link(z.profile, p ? p.name : z.profile)); zli.appendChild(document.createTextNode(" in " + z.room + " (" + byId[z.room].name + "), " + z.state + (p ? " [" + profileLine(p) + "]" : ""))); tul.appendChild(zli);
     });
     if (!rl.threats.zombies.length) tul.appendChild(h("li", "unk", "No zombies in or around the house."));
     if (rl.threats.trap) tul.appendChild(h("li", "", "Trap in " + rl.threats.trap.room + ": " + rl.threats.trap.text));

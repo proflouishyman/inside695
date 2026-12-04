@@ -69,7 +69,8 @@
     box.appendChild(hd);
     var items = [];
     if (g.groups.length) g.groups.forEach(function (q) {
-      items.push("Zombies " + q.id + ": " + q.count + " x " + q.profile + "; home " + q.state + ", now " + q.phase + "; " + (q.ac ? "AC " + q.ac : "AC none") + (q.note ? ". " + q.note : ""));
+      var li = h("li"); li.appendChild(document.createTextNode("Zombies " + q.id + ": " + q.count + " x ")); li.appendChild(BestiaryLink.link(q.profile));
+      li.appendChild(document.createTextNode("; home " + q.state + ", now " + q.phase + "; " + (q.ac ? "AC " + q.ac : "AC none") + (q.note ? ". " + q.note : ""))); items.push(li);
     }); else items.push("Zombies: none recorded in this zone.");
     g.noise.forEach(function (n) { items.push("Noise: " + n); });
     if (g.mask) items.push("Masked up to " + g.mask.masks_up_to + ": " + g.mask.note);

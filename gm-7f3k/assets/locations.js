@@ -314,6 +314,7 @@
     if (!T) notPrepped(th, "zombie presence and noise sensitivity, hazards, hostile survivors, complications, book page refs");
     else {
       th.appendChild(h("h3", "", "Zombies")); th.appendChild(para("", T.zombies));
+      var zl = h("p", "legend"), za = h("a", "", "Zombie stat blocks and what a horde is"); za.href = "zombies.html"; zl.appendChild(za); th.appendChild(zl);
       if (T.hazards.length) { th.appendChild(h("h3", "", "Hazards")); list(th, T.hazards); }
       if (T.survivors) kv(th, [["Hostile or wary survivors", rich(T.survivors)]]);
       if (T.complications.length) { th.appendChild(h("h3", "", "Likely complications")); list(th, T.complications); }
