@@ -18,7 +18,7 @@ function fail(what, err) {
 function clearError() { $("error").hidden = true; $("status").textContent = ""; }
 
 // Contract check on read: reject anything that is not exactly the documented shape rather than guessing.
-function validateIndex(idx, where) {
+export function validateIndex(idx, where) {
   const bad = (m) => { throw new Error(`${where}: ${m}`); };
   if (!idx || idx.schema !== SCHEMA) bad(`schema is not ${SCHEMA}`);
   if (!Array.isArray(idx.sites)) bad("sites is not a list");
@@ -35,6 +35,8 @@ function validateIndex(idx, where) {
         for (const w of m.walls) if (!Array.isArray(w) || w.length !== 4 || !w.every(Number.isFinite)) bad(`${m.file}: bad wall ${JSON.stringify(w)}`);
         for (const d of m.doors) if (!d.id || !["x1", "y1", "x2", "y2"].every((k) => Number.isFinite(d[k]))) bad(`${m.file}: bad door ${JSON.stringify(d)}`);
       }
+      // Optional, GM index only: where the loader puts the party token, squares from the sheet's top-left.
+      if (m.start !== undefined && !(m.start && m.start.zone && Number.isFinite(m.start.x) && Number.isFinite(m.start.y))) bad(`${m.file}: bad start ${JSON.stringify(m.start)}`);
       if (m.zombies !== undefined && !Array.isArray(m.zombies)) bad(`${m.file}: zombies is not a list`);
       for (const z of m.zombies || []) {
         if (!z.zone || !Number.isInteger(z.count) || z.count < 1 || typeof z.x !== "number" || typeof z.y !== "number") bad(`${m.file}: bad zombie group ${JSON.stringify(z)}`);
@@ -44,7 +46,7 @@ function validateIndex(idx, where) {
   return idx;
 }
 
-async function loadList(list) {
+export async function loadList(list) {
   const url = new URL(list.url, document.baseURI);
   const res = await fetch(url);
   if (!res.ok) throw new Error(`${url} answered ${res.status}`);
@@ -53,8 +55,8 @@ async function loadList(list) {
 
 // The scene upload stamps the base map with a zIndex of "now" (~1.8e12), so a GM map left at a small zIndex sits UNDER the opaque base and is never
 // seen (found live, 2026-12-03). GM_Z is far above any timestamp so the GM map always draws over the base.
-const GM_Z = 1e15;
-const SCENE_DPI = 150;   // Owlbear scene units per grid square; an image's own grid dpi scales it to this
+export const GM_Z = 1e15;
+export const SCENE_DPI = 150;   // Owlbear scene units per grid square; an image's own grid dpi scales it to this
 
 async function pngFile(url, name) {
   const res = await fetch(url);
@@ -173,7 +175,7 @@ const TOKEN_LAYERS = new Set(["CHARACTER", "MOUNT", "PROP"]);   // layers a play
 
 const isGmMap = (i) => i.type === "IMAGE" && i.name.startsWith("GM map –");
 const isMarkerDisc = (i) => i.type === "SHAPE" && i.name.startsWith("Zombies x");
-const hasVision = (i) => !!(i.metadata && i.metadata[DF_LIGHT_KEY]);
+export const hasVision = (i) => !!(i.metadata && i.metadata[DF_LIGHT_KEY]);
 
 // Visible flag of an item and of the text attached to it move together (a hidden disc with a visible label would leak the marker).
 async function setVisible(ids, visible) {
@@ -213,6 +215,27 @@ function sceneAction(what, fn) {
   };
 }
 
+// Fills `holder` with the loaded place's floors (from the GM map index) as buttons; the loader is imported lazily (it imports this module).
+async function floorButtons(holder, tag, btn, row) {
+  const { gmList, loadSheet } = await import("./loader.js");
+  const site = (await gmList()).idx.sites.find((x) => x.site_id === tag.site_id);
+  if (!site) throw new Error(`${tag.site_id} is not in the GM map index`);
+  const r = document.createElement("div");
+  r.className = "row";
+  const t = document.createElement("span");
+  t.textContent = `Floors of ${site.name}:`;
+  r.append(t, ...site.sheets.map((m) => {
+    const b = btn(`Floor ${m.sheet}${m.sheet === tag.sheet ? " (here)" : ""}`, "floor", async () => {
+      $("status").textContent = `Loading floor ${m.sheet}…`;
+      const res = await loadSheet(tag.site_id, m.sheet);
+      $("status").textContent = `Loaded ${res.label} (${res.party}).`;
+    }, m.sheet === tag.sheet);
+    b.dataset.sheet = String(m.sheet); b.title = m.title;
+    return b;
+  }));
+  holder.replaceChildren(r);
+}
+
 function renderScene() {
   const root = $("scene");
   const { items, selection } = sceneState;
@@ -244,6 +267,14 @@ function renderScene() {
     const shown = gm.some((i) => i.visible);
     row(`GM map overlay: ${shown ? "shown" : "hidden"}`, [btn(shown ? "Hide GM map" : "Show GM map", "gmtoggle", () => setVisible(gm.map((i) => i.id), !shown))]);
   } else row("No GM map overlay in this scene.", []);
+
+  // Floors of the loaded place (map placed by the loader, tag inside695/placed): one button per floor calls the same loader as the GM site button.
+  const placed = items.find((i) => i.metadata && i.metadata["inside695/placed"]);
+  if (placed) {
+    const holder = document.createElement("div");
+    root.append(holder);
+    floorButtons(holder, placed.metadata["inside695/placed"], btn, row).catch((e) => fail("could not list the floors of the loaded place", e));
+  }
 
   // Zombie markers: Reveal / Hide per disc (and the attached text), plus Hide all.
   if (discs.length) {
@@ -410,4 +441,5 @@ async function main() {
   document.body.dataset.ready = "1";
 }
 
-main().catch((e) => fail("Inside 695 Maps did not start", e));
+// The popover page has the config block; loader.js (the background page) imports this module for its builders and must not start the popover UI.
+if (document.getElementById("cfg")) main().catch((e) => fail("Inside 695 Maps did not start", e));
