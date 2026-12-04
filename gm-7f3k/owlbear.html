@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GM - Running maps in Owlbear</title>
+<link rel="stylesheet" href="../assets/guide.css">
+<link rel="stylesheet" href="../assets/nav.css">
+<link rel="stylesheet" href="assets/gm.css">
+</head>
+<body class="gm" data-page="owlbear">
+<nav class="sitenav" aria-label="GM"><span class="badge">GM</span><a href="index.html">Dashboard</a><a href="locations.html">Locations</a><a href="characters.html">Characters</a><a href="map.html">Map</a><a href="encounter.html">Encounters</a><a href="people.html">People</a><a href="owlbear.html" aria-current="page">Owlbear</a></nav>
+<header>
+  <h1>Running maps in Owlbear <span class="badge">GM</span></h1>
+  <p class="meta">One-time setup, the session routine, light presets, the TEST MAP, fixes and limits</p>
+</header>
+<main style="max-width:48rem;margin:0 auto;padding:0 16px 3rem">
+<h2>Set up once</h2>
+<ol>
+  <li>In the room, open the bottom-left menu, then Extensions, then the plus sign, and add the custom extension from the GM manifest address <code>.../inside695/gm-7f3k/obr/manifest.json</code> on the Pages site. Switch the card on. Add the official Dynamic Fog extension too.</li>
+  <li>Open a scene in the room (a blank one is fine). Keep the grid at its default size; the loader refuses a mis-scaled scene and says so.</li>
+  <li>On a table-map page, paste the room address into the Owlbear room box. It is kept in this browser only.</li>
+</ol>
+<h2>Each session</h2>
+<ol>
+  <li>On a table-map page, press the Open in Owlbear button of the floor you want. The room opens in its own window, or the existing one is reused.</li>
+  <li>The status beside the button reads Loading, then Loaded. A red FAILED line names the reason (for example: you are not the GM, or no scene is open). Nothing is faked.</li>
+  <li>The map appears with fog on, a blue party token at the entrance, hidden zombie markers and a hidden GM overlay. The previous Inside 695 map in that scene is replaced; your own tokens and drawings stay.</li>
+  <li>The This scene panel lists the other floors of the same place. Press a floor to switch.</li>
+  <li>Reveal a marker from the panel when the group meets that horde. Hide all puts them away again.</li>
+</ol>
+<h2>Doors: how to get a token through</h2>
+<ol>
+  <li>A closed door stops any token, yours included. Archways never stop it.</li>
+  <li>Open a door with its button in the Doors list of the panel, or press Open all unlocked doors. Or choose the Dynamic Fog tool and click the little door icon on the map.</li>
+  <li>A locked door is only named locked. Its Open button is your decision, and Close all doors resets the lot.</li>
+  <li>The party never starts in a room that every door seals. If a load fails for that reason it says so.</li>
+</ol>
+<h2>Light presets and the four tiers</h2>
+<p>Select a token, then press Flashlight (8 squares, sharp edge), Lantern (5 squares, soft edge) or Candle (2 squares, long fade). Plain Give vision uses 6 squares. Owlbear light is lit or unlit, so it cannot draw a separate dim band. Treat the lit patch as bright, its soft rim as dim, and black as dark, then apply the tier penalties yourself as usual. A lamp item with the same light data lights a room for everyone without a player token in it, even behind a locked door.</p>
+<p>Fog has no memory: a room goes black again when the token leaves.</p>
+<h2>TEST MAP</h2>
+<p>Place &ldquo;TEST MAP&rdquo; (two floors, GM only) to practise: closed door, open archway, locked door, narrow door, dead end, stairs, three zombie groups. Use it to check a new table before the real session.</p>
+<h2>If it goes wrong</h2>
+<ul>
+  <li><strong>Nothing happens:</strong> the extension card is off, or the room is on an old copy. Reload the room, and toggle the card off and on.</li>
+  <li><strong>FAILED, not the GM:</strong> the window is logged in as a player. Use the owner account.</li>
+  <li><strong>Players see only black:</strong> no token of theirs carries a light. Select it and press a preset.</li>
+  <li><strong>The token will not move:</strong> a closed door or wall; open the door as above.</li>
+  <li><strong>Blocked pop-up:</strong> allow pop-ups for this site, then press the button again.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+  <li>No see-through windows: windows are solid wall.</li>
+  <li>No locks, no remembered fog, no dim band.</li>
+  <li>Zombie counts on markers are those of the last map build.</li>
+  <li>The free tier stores 200 MB, and the loader uploads nothing, so it costs no storage.</li>
+</ul>
+</main>
+<footer>GM view. Contract and live findings: docs/tools/owlbear.md.</footer>
+</body>
+</html>
