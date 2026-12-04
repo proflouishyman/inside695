@@ -111,6 +111,52 @@
     return z.polygons.some(function (pl) { return c.every(function (p) { return inPoly(p, pl); }); });
   }
 
+
+  // ---- props: simple top-down furniture symbols (optional data.props, GM export only; docs/tools/battlemap.md "Props") ---------------------
+  // A prop is {id, sheet, symbol, x, y, w, h, rot, container, items}: x, y = top-left square, w, h = footprint ALREADY rotated by rot. Symbols are drawn
+  // for the unrotated footprint (w and h swapped back for 90/270) and turned. Drawn on both maps (the player-view render hides only .fp-propgm:
+  // the container flag and the count of items inside). An unknown symbol throws instead of drawing a stand-in.
+  var PROP_SYMBOLS = {
+    rect_pillow: function (g, w, h) { el('rect', { x: .12, y: .12, width: Math.min(.7, w / 3), height: h - .24, rx: .12, class: 'fp-propd' }, g); el('line', { x1: w * .55, y1: .12, x2: w * .55, y2: h - .12, class: 'fp-propl' }, g); },
+    rect_doors: function (g, w, h) { el('line', { x1: w / 2, y1: .1, x2: w / 2, y2: h - .1, class: 'fp-propl' }, g); el('circle', { cx: w / 2 - .12, cy: h / 2, r: .05, class: 'fp-propd' }, g); el('circle', { cx: w / 2 + .12, cy: h / 2, r: .05, class: 'fp-propd' }, g); },
+    rect_lid: function (g, w, h) { el('rect', { x: .12, y: .12, width: w - .24, height: h - .24, rx: .08, class: 'fp-propl fp-propnofill' }, g); el('line', { x1: .12, y1: h * .4, x2: w - .12, y2: h * .4, class: 'fp-propl' }, g); },
+    rect_drawers: function (g, w, h) { [1, 2].forEach(function (i) { el('line', { x1: w * (i / 3), y1: .12, x2: w * (i / 3), y2: h - .12, class: 'fp-propl' }, g); }); },
+    rect_lines: function (g, w, h) { var long = h >= w; for (var i = 1; i < 4; i++) el('line', long ? { x1: .12, y1: h * i / 4, x2: w - .12, y2: h * i / 4, class: 'fp-propl' } : { x1: w * i / 4, y1: .12, x2: w * i / 4, y2: h - .12, class: 'fp-propl' }, g); },
+    rect_long: function (g, w, h) { el('rect', { x: .1, y: .1, width: w - .2, height: h - .2, class: 'fp-propl fp-propnofill' }, g); },
+    rect_door: function (g, w, h) { el('line', { x1: w - .2, y1: h * .3, x2: w - .2, y2: h * .6, class: 'fp-propl' }, g); },
+    rect_plain: function () {},
+    rect_back: function (g, w, h) { el('rect', { x: .06, y: .06, width: w - .12, height: Math.min(.3, h / 3), class: 'fp-propd' }, g); },
+    car_top: function (g, w, h) { el('rect', { x: w * .62, y: h * .12, width: w * .12, height: h * .76, class: 'fp-propglass' }, g); el('rect', { x: w * .18, y: h * .12, width: w * .1, height: h * .76, class: 'fp-propglass' }, g); },
+    van_top: function (g, w, h) { el('rect', { x: w * .78, y: h * .12, width: w * .1, height: h * .76, class: 'fp-propglass' }, g); },
+    van_cross: function (g, w, h) { el('rect', { x: w * .78, y: h * .12, width: w * .1, height: h * .76, class: 'fp-propglass' }, g); el('line', { x1: w * .4, y1: h * .25, x2: w * .4, y2: h * .75, class: 'fp-propcross' }, g); el('line', { x1: w * .4 - h * .25, y1: h / 2, x2: w * .4 + h * .25, y2: h / 2, class: 'fp-propcross' }, g); },
+    hatch: function (g, w, h) { for (var x = .3; x < w - .1; x += .4) el('line', { x1: x, y1: .1, x2: x, y2: h - .1, class: 'fp-propl' }, g); el('line', { x1: .1, y1: .1, x2: w - .1, y2: h - .1, class: 'fp-propl' }, g); },
+    body_top: function (g, w, h) { el('circle', { cx: w * .3, cy: h / 2, r: Math.min(w, h) * .16, class: 'fp-propd' }, g); el('ellipse', { cx: w * .62, cy: h / 2, rx: w * .26, ry: h * .17, class: 'fp-propd' }, g); },
+    rect_x: function (g, w, h) { el('line', { x1: .1, y1: .1, x2: w - .1, y2: h - .1, class: 'fp-propl' }, g); el('line', { x1: w - .1, y1: .1, x2: .1, y2: h - .1, class: 'fp-propl' }, g); },
+    rect_dial: function (g, w, h) { el('circle', { cx: w / 2, cy: h / 2, r: Math.min(w, h) * .22, class: 'fp-propl fp-propnofill' }, g); },
+    rect_glass: function (g, w, h) { el('rect', { x: w * .15, y: h * .12, width: w * .5, height: h * .76, class: 'fp-propglass' }, g); },
+    rect_bolt: function (g, w, h) { el('polyline', { points: [[w * .55, h * .15], [w * .35, h * .55], [w * .52, h * .55], [w * .42, h * .88]].map(function (p) { return p.join(','); }).join(' '), class: 'fp-propl fp-propnofill' }, g); },
+    rect_oval: function (g, w, h) { el('ellipse', { cx: w / 2, cy: h / 2, rx: w * .32, ry: h * .3, class: 'fp-propl fp-propnofill' }, g); },
+    rubble: function (g, w, h) { [[.2, .25, .3], [.55, .2, .22], [.35, .6, .28], [.7, .65, .2]].forEach(function (c) { el('polygon', { points: [[c[0] * w - c[2], c[1] * h], [c[0] * w, c[1] * h - c[2] * .8], [c[0] * w + c[2], c[1] * h + .05], [c[0] * w, c[1] * h + c[2] * .8]].map(function (p) { return p.join(','); }).join(' '), class: 'fp-propd' }, g); }); }
+  };
+  function drawProps(svg, data, sheet) {
+    var list = (data.props || []).filter(function (p) { return p.sheet === sheet.id; });
+    if (!list.length) return;
+    var layer = el('g', { class: 'fp-props' }, svg);
+    list.forEach(function (p) {
+      need(PROP_SYMBOLS[p.symbol], 'prop ' + p.id + ' has unknown symbol ' + p.symbol);
+      var turned = p.rot === 90 || p.rot === 270, lw = turned ? p.h : p.w, lh = turned ? p.w : p.h;
+      var tr = p.rot === 90 ? 'translate(' + (p.x + p.w) + ',' + p.y + ') rotate(90)' : p.rot === 180 ? 'translate(' + (p.x + p.w) + ',' + (p.y + p.h) + ') rotate(180)' :
+        p.rot === 270 ? 'translate(' + p.x + ',' + (p.y + p.h) + ') rotate(270)' : 'translate(' + p.x + ',' + p.y + ')';
+      var g = el('g', { class: 'fp-prop k-' + p.symbol, 'data-prop': p.id, transform: tr }, layer);
+      el('rect', { x: .06, y: .06, width: lw - .12, height: lh - .12, rx: .1, class: 'fp-propbody' }, g);
+      PROP_SYMBOLS[p.symbol](g, lw, lh);
+      if (p.container) {                       // GM only: a small corner mark; amber when it holds items
+        var m = el('g', { class: 'fp-propgm' }, layer);
+        el('circle', { cx: p.x + p.w - .22, cy: p.y + .22, r: .16, class: p.items > 0 ? 'fp-propitems' : 'fp-propempty' }, m);
+      }
+    });
+  }
+
   function drawHouseSheet(host, data, sheet, opts, state) {
     var gm = opts.view === 'gm', V = sheet.view, K = sheet.ui_scale;
     var problems = state.problems = state.problems || [];
@@ -161,6 +207,7 @@
         g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); act(); } });
       }
     });
+    drawProps(svg, data, sheet);
     function zoneAt(p) { return zones.filter(function (z) { return z.polygons.some(function (pl) { return inPoly(p, pl); }); })[0] || null; }
 
     // ---- obstacles (plan coordinates) and the door/opening pass
@@ -549,6 +596,7 @@
         g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); act(); } });
       }
     });
+    drawProps(svg, data, sheet);
     // doors: cover the wall, then the symbol
     var walls = el('g', { class: 'fp-doors' }, svg);
     data.doors.filter(function (d) { return d.sheet === sheet.id; }).forEach(function (d) {

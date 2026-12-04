@@ -16,6 +16,7 @@
   #scene { border: 1px solid #33333d; border-radius: 4px; padding: 4px 8px 8px; margin: 8px 0; } #scene h2 { margin: 6px 0; }
   #scene .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 4px 0; } #scene .sub { margin: 8px 0 2px; color: #b8b8c4; font-weight: 600; }
   #scene button, button.importall { padding: 5px 8px; cursor: pointer; } button.importall { display: block; width: 100%; margin: 6px 0; font-weight: 600; }
+  #scene details { border-bottom: 1px solid #33333d; margin: 6px 0; } #scene summary { font-weight: 600; color: #b8b8c4; } #scene select { flex: 1; padding: 5px; }
   .size { color: #8a8a96; } .total { margin: 4px 0 4px 12px; color: #b8b8c4; font-size: 12px; }
   a { color: #8cb8ff; } code { background: #2c2c36; padding: 1px 4px; border-radius: 3px; user-select: all; }
 </style>
@@ -30,8 +31,8 @@
 <li>Open a place below and press <b>Import all levels</b>; in Owlbear's folder dialog click <b>Default</b> once.</li>
 <li>Open the first level from your Assets (Scenes tab), then reopen this panel.</li>
 <li>In <b>This scene</b> press <b>Add party token</b> (or select your tokens and <b>Give vision to selected</b>): without vision players see only fog.</li>
-<li><b>Show GM map</b> reveals the GM overlay for you; players never see it. Reveal a zombie marker when the group is met, <b>Hide all</b> afterwards.</li>
-<li>Open and close doors with Dynamic Fog's door tool; the next level is the next scene in your Assets.</li>
+<li><b>Show GM map</b> reveals the GM overlay for you; players never see it. Reveal a zombie group (one token per zombie) when it is met, <b>Hide all zombies</b> afterwards. Purple = people, yellow = items, orange = hazards: reveal them from their sections.</li>
+<li>Doors section: <b>Open</b> a door, or <b>Unlock</b> a locked one (it also opens it); a token cannot pass a closed door; the next level is the next scene in your Assets.</li>
 </ol></details>
 <section id="scene" hidden></section>
 <div id="standalone" hidden>
@@ -41,7 +42,7 @@
 </div>
 <input id="filter" type="search" placeholder="Filter places" aria-label="Filter places">
 <div id="lists"></div>
-<script type="application/json" id="cfg">{"lists":[{"label":"GM maps (every site)","url":"../assets/maps/index.json","gmOnly":true},{"label":"Player maps","url":"../../assets/maps/index.json","gmOnly":false}]}</script>
+<script type="application/json" id="cfg">{"people":"../data/people.json","lists":[{"label":"GM maps (every site)","url":"../assets/maps/index.json","gmOnly":true},{"label":"Player maps","url":"../../assets/maps/index.json","gmOnly":false}]}</script>
 <script type="module" src="../../obr/obr.js"></script>
 </body>
 </html>

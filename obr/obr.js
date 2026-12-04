@@ -40,6 +40,17 @@ export function validateIndex(idx, where) {
       if (m.zombies !== undefined && !Array.isArray(m.zombies)) bad(`${m.file}: zombies is not a list`);
       for (const z of m.zombies || []) {
         if (!z.zone || !Number.isInteger(z.count) || z.count < 1 || typeof z.x !== "number" || typeof z.y !== "number") bad(`${m.file}: bad zombie group ${JSON.stringify(z)}`);
+        // optional trio: group id, token profile and one point (centre of a whole square) per zombie
+        if (z.points !== undefined || z.profile !== undefined || z.group !== undefined) {
+          if (!z.group || !z.profile || !Array.isArray(z.points) || z.points.length !== z.count
+              || !z.points.every((q) => Array.isArray(q) && q.length === 2 && q.every(Number.isFinite))) bad(`${m.file}: zombie group ${z.group}: group, profile and ${z.count} points go together`);
+        }
+      }
+      if (m.markers !== undefined) {
+        if (!Array.isArray(m.markers)) bad(`${m.file}: markers is not a list`);
+        for (const k of m.markers) {
+          if (!["person", "item", "hazard"].includes(k.kind) || !k.id || !k.zone || !k.label || !k.name || !Number.isFinite(k.x) || !Number.isFinite(k.y)) bad(`${m.file}: bad marker ${JSON.stringify(k)}`);
+        }
       }
     }
   }
@@ -88,31 +99,74 @@ export function fogItems(m) {
   return items;
 }
 
-// Zombie marker: a dark disc (2 squares across, red rim) with a bold red "Z xN" on it, attached so dragging the disc moves the text.
-// Hidden from players, TEXT layer, centred on the zone's label point.
-export const MARKER_SIZE = 2 * SCENE_DPI;
-function zombieMarker(z) {
-  // A CIRCLE shape is positioned by its CENTRE (found live 2026-12-03: positioning it by top-left put the disc one square up-left of its
-  // text), while a TEXT item is positioned by its top-left corner. Text size: bold Roboto is ~0.62 em per glyph, so size the font so the
-  // label spans ~90% of the disc diameter, capped at half the disc.
-  const cx = z.x * SCENE_DPI, cy = z.y * SCENE_DPI, label = `Z x${z.count}`;
-  const fs = Math.round(Math.min(MARKER_SIZE / 2, (MARKER_SIZE * 0.9) / (0.62 * label.length)));
-  const disc = buildShape().shapeType("CIRCLE").width(MARKER_SIZE).height(MARKER_SIZE).fillColor("#1a1a1a").fillOpacity(0.9)
-    .strokeColor("#e11d1d").strokeWidth(10).name(`Zombies x${z.count} marker – zone ${z.zone}`).layer("TEXT")
-    .position({ x: cx, y: cy }).visible(false).build();
-  const text = buildText().textType("PLAIN").plainText(label).name(`Zombies x${z.count} – zone ${z.zone}`).width(MARKER_SIZE).height(MARKER_SIZE)
-    .fontSize(fs).fontWeight(900).lineHeight(1).fillColor("#ff2a2a").strokeColor("#000000").strokeWidth(6).textAlign("CENTER").textAlignVertical("MIDDLE")
-    .layer("TEXT").position({ x: cx - MARKER_SIZE / 2, y: cy - MARKER_SIZE / 2 }).attachedTo(disc.id).visible(false).build();
+// ---- zombie tokens (one image token per zombie) ---------------------------------------------------------------------------------------------
+// Contract: the GM map index gives each zombie group {zone, count, group, profile, points: [[x, y]...]} (squares from the sheet's top-left, each the
+// centre of a whole square) and the token index (tokens/zombies/index.json in the GM assets folder, schema inside695.tokens/1) lists the art files
+// per profile. N zombies = N tokens, 1 square each, on the CHARACTER layer (the GM can drag them), hidden until revealed. A profile with no art
+// FAILS the load; nothing is substituted. Token art is 256 px, so dpi 256 = one square (150 scene units) and offset 128 centres it on its point.
+export const ZGROUP_KEY = "inside695/zgroup";     // item metadata on every zombie token: {group, zone, profile, count, i}
+export const MARKER_KEY = "inside695/marker";     // item metadata on a purple/yellow/orange marker: {kind, id, zone, detail}
+const TOKEN_PX = 256;
+const profileLabel = (p) => p.charAt(0).toUpperCase() + p.slice(1).replace(/_/g, " ");
+
+// Token index next to the map index: <maps dir>/../tokens/zombies/index.json. Read and checked once per list.
+const tokenCache = new Map();
+export function loadTokens(list) {
+  if (!tokenCache.has(list.base.href)) {
+    tokenCache.set(list.base.href, (async () => {
+      const url = new URL("../tokens/zombies/index.json", list.base);
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`zombie token index ${url} answered ${res.status}`);
+      const idx = await res.json();
+      if (!idx || idx.schema !== "inside695.tokens/1" || !idx.tokens || typeof idx.tokens !== "object") throw new Error(`${url}: not a inside695.tokens/1 index`);
+      return { base: new URL(".", url), tokens: idx.tokens };
+    })());
+    tokenCache.get(list.base.href).catch(() => tokenCache.delete(list.base.href));
+  }
+  return tokenCache.get(list.base.href);
+}
+
+// The N tokens of one zombie group. Variants of the profile cycle deterministically (token k uses file k mod files). Throws when the group has
+// no points, no token art, or the art list is empty.
+export function zombieTokens(z, tk) {
+  if (!z.points) throw new Error(`zombie group ${z.zone} has no points in the map index: rebuild the maps (tools/battlemap.py)`);
+  const files = tk && tk.tokens[z.profile];
+  if (!files || !files.length) throw new Error(`zombie profile "${z.profile}" (zone ${z.zone}) has no token art in the token index; nothing is substituted`);
+  return z.points.map(([x, y], i) => {
+    const url = new URL(files[i % files.length], tk.base).href;
+    const it = buildImage({ width: TOKEN_PX, height: TOKEN_PX, url, mime: "image/png" }, { dpi: TOKEN_PX, offset: { x: TOKEN_PX / 2, y: TOKEN_PX / 2 } })
+      .name(`${profileLabel(z.profile)} ${i + 1}/${z.count} \u2013 zone ${z.zone}`).layer("CHARACTER")
+      .position({ x: Math.round(x * SCENE_DPI), y: Math.round(y * SCENE_DPI) }).visible(false)
+      .metadata({ [ZGROUP_KEY]: { group: z.group, zone: z.zone, profile: z.profile, count: z.count, i: i + 1 } }).build();
+    return it;
+  });
+}
+
+// Purple (person) / yellow (item) / orange (hazard) markers: a 0.8-square disc with its letters attached, CHARACTER layer, hidden. The marker's
+// full name is the disc's name (e.g. "Looter \u2013 Tiff Patterson", "Medicine: insulin x2"); the GM sees it on hover/in the panel.
+export const MARKER_COLOURS = { person: { fill: "#8e44ad", text: "#ffffff" }, item: { fill: "#f2c230", text: "#2b2000" }, hazard: { fill: "#f0801a", text: "#2b1400" } };
+export const MARKER_D = Math.round(0.8 * SCENE_DPI);
+export function markerItems(k, at, quick) {
+  const c = MARKER_COLOURS[k.kind];
+  const cx = Math.round(at.x), cy = Math.round(at.y);
+  const disc = buildShape().shapeType("CIRCLE").width(MARKER_D).height(MARKER_D).fillColor(c.fill).fillOpacity(1).strokeColor("#ffffff").strokeWidth(6)
+    .name(k.name).layer("CHARACTER").position({ x: cx, y: cy }).visible(false)
+    .metadata({ [MARKER_KEY]: { kind: k.kind, id: k.id, zone: k.zone, detail: k.detail || null, ...(quick ? { quick: true } : {}) } }).build();
+  const fs = Math.round(Math.min(MARKER_D * 0.55, (MARKER_D * 0.8) / (0.62 * k.label.length)));
+  const text = buildText().textType("PLAIN").plainText(k.label).name(`${k.name} label`).width(MARKER_D).height(MARKER_D).fontSize(fs).fontWeight(900).lineHeight(1)
+    .fillColor(c.text).textAlign("CENTER").textAlignVertical("MIDDLE").layer("CHARACTER").position({ x: cx - MARKER_D / 2, y: cy - MARKER_D / 2 })
+    .attachedTo(disc.id).disableHit(true).visible(false).build();
   return [disc, text];
 }
 
 // Items placed over the base map, all hidden from players except the fog: the GM map (same size, dpi, offset and position as the base map, so it
-// overlays exactly; locked, MAP layer, above the base), the zombie markers, and the Dynamic Fog walls and doors.
-export function gmItems(list, m, label) {
+// overlays exactly; locked, MAP layer, above the base), the zombie tokens, the purple/yellow/orange markers, and the Dynamic Fog walls and doors.
+export function gmItems(list, m, label, tk) {
   const grid = { dpi: m.px_per_square, offset: { x: 0, y: 0 } };
   const items = [buildImage({ width: m.width_px, height: m.height_px, url: new URL(m.file, list.base).href, mime: "image/png" }, grid)
     .name(`GM map – ${label}`).position({ x: 0, y: 0 }).layer("MAP").zIndex(GM_Z).visible(false).locked(true).build()];
-  for (const z of m.zombies || []) items.push(...zombieMarker(z));
+  for (const z of m.zombies || []) items.push(...zombieTokens(z, tk));
+  for (const k of m.markers || []) items.push(...markerItems(k, { x: k.x * SCENE_DPI, y: k.y * SCENE_DPI }));
   items.push(...fogItems(m));
   return items;
 }
@@ -125,7 +179,7 @@ export async function buildSheetScene(list, site, m) {
   const image = buildImageUpload(file).name(label).dpi(m.px_per_square).offset({ x: 0, y: 0 }).build();
   const sb = buildSceneUpload().name(label).baseMap(image).gridType("SQUARE").gridScale(`${m.ft_per_square}ft`);
   // GM sheet: fog on (fogFilled) so Dynamic Fog hides what the players' tokens cannot see.
-  if (m.player_file) sb.items(gmItems(list, m, label)).fogFilled(true);
+  if (m.player_file) sb.items(gmItems(list, m, label, await loadTokens(list))).fogFilled(true);
   return { label, scene: sb.build() };
 }
 
@@ -180,7 +234,7 @@ export const LIGHT_PRESETS = {
 };
 export const isDoorItem = (i) => !!(i.metadata && i.metadata[DF_DOORS_KEY]);
 // A door item's name carries "LOCKED" for locked doors (Dynamic Fog has no lock; the GM enforces it).
-export const doorLocked = (i) => /LOCKED/.test(i.name || "");
+export const doorLocked = (i) => /LOCKED/.test(i.name || "");   // see lockOf for the id
 // Sets the open flag of the given door items (every door entry of each item).
 export async function setDoors(ids, open) {
   await OBR.scene.items.updateItems(ids, (its) => { for (const it of its) for (const d of it.metadata[DF_DOORS_KEY]) d.open = open; });
@@ -188,7 +242,38 @@ export async function setDoors(ids, open) {
 const TOKEN_LAYERS = new Set(["CHARACTER", "MOUNT", "PROP"]);   // layers a player token can live on (not MAP, FOG, TEXT, NOTE, DRAWING...)
 
 const isGmMap = (i) => i.type === "IMAGE" && i.name.startsWith("GM map –");
-const isMarkerDisc = (i) => i.type === "SHAPE" && i.name.startsWith("Zombies x");
+const zgroupOf = (i) => (i.metadata && i.metadata[ZGROUP_KEY]) || null;
+const markerOf = (i) => (i.metadata && i.metadata[MARKER_KEY]) || null;
+export const UNLOCKED_KEY = "inside695/unlocked";   // item metadata on a door the GM unlocked: {lock, was} (the lock id and the old name)
+// The lock id of a locked door ("Door d1 (door, LOCKED: lock_x)" -> "lock_x"); null when the door is not locked. Old maps may say just LOCKED.
+export const lockOf = (i) => { const m = /LOCKED(?:: ([^)]*))?\)/.exec(i.name || ""); return m ? (m[1] || "?") : null; };
+
+// Zombie tokens grouped by their group id: [{group, zone, profile, count, tokens[]}], ordered by zone then profile.
+export function zombieGroups(items) {
+  const by = new Map();
+  for (const i of items) {
+    const g = zgroupOf(i);
+    if (!g) continue;
+    if (!by.has(g.group)) by.set(g.group, { ...g, tokens: [] });
+    by.get(g.group).tokens.push(i);
+  }
+  return [...by.values()].sort((a, b) => a.zone.localeCompare(b.zone) || a.profile.localeCompare(b.profile) || a.group.localeCompare(b.group));
+}
+// "Walker x7 \u2013 zone GK"
+export const groupLabel = (g) => `${profileLabel(g.profile)} x${g.count} \u2013 zone ${g.zone}`;
+
+// Unlock doors: drop LOCKED from the name, remember the lock in metadata, and open them. Dynamic Fog has no locks, so this is the whole job.
+export async function unlockDoors(ids) {
+  await OBR.scene.items.updateItems(ids, (its) => {
+    for (const it of its) {
+      const lock = lockOf(it);
+      if (lock === null) continue;
+      it.metadata[UNLOCKED_KEY] = { lock, was: it.name };
+      it.name = it.name.replace(/, LOCKED(?:: [^)]*)?\)/, ")").replace(/ LOCKED(?:: [^)]*)?/, "");
+      for (const d of it.metadata[DF_DOORS_KEY]) d.open = true;
+    }
+  });
+}
 export const hasVision = (i) => !!(i.metadata && i.metadata[DF_LIGHT_KEY]);
 
 // Visible flag of an item and of the text attached to it move together (a hidden disc with a visible label would leak the marker).
@@ -220,7 +305,43 @@ export function partyToken(at) {
 }
 
 let sceneState = { items: [], selection: [] };
+const openSections = new Set();   // which collapsible panel sections are open (kept across the re-renders)
+let doorFilter = "";
+let dropData = null;              // people/items vocabulary for Quick drop (GM page cfg `people`), or null when not configured
 let unsubItems = null;
+
+// ---- Quick drop ------------------------------------------------------------------------------------------------------------------------------
+// The middle of the GM's view, snapped to the centre of a whole square (scene units; the map's origin is a whole number of squares).
+export function snapToSquare(p) { return { x: Math.floor(p.x / SCENE_DPI) * SCENE_DPI + SCENE_DPI / 2, y: Math.floor(p.y / SCENE_DPI) * SCENE_DPI + SCENE_DPI / 2 }; }
+async function viewCentreSquare() {
+  const [w, h, pos, scale] = await Promise.all([OBR.viewport.getWidth(), OBR.viewport.getHeight(), OBR.viewport.getPosition(), OBR.viewport.getScale()]);
+  return snapToSquare({ x: (w / 2 - pos.x) / scale, y: (h / 2 - pos.y) / scale });
+}
+// A purple marker for repertoire type `id`, with a first name from the type's five and a surname from the shared list (not logged: use
+// tools/populate.py for a placement that belongs in the campaign record).
+export function rollPerson(data, id, rnd = Math.random) {
+  const t = data.people_types.find((x) => x.id === id);
+  if (!t) throw new Error(`unknown people type ${id}`);
+  const pick = (a) => a[Math.floor(rnd() * a.length)];
+  return { kind: "person", id: `quick_${id}_${Math.floor(rnd() * 1e6)}`, zone: "-", label: t.short, name: `${t.name} \u2013 ${pick(t.names)} ${pick(data.surnames)}`, detail: `${t.stance}; ${t.look}` };
+}
+// A yellow marker for item category `id` with the GM's own text.
+export function itemMarker(data, id, text, rnd = Math.random) {
+  const c = data.item_categories.find((x) => x.id === id);
+  if (!c) throw new Error(`unknown item category ${id}`);
+  const t = (text || "").trim() || c.examples.split(",")[0].trim();
+  const letters = { food: "F", water: "W", medicine: "M", weapon: "Wp", ammo: "A", tools: "T", fuel: "Fu", keys_docs: "K", valuables: "V" };
+  return { kind: "item", id: `quick_${id}_${Math.floor(rnd() * 1e6)}`, zone: "-", label: letters[id] || "I", name: `${c.name}: ${t}`, detail: t };
+}
+async function loadDropData() {
+  const el = $("cfg"), url = el && JSON.parse(el.textContent).people;
+  if (!url) return null;
+  const res = await fetch(new URL(url, document.baseURI));
+  if (!res.ok) throw new Error(`${url} answered ${res.status}`);
+  const d = await res.json();
+  if (!d || d.schema !== "inside695.gm.people/1" || !Array.isArray(d.people_types) || !Array.isArray(d.item_categories) || !Array.isArray(d.surnames)) throw new Error(`${url}: not inside695.gm.people/1`);
+  return d;
+}
 
 function sceneAction(what, fn) {
   return async () => {
@@ -254,7 +375,8 @@ function renderScene() {
   const root = $("scene");
   const { items, selection } = sceneState;
   const gm = items.filter(isGmMap);
-  const discs = items.filter(isMarkerDisc);
+  const groups = zombieGroups(items);
+  const marks = items.filter((i) => markerOf(i));
   const sel = items.filter((i) => selection.includes(i.id) && TOKEN_LAYERS.has(i.layer));
   root.innerHTML = "";
   const row = (text, buttons) => {
@@ -290,20 +412,70 @@ function renderScene() {
     floorButtons(holder, placed.metadata["inside695/placed"], btn, row).catch((e) => fail("could not list the floors of the loaded place", e));
   }
 
-  // Zombie markers: Reveal / Hide per disc (and the attached text), plus Hide all.
-  if (discs.length) {
-    const h3 = document.createElement("div");
-    h3.className = "sub"; h3.textContent = `Zombie markers (${discs.length})`;
-    root.append(h3);
-    const idsOf = (d) => [d.id, ...items.filter((i) => i.attachedTo === d.id).map((i) => i.id)];
-    for (const d of discs) {
-      const zone = d.name.split("zone ")[1] || "?";
-      const r = row(`${d.visible ? "REVEALED" : "hidden"}: ${d.name.match(/Zombies x\d+/)[0]}, zone ${zone}`,
-        [btn(d.visible ? "Hide" : "Reveal", "marker", () => setVisible(idsOf(d), !d.visible))]);
-      r.dataset.marker = d.id;
-    }
-    row("", [btn("Hide all", "hideall", () => setVisible(discs.flatMap(idsOf), false), !discs.some((d) => d.visible))]);
-  } else row("No zombie markers in this scene.", []);
+  // A collapsible section whose open state survives the re-render each scene change causes.
+  const section = (key, title, buildInto) => {
+    const d = document.createElement("details");
+    d.dataset.section = key; d.open = openSections.has(key);
+    d.addEventListener("toggle", () => { if (d.open) openSections.add(key); else openSections.delete(key); });
+    const sm = document.createElement("summary");
+    sm.textContent = title;
+    d.append(sm);
+    root.append(d);
+    buildInto(d);
+    return d;
+  };
+  const rowIn = (host, text, buttons) => { const r = row(text, buttons); host.append(r); return r; };
+  const idsOf = (it) => [it.id, ...items.filter((x) => x.attachedTo === it.id).map((x) => x.id)];
+
+  // Zombie groups: ONE row per group (Reveal/Hide moves all its tokens), plus Hide all.
+  if (groups.length) {
+    section("zombies", `Zombies (${groups.reduce((n, g) => n + g.tokens.length, 0)} in ${groups.length} group${groups.length === 1 ? "" : "s"})`, (d) => {
+      for (const g of groups) {
+        const shown = g.tokens.filter((t) => t.visible).length;
+        const all = shown === g.tokens.length;
+        const state = all ? "REVEALED" : shown ? `partly revealed (${shown}/${g.tokens.length})` : "hidden";
+        rowIn(d, `${state}: ${groupLabel(g)}`, [btn(all ? "Hide" : "Reveal", "zgroup", () => setVisible(g.tokens.map((t) => t.id), !all))]).dataset.group = g.group;
+      }
+      rowIn(d, "", [btn("Hide all zombies", "hideall", () => setVisible(groups.flatMap((g) => g.tokens.map((t) => t.id)), false), !groups.some((g) => g.tokens.some((t) => t.visible)))]);
+    });
+  } else row("No zombie tokens in this scene.", []);
+
+  // Purple (people), yellow (items), orange (hazards): reveal/hide each marker, or a whole colour.
+  for (const [kind, title] of [["person", "People (purple)"], ["item", "Items (yellow)"], ["hazard", "Hazards (orange)"]]) {
+    const ms = marks.filter((i) => markerOf(i).kind === kind && i.type === "SHAPE").sort((a, b) => markerOf(a).zone.localeCompare(markerOf(b).zone) || a.name.localeCompare(b.name));
+    if (!ms.length) continue;
+    section(kind, `${title}: ${ms.length}, ${ms.filter((i) => i.visible).length} revealed`, (d) => {
+      rowIn(d, "", [btn("Reveal all", "markreveal-" + kind, () => setVisible(ms.flatMap(idsOf), true), ms.every((i) => i.visible)),
+        btn("Hide all", "markhide-" + kind, () => setVisible(ms.flatMap(idsOf), false), !ms.some((i) => i.visible))]);
+      for (const i of ms.slice(0, 60)) {
+        rowIn(d, `${i.visible ? "REVEALED" : "hidden"}: zone ${markerOf(i).zone}, ${i.name}`, [btn(i.visible ? "Hide" : "Reveal", "marker", () => setVisible(idsOf(i), !i.visible))]).dataset.marker = i.id;
+      }
+      if (ms.length > 60) rowIn(d, `${ms.length - 60} more: use Reveal all / Hide all, or drag them from the map.`, []);
+    });
+  }
+
+  // Quick drop: a purple person (rolled name) or a yellow item at the middle of the view, hidden.
+  if (dropData) {
+    section("drop", "Quick drop (hidden, at the view centre)", (d) => {
+      const box = document.createElement("div");
+      box.className = "row";
+      const sel = document.createElement("select");
+      sel.id = "dropkind";
+      const og = (label, opts) => { const g = document.createElement("optgroup"); g.label = label; for (const [v, t] of opts) { const o = document.createElement("option"); o.value = v; o.textContent = t; g.append(o); } sel.append(g); };
+      og("People (purple)", dropData.people_types.map((t) => [`person:${t.id}`, t.name]));
+      og("Items (yellow)", dropData.item_categories.map((c) => [`item:${c.id}`, c.name]));
+      const txt = document.createElement("input");
+      txt.id = "droptext"; txt.type = "text"; txt.placeholder = "item text (items only)";
+      box.append(sel, txt, btn("Drop", "drop", async () => {
+        const [kind, id] = sel.value.split(":");
+        const at = await viewCentreSquare();
+        const k = kind === "person" ? rollPerson(dropData, id) : itemMarker(dropData, id, txt.value);
+        await OBR.scene.items.addItems(markerItems(k, at, true));
+        $("status").textContent = `Dropped (hidden): ${k.name}. Find it with the Hide/Reveal list above.`;
+      }));
+      d.append(box);
+    });
+  }
 
   // Vision for the selected tokens, and a ready-made party token.
   const sub = document.createElement("div");
@@ -316,22 +488,37 @@ function renderScene() {
   row("Light preset for the selected token(s):", Object.entries(LIGHT_PRESETS).map(([name, light]) =>
     btn(name, "preset", () => OBR.scene.items.updateItems(sel.map((i) => i.id), (its) => { for (const it of its) it.metadata[DF_LIGHT_KEY] = { ...light }; }), !sel.length)));
 
-  // Doors: Dynamic Fog blocks tokens at closed doors (for the GM too). Open/close from here or with the Fog tool's door icons.
+  // Doors: Dynamic Fog blocks tokens at closed doors (for the GM too). Locked doors show their lock id and an Unlock button (drops LOCKED, records
+  // the lock in metadata, opens the door); every door can be opened and closed. Big floors have hundreds of doors, so the per-door list shows the
+  // locked ones plus whatever the filter matches.
   const doors = items.filter(isDoorItem);
   if (doors.length) {
-    const sd = document.createElement("div");
-    sd.className = "sub"; sd.textContent = `Doors (${doors.length}): a token cannot pass a closed door`;
-    root.append(sd);
-    const unlocked = doors.filter((d) => !doorLocked(d));
-    row(`${doors.filter((d) => d.metadata[DF_DOORS_KEY].some((x) => x.open)).length} open`, [
-      btn("Open all unlocked doors", "dooropenall", () => setDoors(unlocked.map((d) => d.id), true), !unlocked.length),
-      btn("Close all doors", "doorcloseall", () => setDoors(doors.map((d) => d.id), false))]);
-    if (doors.length <= 12) {
-      for (const d of doors) {
-        const open = d.metadata[DF_DOORS_KEY].some((x) => x.open);
-        row(`${d.name.replace(/^Door /, "")}: ${open ? "OPEN" : "closed"}`, [btn(open ? "Close" : "Open", "door", () => setDoors([d.id], !open))]).dataset.door = d.id;
+    const locked = doors.filter((d) => lockOf(d) !== null);
+    const nOpen = doors.filter((d) => d.metadata[DF_DOORS_KEY].some((x) => x.open)).length;
+    section("doors", `Doors (${doors.length}): ${nOpen} open, ${locked.length} locked`, (d) => {
+      const unlockedNow = doors.filter((x) => lockOf(x) === null);
+      rowIn(d, "A token cannot pass a closed door.", [
+        btn("Open all unlocked doors", "dooropenall", () => setDoors(unlockedNow.map((x) => x.id), true), !unlockedNow.length),
+        btn("Close all doors", "doorcloseall", () => setDoors(doors.map((x) => x.id), false)),
+        btn(`Unlock all ${locked.length} locked`, "unlockall", () => unlockDoors(locked.map((x) => x.id)), !locked.length)]);
+      const filt = document.createElement("input");
+      filt.id = "doorfilter"; filt.type = "text"; filt.placeholder = "filter doors by id, e.g. d12"; filt.value = doorFilter;
+      filt.addEventListener("input", () => { doorFilter = filt.value; renderScene(); document.getElementById("doorfilter").focus(); });
+      const fr = document.createElement("div"); fr.className = "row"; fr.append(filt); d.append(fr);
+      const q = doorFilter.trim().toLowerCase();
+      const shown = (q ? doors.filter((x) => x.name.toLowerCase().includes(q)) : locked).slice(0, 25);
+      for (const x of shown) {
+        const lock = lockOf(x), open = x.metadata[DF_DOORS_KEY].some((e) => e.open);
+        const label = lock !== null ? `LOCKED (${lock}): ${x.name.replace(/^Door /, "").replace(/, LOCKED[^)]*/, "")}` : `${x.name.replace(/^Door /, "")}: ${open ? "OPEN" : "closed"}`;
+        const bs = [];
+        if (lock !== null) bs.push(btn("Unlock", "unlock", () => unlockDoors([x.id])));
+        bs.push(btn(open ? "Close" : "Open", "door", () => setDoors([x.id], !open)));
+        rowIn(d, label, bs).dataset.door = x.id;
       }
-    } else row(`${doors.length} doors: use the two buttons above, or click a door icon with the Fog tool.`, []);
+      const total = q ? doors.filter((x) => x.name.toLowerCase().includes(q)).length : locked.length;
+      if (total > shown.length) rowIn(d, `${total - shown.length} more: narrow the filter.`, []);
+      if (!q && !locked.length) rowIn(d, "No locked doors. Type a door id above to list others.", []);
+    });
   }
   row("A token with vision lets players see through the fog.", [btn("Add party token", "party", async () => {
     const at = sceneCentre(await OBR.scene.items.getItems());
@@ -355,6 +542,7 @@ async function attachScene() {
 
 async function initScenePanel() {
   $("scene").hidden = false;
+  try { dropData = await loadDropData(); } catch (e) { fail("could not read the people list for Quick drop", e); }
   const guard = (e) => fail("the This scene panel stopped", e);
   OBR.scene.onReadyChange(() => { attachScene().catch(guard); });
   OBR.player.onChange((pl) => { sceneState.selection = pl.selection || []; if ($("scene").querySelector(".vision")) renderScene(); });
