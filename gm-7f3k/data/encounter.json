@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.encounter/1",
-  "generated_at": "2026-12-04T05:41:14+00:00",
+  "generated_at": "2026-12-04T13:26:20+00:00",
   "tables": {
     "schema": "inside695.encounter_tables/1",
     "status": "draft",
@@ -722,7 +722,8 @@
             ],
             "armed_pct": 40,
             "text": "a lone scavenger",
-            "hook": "A lone scavenger {dist} away, {att}; going through the same blocks you are."
+            "hook": "A lone scavenger {dist} away, {att}; going through the same blocks you are.",
+            "people": "scavenger"
           },
           {
             "id": "scavenger_pair",
@@ -734,7 +735,8 @@
             ],
             "armed_pct": 55,
             "text": "scavengers working together",
-            "hook": "{n} scavengers {dist} away, {att}; they have a plan and a bag."
+            "hook": "{n} scavengers {dist} away, {att}; they have a plan and a bag.",
+            "people": "scavenger"
           },
           {
             "id": "enclave_foragers",
@@ -750,7 +752,8 @@
               "dawn"
             ],
             "text": "foragers from a nearby enclave",
-            "hook": "{n} foragers from an enclave {dist} away, {att}; they know who owns this block."
+            "hook": "{n} foragers from an enclave {dist} away, {att}; they know who owns this block.",
+            "people": "enclave_guard"
           },
           {
             "id": "refugees",
@@ -762,7 +765,9 @@
             ],
             "armed_pct": 10,
             "text": "a family or neighbours on the move",
-            "hook": "{n} people on foot {dist} away, {att}, with children and a cart; they want a safe place and have no idea where."
+            "hook": "{n} people on foot {dist} away, {att}, with children and a cart; they want a safe place and have no idea where.",
+            "people": "frightened_civilian",
+            "people_lead": "desperate_parent"
           },
           {
             "id": "raiders",
@@ -779,7 +784,9 @@
               "dawn"
             ],
             "text": "raiders working the dark",
-            "hook": "{n} armed men {dist} away, {att}; they hunt people, not zombies."
+            "hook": "{n} armed men {dist} away, {att}; they hunt people, not zombies.",
+            "people": "looter",
+            "people_lead": "looter_lead"
           },
           {
             "id": "block_watch",
@@ -791,7 +798,9 @@
             ],
             "armed_pct": 65,
             "text": "a block militia guarding their street",
-            "hook": "{n} armed neighbours {dist} away, {att}; barricade across the street, rules of their own."
+            "hook": "{n} armed neighbours {dist} away, {att}; barricade across the street, rules of their own.",
+            "people": "armed_homeowner",
+            "people_lead": "off_duty_officer"
           },
           {
             "id": "cordon_scouts",
@@ -807,7 +816,9 @@
               "dusk"
             ],
             "text": "cordon soldiers on foot inside the line",
-            "hook": "{n} soldiers in hazmat suits {dist} away, {att}; they are not supposed to be this far in."
+            "hook": "{n} soldiers in hazmat suits {dist} away, {att}; they are not supposed to be this far in.",
+            "people": "enclave_guard",
+            "people_lead": "off_duty_officer"
           },
           {
             "id": "trader",
@@ -823,7 +834,8 @@
               "dawn"
             ],
             "text": "a trader with a handcart",
-            "hook": "A trader with a handcart {dist} away, {att}; batteries, salt and rumours."
+            "hook": "A trader with a handcart {dist} away, {att}; batteries, salt and rumours.",
+            "people": "scavenger"
           },
           {
             "id": "bitten",
@@ -835,7 +847,8 @@
             ],
             "armed_pct": 20,
             "text": "a person hiding a bite",
-            "hook": "One person {dist} away, {att}, with a wrapped arm and a story that does not hold together."
+            "hook": "One person {dist} away, {att}, with a wrapped arm and a story that does not hold together.",
+            "people": "injured_survivor"
           },
           {
             "id": "signal_fire",
@@ -852,7 +865,9 @@
               "night"
             ],
             "text": "people by a hidden fire",
-            "hook": "{n} people {dist} away by a shielded fire, {att}; zombies avoid it, which is why they sit so close."
+            "hook": "{n} people {dist} away by a shielded fire, {att}; zombies avoid it, which is why they sit so close.",
+            "people": "frightened_civilian",
+            "people_lead": "scavenger"
           }
         ]
       },
@@ -886,7 +901,7 @@
             "id": "gunfire",
             "w": 20,
             "text": "distant gunfire",
-            "gm": "Direction and range by a d8 and a d6 x 100 m. Draws zombies and the curious.",
+            "gm": "Direction by a d8 (1 = north, clockwise) and range by a d6 x 100 m. Draws zombies and the curious: a Noticeable-or-louder disturbance for dormant groups within earshot, so wake checks apply near it.",
             "hook": "Gunfire a few blocks off ({dist} to the nearest shot); something is going to come looking."
           },
           {
@@ -898,7 +913,7 @@
               "dawn"
             ],
             "text": "a helicopter overflight",
-            "gm": "Military. It does not stop. Noise draws zombies from the nearest street for a turn.",
+            "gm": "Military. It does not stop. Noise draws zombies from the nearest street for a turn (Noticeable disturbance for dormant groups nearby). Overhead for about 1d4 minutes.",
             "hook": "A helicopter crosses overhead and keeps going; the noise rolls over the roofs."
           },
           {
@@ -909,7 +924,7 @@
               "dusk"
             ],
             "text": "a drone overhead",
-            "gm": "Infrared. Light sources get noticed, people hiding in the dark do not.",
+            "gm": "Infrared. Light sources get noticed (Notice check for the party to hear it first); people hiding in the dark do not. It circles about 1d6 minutes then moves on.",
             "hook": "A drone hums over the street at rooftop height, turning slowly."
           },
           {
@@ -922,14 +937,21 @@
             ],
             "density_min": "medium",
             "text": "a horde heard moving",
-            "gm": "A horde crosses the next street within the hour. Not an attack, a clock.",
-            "hook": "You hear a horde moving a block over, a slow wave of shuffling; wait it out or move now."
+            "gm": "A horde (see the stat block) crosses the next street in {clock} minutes. Not an attack, a clock: when it runs out, the street is full for about ten minutes. Small horde fills a large room or small building; medium fills a street or surrounds a block (dense and packed places).",
+            "hook": "You hear a horde moving a block over, a slow wave of shuffling. It crosses the next street in about {clock} minutes; wait it out or move now.",
+            "profile": "horde_small",
+            "profile_dense": "horde_medium",
+            "clock_min": [
+              10,
+              60
+            ],
+            "contact": "Contact if the party makes loud noise (gunfire, engines, shouting) or shows a light or fire within about 100 m of its route: it turns toward the source. Quiet and unlit, in a building or off the street, it passes in about ten minutes without noticing. Hordes cannot be shot down one by one (single-target immune): run, hide in the dark or block a door."
           },
           {
             "id": "scream",
             "w": 12,
             "text": "a scream",
-            "gm": "A person, a zombie Caller or a fox. The GM decides; zombies hear it either way.",
+            "gm": "A person, a zombie Caller (see the Caller stat block, scream range 100 m) or a fox. The GM decides; zombies hear it either way: an Extreme disturbance for dormant groups nearby.",
             "hook": "A scream from somewhere {dist} away, cut short."
           },
           {
@@ -955,7 +977,7 @@
               "dawn"
             ],
             "text": "a dying alarm",
-            "gm": "A car or shop alarm on its last battery. Wakes dormant groups in earshot.",
+            "gm": "A car or shop alarm on its last battery, about 1d6 minutes. A Loud disturbance for dormant groups within earshot (wake checks).",
             "hook": "A car alarm, slowing and warbling, somewhere {dist} away; it will stop when the battery does."
           },
           {
@@ -963,7 +985,7 @@
             "w": 8,
             "wet": false,
             "text": "the weather turns",
-            "gm": "Rain starts: sound masks, visibility drops for the rest of the segment.",
+            "gm": "Rain starts: sound is masked (noise one step quieter), visibility drops to dim for the rest of the segment.",
             "hook": "Heavy cloud rolls in and the first drops fall; the street goes loud and grey."
           },
           {
@@ -977,8 +999,12 @@
             "id": "dog_pack",
             "w": 6,
             "text": "feral dogs",
-            "gm": "Three to six dogs, wary of zombies and people. Food or distance settles them.",
-            "hook": "Dogs trot across the street {dist} away, thin and watchful; they look at you the way the dead do not."
+            "gm": "{n} dogs, wary of zombies and people. Stats: HD 1, 4 HP, AC 12, bite +1 for 1d4, move 20 m, morale 7. Food or distance settles them; they bolt at a morale failure. Table ruling, not a book profile.",
+            "hook": "Dogs trot across the street {dist} away, thin and watchful; they look at you the way the dead do not.",
+            "size": [
+              3,
+              6
+            ]
           }
         ]
       },
@@ -1031,7 +1057,7 @@
             ],
             "unit": "item",
             "text": "a delivery van",
-            "gm": "A medical or pharmacy van on its side; meds in the back, a dead driver up front.",
+            "gm": "A medical or pharmacy van on its side; {qty} medicine item(s) in the back, a dead driver up front. About ten minutes to search.",
             "hook": "A delivery van on its side {dist} away; the back door is open, the front is not empty."
           },
           {
@@ -1044,7 +1070,7 @@
             ],
             "unit": "item",
             "text": "a dead soldier's kit",
-            "gm": "A cordon soldier who did not make it back: kit, a rifle with a few rounds, a radio.",
+            "gm": "A cordon soldier who did not make it back: kit, a rifle with 1d10 rounds, a radio. The body may not be fully dead: check for a bite.",
             "hook": "A dead soldier by the kerb {dist} away; kit intact, rifle still slung."
           },
           {
@@ -1087,7 +1113,7 @@
               "bike"
             ],
             "text": "a bike shop",
-            "gm": "Tools, tubes and a bike each worth a day of travel saved.",
+            "gm": "{qty} tool set(s), tubes and a bike each worth a day of travel saved. About ten minutes to search.",
             "hook": "A bike shop {dist} away with the shutter jammed half up; tubes and tools inside."
           },
           {
@@ -1100,7 +1126,7 @@
             ],
             "unit": "item",
             "text": "a drawer of batteries",
-            "gm": "A corner store counter or a kitchen drawer.",
+            "gm": "A corner store counter or a kitchen drawer: {qty} batteries, a minute to collect.",
             "hook": "A corner shop {dist} away, picked over, but the counter drawer still holds {qty} batteries."
           },
           {
@@ -1118,7 +1144,7 @@
               "day"
             ],
             "text": "a dropped supply pallet",
-            "gm": "A cordon pallet that missed its landing; a ration pack and a leaflet.",
+            "gm": "A cordon pallet that missed its landing; a ration pack ({qty} item) and a leaflet. Noticeable if cut open loudly.",
             "hook": "A cordon supply pallet {dist} away, burst open on a roof; someone has already seen it."
           }
         ]
@@ -1161,7 +1187,7 @@
             "id": "glass_field",
             "w": 14,
             "text": "a field of broken glass",
-            "gm": "Bikes and cars: tyre check or a flat. On foot: loud, 1 in 6 cut.",
+            "gm": "Bikes and cars: tyre check (d20 vs 12) or a flat, a Noticeable noise. On foot: the walk is Loud for this stretch, and each person on 1 in 6 is cut for 1d4 damage.",
             "hook": "Broken glass across the road {dist} away; there is no quiet way across."
           },
           {
@@ -1193,7 +1219,7 @@
             "id": "fire",
             "w": 10,
             "text": "a spreading fire",
-            "gm": "A block on fire. Light and smoke: zombies keep clear, people run to it. Crossing: Physical save.",
+            "gm": "A block on fire. Light and smoke: zombies keep clear (morale check if forced), people run to it. Crossing it: Physical save or 1d6 fire damage per round inside.",
             "hook": "A row of houses burning {dist} away; flames, smoke and a lot of light."
           },
           {
@@ -1220,14 +1246,14 @@
               "indoor"
             ],
             "text": "gas",
-            "gm": "A leak from a broken line. No flame or spark; ventilate or leave.",
+            "gm": "A leak from a broken line. Any flame or spark: it ignites, 3d6 damage in the room, Evasion save for half. Breathing it ten minutes: Physical save or sick (-2 to hit until rested); ventilate or leave.",
             "hook": "A gas smell in the hall {dist} ahead; every light and spark is a bad idea."
           },
           {
             "id": "tripwire",
             "w": 7,
             "text": "a rigged tripwire",
-            "gm": "Cans or a snare set by survivors. Spot or tangle and a noise.",
+            "gm": "Cans or a snare set by survivors. Notice check to see it; otherwise Evasion save or tangled, and a Noticeable noise. The setters are probably near.",
             "hook": "A wire at ankle height {dist} ahead with cans hung on it; someone set it for the dead, and for you."
           },
           {
@@ -1241,14 +1267,14 @@
               "road"
             ],
             "text": "an open street under a rifle",
-            "gm": "A shooter on a roof covering a long street. A warning shot, then nothing, if you retreat.",
+            "gm": "A shooter on a roof covering a long street (a deserter, see People: HD 3, atk +4). A warning shot, then nothing, if you retreat; if you press on, rifle 1d10+2 at atk +4, one shot a round.",
             "hook": "A long open street {dist} away with a body in the middle; the glint on the roof is not glass."
           }
         ]
       }
     ]
   },
-  "tables_sha": "d2cb8f9ddbd22e44204f9861b68a71dfa7a123d7ee5a0630887d72beb13a3709",
+  "tables_sha": "4e51cdf47836cbcb2d714afcdc00cf5c61c3bdf8736bfe7fb0c13ea0e4b47759",
   "regions": {
     "reg_nbhd_abell": {
       "name": "Abell",
@@ -21738,6 +21764,20 @@
       "atk": 6,
       "dmg": "1d10"
     }
+  ],
+  "people": [
+    "frightened_civilian",
+    "injured_survivor",
+    "hospital_staff",
+    "desperate_parent",
+    "scavenger",
+    "armed_homeowner",
+    "looter",
+    "looter_lead",
+    "off_duty_officer",
+    "rogue_officer",
+    "enclave_guard",
+    "deserter"
   ],
   "provenance": {
     "population": {

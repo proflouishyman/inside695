@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.log/1",
-  "generated_at": "2026-12-04T05:41:14+00:00",
+  "generated_at": "2026-12-04T13:26:20+00:00",
   "events": [
     {
       "id": 1,
@@ -71027,6 +71027,234 @@
       "party": null,
       "site_id": "poi_137",
       "legacy_line": null
+    },
+    {
+      "id": 2505,
+      "ts": "2026-12-04T13:15:50+00:00",
+      "day": 14,
+      "cmd": "add_pregens",
+      "args": {
+        "file": "gm/pregens_convention.json",
+        "ids": [
+          "michael_ironside"
+        ]
+      },
+      "before": null,
+      "after": {
+        "michael_ironside": 2
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2506,
+      "ts": "2026-12-04T13:16:11+00:00",
+      "day": 14,
+      "cmd": "add_michael_ironside",
+      "args": {
+        "why": "Louis 2026-12-04: George's pregen; identity, claim, Room-D bags (plus Nell's missing bag)",
+        "bags": [
+          {
+            "character_id": "isaiah_brooks",
+            "item_id": 262,
+            "discoverable": "bag_isaiah_brooks_phone"
+          },
+          {
+            "character_id": "michael_ironside",
+            "item_id": 263,
+            "discoverable": "bag_michael_ironside_phone"
+          }
+        ]
+      },
+      "before": {
+        "michael_ironside": {
+          "status": "unclaimed",
+          "player": null,
+          "gender": null,
+          "pronouns": null,
+          "race_ethnicity": null,
+          "appearance": null
+        }
+      },
+      "after": {
+        "michael_ironside": {
+          "status": "pc",
+          "player": "George",
+          "gender": "man",
+          "pronouns": "he/him",
+          "race_ethnicity": "Black"
+        }
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 2507,
+      "ts": "2026-12-04T13:16:22+00:00",
+      "day": 14,
+      "cmd": "import_descriptions",
+      "args": {
+        "file": "poi_001_descriptions.json",
+        "sha256": "478d86fbd3038d3aaf5ed5583cade8d819fc2856c463fe403cdfce8fe0b0f805",
+        "zones": 21,
+        "replaced_rows": 21,
+        "untied_look_closer": 2
+      },
+      "before": null,
+      "after": {
+        "zones": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U"
+        ]
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 2508,
+      "ts": "2026-12-04T13:17:48+00:00",
+      "day": 14,
+      "cmd": "set_art",
+      "args": {
+        "kind": "character",
+        "ref_id": "michael_ironside",
+        "image_size": [
+          1024,
+          1024
+        ]
+      },
+      "before": null,
+      "after": {
+        "path": "site/assets/img/portraits/michael_ironside.jpg",
+        "meta": {
+          "model": "black-forest-labs/FLUX.1-schnell",
+          "revision": "741f7c3ce8b383c54771c7003378a50191e9efe9",
+          "seed": 21002,
+          "steps": 4,
+          "quantize": 8,
+          "mflux_version": "0.24.0",
+          "prompt_sha256": "6d31307f0d50bf11befc8089109266e163d570e03734ff33289d13d547aa3728",
+          "label": "AI-generated illustration",
+          "source_png": "previews/art/portraits/michael_ironside_s2.png"
+        }
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2509,
+      "ts": "2026-12-04T13:18:31+00:00",
+      "day": 14,
+      "cmd": "char set",
+      "args": {
+        "char": "michael_ironside",
+        "field": "notes_player",
+        "value": "Noteworthy experiences: Born Terrence Colbert, he went to court at 29 and became Michael Ironside, legally, with the court's certified paper folded in his wallet. He is a fan, not a relation: a devoted watcher of the films of the actor whose name he took, and he will happily talk about them for an hour. By day he sells Dungeons & Dragons collectibles (painted miniatures, boxed dice sets, vintage modules in their original shrink) from a table at conventions across the mid-Atlantic, a couple of dozen weekends a year, and online the rest of the time. He always wears a full wizard's robe and a tall pointed hat, at the table, on the train and at the grocery store, and has done so for nine years. Skinny as a rake, endlessly polite, and the most knowledgeable person in any room about game history. He learned Esperanto at nineteen from a library book and Klingon from a fan group, because they were fun. Signed up for the paid sleep study because a convention was cancelled and his table fee was non-refundable.\n\nCurrent goals: Get back to Waverly and find your grandmother, and then your stock, because you will not leave the collection behind.\n\nLanguages: English; Esperanto and Klingon (free, a fan's gift: they cost no skill points and no language slots)\n\nNotes to remember: Comrade: once per day per ally, let them reroll a roll they just made.\n\nSurvivor’s Fortune: once per session, after something bad happens that round, roll d6: 1 nothing, 2-5 averted, 6 it lands on an enemy instead.\n\nDiplomat 1: reroll 1s on negotiation dice.\n\nNon-encumbering equipment: Hospital gown.\n\nEquipment in safe storage: Personal effects surrendered on admission; whereabouts unknown.\n\nArrival: Awakens at Johns Hopkins Hospital, Day 14. Hospital gown; no personal gear."
+      },
+      "before": {
+        "notes_player": "Noteworthy experiences: Born Terrence Colbert, he went to court at 29 and became Michael Ironside, legally, with a certified copy of the order he carries everywhere. He is a fan, not a relation: a devoted watcher of the films of the actor whose name he took, and he will happily talk about them for an hour. By day he sells Dungeons & Dragons collectibles (painted miniatures, boxed dice sets, vintage modules in their original shrink) from a table at conventions across the mid-Atlantic, a couple of dozen weekends a year, and online the rest of the time. He always wears a full wizard's robe and a tall pointed hat, at the table, on the train and at the grocery store, and has done so for nine years. Skinny as a rake, endlessly polite, and the most knowledgeable person in any room about game history. He learned Esperanto at nineteen from a library book and Klingon from a fan group, because they were fun. Signed up for the paid sleep study because a convention was cancelled and his table fee was non-refundable.\n\nCurrent goals: Get back to Waverly and find your grandmother, and then your stock, because you will not leave the collection behind.\n\nLanguages: English; Esperanto and Klingon (free, a fan's gift: they cost no skill points and no language slots)\n\nNotes to remember: Comrade: once per day per ally, let them reroll a roll they just made.\n\nSurvivor’s Fortune: once per session, after something bad happens that round, roll d6: 1 nothing, 2-5 averted, 6 it lands on an enemy instead.\n\nDiplomat 1: reroll 1s on negotiation dice.\n\nNon-encumbering equipment: Hospital gown.\n\nEquipment in safe storage: Personal effects surrendered on admission; whereabouts unknown.\n\nArrival: Awakens at Johns Hopkins Hospital, Day 14. Hospital gown; no personal gear."
+      },
+      "after": {
+        "notes_player": "Noteworthy experiences: Born Terrence Colbert, he went to court at 29 and became Michael Ironside, legally, with the court's certified paper folded in his wallet. He is a fan, not a relation: a devoted watcher of the films of the actor whose name he took, and he will happily talk about them for an hour. By day he sells Dungeons & Dragons collectibles (painted miniatures, boxed dice sets, vintage modules in their original shrink) from a table at conventions across the mid-Atlantic, a couple of dozen weekends a year, and online the rest of the time. He always wears a full wizard's robe and a tall pointed hat, at the table, on the train and at the grocery store, and has done so for nine years. Skinny as a rake, endlessly polite, and the most knowledgeable person in any room about game history. He learned Esperanto at nineteen from a library book and Klingon from a fan group, because they were fun. Signed up for the paid sleep study because a convention was cancelled and his table fee was non-refundable.\n\nCurrent goals: Get back to Waverly and find your grandmother, and then your stock, because you will not leave the collection behind.\n\nLanguages: English; Esperanto and Klingon (free, a fan's gift: they cost no skill points and no language slots)\n\nNotes to remember: Comrade: once per day per ally, let them reroll a roll they just made.\n\nSurvivor’s Fortune: once per session, after something bad happens that round, roll d6: 1 nothing, 2-5 averted, 6 it lands on an enemy instead.\n\nDiplomat 1: reroll 1s on negotiation dice.\n\nNon-encumbering equipment: Hospital gown.\n\nEquipment in safe storage: Personal effects surrendered on admission; whereabouts unknown.\n\nArrival: Awakens at Johns Hopkins Hospital, Day 14. Hospital gown; no personal gear."
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2510,
+      "ts": "2026-12-04T13:24:12+00:00",
+      "day": 14,
+      "cmd": "import_encounter_tables",
+      "args": {
+        "file": "gm/encounter_tables.json",
+        "sha256": "4e51cdf47836cbcb2d714afcdc00cf5c61c3bdf8736bfe7fb0c13ea0e4b47759",
+        "categories": [
+          "runners",
+          "walkers_out",
+          "risen",
+          "dormant_building",
+          "sheltering",
+          "survivors",
+          "events",
+          "finds",
+          "hazards"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2511,
+      "ts": "2026-12-04T13:25:38+00:00",
+      "day": 14,
+      "cmd": "fix_pregen",
+      "args": {
+        "id": "isaiah_brooks",
+        "why": "Louis 2026-12-04: Diplomat -> Healer (a doer, not a talker); Talk 0 dropped, Heal 0 -> 1"
+      },
+      "before": {
+        "skills": {
+          "Exert": 0,
+          "Heal": 0,
+          "Know": 0,
+          "Shoot": 1,
+          "Talk": 0
+        },
+        "foci": [
+          {
+            "name": "Diplomat",
+            "level": 1,
+            "text": "Reroll 1s on negotiation dice; common local languages"
+          }
+        ],
+        "notes_player": "Noteworthy experiences: Eight years in the Marine Corps (rifleman, then a squad leader), out at 26 on the GI Bill, then a media studies master's. Now she patches a living together: she rides as a bike courier for two delivery outfits, teaches an intro media studies section and a seminar as an adjunct at UMBC, attends births as a certified doula, and picks up odd work on the side (transcription, event photography, dog walking in Hampden). Lives in a rented rowhouse room in Hampden with a bike in the hallway. Signed up for the paid sleep study because the semester's adjunct pay had not landed and a doula client's hospital bill needed covering. Lean from years of riding Baltimore's hills; the art deco ink on her arms and neck is a design hobby that got out of hand.\n\nCurrent goals: Get back to Hampden and find your doula clients, Kayla and Yusra, and then your students at UMBC. You promised all of them you would be there.\n\nLanguages: English; some Spanish (Corps phrasebook)\n\nNotes to remember: Hard To Kill: hit dice are 1d6+2; Trauma Target is 7.\n\nOn Target: base attack bonus +1; the bonus combat skill is Shoot (Shoot 1).\n\nDiplomat 1: reroll 1s on negotiation dice.\n\nNon-encumbering equipment: Hospital gown.\n\nEquipment in safe storage: Personal effects surrendered on admission; whereabouts unknown.\n\nArrival: Awakens at Johns Hopkins Hospital, Day 14. Hospital gown; no personal gear."
+      },
+      "after": {
+        "skills": {
+          "Exert": 0,
+          "Heal": 1,
+          "Know": 0,
+          "Shoot": 1
+        },
+        "foci": [
+          {
+            "name": "Healer",
+            "level": 1,
+            "text": "3d6 drop lowest Heal; On Turn stabilization"
+          }
+        ],
+        "notes_player": "Noteworthy experiences: Eight years in the Marine Corps (rifleman, then a squad leader), out at 26 on the GI Bill, then a media studies master's. Now she patches a living together: she rides as a bike courier for two delivery outfits, teaches an intro media studies section and a seminar as an adjunct at UMBC, attends births as a certified doula, and picks up odd work on the side (transcription, event photography, dog walking in Hampden). Lives in a rented rowhouse room in Hampden with a bike in the hallway. Signed up for the paid sleep study because the semester's adjunct pay had not landed and a doula client's hospital bill needed covering. Lean from years of riding Baltimore's hills; the art deco ink on her arms and neck is a design hobby that got out of hand.\n\nCurrent goals: Get back to Hampden and find your doula clients, Kayla and Yusra, and then your students at UMBC. You promised all of them you would be there.\n\nLanguages: English; some Spanish (Corps phrasebook)\n\nNotes to remember: Hard To Kill: hit dice are 1d6+2; Trauma Target is 7.\n\nOn Target: base attack bonus +1; the bonus combat skill is Shoot (Shoot 1).\n\nHealer 1: On Turn stabilization attempt on one adjacent mortally wounded person per round; Heal checks roll 3d6, drop lowest.\n\nNon-encumbering equipment: Hospital gown.\n\nEquipment in safe storage: Personal effects surrendered on admission; whereabouts unknown.\n\nArrival: Awakens at Johns Hopkins Hospital, Day 14. Hospital gown; no personal gear."
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
     }
   ],
   "rolls": [
@@ -71732,6 +71960,21 @@
       "label": "surname for desperate_parent",
       "character_id": null,
       "seed": 41805,
+      "source": "script",
+      "tag": null,
+      "tag_reason": null
+    },
+    {
+      "id": 48,
+      "ts": "2026-12-04T13:15:50+00:00",
+      "expr": "1d6",
+      "dice": [
+        2
+      ],
+      "total": 2,
+      "label": "HP level 1: Michael Ironside",
+      "character_id": "michael_ironside",
+      "seed": 14008,
       "source": "script",
       "tag": null,
       "tag_reason": null

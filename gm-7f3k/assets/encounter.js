@@ -5,7 +5,7 @@
 (function () {
   "use strict";
   var main = document.getElementById("main");
-  var data = null;
+  var data = null, bestiary = {}, people = {};
 
   function fail(msg) {
     var e = document.getElementById("error");
@@ -33,6 +33,37 @@
     if (p.atk !== null && p.atk !== undefined) b.push("atk +" + p.atk);
     if (p.dmg) b.push(p.dmg);
     return b.join(", ");
+  }
+  function val(v) { return v === null || v === undefined || v === "" ? "-" : String(v); }
+  function specials(sp) {
+    if (!sp || typeof sp !== "object") return "";
+    return Object.keys(sp).map(function (k) {
+      var v = sp[k];
+      if (v && typeof v === "object") v = Object.keys(v).map(function (j) { return j.replace(/_/g, " ") + " " + v[j]; }).join("; ");
+      return k.replace(/_/g, " ") + ": " + v;
+    }).join(" | ");
+  }
+  // Full stat block for a bestiary profile (zombie) or a people type; every field the GM runs it with. Missing ids FAIL (never a blank).
+  function statblock(kind, id, count) {
+    var p = (kind === "profile" ? bestiary : people)[id];
+    if (!p) throw new Error(kind + " " + JSON.stringify(id) + " is missing from the " + (kind === "profile" ? "bestiary" : "people") + " export");
+    var box = h("div", "sblock");
+    box.setAttribute("data-" + kind, id);
+    box.appendChild(h("h3", "", (count ? count + " x " : "") + p.name + (kind === "profile" ? " (" + p.kind + ")" : " (" + p.stance + ")")));
+    var rows = [["HD / HP", (p.hd !== null && p.hd !== undefined ? "HD " + p.hd : "") + (p.hp !== null && p.hp !== undefined ? (p.hd !== null && p.hd !== undefined ? ", " : "") + p.hp + " HP" : "") || "-"],
+      ["AC", p.ac === null || p.ac === undefined ? "none (hits automatically)" : p.ac], ["Attack", p.atk === null || p.atk === undefined ? "-" : "+" + p.atk], ["Damage", val(p.dmg)],
+      ["Trauma", val(p.trauma)], ["Move", p.move_m === null || p.move_m === undefined ? "-" : p.move_m + " m"], ["Morale", val(p.morale)], ["Skill", val(p.skill)], ["Save", val(p.save)]];
+    if (kind === "profile") rows.push(["Specials", specials(p.specials)], ["Behaviour", p.behaviour], ["What it is", p.text], ["Book", p.book_page]);
+    else rows.push(["Gear", p.gear], ["Wants", p.want], ["Behaviour", p.behaviour], ["Look", p.look]);
+    box.appendChild(kv(rows));
+    return box;
+  }
+  // every profile and people id the tables can produce must exist in the exports; checked at load so a gap is a banner, not a blank
+  function checkIds() {
+    data.tables.categories.forEach(function (c) { c.entries.forEach(function (e) {
+      [e.profile, e.profile_dense].forEach(function (id) { if (id && !bestiary[id]) throw new Error("table entry " + e.id + ": profile " + id + " is not in data/bestiary.json"); });
+      [e.people, e.people_lead].forEach(function (id) { if (id && !people[id]) throw new Error("table entry " + e.id + ": people type " + id + " is not in data/people.json"); });
+    }); });
   }
   // campaign time_of_day words -> a default clock time for the form
   var WORD_TIME = { dawn: "06:30", morning: "09:00", midday: "12:00", noon: "12:00", afternoon: "15:00", dusk: "19:30", evening: "19:30", night: "23:00", midnight: "00:00" };
@@ -167,7 +198,7 @@
       var prof = e.profile ? profiles[e.profile] : null;
       p1.appendChild(kv([
         ["What", e.label], ["Kind", e.kind + " (" + e.category + ")"],
-        ["Number", e.count], ["Profile", prof ? prof.name + " - " + stat(prof) : null], ["State", e.state],
+        ["Number", e.count], ["Clock", e.clock_min ? "about " + e.clock_min + " minutes (" + (Math.round(e.clock_min / 10 * 10) / 10) + " ten-minute turns) until it arrives" : null], ["Contact", e.contact], ["Profile", prof ? prof.name + " - " + stat(prof) : null], ["State", e.state],
         ["Waking", e.wake ? ({ woken: "woken by your noise: they rise as Sprinters", stirs: "stirring: the next noise wakes them", unaware: "at rest, unaware of you" })[e.wake] : null],
         ["Faction", e.faction], ["Attitude", e.attitude], ["Armed", e.armed === null ? null : (e.armed ? "yes" : "no")],
         ["Find", e.find ? e.find.qty + " x " + e.find.kind + " (" + e.find.unit + ")" : null],
@@ -183,6 +214,17 @@
       p1.appendChild(h("p", "", "The segment passes quietly. Roll again for the next stretch, or change the time or place."));
     }
     left.appendChild(p1);
+    if (rl.happened && (e.profile || e.people)) {
+      var sb = panel(e.profile ? "Stat block" : "Stat line");
+      sb.id = "statblock";
+      if (e.profile) sb.appendChild(statblock("profile", e.profile, e.kind === "zombie" || e.count > 1 ? e.count : null));
+      if (e.people) {
+        sb.appendChild(statblock("people", e.people, e.people_lead ? e.count - 1 : e.count));
+        if (e.armed !== null) sb.appendChild(h("p", "legend", e.armed ? "This group is armed: damage is by weapon." : "This group is unarmed (fists 1d2)."));
+        if (e.people_lead) sb.appendChild(statblock("people", e.people_lead, 1));
+      }
+      left.appendChild(sb);
+    }
 
     var day = data.days[String(pr.day)];
     var odds = panel("The odds");
@@ -225,12 +267,21 @@
     }
   }
 
-  fetch("data/encounter.json").then(function (r) {
-    if (!r.ok) throw new Error("data/encounter.json: HTTP " + r.status);
-    return r.json();
-  }).then(function (d) {
-    if (d.schema !== "inside695.gm.encounter/1") throw new Error("data/encounter.json: unexpected schema " + d.schema);
-    data = d;
+  function getJson(path, schema) {
+    return fetch(path).then(function (r) {
+      if (!r.ok) throw new Error(path + ": HTTP " + r.status);
+      return r.json();
+    }).then(function (d) {
+      if (d.schema !== schema) throw new Error(path + ": unexpected schema " + d.schema);
+      return d;
+    });
+  }
+  Promise.all([getJson("data/encounter.json", "inside695.gm.encounter/1"), getJson("data/bestiary.json", "inside695.gm.bestiary/1"),
+               getJson("data/people.json", "inside695.gm.people/1")]).then(function (r) {
+    data = r[0];
+    r[1].profiles.forEach(function (p) { bestiary[p.id] = p; });
+    r[2].people_types.forEach(function (p) { people[p.id] = p; });
+    checkIds();
     draw();
   }).catch(function (err) { fail(err && err.message ? err.message : String(err)); });
 })();

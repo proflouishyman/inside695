@@ -115,7 +115,8 @@
     var partyWake = Math.min(T.party.wake_cap, T.party.wake_step * (p.party - 1));
     var partyThem = Math.min(T.party.them_cap, T.party.them_step * (p.party - 1));
     var e = { category: cat.id, kind: cat.kind, entry: ent.id, label: ent.text, count: null, profile: null, profile_name: null, state: cat.state,
-      wake: null, attitude: null, faction: null, armed: null, find: null, gm: ent.gm === undefined ? null : ent.gm };
+      wake: null, attitude: null, faction: null, armed: null, find: null, gm: null,
+      clock_min: null, contact: null, people: null, people_lead: null };
     var vals = { dist: dist + " m (" + ft + " ft)" };
     if (cat.kind === "zombie") {
       var prof = data.profiles.filter(function (x) { return x.id === ent.profile; })[0];
@@ -130,12 +131,27 @@
       e.faction = ent.faction;
       e.armed = S("armed").below(100) < ent.armed_pct;
       vals.n = String(e.count); vals.att = e.attitude;
+      ["people", "people_lead"].forEach(function (pk) { if (ent[pk] !== undefined) need(data.people.indexOf(ent[pk]) >= 0, "people type " + ent[pk] + " missing from the data bundle"); });
+      e.people = ent.people === undefined ? null : ent.people;
+      e.people_lead = (ent.people_lead !== undefined && e.count >= 3) ? ent.people_lead : null;
     } else if (cat.kind === "find") {
       var q = S("size").between(ent.qty[0], ent.qty[1]);
       e.find = { kind: ent.kind, qty: q, unit: ent.unit };
-      e.gm = ent.gm.split("{qty}").join(String(q));
       vals.qty = String(q);
+    } else {
+      var pid = ent.profile === undefined ? null : ent.profile;
+      if (pid !== null && ent.profile_dense !== undefined && tierIds.indexOf(tier.id) >= tierIds.indexOf("dense")) pid = ent.profile_dense;
+      if (pid !== null) {
+        var pf = data.profiles.filter(function (x) { return x.id === pid; })[0];
+        need(pf, "profile " + pid + " missing from the data bundle");
+        e.profile = pf.id; e.profile_name = pf.name; vals.name = pf.name;
+      }
+      if (ent.size !== undefined) { e.count = S("size").between(ent.size[0], ent.size[1]); vals.n = String(e.count); }
+      else if (pid !== null) e.count = 1;
+      if (ent.clock_min !== undefined) { e.clock_min = S("clock").between(ent.clock_min[0], ent.clock_min[1]); vals.clock = String(e.clock_min); }
+      e.contact = ent.contact === undefined ? null : ent.contact;
     }
+    if (ent.gm !== undefined) e.gm = fill(ent.gm, vals);
     if (cat.state === "dormant") {
       var wk = T.wake;
       var wp = Math.max(0, Math.min(95, T.noise[p.noise].wake_pct + T.mode[p.mode].wake_add + partyWake + wk.setting_add[p.setting] + wk.phase_add[phase] + T.weather.wake_add[wx]));
