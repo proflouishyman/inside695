@@ -59,7 +59,8 @@ export function validateIndex(idx, where) {
 
 export async function loadList(list) {
   const url = new URL(list.url, document.baseURI);
-  const res = await fetch(url);
+  // GitHub Pages serves max-age=600; a cached index hid freshly published zombie groups (found live 2026-12-04), so always go to the network.
+  const res = await fetch(url, { cache: "no-store" });
   if (!res.ok) throw new Error(`${url} answered ${res.status}`);
   return { ...list, base: new URL(".", url), idx: validateIndex(await res.json(), url.href) };
 }
@@ -70,7 +71,7 @@ export const GM_Z = 1e15;
 export const SCENE_DPI = 150;   // Owlbear scene units per grid square; an image's own grid dpi scales it to this
 
 async function pngFile(url, name) {
-  const res = await fetch(url);
+  const res = await fetch(url, { cache: "no-store" });
   if (!res.ok) throw new Error(`${url} answered ${res.status}`);
   // Owlbear needs a File built in this page, not a handle from elsewhere (its documented browser-security workaround).
   return new File([await res.arrayBuffer()], name, { type: "image/png" });
@@ -115,7 +116,7 @@ export function loadTokens(list) {
   if (!tokenCache.has(list.base.href)) {
     tokenCache.set(list.base.href, (async () => {
       const url = new URL("../tokens/zombies/index.json", list.base);
-      const res = await fetch(url);
+      const res = await fetch(url, { cache: "no-store" });
       if (!res.ok) throw new Error(`zombie token index ${url} answered ${res.status}`);
       const idx = await res.json();
       if (!idx || idx.schema !== "inside695.tokens/1" || !idx.tokens || typeof idx.tokens !== "object") throw new Error(`${url}: not a inside695.tokens/1 index`);
@@ -348,7 +349,7 @@ export function itemMarker(data, id, text, rnd = Math.random) {
 async function loadDropData() {
   const el = $("cfg"), url = el && JSON.parse(el.textContent).people;
   if (!url) return null;
-  const res = await fetch(new URL(url, document.baseURI));
+  const res = await fetch(new URL(url, document.baseURI), { cache: "no-store" });
   if (!res.ok) throw new Error(`${url} answered ${res.status}`);
   const d = await res.json();
   if (!d || d.schema !== "inside695.gm.people/1" || !Array.isArray(d.people_types) || !Array.isArray(d.item_categories) || !Array.isArray(d.surnames)) throw new Error(`${url}: not inside695.gm.people/1`);
