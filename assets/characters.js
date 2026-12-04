@@ -307,6 +307,10 @@
     var roster = document.getElementById("roster");
     roster.textContent = "";
     if (!d.characters.length) { roster.appendChild(h("p", "hint", "No characters have been claimed yet.")); return; }
+    // Claimed characters (status "pc") first, then the available ones; export order is kept within each group.
+    d.characters = d.characters.map(function (c, i) { return [c, i]; }).sort(function (a, b) {
+      return ((a[0].status === "pc" ? 0 : 1) - (b[0].status === "pc" ? 0 : 1)) || (a[1] - b[1]);
+    }).map(function (p) { return p[0]; });
     var cards = [];
     d.characters.forEach(function (c) {
       var b = h("button", "card");
