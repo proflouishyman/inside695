@@ -3,7 +3,7 @@
 // builds that sheet's map straight into the open scene from URLs (nothing is uploaded) and acks {type:"inside695/loaded"|"inside695/error", ...}.
 // Contract and design: docs/tools/owlbear.md ("One-click loader"). Loud failure: every refusal and error goes back as an error ack with the reason.
 import OBR, { buildImage } from "https://cdn.jsdelivr.net/npm/@owlbear-rodeo/sdk@3.1.0/+esm";
-import { loadList, gmItems, partyToken, hasVision, DF_LIGHT_KEY, SCENE_DPI, GM_Z } from "./obr.js";
+import { loadList, loadTokens, gmItems, partyToken, hasVision, DF_LIGHT_KEY, SCENE_DPI, GM_Z } from "./obr.js";
 
 export const ALLOWED_ORIGIN = "https://proflouishyman.github.io";   // the only origin whose messages are acted on (the GM site page)
 export const MSG_LOAD = "inside695/load", MSG_OK = "inside695/loaded", MSG_ERR = "inside695/error";
@@ -40,13 +40,23 @@ export function gmList() {
 
 // Items of one sheet: the PLAYER image as the visible map (MAP layer, locked), then the hidden GM overlay, hidden zombie markers and the
 // Dynamic Fog walls/doors from gmItems (reused as is), all tagged so the next load can replace them.
-export function sheetItems(list, site, m) {
+// The scene origin shift (whole squares) that puts the start point at the scene origin: a viewer who joins or reloads lands with the scene origin in
+// the middle of the screen at scale 1 (found live 2026-12-04), so the party is in view without any panning. Whole squares keep the grid aligned.
+export function originShift(m) {
+  return m.start ? { x: Math.floor(m.start.x), y: Math.floor(m.start.y) } : { x: 0, y: 0 };
+}
+
+export function sheetItems(list, site, m, tk) {
   const label = `${site.name} – ${m.title}`;
   const grid = { dpi: m.px_per_square, offset: { x: 0, y: 0 } };
   const base = buildImage({ width: m.width_px, height: m.height_px, url: new URL(m.player_file, list.base).href, mime: "image/png" }, grid)
     .name(`Map – ${label}`).position({ x: 0, y: 0 }).layer("MAP").zIndex(BASE_Z).locked(true).build();
-  const items = [base, ...gmItems(list, m, label)];
-  for (const it of items) it.metadata = { ...it.metadata, [TAG]: { site_id: site.site_id, sheet: m.sheet } };
+  const items = [base, ...gmItems(list, m, label, tk)];
+  const o = originShift(m);
+  for (const it of items) {
+    it.position = { x: it.position.x - o.x * SCENE_DPI, y: it.position.y - o.y * SCENE_DPI };   // every item (TEXT positions are absolute too)
+    it.metadata = { ...it.metadata, [TAG]: { site_id: site.site_id, sheet: m.sheet, origin: o } };
+  }
   return { label, items };
 }
 
@@ -64,7 +74,7 @@ export async function loadSheet(siteId, sheetNo) {
   const dpi = await OBR.scene.grid.getDpi();
   if (dpi !== SCENE_DPI) throw new Error(`the scene's grid is ${dpi} dpi, the loader assumes ${SCENE_DPI}: refusing to place a mis-scaled map`);
 
-  const { label, items } = sheetItems(list, site, m);
+  const { label, items } = sheetItems(list, site, m, await loadTokens(list));
   const before = await OBR.scene.items.getItems();
   const oldIds = before.filter((i) => i.metadata && i.metadata[TAG]).map((i) => i.id);
   await OBR.scene.items.addItems(items);                 // add first: if this throws, the previous map is still there
@@ -74,7 +84,8 @@ export async function loadSheet(siteId, sheetNo) {
   await OBR.scene.fog.setFilled(true);
 
   // Party token: only when the scene has no vision token. A token this loader made earlier follows to the new floor's start point.
-  const at = m.start ? { x: Math.round(m.start.x * SCENE_DPI), y: Math.round(m.start.y * SCENE_DPI) } : null;
+  const o = originShift(m);
+  const at = m.start ? { x: Math.round((m.start.x - o.x) * SCENE_DPI), y: Math.round((m.start.y - o.y) * SCENE_DPI) } : null;   // start point in the shifted scene
   const tokens = before.filter((i) => !oldIds.includes(i.id) && i.layer === "CHARACTER");
   const mine = tokens.filter((i) => i.metadata && i.metadata[PARTY_TAG]);
   let party = "kept the existing vision token(s)";
@@ -96,7 +107,8 @@ export async function loadSheet(siteId, sheetNo) {
   }
 
   const w = (m.width_px / m.px_per_square) * SCENE_DPI, h = (m.height_px / m.px_per_square) * SCENE_DPI;
-  await OBR.viewport.animateToBounds({ min: { x: 0, y: 0 }, max: { x: w, y: h }, width: w, height: h, center: { x: w / 2, y: h / 2 } });
+  const x0 = -o.x * SCENE_DPI, y0 = -o.y * SCENE_DPI;
+  await OBR.viewport.animateToBounds({ min: { x: x0, y: y0 }, max: { x: x0 + w, y: y0 + h }, width: w, height: h, center: { x: x0 + w / 2, y: y0 + h / 2 } });
   return { label, items: items.length, replaced: oldIds.length, party };
 }
 

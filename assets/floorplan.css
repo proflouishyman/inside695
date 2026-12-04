@@ -87,4 +87,14 @@
 /* Player-view battle map (tools/battlemap.py, GM-side overlay base): clean mode plus everything the party has not earned the right to read.
    Geometry, walls, doors, windows and stair/bridge symbols stay (same layout and framing as the GM map); room ids and names, callouts, padlocks
    and stair labels go. */
-.fp-pv .fp-labels, .fp-pv .fp-label, .fp-pv .fp-lock, .fp-pv .fp-translabel, .fp-pv .fp-leader, .fp-pv .fp-callcirc { display: none; }
+.fp-pv .fp-propgm, .fp-pv .fp-labels, .fp-pv .fp-label, .fp-pv .fp-lock, .fp-pv .fp-translabel, .fp-pv .fp-leader, .fp-pv .fp-callcirc { display: none; }
+
+/* props: top-down furniture symbols (floorplan.js drawProps); .fp-propgm (container mark) is GM-only and hidden in the player view */
+.fp-propbody { fill: #d8cba4; stroke: var(--ink2); stroke-width: .1; }
+.fp-propd { fill: #b9a97c; stroke: none; }
+.fp-propl { stroke: var(--ink2); stroke-width: .07; fill: none; }
+.fp-propl.fp-propnofill, .fp-propnofill { fill: none; }
+.fp-propglass { fill: #bcd6e6; stroke: var(--ink2); stroke-width: .04; }
+.fp-propcross { stroke: #c0392b; stroke-width: .16; }
+.fp-propitems { fill: #f2c230; stroke: #6b4e00; stroke-width: .05; }
+.fp-propempty { fill: #fff; stroke: var(--ink2); stroke-width: .05; }
