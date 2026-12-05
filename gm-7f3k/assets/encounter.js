@@ -161,11 +161,9 @@
     var bar = h("div", "hbar");
     var again = h("button", "", "Roll again"); again.id = "reroll"; again.type = "button";
     again.addEventListener("click", function () { var o = collect(); o.seed = String(Math.floor(Math.random() * 1000000)); go(o); });
-    var rollb = h("button", "alt", "Roll these inputs"); rollb.id = "roll"; rollb.type = "button";
-    rollb.addEventListener("click", function () { go(collect()); });
     var link = h("button", "alt", "Copy link"); link.type = "button";
     link.addEventListener("click", function () { if (navigator.clipboard) navigator.clipboard.writeText(location.href); });
-    [again, rollb, link].forEach(function (x) { bar.appendChild(x); });
+    [again, link].forEach(function (x) { bar.appendChild(x); });
     box.appendChild(bar);
     return box;
   }

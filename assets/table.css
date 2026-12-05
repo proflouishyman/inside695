@@ -22,9 +22,6 @@ body.tbl { display: flex; flex-direction: column; min-height: 0; height: 100vh; 
 .tbl #warn { margin: 0; padding: 6px 14px; background: #2b1d00; color: var(--warn); font: .85rem "SF Mono", Menlo, monospace; }
 .tbl details.how { padding: 6px 14px; border-top: 1px solid var(--line); background: var(--panel); font-size: .9rem; max-height: 30vh; overflow: auto; }
 .tbl details.how summary { cursor: pointer; font-family: "SF Mono", Menlo, monospace; color: var(--accent); }
-.tbl #tvback { display: none; position: absolute; right: 10px; top: 10px; z-index: 5; opacity: .55; }
-.tbl.tv #tvback { display: inline-flex; }
-.tbl.tv header, .tbl.tv .bar2, .tbl.tv details.how, .tbl.tv #warn { display: none; }
 .tk { cursor: grab; }
 .tk .body { stroke: #fff; stroke-width: .08; }
 .tk.pc .body { fill: #1a8f4d; } .tk.npc .body { fill: #2a6fb0; } .tk.zombie .body { fill: #b3261e; } .tk.zombie.dormant .body { fill: #6b3a36; stroke-dasharray: .2 .12; }

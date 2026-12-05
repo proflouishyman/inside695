@@ -58,11 +58,11 @@
     return null;
   }
   function save() {
-    try { localStorage.setItem(key(), JSON.stringify(S.st)); } catch (e) { warn('Browser storage is unavailable: positions are NOT being saved. Use Export JSON to keep this setup.'); }
+    try { localStorage.setItem(key(), JSON.stringify(S.st)); } catch (e) { warn('Browser storage is unavailable: positions are NOT being saved.'); }
   }
   function loadSaved() {
     var raw = null;
-    try { raw = localStorage.getItem(key()); } catch (e) { warn('Browser storage is unavailable: positions will not be saved. Use Export JSON.'); }
+    try { raw = localStorage.getItem(key()); } catch (e) { warn('Browser storage is unavailable: positions will not be saved.'); }
     if (raw === null) return null;
     var d, why;
     try { d = JSON.parse(raw); why = validState(d); } catch (e) { why = 'unparseable JSON'; }
@@ -265,24 +265,14 @@
     Array.prototype.forEach.call(document.querySelectorAll('.sheetbtn'), function (b) { b.classList.toggle('on', b.dataset.sheet === id); });
     var s = sheetById(id), u = new URL(location.href); u.searchParams.set('site', S.site); u.searchParams.set('sheet', String(s.order));
     history.replaceState(null, '', u.pathname + u.search);
-    setMapLinks(s);
     obrOpen(s);
     if (S.st && S.st.tokens.some(function (t) { return t.sheet === id; })) focusTokens(); else setVB();
   }
   /* GM table page only: the one-click "Open in Owlbear" floor buttons for this place (assets/obr_open.js; shown only when the maps index has the place). */
   function obrOpen(s) {
-    var host = $('obropen'); if (!GM || !host || !window.Inside695Obr) return;
+    var host = $('obropen'); if (!GM || !window.Inside695Obr) return;
     host.innerHTML = ''; host.hidden = true;
     window.Inside695Obr.attach(host, S.site, s.order).then(function (box) { host.hidden = !box && !host.firstChild; });
-  }
-  function setMapLinks(s) {
-    var a = $('dl'), base = 'assets/maps/' + S.site + '_s' + s.order;
-    a.className = 'btn disabled'; a.removeAttribute('href'); a.textContent = 'Download for Owlbear (70 px grid)';
-    getJSON(base + '.json').then(function (m) {
-      if (m.schema !== 'inside695.battlemap/1' || m.px_per_square !== 70) throw new Error('bad sidecar ' + base + '.json');
-      a.href = 'assets/maps/' + m.file; a.setAttribute('download', m.file); a.className = 'btn primary';
-      a.title = m.width_px + ' x ' + m.height_px + ' px, ' + m.squares.w + ' x ' + m.squares.h + ' squares, 70 px per 5 ft square';
-    }).catch(function () { a.textContent = 'Owlbear map not built yet (run tools/battlemap.py)'; });
   }
   function buildControls() {
     var sw = $('sheets'); sw.innerHTML = '';
@@ -317,22 +307,7 @@
     $('z-in').onclick = function () { var v = S.vb; zoomAt(1 / 1.3, { x: v.x + v.w / 2, y: v.y + v.h / 2 }); };
     $('z-out').onclick = function () { var v = S.vb; zoomAt(1.3, { x: v.x + v.w / 2, y: v.y + v.h / 2 }); };
     $('z-fit').onclick = fitSheet; $('z-tok').onclick = focusTokens;
-    $('btn-tv').onclick = function () { body.classList.add('tv'); }; $('tvback').onclick = function () { body.classList.remove('tv'); };
     $('btn-reset').onclick = function () { if (confirm('Discard this saved setup and rebuild the starting tokens?')) { try { localStorage.removeItem(key()); } catch (e) { /* reported by save() */ } freshState(); save(); drawTokens(); focusTokens(); } };
-    $('btn-export').onclick = function () {
-      var a = h('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S.st, null, 2)], { type: 'application/json' }));
-      a.download = 'table_' + MODE + '_' + S.site + '.json'; document.body.appendChild(a); a.click(); a.remove();
-    };
-    $('file-import').onchange = function (ev) {
-      var f = ev.target.files[0]; if (!f) return;
-      var rd = new FileReader();
-      rd.onload = function () {
-        var d, why; try { d = JSON.parse(rd.result); why = validState(d); } catch (e) { why = 'not valid JSON'; }
-        if (why) { warn('Import rejected: ' + why); return; }
-        S.st = d; S.sel = null; save(); drawTokens(); focusTokens();
-      };
-      rd.readAsText(f); ev.target.value = '';
-    };
     document.addEventListener('keydown', function (ev) { if ((ev.key === 'Delete' || ev.key === 'Backspace') && S.sel && document.activeElement === document.body) $('btn-del').click(); });
   }
 

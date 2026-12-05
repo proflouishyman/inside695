@@ -101,12 +101,9 @@
     var room = h("button", "alt", "Re-roll this room (" + sel + ")");
     room.id = "reroll-room";
     room.addEventListener("click", function () { var n = Object.assign({}, rr); n[sel] = (n[sel] || 0) + 1; go(seed, n); });
-    var tm = h("a", "btn", "Open table map");
-    tm.id = "table-map"; tm.href = "table.html"; tm.hidden = true;
-    fetch("table.html", { method: "HEAD" }).then(function (r) { tm.hidden = !r.ok; }).catch(function () { tm.hidden = true; });
     var link = h("button", "alt", "Copy link");
     link.addEventListener("click", function () { if (navigator.clipboard) navigator.clipboard.writeText(location.href); });
-    [again, room, tm, link].forEach(function (x) { bar.appendChild(x); });
+    [again, room, link].forEach(function (x) { bar.appendChild(x); });
     bar.appendChild(h("span", "rolltime", "rolled in " + ms.toFixed(1) + " ms"));
     main.appendChild(bar);
     var tags = h("div", "tags");
@@ -201,9 +198,6 @@
     [["trap", "Trap"], ["dog", "Dog"]].forEach(function (k) { if (rl.threats[k[0]] && rl.threats[k[0]].room === sel) rp.appendChild(h("p", "", k[1] + ": " + rl.threats[k[0]].text)); });
     if (rl.threats.survivor && rl.threats.survivor.room === sel) rp.appendChild(h("p", "", "Survivor here: " + rl.threats.survivor.name));
     if (rl.hook.room === sel) rp.appendChild(h("p", "", "Hook: " + rl.hook.clue));
-    var rb = h("button", "rbtn alt", "Re-roll this room");
-    rb.addEventListener("click", function () { room.click(); });
-    rp.appendChild(rb);
     left.appendChild(rp);
 
     // occupants and threats
