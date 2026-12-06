@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.log/1",
-  "generated_at": "2026-12-05T01:55:46+00:00",
+  "generated_at": "2026-12-06T19:43:19+00:00",
   "events": [
     {
       "id": 1,
@@ -73985,6 +73985,104 @@
       },
       "party": null,
       "site_id": "poi_162",
+      "legacy_line": null
+    },
+    {
+      "id": 2606,
+      "ts": "2026-12-06T19:41:52+00:00",
+      "day": 14,
+      "cmd": "add_hun_supreme",
+      "args": {
+        "why": "Louis 2026-12-06: George's player-built PC; CHA 14->16, HP 2->3",
+        "bag": {
+          "item_id": 283,
+          "discoverable": "bag_hun_supreme_phone"
+        }
+      },
+      "before": null,
+      "after": {
+        "hun_supreme": {
+          "status": "pc",
+          "player": "George",
+          "cha": 16
+        }
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 2607,
+      "ts": "2026-12-06T19:42:02+00:00",
+      "day": 14,
+      "cmd": "import_descriptions",
+      "args": {
+        "file": "poi_001_descriptions.json",
+        "sha256": "0c8f6efaf7c16617233ed83df9511a37c1fc667540a7ffcc44f32195d1781913",
+        "zones": 21,
+        "replaced_rows": 21,
+        "untied_look_closer": 2
+      },
+      "before": null,
+      "after": {
+        "zones": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U"
+        ]
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 2608,
+      "ts": "2026-12-06T19:42:05+00:00",
+      "day": 14,
+      "cmd": "set_art",
+      "args": {
+        "kind": "character",
+        "ref_id": "hun_supreme",
+        "image_size": [
+          1024,
+          1024
+        ]
+      },
+      "before": null,
+      "after": {
+        "path": "site/assets/img/portraits/hun_supreme.jpg",
+        "meta": {
+          "model": "black-forest-labs/FLUX.1-schnell",
+          "revision": "741f7c3ce8b383c54771c7003378a50191e9efe9",
+          "seed": 695,
+          "steps": 4,
+          "quantize": 8,
+          "mflux_version": "0.24.0",
+          "prompt_sha256": "0f20de50141a4edeb918bc2cb1b85f2bbcf73eb100ce73d4849bd924801482e0",
+          "label": "AI-generated illustration",
+          "source_png": "previews/art/hun_supreme.png"
+        }
+      },
+      "party": null,
+      "site_id": null,
       "legacy_line": null
     }
   ],

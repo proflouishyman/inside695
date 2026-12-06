@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.locations/1",
-  "generated_at": "2026-12-05T01:56:58+00:00",
+  "generated_at": "2026-12-06T19:45:05+00:00",
   "party": {
     "id": "main",
     "site_id": "poi_001",
@@ -101,6 +101,34 @@
       "has_interior": true,
       "map_notes": [],
       "events": [
+        {
+          "id": 2607,
+          "day": 14,
+          "cmd": "import_descriptions",
+          "party": null,
+          "args": {
+            "file": "poi_001_descriptions.json",
+            "sha256": "0c8f6efaf7c16617233ed83df9511a37c1fc667540a7ffcc44f32195d1781913",
+            "zones": 21,
+            "replaced_rows": 21,
+            "untied_look_closer": 2
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2606,
+          "day": 14,
+          "cmd": "add_hun_supreme",
+          "party": null,
+          "args": {
+            "why": "Louis 2026-12-06: George's player-built PC; CHA 14->16, HP 2->3",
+            "bag": {
+              "item_id": 283,
+              "discoverable": "bag_hun_supreme_phone"
+            }
+          },
+          "maintenance": true
+        },
         {
           "id": 2524,
           "day": 14,
@@ -280,42 +308,6 @@
           "maintenance": true
         },
         {
-          "id": 2471,
-          "day": 14,
-          "cmd": "populate_prop_add",
-          "party": null,
-          "args": {
-            "id": "pr_poi_001_t_car_1",
-            "site_id": "poi_001",
-            "zone_id": "T",
-            "type_id": "car",
-            "x": 127,
-            "y": 133,
-            "rot": 0,
-            "label": "Abandoned car",
-            "note": null
-          },
-          "maintenance": true
-        },
-        {
-          "id": 2470,
-          "day": 14,
-          "cmd": "populate_prop_add",
-          "party": null,
-          "args": {
-            "id": "pr_poi_001_s_crate_2",
-            "site_id": "poi_001",
-            "zone_id": "S",
-            "type_id": "crate",
-            "x": 119,
-            "y": 66,
-            "rot": 0,
-            "label": "Shrink-wrapped box from the pallet",
-            "note": null
-          },
-          "maintenance": true
-        },
-        {
           "id": 4,
           "day": 14,
           "cmd": "find",
@@ -346,7 +338,7 @@
           "maintenance": false
         }
       ],
-      "event_count": 281,
+      "event_count": 283,
       "news": [],
       "salvage": [
         {
@@ -471,6 +463,13 @@
         {
           "zone": "D",
           "item": "personal bag, Dr. Roland Bledsoe: halfway-house laundry bag with a donation-bin charcoal suit and a clip-on tie, a worn pocket Bible with names written in its margins, a halfway-house ID card, his release papers and $23; personal item: a laminated programme from the Harvest Gate Fellowship's tenth anniversary service, soft at the folds",
+          "qty": 1,
+          "unit": "bag",
+          "taken": 0
+        },
+        {
+          "zone": "D",
+          "item": "personal bag, Hun Supreme: drawstring hospital belongings bag with a rumpled black hoodie and jeans, a worn wallet with a Georgetown student ID that expired years ago, a few loose coins and a dead flip phone; personal item: a small hand-copied page of cabal sigils folded into the wallet, the ink rubbed soft",
           "qty": 1,
           "unit": "bag",
           "taken": 0
