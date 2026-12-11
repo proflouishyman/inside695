@@ -52,3 +52,12 @@
 .wm-view + .wm-view { border-left: 0; }
 .wm-view.on { background: var(--gm); color: #1a1200; font-weight: 700; }
 .wm-plan { min-width: 0; }
+
+/* scene variants: day / time / lights picker above the read-aloud */
+.scene-bar { margin: 0 0 8px; padding: 6px 10px; background: #14202a; border: 1px solid #2c4a5c; color: #cfe3ee; font: 0.9rem/1.5 system-ui, sans-serif; }
+.scene-bar label { margin-right: 12px; }
+.scene-bar input[type=number] { width: 5em; }
+.scene-bar .scene-hint { color: #8fb0c2; font-size: 0.8rem; }
+.scene-bar .scene-err { color: #ff6b6b; font-weight: 700; }
+.scene-note { margin: 0 0 8px; color: #8fb0c2; font: 0.8rem/1.4 system-ui, sans-serif; }
+@media print { .scene-bar { display: none; } }

@@ -1,0 +1,1665 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-11T17:20:51+00:00",
+  "site_id": "poi_182",
+  "title": "I-795 Beltway jam at the Northwest Expressway ramp (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_182",
+    "title": "I-795 Beltway jam at the Northwest Expressway ramp (interior)",
+    "zones": [
+      {
+        "id": "MJ",
+        "name": "Middle of the jam, Beltway lanes",
+        "scene_feature": "Four lanes of stopped traffic between a high sound wall and a wooded median, doors open, luggage on the asphalt, the wall ringing with every noise.",
+        "layout": {
+          "x": 775,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam182_mj_charger",
+            "player_text": "A phone charger and a dashboard cradle sit in a car with its door open and the key in the ignition.",
+            "gm_note": "Key hook: a car charger. Roll d6 per car; a live battery on 1-2. One live car charges a phone to about 40 percent in half an hour."
+          },
+          {
+            "id": "jam182_mj_tools",
+            "player_text": "A tipped box of tools spills across the lane: a hacksaw, tape, a hose and a siphon pump still in its blister pack.",
+            "gm_note": "A siphon pump and a tool kit: the fuel hook. A tank of a quarter or a third is a gallon or two."
+          },
+          {
+            "id": "jam182_mj_tallies",
+            "player_text": "Tally marks have been scratched in the dust along the concrete barrier in groups of five, a long row of them.",
+            "gm_note": "Day counts by a survivor. Tess Ndiaye's marks: she keeps count of the days."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "phone charger and car adapter (in dashboards and door pockets)",
+            "qty": 4,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "siphon pump and a plastic jerry can (in a spilled toolbox)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Entrance zone. The sound wall adds a step of noise.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The wall rings: every noise above Quiet echoes and carries further.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Any noise above Quiet counts one step louder in this stretch.",
+            "avoidance": "Move slowly; do not drop anything."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "OE",
+        "name": "County road bridge and the wooded bank",
+        "scene_feature": "A concrete road bridge over the Beltway and a steep wooded bank, giving a view over the lanes, the ramp, the fence and the shopping centre lot beyond the wall.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam182_oe_view",
+            "player_text": "Beyond the wall a car park is busy with ordinary cars, a bus and a delivery van; a lit sign advertises a sale.",
+            "gm_note": "Outside is normal. Do not narrate emotion."
+          },
+          {
+            "id": "jam182_oe_bike",
+            "player_text": "A bicycle leans against a tree, its pannier open on a folded police jacket and a radio.",
+            "gm_note": "A county police bike, a jacket (with a badge number, not a name) and a dead radio. The officer is dead in KV; this bike was his last patrol."
+          },
+          {
+            "id": "jam182_oe_dronebase",
+            "player_text": "A black cable runs from the fence to a drone high over the lanes; the lens turns toward the bridge.",
+            "gm_note": "Ring 1 drone: sees the deck, the ramp and the open lanes."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "police jacket and a spare radio battery (in the pannier)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Overpass: the view.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The deck is open ground under the drone: a figure on it is seen.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "More than a few minutes on the deck draws the spotlight; a truck follows in 10-20 minutes.",
+            "avoidance": "Use the bank under the trees."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "UND",
+        "name": "Underpass shade",
+        "scene_feature": "A concrete bridge deck throws a cold black shade over the lanes; two tarps, blankets and a stove are strung between cars, and nothing stirs among the piers.",
+        "layout": {
+          "x": 295,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam182_und_sheet",
+            "player_text": "A bed sheet tied to the pier reads HELP in dripping paint and faces the fence; below it a row of blankets lies in the shade.",
+            "gm_note": "Telegraph for the group of six. Do not describe them moving."
+          },
+          {
+            "id": "jam182_und_flag",
+            "player_text": "A rolled flag, a camp stove and a pot sit beside a folding chair, the pot's lid on a rock.",
+            "gm_note": "Colour: a veterans' group that camped under the bridge."
+          },
+          {
+            "id": "jam182_und_pack",
+            "player_text": "A jump-starter pack with a USB port sits on a cooler, its indicator light on.",
+            "gm_note": "A jump pack, two-thirds full; charges a phone to about 60 percent or jumps a car. Taking it is Quiet."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "jump-starter pack with a USB port (on a cooler under the tarp)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "camp stove and a canister (beside a chair)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Dormant group under the bridge.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "A camp of the still: six shapes under blankets in the shade. A dropped pot or a boot on gravel is Noticeable, and the wall makes it louder.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Noise under the deck: Noticeable (a step louder); Loud wakes the group.",
+            "avoidance": "Reach and lift; do not walk through."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "QH",
+        "name": "Queue head at the fence",
+        "scene_feature": "The lanes end at a grey fence of chain-link, trucks and concrete across the Beltway and its ramp, floodlights on masts, soldiers beyond and a drone high on a cable.",
+        "layout": {
+          "x": 535,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam182_qh_shoes",
+            "player_text": "A row of shoes stands at the foot of the wire, toes toward it, beside an overturned pushchair.",
+            "gm_note": "Day 2: people left their shoes at the wire, hoping to be searched and let through. Colour."
+          },
+          {
+            "id": "jam182_qh_cut",
+            "player_text": "The end of the sound wall is cut away in a raw edge where machines have widened the gap for the dump trucks.",
+            "gm_note": "The wall was cut on Day 2 to place the trucks. Colour."
+          },
+          {
+            "id": "jam182_qh_stripe",
+            "player_text": "A stripe of orange paint crosses all lanes twenty paces from the wire.",
+            "gm_note": "Tier 1 for anyone past it; lethal only for a person running the last strip."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bottled water in a ruined cooler (under a front bumper, sealed)",
+            "qty": 2,
+            "unit": "potable person-day",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Queue head; within 25 m of the line; cleared from Day 21.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The soldiers watch the strip. A party in the open draws the spotlight and the loudspeaker; a person who goes at the barrier is shot.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Any figure past the stripe is Tier 1 within a minute.",
+            "avoidance": "Stay behind the first car; hands visible."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "PC",
+        "name": "Packed cars along the wall",
+        "scene_feature": "A tight block of sedans, vans and an SUV along the sound wall, doors shut, glass fogged brown, upright shapes in the seats.",
+        "layout": {
+          "x": 1015,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam182_pc_hand",
+            "player_text": "A hand lies flat on the inside of a rear window of a van, the fingers spread.",
+            "gm_note": "Telegraph for the dormant group. The knocking is a loose roof strap on the wall; the hand does not move."
+          },
+          {
+            "id": "jam182_pc_mitten",
+            "player_text": "A child's mitten hangs from a rear-view mirror above a figure in a front seat.",
+            "gm_note": "Colour."
+          },
+          {
+            "id": "jam182_pc_glove",
+            "player_text": "A glove box hangs open on a charger, a flashlight and a pocket knife.",
+            "gm_note": "A flashlight, a pocket knife and a charger. Reaching past the seated shape is a Sneak check."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "flashlight and a pocket knife (in an open glove box, past a seated shape)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Dormant group in shut vehicles along the wall.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "Shut vehicles with figures inside: opening a door or striking the glass is a disturbance for the block.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Door pulled: Noticeable (a step louder here); glass broken: Loud; alarm or horn: Extreme.",
+            "avoidance": "Leave them shut; use the open lane."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "RS",
+        "name": "Ramp and shoulder",
+        "scene_feature": "A ramp for the northwest expressway and the breakdown shoulder, packed with cars; one silver hybrid parked on the shoulder, sunshade across the windscreen, a bike chain on the door handle.",
+        "layout": {
+          "x": 1255,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam182_rs_hybrid",
+            "player_text": "A silver hybrid on the shoulder has a sunshade in the windscreen and a bike chain through the door handles; a phone cable runs from its tailgate to an empty chair.",
+            "gm_note": "Tess Ndiaye's car, the only one on the lanes with a working battery. The hybrid system charges phones silently; she also lives in it."
+          },
+          {
+            "id": "jam182_rs_laundry",
+            "player_text": "A line of laundry runs across the roof of the hybrid, a few T-shirts and a towel, bone dry.",
+            "gm_note": "Colour; she is alive and watching."
+          },
+          {
+            "id": "jam182_rs_cooler",
+            "player_text": "A tipped cooler beside the ramp spills sealed water bottles and a bag of protein bars.",
+            "gm_note": "Water (4 person-days) and food (2 ration-days)."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bottled water and protein bars (from the tipped cooler)",
+            "qty": 4,
+            "unit": "potable person-day",
+            "provisional": true
+          },
+          {
+            "item": "phone charger cable and an adapter (running from the hybrid's tailgate to the chair)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Ramp and shoulder; Tess Ndiaye lives in the hybrid.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The ramp crest is open ground in the drone's sight: a person tracked walking the ramp is watched, not stopped.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Walking the crest in the open is seen; standing on it draws the spotlight.",
+            "avoidance": "Stay below the crest; use the cars."
+          }
+        ],
+        "npcs": [
+          {
+            "id": "jam182_tess_ndiaye",
+            "name": "Tess Ndiaye",
+            "age": 29,
+            "job": "rideshare driver",
+            "want": "To be given a reason to stay alive; a task, anything; or a way out",
+            "fear": "The dark under the bridge; the sound wall at night",
+            "true_fact": "Her hybrid still runs on its traction battery: she charges the phone and the radio in it and has fuel for about 600 more miles of idling. She keeps tallies on the wall and knows every vehicle within a hundred metres.",
+            "mistaken_belief": "She thinks the soldiers will open the fence for someone who can prove they are healthy; she has a thermometer and takes everyone's temperature.",
+            "reason_to_cooperate": "She will charge the party's phones and trade fuel, water and the layout of the lanes for company, news, or a promise to come back.",
+            "gm_notes": "Wary, funny, sharp, near the end of her nerve. Talks to herself through the tailgate. Takes everyone's temperature through the gap."
+          }
+        ],
+        "exits": []
+      },
+      {
+        "id": "KV",
+        "name": "County police car",
+        "scene_feature": "A patrol car from the county stands crosswise on the shoulder, the driver's door open, a smashed light bar and a wire cage between the front and the back seats.",
+        "layout": {
+          "x": 1495,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam182_kv_keys",
+            "player_text": "The keys hang in the ignition on a ring with a small brass key tied on with string.",
+            "gm_note": "The brass key opens the shotgun rack lock and the trunk. Taking the keys means leaning past the driver's seat: a Sneak check."
+          },
+          {
+            "id": "jam182_kv_cage",
+            "player_text": "A figure sits upright in the back seat behind the wire cage, its head against the window, still.",
+            "gm_note": "Telegraph. A detainee, bitten in the cage on Day 2; the officer is the second shape. Opening a door is the disturbance."
+          },
+          {
+            "id": "jam182_kv_radio",
+            "player_text": "A hand radio on the shoulder strap still shows a small green light, and the dash laptop has a charger cable.",
+            "gm_note": "A hand radio, half charged: hears the soldiers' channel. A charger and a laptop (dead)."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "12-gauge shotgun and a box of shells (in the trunk rack behind a brass key; five shells)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "road flares and a first-aid kit (in the trunk)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The vehicle that matters. Dark interior; two dormant. Shotgun in the trunk.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The cruiser holds two dormant, the officer in the driver's seat and a detainee in the cage. Opening a door is the disturbance.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Door opened: Loud (a step louder here); horn: Extreme.",
+            "avoidance": "Take the trunk items from behind the car: the trunk lid is quiet."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "MJ",
+        "QH"
+      ],
+      [
+        "MJ",
+        "PC"
+      ],
+      [
+        "MJ",
+        "RS"
+      ],
+      [
+        "MJ",
+        "KV"
+      ],
+      [
+        "MJ",
+        "UND"
+      ],
+      [
+        "MJ",
+        "OE"
+      ],
+      [
+        "UND",
+        "OE"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_182",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_182",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-11T17:20:51+00:00",
+    "site_id": "poi_182",
+    "title": "I-795 Beltway jam at the Northwest Expressway ramp (interior)",
+    "zones": [
+      {
+        "id": "MJ",
+        "name": "Middle of the jam, Beltway lanes",
+        "walk_order": 1,
+        "scene_feature": "Four lanes of stopped traffic between a high sound wall and a wooded median, doors open, luggage on the asphalt, the wall ringing with every noise.",
+        "read_aloud": "Four lanes of stopped traffic fill the space between a high concrete sound wall and the wooded median. The wall holds the heat and sends every small noise back: a crow's wings, a loose strap, your own footsteps ring and fade. Most of the doors stand open. Suitcases, a car seat, a cooler and a box of tools tipped over lie across the lanes. The smell is thick and sweet. Along the wall someone has scratched tallies in the dust of the barrier. Flies hum in the wall's shade. A hundred paces on, the light is a white wash from the fence where the lane stops.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A phone charger and a dashboard cradle sit in a car with its door open and the key in the ignition.",
+            "discoverable": {
+              "id": "jam182_mj_charger",
+              "player_text": "A phone charger and a dashboard cradle sit in a car with its door open and the key in the ignition.",
+              "gm_note": "Key hook: a car charger. Roll d6 per car; a live battery on 1-2. One live car charges a phone to about 40 percent in half an hour."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A tipped box of tools spills across the lane: a hacksaw, tape, a hose and a siphon pump still in its blister pack.",
+            "discoverable": {
+              "id": "jam182_mj_tools",
+              "player_text": "A tipped box of tools spills across the lane: a hacksaw, tape, a hose and a siphon pump still in its blister pack.",
+              "gm_note": "A siphon pump and a tool kit: the fuel hook. A tank of a quarter or a third is a gallon or two."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Tally marks have been scratched in the dust along the concrete barrier in groups of five, a long row of them.",
+            "discoverable": {
+              "id": "jam182_mj_tallies",
+              "player_text": "Tally marks have been scratched in the dust along the concrete barrier in groups of five, a long row of them.",
+              "gm_note": "Day counts by a survivor. Tess Ndiaye's marks: she keeps count of the days."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Phone charger and car adapter (in dashboards and door pockets).",
+            "discoverable": null,
+            "item": {
+              "id": 612,
+              "name": "phone charger and car adapter (in dashboards and door pockets)",
+              "qty": 4,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Siphon pump and a plastic jerry can (in a spilled toolbox).",
+            "discoverable": null,
+            "item": {
+              "id": 613,
+              "name": "siphon pump and a plastic jerry can (in a spilled toolbox)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "QH",
+            "zone": "Queue head at the fence",
+            "text": "A flat recorded voice, repeating itself, thrown back and forth by the wall."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "KV",
+            "zone": "County police car",
+            "text": "To the county police car"
+          },
+          {
+            "zone_id": "OE",
+            "zone": "County road bridge and the wooded bank",
+            "text": "Up the slope to the overpass"
+          },
+          {
+            "zone_id": "PC",
+            "zone": "Packed cars along the wall",
+            "text": "Into the packed block of cars"
+          },
+          {
+            "zone_id": "QH",
+            "zone": "Queue head at the fence",
+            "text": "Lanes ahead toward the fence"
+          },
+          {
+            "zone_id": "RS",
+            "zone": "Ramp and shoulder",
+            "text": "Onto the ramp and shoulder"
+          },
+          {
+            "zone_id": "UND",
+            "zone": "Underpass shade",
+            "text": "Under the bridge"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: stepping between cars.",
+            "Noticeable (one step louder due to the wall): a door slam or a horn reaches PC and KV.",
+            "Loud: glass breaking or an engine; reaches UND.",
+            "Extreme: a gunshot; a truck leaves the fence in about 10-20 minutes."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "About 1,700 vehicles on the Beltway lanes and the ramp at noon on Day 2; the lanes stopped at about 12:40.",
+            "The sound wall doubles noise; the tallies along the barrier are Tess Ndiaye's."
+          ],
+          "complication": "A strap on a roof rack flaps against the wall with a sound like a clap that rings for a long time.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "KV",
+              "zone": "County police car",
+              "min_level": "loud",
+              "note": "A shot or breaking glass carries to the police car"
+            },
+            {
+              "zone_id": "PC",
+              "zone": "Packed cars along the wall",
+              "min_level": "noticeable",
+              "note": "A door or a horn in the lanes is thrown back by the wall to the packed block"
+            },
+            {
+              "zone_id": "UND",
+              "zone": "Underpass shade",
+              "min_level": "loud",
+              "note": "A shout or a shot in the open lanes carries into the shade under the bridge"
+            }
+          ],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 612,
+              "name": "phone charger and car adapter (in dashboards and door pockets)",
+              "qty": 4,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 613,
+              "name": "siphon pump and a plastic jerry can (in a spilled toolbox)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "QH",
+        "name": "Queue head at the fence",
+        "walk_order": 2,
+        "scene_feature": "The lanes end at a grey fence of chain-link, trucks and concrete across the Beltway and its ramp, floodlights on masts, soldiers beyond and a drone high on a cable.",
+        "read_aloud": "The lanes end at a long grey fence of chain-link panels on concrete feet, backed by dump trucks and concrete blocks laid across the ramp. A ditch of wire coils runs along the top. Floodlights on trailer masts stand in a line, burning in daylight, and a drone hangs on a cable, its lens turning. Soldiers walk the inside in tan, rifles slung. A recorded woman speaks from a pole: area restricted, return to your shelter, help is being arranged, in English and then Spanish. A row of shoes and a pushchair stand along the wire. The sound wall ends ragged where it has been cut away to widen the gap.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A row of shoes stands at the foot of the wire, toes toward it, beside an overturned pushchair.",
+            "discoverable": {
+              "id": "jam182_qh_shoes",
+              "player_text": "A row of shoes stands at the foot of the wire, toes toward it, beside an overturned pushchair.",
+              "gm_note": "Day 2: people left their shoes at the wire, hoping to be searched and let through. Colour."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The end of the sound wall is cut away in a raw edge where machines have widened the gap for the dump trucks.",
+            "discoverable": {
+              "id": "jam182_qh_cut",
+              "player_text": "The end of the sound wall is cut away in a raw edge where machines have widened the gap for the dump trucks.",
+              "gm_note": "The wall was cut on Day 2 to place the trucks. Colour."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A stripe of orange paint crosses all lanes twenty paces from the wire.",
+            "discoverable": {
+              "id": "jam182_qh_stripe",
+              "player_text": "A stripe of orange paint crosses all lanes twenty paces from the wire.",
+              "gm_note": "Tier 1 for anyone past it; lethal only for a person running the last strip."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bottled water in a ruined cooler (under a front bumper, sealed).",
+            "discoverable": null,
+            "item": {
+              "id": 617,
+              "name": "bottled water in a ruined cooler (under a front bumper, sealed)",
+              "qty": 2,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, Beltway lanes",
+            "text": "Flies, and a crow's wings thrown back by the wall."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, Beltway lanes",
+            "text": "Lanes back to the middle"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Masked by generators: Quiet to Noticeable; not masked: light and movement.",
+            "Loud: the soldiers answer in tiers."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day 14 canon: improvised fencing, trailer floodlights, tiered ROE, stationary drones, loudspeaker loop.",
+            "Days 21-28: the decay model demolishes this cell on Day 23; the cars and the ramp are bulldozed (see variants)."
+          ],
+          "complication": "The loudspeaker clicks and a man says 'stand by' twice in a flat voice, then the woman's loop resumes.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 617,
+              "name": "bottled water in a ruined cooler (under a front bumper, sealed)",
+              "qty": 2,
+              "unit": "potable person-day",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "PC",
+        "name": "Packed cars along the wall",
+        "walk_order": 3,
+        "scene_feature": "A tight block of sedans, vans and an SUV along the sound wall, doors shut, glass fogged brown, upright shapes in the seats.",
+        "read_aloud": "Along the foot of the wall the cars are packed so tight a person must turn sideways between them. These doors are shut. The glass is fogged brown from the inside, and behind it you can see upright shapes against the headrests, still. A hand is flat on a back window. One small mitten hangs from a mirror. The wall's shade lies across the roofs, and the air under it is hot and does not move. Flies walk the seams of the doors. A sound comes from somewhere between the cars, a soft knock, patient, as of a knuckle on glass; it comes again, and stops. Nothing moves.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A hand lies flat on the inside of a rear window of a van, the fingers spread.",
+            "discoverable": {
+              "id": "jam182_pc_hand",
+              "player_text": "A hand lies flat on the inside of a rear window of a van, the fingers spread.",
+              "gm_note": "Telegraph for the dormant group. The knocking is a loose roof strap on the wall; the hand does not move."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A child's mitten hangs from a rear-view mirror above a figure in a front seat.",
+            "discoverable": {
+              "id": "jam182_pc_mitten",
+              "player_text": "A child's mitten hangs from a rear-view mirror above a figure in a front seat.",
+              "gm_note": "Colour."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A glove box hangs open on a charger, a flashlight and a pocket knife.",
+            "discoverable": {
+              "id": "jam182_pc_glove",
+              "player_text": "A glove box hangs open on a charger, a flashlight and a pocket knife.",
+              "gm_note": "A flashlight, a pocket knife and a charger. Reaching past the seated shape is a Sneak check."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Flashlight and a pocket knife (in an open glove box, past a seated shape).",
+            "discoverable": null,
+            "item": {
+              "id": 618,
+              "name": "flashlight and a pocket knife (in an open glove box, past a seated shape)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, Beltway lanes",
+            "text": "A soft knock, thrown back by the wall."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, Beltway lanes",
+            "text": "Back out to the open lane"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_182_PC_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 5,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Five in four shut vehicles along the sound wall (two in a van, one in an SUV, two in sedans)",
+              "wake": [
+                {
+                  "from": "PC",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "MJ",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "earshot"
+                },
+                {
+                  "from": "MJ",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Noticeable: a door pulled; Loud: glass breaking; the block wakes together."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Five dormant in four shut vehicles along the wall: they stayed with their vehicles past Day 3.",
+            "The wall's shade keeps the light off the glass."
+          ],
+          "complication": "The knock comes again; it is a loose strap on the wall, and the wall makes it sound like a fist.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "MJ",
+              "zone": "Middle of the jam, Beltway lanes",
+              "min_level": "noticeable",
+              "note": "A door or a horn in the lanes is thrown back by the wall to the packed block"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 618,
+              "name": "flashlight and a pocket knife (in an open glove box, past a seated shape)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "RS",
+        "name": "Ramp and shoulder",
+        "walk_order": 4,
+        "scene_feature": "A ramp for the northwest expressway and the breakdown shoulder, packed with cars; one silver hybrid parked on the shoulder, sunshade across the windscreen, a bike chain on the door handle.",
+        "read_aloud": "The ramp peels away to the right, packed to the crest, and the shoulder beside it is a long junk-heap of abandoned things: a tipped cooler, a camp chair, a pair of crutches, a box of shoes. One car on the shoulder looks lived in: a silver hybrid with a sunshade across the windscreen, a bicycle chain looped round the door handles, a line of laundry across the roof. Its engine is silent and its paintwork is clean. A phone lead trails from its tailgate to a folding chair, as if someone had sat in the shade and charged a phone. The chair is empty.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A silver hybrid on the shoulder has a sunshade in the windscreen and a bike chain through the door handles; a phone cable runs from its tailgate to an empty chair.",
+            "discoverable": {
+              "id": "jam182_rs_hybrid",
+              "player_text": "A silver hybrid on the shoulder has a sunshade in the windscreen and a bike chain through the door handles; a phone cable runs from its tailgate to an empty chair.",
+              "gm_note": "Tess Ndiaye's car, the only one on the lanes with a working battery. The hybrid system charges phones silently; she also lives in it."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A line of laundry runs across the roof of the hybrid, a few T-shirts and a towel, bone dry.",
+            "discoverable": {
+              "id": "jam182_rs_laundry",
+              "player_text": "A line of laundry runs across the roof of the hybrid, a few T-shirts and a towel, bone dry.",
+              "gm_note": "Colour; she is alive and watching."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A tipped cooler beside the ramp spills sealed water bottles and a bag of protein bars.",
+            "discoverable": {
+              "id": "jam182_rs_cooler",
+              "player_text": "A tipped cooler beside the ramp spills sealed water bottles and a bag of protein bars.",
+              "gm_note": "Water (4 person-days) and food (2 ration-days)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bottled water and protein bars (from the tipped cooler).",
+            "discoverable": null,
+            "item": {
+              "id": 619,
+              "name": "bottled water and protein bars (from the tipped cooler)",
+              "qty": 4,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Phone charger cable and an adapter (running from the hybrid's tailgate to the chair).",
+            "discoverable": null,
+            "item": {
+              "id": 620,
+              "name": "phone charger cable and an adapter (running from the hybrid's tailgate to the chair)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, Beltway lanes",
+            "text": "A strap flapping against the wall; the clap rings."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, Beltway lanes",
+            "text": "Back down to the lanes"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: walking the shoulder; Noticeable: kicking the cooler or crutches."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": {
+            "id": "jam182_tess_ndiaye",
+            "name": "Tess Ndiaye",
+            "age": 29,
+            "job": "rideshare driver"
+          },
+          "notes": [
+            "The way back to the surface streets and the home of Tess Ndiaye. The hybrid's charger is the safest phone charge on the site.",
+            "She watches the party before she speaks."
+          ],
+          "complication": "The hybrid's tailgate opens an inch and a young woman's voice says, quite calmly, 'Don't touch the cable. Say what you want.'",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 619,
+              "name": "bottled water and protein bars (from the tipped cooler)",
+              "qty": 4,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            {
+              "id": 620,
+              "name": "phone charger cable and an adapter (running from the hybrid's tailgate to the chair)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "UND",
+        "name": "Underpass shade",
+        "walk_order": 5,
+        "scene_feature": "A concrete bridge deck throws a cold black shade over the lanes; two tarps, blankets and a stove are strung between cars, and nothing stirs among the piers.",
+        "read_aloud": "A county road crosses the Beltway on a concrete bridge, and under it the lanes lie in a black cold shade, smelling of wet concrete and rot. A tarp is strung from car mirrors to the pier. Blankets lie in rows, a gas stove, a pot, a rolled-up flag. A sheet is lettered HELP in paint that has run, and has been tied to the pier so it faces the fence. The light does not reach the back among the piers. The blankets are humped as though people sleep beneath them. A drip of water falls from the deck every few seconds. Nobody answers when you speak.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A bed sheet tied to the pier reads HELP in dripping paint and faces the fence; below it a row of blankets lies in the shade.",
+            "discoverable": {
+              "id": "jam182_und_sheet",
+              "player_text": "A bed sheet tied to the pier reads HELP in dripping paint and faces the fence; below it a row of blankets lies in the shade.",
+              "gm_note": "Telegraph for the group of six. Do not describe them moving."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A rolled flag, a camp stove and a pot sit beside a folding chair, the pot's lid on a rock.",
+            "discoverable": {
+              "id": "jam182_und_flag",
+              "player_text": "A rolled flag, a camp stove and a pot sit beside a folding chair, the pot's lid on a rock.",
+              "gm_note": "Colour: a veterans' group that camped under the bridge."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A jump-starter pack with a USB port sits on a cooler, its indicator light on.",
+            "discoverable": {
+              "id": "jam182_und_pack",
+              "player_text": "A jump-starter pack with a USB port sits on a cooler, its indicator light on.",
+              "gm_note": "A jump pack, two-thirds full; charges a phone to about 60 percent or jumps a car. Taking it is Quiet."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Jump-starter pack with a USB port (on a cooler under the tarp).",
+            "discoverable": null,
+            "item": {
+              "id": 615,
+              "name": "jump-starter pack with a USB port (on a cooler under the tarp)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Camp stove and a canister (beside a chair).",
+            "discoverable": null,
+            "item": {
+              "id": 616,
+              "name": "camp stove and a canister (beside a chair)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, Beltway lanes",
+            "text": "The slow clap of a roof strap on the wall."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, Beltway lanes",
+            "text": "Out to the open lanes"
+          },
+          {
+            "zone_id": "OE",
+            "zone": "County road bridge and the wooded bank",
+            "text": "Slope beside the pier"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_182_UND_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 6,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Six in the camp under the bridge deck, strangers who held out until Day 5",
+              "wake": [
+                {
+                  "from": "UND",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "MJ",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "MJ",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "OE",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Noticeable: gravel or a dropped pot; Loud: a shout; the group wakes together."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Six dormant: strangers who built the camp on Day 2 afternoon and held out until Day 5.",
+            "The jump pack is the best find."
+          ],
+          "complication": "A drop falls from the deck and rings off a tin pot; each ring goes on a long time.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "OE",
+              "zone": "County road bridge and the wooded bank",
+              "min_level": "noticeable",
+              "note": "Noise under the bridge deck rings up the abutment slope"
+            }
+          ],
+          "earshot_in": [
+            {
+              "zone_id": "MJ",
+              "zone": "Middle of the jam, Beltway lanes",
+              "min_level": "loud",
+              "note": "A shout or a shot in the open lanes carries into the shade under the bridge"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 615,
+              "name": "jump-starter pack with a USB port (on a cooler under the tarp)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 616,
+              "name": "camp stove and a canister (beside a chair)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "OE",
+        "name": "County road bridge and the wooded bank",
+        "walk_order": 6,
+        "scene_feature": "A concrete road bridge over the Beltway and a steep wooded bank, giving a view over the lanes, the ramp, the fence and the shopping centre lot beyond the wall.",
+        "read_aloud": "From the middle of the bridge you can look over the sound wall. The lanes lie below, the ramp, the fence and its floodlights. Beyond the wall a shopping centre's sign stands over a car park where ordinary cars come and go, small and bright. A bus leaves its stop and turns toward the highway. Beyond them the northwest country rolls away in green hills. A plane crosses toward the airport. The bridge deck is empty and hot. On the wooded bank beside the abutment, under a tree, a policeman's bicycle rests on the trunk, its pannier gaping over a folded jacket.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "Beyond the wall a car park is busy with ordinary cars, a bus and a delivery van; a lit sign advertises a sale.",
+            "discoverable": {
+              "id": "jam182_oe_view",
+              "player_text": "Beyond the wall a car park is busy with ordinary cars, a bus and a delivery van; a lit sign advertises a sale.",
+              "gm_note": "Outside is normal. Do not narrate emotion."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A bicycle leans against a tree, its pannier open on a folded police jacket and a radio.",
+            "discoverable": {
+              "id": "jam182_oe_bike",
+              "player_text": "A bicycle leans against a tree, its pannier open on a folded police jacket and a radio.",
+              "gm_note": "A county police bike, a jacket (with a badge number, not a name) and a dead radio. The officer is dead in KV; this bike was his last patrol."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A black cable runs from the fence to a drone high over the lanes; the lens turns toward the bridge.",
+            "discoverable": {
+              "id": "jam182_oe_dronebase",
+              "player_text": "A black cable runs from the fence to a drone high over the lanes; the lens turns toward the bridge.",
+              "gm_note": "Ring 1 drone: sees the deck, the ramp and the open lanes."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Police jacket and a spare radio battery (in the pannier).",
+            "discoverable": null,
+            "item": {
+              "id": 614,
+              "name": "police jacket and a spare radio battery (in the pannier)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "UND",
+            "zone": "Underpass shade",
+            "text": "A single drip from the deck ringing off a tin pot."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, Beltway lanes",
+            "text": "Down the slope to the lanes"
+          },
+          {
+            "zone_id": "UND",
+            "zone": "Underpass shade",
+            "text": "Slope down by the pier"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The wall throws noise back: Quiet speech is fine; Noticeable shouts carry to the fence."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Sightline zone: the one view of the outside. The bank hides a party from the drone.",
+            "The bicycle is the best way to move quietly along the Beltway shoulder."
+          ],
+          "complication": "The bicycle's wheel turns by itself a half revolution in the breeze; the freewheel ticks.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "UND",
+              "zone": "Underpass shade",
+              "min_level": "noticeable",
+              "note": "Noise under the bridge deck rings up the abutment slope"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 614,
+              "name": "police jacket and a spare radio battery (in the pannier)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "KV",
+        "name": "County police car",
+        "walk_order": 7,
+        "scene_feature": "A patrol car from the county stands crosswise on the shoulder, the driver's door open, a smashed light bar and a wire cage between the front and the back seats.",
+        "read_aloud": "A county police cruiser stands crosswise on the shoulder, its driver's door open on a shoulder strap of radio cable and its light bar smashed. The paint is scratched along one flank and a long dry smear crosses the back door. The ignition still holds the keys. A shotgun rack in the cab stands empty and a laptop on its mount has gone dark. Inside the wire cage that separates the front seats from the back, a figure sits bolt upright in the shadow of the rear window, still, with the head against the glass. A second slumps behind the wheel, its hat on the dashboard. The air inside is hot and wrong.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "The keys hang in the ignition on a ring with a small brass key tied on with string.",
+            "discoverable": {
+              "id": "jam182_kv_keys",
+              "player_text": "The keys hang in the ignition on a ring with a small brass key tied on with string.",
+              "gm_note": "The brass key opens the shotgun rack lock and the trunk. Taking the keys means leaning past the driver's seat: a Sneak check."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A figure sits upright in the back seat behind the wire cage, its head against the window, still.",
+            "discoverable": {
+              "id": "jam182_kv_cage",
+              "player_text": "A figure sits upright in the back seat behind the wire cage, its head against the window, still.",
+              "gm_note": "Telegraph. A detainee, bitten in the cage on Day 2; the officer is the second shape. Opening a door is the disturbance."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A hand radio on the shoulder strap still shows a small green light, and the dash laptop has a charger cable.",
+            "discoverable": {
+              "id": "jam182_kv_radio",
+              "player_text": "A hand radio on the shoulder strap still shows a small green light, and the dash laptop has a charger cable.",
+              "gm_note": "A hand radio, half charged: hears the soldiers' channel. A charger and a laptop (dead)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "12-gauge shotgun and a box of shells (in the trunk rack behind a brass key; five shells).",
+            "discoverable": null,
+            "item": {
+              "id": 621,
+              "name": "12-gauge shotgun and a box of shells (in the trunk rack behind a brass key; five shells)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Road flares and a first-aid kit (in the trunk).",
+            "discoverable": null,
+            "item": {
+              "id": 622,
+              "name": "road flares and a first-aid kit (in the trunk)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, Beltway lanes",
+            "text": "A faint crackle of radio static."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, Beltway lanes",
+            "text": "Out to the open lanes"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_182_KV_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 2,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Two in the county police car: the officer at the wheel and a detainee in the rear cage",
+              "wake": [
+                {
+                  "from": "KV",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "MJ",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "MJ",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Loud: opening a front door; the group wakes together. Quiet to Noticeable: the trunk."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Two dormant: Officer Reuben Voss (not an NPC) and a man he had cuffed. A county police car; the officer was trying to move a stalled bus when he was bitten.",
+            "The trunk holds a shotgun and shells: a Round 9 institution may fail in the fiction; the officer is invented."
+          ],
+          "complication": "The radio on the strap crackles, a woman's voice says 'unit 4, hold your position' and then nothing.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "MJ",
+              "zone": "Middle of the jam, Beltway lanes",
+              "min_level": "loud",
+              "note": "A shot or breaking glass carries to the police car"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 621,
+              "name": "12-gauge shotgun and a box of shells (in the trunk rack behind a brass key; five shells)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 622,
+              "name": "road flares and a first-aid kit (in the trunk)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      }
+    ],
+    "site_variants": [
+      {
+        "id": "lamps_night",
+        "when": {
+          "time": "night",
+          "street_lamps": [
+            "lit",
+            "partial"
+          ]
+        },
+        "text": "Night. Where the tall lamps still burn, orange light lies on the shut windscreens and the sound wall, and the floodlights at the fence stand white and hard above the dark median."
+      },
+      {
+        "id": "lamps_dark",
+        "when": {
+          "street_lamps": "dark"
+        },
+        "text": "The lamps along the road are dark. The floodlights at the fence are the only light, and the sound wall throws every noise back at you."
+      },
+      {
+        "id": "marked_for_clearing",
+        "when": {
+          "structure": "marked"
+        },
+        "text": "Orange paint marks the cars and the sound wall nearest the fence with slashes, numbers and arrows, and a line of survey stakes with pink ribbons runs across the lanes and up the ramp."
+      },
+      {
+        "id": "cleared_ground",
+        "when": {
+          "structure": "demolished"
+        },
+        "text": "The Beltway lanes end in bare earth. The ramp is gone, bulldozed into a ridge of broken concrete, and the sound wall lies flat in long grey slabs. A double fence with coils of wire runs along a scraped strip, and floodlights burn on masts above it. The cars that were nearest are pushed into rusting windrows. Further back along the road the stopped traffic begins again, still, bright with flies, and the smell rolls down the lanes on the warm air.",
+        "replace": true
+      }
+    ],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_182",
+      "cell": "c1687_758",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "n/a",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [
+        [
+          20,
+          "structure",
+          "marked"
+        ],
+        [
+          23,
+          "power",
+          "off"
+        ],
+        [
+          23,
+          "street_lamps",
+          "dark"
+        ],
+        [
+          23,
+          "gas",
+          "off"
+        ],
+        [
+          23,
+          "cell_score",
+          "4"
+        ],
+        [
+          23,
+          "broadband",
+          "0"
+        ],
+        [
+          23,
+          "road_condition",
+          "obstructed"
+        ],
+        [
+          23,
+          "structure",
+          "demolished"
+        ],
+        [
+          45,
+          "cell_score",
+          "3"
+        ],
+        [
+          157,
+          "water_pressure",
+          "low"
+        ],
+        [
+          157,
+          "water_potable",
+          "false"
+        ]
+      ],
+      "backup": null,
+      "site_variants": [
+        {
+          "id": "lamps_night",
+          "when": {
+            "time": "night",
+            "street_lamps": [
+              "lit",
+              "partial"
+            ]
+          },
+          "text": "Night. Where the tall lamps still burn, orange light lies on the shut windscreens and the sound wall, and the floodlights at the fence stand white and hard above the dark median."
+        },
+        {
+          "id": "lamps_dark",
+          "when": {
+            "street_lamps": "dark"
+          },
+          "text": "The lamps along the road are dark. The floodlights at the fence are the only light, and the sound wall throws every noise back at you."
+        },
+        {
+          "id": "marked_for_clearing",
+          "when": {
+            "structure": "marked"
+          },
+          "text": "Orange paint marks the cars and the sound wall nearest the fence with slashes, numbers and arrows, and a line of survey stakes with pink ribbons runs across the lanes and up the ramp."
+        },
+        {
+          "id": "cleared_ground",
+          "when": {
+            "structure": "demolished"
+          },
+          "text": "The Beltway lanes end in bare earth. The ramp is gone, bulldozed into a ridge of broken concrete, and the sound wall lies flat in long grey slabs. A double fence with coils of wire runs along a scraped strip, and floodlights burn on masts above it. The cars that were nearest are pushed into rusting windrows. Further back along the road the stopped traffic begins again, still, bright with flies, and the smell rolls down the lanes on the warm air.",
+          "replace": true
+        }
+      ],
+      "lights": {
+        "MJ": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "OE": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "UND": {
+          "state": "off",
+          "source": "override file"
+        },
+        "QH": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "PC": {
+          "state": "off",
+          "source": "override file"
+        },
+        "RS": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "KV": {
+          "state": "off",
+          "source": "override file"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Jammed lanes",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "OE",
+          "UND",
+          "QH",
+          "MJ",
+          "PC",
+          "RS",
+          "KV"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

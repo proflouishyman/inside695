@@ -1,0 +1,41 @@
+/* GM wiki page (wiki.html): left nav + filter, source cards with status badges, red RESTRICTED banners. Loaded after gm.css. */
+.wikilayout { display: flex; gap: 20px; align-items: flex-start; padding: 0 16px 24px; }
+#wikinav { flex: 0 0 270px; position: sticky; top: 8px; max-height: calc(100vh - 16px); overflow-y: auto; font-size: .85rem; }
+#wikinav input { width: 100%; box-sizing: border-box; padding: 6px 8px; background: #0a1114; color: inherit; border: 1px solid var(--accent-dim); font: inherit; }
+#wikinav .grp { margin: 12px 0 2px; font: 700 .7rem "SF Mono", Menlo, monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+#wikinav a { display: block; color: #9fb4ae; text-decoration: none; padding: 1px 0 1px 8px; border-left: 2px solid transparent; }
+#wikinav a:hover, #wikinav a:focus-visible { color: #3dff9a; border-left-color: #3dff9a; outline: none; }
+#wikinav a.src { color: #dfeae6; margin-top: 4px; }
+#wikinav a.sub { padding-left: 20px; font-size: .8rem; }
+#wikinav a.red { color: #ff6b6b; }
+#wikinav [hidden] { display: none; }
+#main { flex: 1 1 auto; min-width: 0; max-width: 980px; }
+article.wsrc { margin: 0 0 36px; border-top: 3px solid var(--accent-dim); padding-top: 6px; }
+article.wsrc > header { border: 0; margin-bottom: 8px; }
+article.wsrc > header h2 { margin: 4px 0; }
+.status { display: inline-block; font: 700 .68rem "SF Mono", Menlo, monospace; padding: 1px 7px; letter-spacing: .06em; vertical-align: middle; color: #0a1114; background: #3dff9a; }
+.status.s-GM-REFERENCE { background: #7fc8ff; }
+.status.s-DRAFT { background: #ffb000; }
+.status.s-EXPLORATORY { background: #d9a0ff; }
+.status.s-RESTRICTED { background: #ff4040; color: #fff; }
+.status.s-SUPERSEDED-WHERE-NOTED { background: #8a8f8e; }
+.prov { font-size: .8rem; color: #8aa19b; margin: 2px 0; }
+.prov code { color: #cfe0da; }
+.srcnote { font-size: .85rem; border-left: 3px solid var(--accent-dim); padding: 2px 8px; margin: 6px 0; }
+.restricted-block { border: 2px solid #ff4040; border-radius: 3px; padding: 0 12px 6px; margin: 12px 0; background: rgba(255, 64, 64, .06); }
+.restricted-banner { background: #ff4040; color: #fff; font: 700 .85rem "SF Mono", Menlo, monospace; letter-spacing: .08em; padding: 5px 10px; margin: 0 -12px 8px; text-align: center; }
+.wsec h1, .wsec h2, .wsec h3, .wsec h4 { scroll-margin-top: 10px; }
+.wsec .anchor { color: #4d625d; text-decoration: none; margin-right: 6px; font-weight: 400; }
+.wsec :is(h1, h2, h3, h4, h5, h6):not(:hover) .anchor { opacity: .35; }
+.wsec pre { overflow-x: auto; background: #0a1114; padding: 8px 10px; border: 1px solid #1d2c30; }
+.wsec code { font-family: "SF Mono", Menlo, monospace; font-size: .88em; }
+.tablewrap { overflow-x: auto; margin: 8px 0; }
+.wsec table { border-collapse: collapse; font-size: .85rem; }
+.wsec th, .wsec td { border: 1px solid #1d2c30; padding: 3px 8px; text-align: left; vertical-align: top; }
+.wsec th { background: #0f1a1d; color: var(--accent); }
+.wsec figure { margin: 10px 0; }
+.wsec figure img { max-width: 100%; height: auto; border: 1px solid #1d2c30; }
+.wsec figcaption { font-size: .75rem; color: #8aa19b; }
+.deadlink { border-bottom: 1px dotted #6f8681; cursor: help; }
+.gapnote { border: 1px solid var(--accent-dim); padding: 6px 10px; font-size: .85rem; margin-bottom: 14px; }
+@media (max-width: 800px) { .wikilayout { flex-direction: column; } #wikinav { position: static; flex-basis: auto; max-height: none; width: 100%; } }

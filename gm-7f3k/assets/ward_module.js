@@ -100,6 +100,8 @@
     need(ward.parties.length > 0, "interior export: no parties");
     window.CampusBg.check(interior.background);
     var roomBy = checkRooms(interior.rooms, site);
+    need(window.Scene && typeof window.Scene.picker === "function", "assets/scene.js must be loaded before ward_module.js (scene variants)");
+    var scenePick = window.Scene.picker(interior.rooms, function () { drawPanel(); });   // null when the site has no variants
     var zoneBy = {};
     site.zones.forEach(function (z) { zoneBy[z.id] = z; });
     var printBase = opts.printBase || ("rooms.html?site=" + encodeURIComponent(site.site_id));
@@ -301,7 +303,10 @@
       var pc = h("a", "wm-print", "print card"); pc.href = printBase + "#" + z.id; meta.appendChild(pc);
       panel.appendChild(meta);
 
-      var s = sect(panel, "Read aloud"); s.appendChild(h("p", "readaloud", r.read_aloud));
+      var s = sect(panel, "Read aloud");
+      if (scenePick) s.appendChild(scenePick.el);
+      s.appendChild(h("p", "readaloud", scenePick ? scenePick.text(r) : r.read_aloud));
+      if (scenePick) s.appendChild(scenePick.note(r));
 
       s = sect(panel, "Look closer");
       ul(s, r.look_closer.map(function (b) {

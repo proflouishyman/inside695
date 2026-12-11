@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-11T15:53:56+00:00",
+  "generated_at": "2026-12-11T17:20:51+00:00",
   "site_id": "poi_061",
   "title": "Washington Boulevard commercial laundry (interior)",
   "site": {
@@ -170,7 +170,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-11T15:53:56+00:00",
+    "generated_at": "2026-12-11T17:20:51+00:00",
     "site_id": "poi_061",
     "title": "Washington Boulevard commercial laundry (interior)",
     "zones": [
@@ -180,6 +180,7 @@
         "walk_order": 1,
         "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
         "read_aloud": "A broad truck yard beside the Washington Boulevard rail cut, with a sign on the gate reading ALL-CITY LINEN. Delivery vans stand nose to tail, their back doors open on empty wheeled carts and bales of grey sheets. The tarmac is shiny with spilled detergent that has dried to a white crust. Interstate traffic noise has gone; instead, the Gwynns Falls rushes unseen somewhere below. A rolled-up hose lies in the gutter, still beaded with water.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Scuffs, dust and discarded things say who passed through and when.",
@@ -247,6 +248,7 @@
         "walk_order": 2,
         "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
         "read_aloud": "A wide covered dock where linen was loaded in cages. Wheeled hampers of soiled sheets stand three deep, stinking richly of old sweat and bleach, and some are tipped, their contents spilled out in drifts. A sorting table is bolted to the floor, laced with straps. A single roll-up door is shut but dented from the inside, and the dents are fresh. A bucket of mop water has gone green.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Scuffs, dust and discarded things say who passed through and when.",
@@ -314,6 +316,7 @@
         "walk_order": 3,
         "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
         "read_aloud": "A small office behind the sorting area, windowless and hot even now. Route sheets cover the walls: hospitals, hotels, restaurants, each with a delivery number. A filing cabinet has been emptied for kindling. The back wall holds a bank of old payphones and a safe, door ajar, empty but for a cash tin. Someone wrote GO NORTH and a number in lipstick on the wall, and then drew a line through it.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Scuffs, dust and discarded things say who passed through and when.",
@@ -381,6 +384,7 @@
         "walk_order": 4,
         "scene_feature": "Cleaning gear and spare pallet wrap.",
         "read_aloud": "A supply room stacked with gallon jugs of detergent, bleach and starch, plus rolls of paper and stacks of folded aprons. A shelf of first-aid boxes is bare. The air stings your eyes; a leaking jug has pooled in the corner and left a crust like frost. A camp cot and a sleeping bag are tucked behind the door, and a tin of sardines sits beside them, unopened, as though forgotten in haste.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Scuffs, dust and discarded things say who passed through and when.",
@@ -448,6 +452,7 @@
         "walk_order": 5,
         "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
         "read_aloud": "The front office has a glass-topped counter, a rubber plant dead in its pot, and a wall of corkboard layered with delivery notes and uniform sign-up sheets. A phone and a coffee maker sit dark. On the desk lies a roster headed with the days of one week, each column marked ABSENT in a different pen. A window over the yard shows a van with a splash of old red across its windscreen.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Scuffs, dust and discarded things say who passed through and when.",
@@ -515,6 +520,7 @@
         "walk_order": 6,
         "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
         "read_aloud": "The wash floor is a vast, hot cavern of steel. Giant tunnel washers stand in a row like beached whales, hoses and conveyors draped over them, and presses and folders sit behind in the gloom. The air is thick, damp and chemical; dripping echoes. Sheets still hang from overhead rails, swaying a little in the draught. The floor is wet with a grey slick. Under it all you can hear a patient, wet, dragging sound.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Scuffs, dust and discarded things say who passed through and when.",
@@ -576,7 +582,133 @@
           "inventory": []
         }
       }
-    ]
+    ],
+    "site_variants": [
+      {
+        "id": "demolished",
+        "when": {
+          "structure": "demolished"
+        },
+        "text": "The laundry is gone. The long brick shell and its roofs have been pulled down into a low heap of brick, steel decking and crushed washing machines, and the yard around it has been scraped flat by blades. Dust hangs over everything. Past the rubble there is only open ground, and in the distance a line of fencing with a drone motionless above it.",
+        "replace": true
+      }
+    ],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_061",
+      "cell": "c1721_712",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "n/a",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [
+        [
+          16,
+          "street_lamps",
+          "partial"
+        ],
+        [
+          25,
+          "structure",
+          "marked"
+        ],
+        [
+          28,
+          "power",
+          "off"
+        ],
+        [
+          28,
+          "street_lamps",
+          "dark"
+        ],
+        [
+          28,
+          "gas",
+          "off"
+        ],
+        [
+          28,
+          "cell_score",
+          "4"
+        ],
+        [
+          28,
+          "broadband",
+          "0"
+        ],
+        [
+          28,
+          "road_condition",
+          "obstructed"
+        ],
+        [
+          28,
+          "structure",
+          "demolished"
+        ],
+        [
+          221,
+          "cell_score",
+          "3"
+        ]
+      ],
+      "backup": null,
+      "site_variants": [
+        {
+          "id": "demolished",
+          "when": {
+            "structure": "demolished"
+          },
+          "text": "The laundry is gone. The long brick shell and its roofs have been pulled down into a low heap of brick, steel decking and crushed washing machines, and the yard around it has been scraped flat by blades. Dust hangs over everything. Past the rubble there is only open ground, and in the distance a line of fencing with a drone motionless above it.",
+          "replace": true
+        }
+      ],
+      "lights": {
+        "YAR": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "LD": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "RR": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "OC": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "FO": {
+          "state": "on",
+          "source": "default: on-pattern"
+        },
+        "WF": {
+          "state": "on",
+          "source": "default: on-pattern"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
   },
   "background": {
     "layout_source": "file",

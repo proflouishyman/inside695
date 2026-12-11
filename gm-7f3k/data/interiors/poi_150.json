@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-11T15:53:56+00:00",
+  "generated_at": "2026-12-11T17:20:51+00:00",
   "site_id": "poi_150",
   "title": "McElderry Park corner-store rowhouse",
   "site": {
@@ -748,7 +748,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-11T15:53:56+00:00",
+    "generated_at": "2026-12-11T17:20:51+00:00",
     "site_id": "poi_150",
     "title": "McElderry Park corner-store rowhouse",
     "zones": [
@@ -757,7 +757,28 @@
         "name": "Corner sidewalk",
         "walk_order": 1,
         "scene_feature": "A bent chain-link gate and two concrete steps lead up to the shop door from the corner sidewalk, under a faded lottery sign.",
-        "read_aloud": "At the corner of McElderry Street and Ellwood Avenue a brick rowhouse stands with its ground floor turned into a shop. Steel bars cover every window, and a dead lottery sign hangs over a door guarded by a rolled-up steel grate. A pane beside the door is smashed through to the bars, and the sidewalk glitters with glass. A hand-lettered card is taped under the sign. Up on the second floor, curtains stir behind a barred window. The whole intersection is empty and silent, so every step you take here seems to carry up and down both streets at once.",
+        "read_aloud": "At the corner of McElderry Street and Ellwood Avenue a brick rowhouse stands with its ground floor turned into a shop. Steel bars cover every window, and an unlit lottery sign hangs over a door guarded by a rolled-up steel grate. A pane beside the door is smashed through to the bars, and the sidewalk glitters with glass. A hand-lettered card is taped under the sign. Up on the second floor, curtains stir behind a barred window. The whole intersection is empty and silent, so every step you take here seems to carry up and down both streets at once.",
+        "variants": [
+          {
+            "id": "y0_lamps_lit",
+            "when": {
+              "time": "night",
+              "street_lamps": "lit"
+            },
+            "text": "At night the corner lamps make orange pools on the sidewalk, and the broken glass glitters in them."
+          },
+          {
+            "id": "y0_lamps_dark",
+            "when": {
+              "time": "night",
+              "street_lamps": [
+                "partial",
+                "dark"
+              ]
+            },
+            "text": "At night neither corner lamp is lit, and the sidewalk is black under the shop's sign."
+          }
+        ],
         "look_closer": [
           {
             "text": "The sign reads LOTTERY above a card promising EBT and CIGS; it is the landmark of the corner.",
@@ -834,7 +855,24 @@
         "name": "Sales floor",
         "walk_order": 2,
         "scene_feature": "A narrow shop floor crowded with aisles two shoulders wide: chip racks, a dead cooler with milky windows and a wall of bread gone green. Steel bars cover the windows. The Plexiglas counter at the back is smeared and starred with impacts.",
-        "read_aloud": "A shop floor so narrow that the aisles are two shoulders wide. Chip racks lean against dim shelves of canned goods, a tall cooler stands dark and fogged, and the bread rack holds loaves turned green and furred. Bars cross every window and strip the daylight into stripes. At the back a long counter is walled off by Plexiglas, scratched and starred with impacts. Two people in winter coats stand pressed to the clear plastic as though waiting to be served, hands flat on the barrier, and the air is thick with sour milk and old smoke.",
+        "read_aloud": "A shop floor so narrow that the aisles are two shoulders wide. Chip racks lean against dim shelves of canned goods, a tall cooler hums with its glass fogged, and the bread rack holds loaves turned green and furred. The overhead tubes are off; bars cross every window and strip the daylight into stripes. At the back a long counter is walled off by Plexiglas, scratched and starred with impacts. Two people in winter coats stand pressed to the clear plastic as though waiting to be served, hands flat on the barrier, and the air is thick with sour milk and old smoke.",
+        "variants": [
+          {
+            "id": "g1_lights_on",
+            "when": {
+              "lights": "on",
+              "power": "on"
+            },
+            "text": "The overhead tubes are on, hard and white, and the two at the counter stand plain in the glare."
+          },
+          {
+            "id": "g1_power_off",
+            "when": {
+              "power": "off"
+            },
+            "text": "The cooler has stopped humming, and the silence in the aisles is complete."
+          }
+        ],
         "look_closer": [
           {
             "text": "Two figures stand at the Plexiglas with their palms on it, and neither has turned around.",
@@ -849,7 +887,7 @@
             }
           },
           {
-            "text": "The cooler's windows are fogged; behind them warm sodas, milk and a few bottles of water sit in rows.",
+            "text": "The cooler's windows are fogged; behind them sodas, sour milk and a few bottles of water sit in rows.",
             "discoverable": {
               "id": "mc_floor_cooler",
               "player_text": "The tall cooler is dark and fogged; inside, rows of milk and soda sit warm, and a few bottles of water on the bottom shelf are untouched.",
@@ -1005,7 +1043,8 @@
         "name": "Behind the counter",
         "walk_order": 3,
         "scene_feature": "A tight cage behind the Plexiglas: cigarette racks to the ceiling, a lottery terminal, a security monitor and a cash drawer open and empty. A man in a store apron sits on a stool in the corner.",
-        "read_aloud": "Behind the Plexiglas is a tight cage of a workspace: cigarette cartons racked from floor to ceiling in bright rows, a dark lottery terminal, a security monitor with a dead screen and a cash drawer standing open and empty. A taped bat hangs on two hooks. In the corner on a stool sits a young man in a red store apron, head hanging forward, one hand clamped on the edge of the seat. A name tag is pinned on his chest. He has the stillness of someone listening for a customer who will not come.",
+        "read_aloud": "Behind the Plexiglas is a tight cage of a workspace: cigarette cartons racked from floor to ceiling in bright rows, a lottery terminal on standby, a security monitor with a grey screen and a cash drawer standing open and empty. A taped bat hangs on two hooks. In the corner on a stool sits a young man in a red store apron, head hanging forward, one hand clamped on the edge of the seat. A name tag is pinned on his chest. He has the stillness of someone listening for a customer who will not come.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The cigarette wall is almost full, carton after carton behind the glass.",
@@ -1135,7 +1174,7 @@
             "The cigarette wall is the neighborhood's currency; looters know it.",
             "Interior invented to fit the corner-store type."
           ],
-          "complication": "The security monitor ticks as it cools, a thin click like a clock hand.",
+          "complication": "The security monitor hums and ticks, a thin click like a clock hand.",
           "sources": [
             "https://www.baltimoremagazine.com/section/historypolitics/southeast-baltimore-corner-store-family-neighborhood-history-penny-candy-snowballs-groceries/ (Southeast Baltimore corner stores: shop on the corner, family apartment above, stock in the basement)"
           ],
@@ -1187,6 +1226,7 @@
         "walk_order": 4,
         "scene_feature": "A cramped stockroom of metal shelves, case-stacked bread, toilet paper and canned goods, a floor safe, a mop sink and a side door to Ellwood Avenue. A man sits against the shelves with a bloody rag around his thigh.",
         "read_aloud": "A cramped stockroom crowded with metal shelves: bread cases, toilet paper, rice, beans and canned goods stacked to the ceiling. A steel safe is bolted to the floor beside a mop sink, and a side door with a bar across it faces Ellwood Avenue. A man in a hooded sweatshirt sits on the floor against the shelves, a bloody rag knotted around his thigh and a tire iron across his knees. He raises it a few inches the moment you appear and tells you, in a low shaking voice, to stay exactly where you are.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The shelves are packed with rice, beans, dry pasta and a split case of canned tuna.",
@@ -1320,6 +1360,7 @@
         "walk_order": 5,
         "scene_feature": "A steep, narrow stair rises along the party wall beside a plain door under a cobweb-grey landing light, with a row of coats on hooks.",
         "read_aloud": "A steep, narrow stair runs along the party wall, rising to a landing above and falling to a plank door below. A row of coats hangs on pegs beside it: a hi-vis vest, a delivery jacket and a child's pink raincoat. The bulb in the fixture overhead is dark. At the foot of the stair a door is fastened with three new deadbolts and a hasp, padlocked on this side. The air is cool, smells of damp brick and bleach, and a draft from the cellar pulls at the hem of the coats.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The coats on the pegs include a child's pink raincoat.",
@@ -1420,6 +1461,15 @@
         "walk_order": 6,
         "scene_feature": "A back kitchen with a fryer, a flat-top grill, a hand-lettered carryout menu and a screened back window onto the yard.",
         "read_aloud": "A back kitchen smelling of cold grease: a deep fryer, a flat-top grill under a hood furred with dust, and a carryout menu hand-lettered on the wall in marker with its prices crossed out and rewritten higher. A barred window looks out on a small yard, and a steel back door stands barred from inside. A five-gallon jug of cooking oil and a bag of flour sit under the hood. Taped to the door is a scrap of paper scrawled in marker, a warning to anyone coming in from the alley.",
+        "variants": [
+          {
+            "id": "g5_gas_off",
+            "when": {
+              "gas": "off"
+            },
+            "text": "The burner knobs click and nothing lights, and the kitchen smells only of cold grease."
+          }
+        ],
         "look_closer": [
           {
             "text": "The menu lists wings, crab cakes and half-smokes with prices crossed out and raised again.",
@@ -1502,7 +1552,7 @@
           "keys": [],
           "survivor": null,
           "notes": [
-            "Calvin sold hot subs and wings through the turn-drawer; the gas has been out since Day 9.",
+            "Calvin sold hot subs and wings through the turn-drawer; the grill has been cold since Day 9 because Calvin stopped cooking; gas and power are on.",
             "Real-place note: carryout kitchens in corner stores are part of the Baltimore type."
           ],
           "complication": "A sheet of paper drifts off the grill shelf and settles on the floor.",
@@ -1529,6 +1579,7 @@
         "walk_order": 7,
         "scene_feature": "A cramped concrete yard with a bulkhead, a stack of milk crates, a dumpster and a plank gate onto the alley.",
         "read_aloud": "A cramped concrete yard hemmed in by neighbouring walls. A slanted steel bulkhead lies against the back of the house, a green dumpster stands against the wall with its lid up and bags burst around it, and a stack of milk crates sits under the window like a step. A plank gate in the rear fence opens on the alley. The smell is sour and ripe. Overhead an iron fire escape hangs from the second-floor window, its drop ladder rusted down in the lowered position, and the afternoon light slips through the iron in dark stripes.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The dumpster has burst bags at its base; the rubbish is spoiled to nothing.",
@@ -1625,6 +1676,7 @@
         "walk_order": 8,
         "scene_feature": "A narrow alley behind the row, with garage doors, trash cans and two dents in the dust under a rusting fire escape ladder.",
         "read_aloud": "A narrow alley runs behind the row, floored with old cobbles gone to potholes. Garage doors with faded spray paint line one side, and overturned trash cans lie across the far mouth of the alley, bags torn open. Against the wall beneath a rusting fire-escape ladder lie two dents in the dust, a crushed grocery bag and a delivery-company cap, where a man and a woman sat for days. Fresh wheel tracks have cut a groove through the dust to the plank gate of the yard, and a pair of bolt cutters lies abandoned by the fence.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The trash cans lie in a line across the alley mouth, their bags torn.",
@@ -1709,6 +1761,7 @@
         "walk_order": 9,
         "scene_feature": "A low brick cellar under the shop, stacked with beer and soda cases behind a chain-link cage, a wall of sagging shelves and a rusted floor drain.",
         "read_aloud": "A low brick cellar under the shop, damp and cold, its ceiling beams a hand's width over your head. Half the room is walled off behind a chain-link cage, closed with a heavy padlock, and behind the wire shrink-wrapped pallets of water and canned goods gleam dully. In front of the cage cases of beer are stacked to the beams, the cardboard gone soft. Boot prints cross the dust to a corner of the cage that someone has bent back and left. Water drips steadily into the floor drain, and the stair above is a pale block of light.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The cage's padlock is shut, with pallets of water and canned goods gleaming behind the wire.",
@@ -1822,6 +1875,7 @@
         "walk_order": 10,
         "scene_feature": "A damp back cellar with a cold furnace, a hot-water tank, a stack of cardboard bales, two figures sitting still behind them and a slanted steel bulkhead door to the yard.",
         "read_aloud": "A smaller back cellar, even damper than the front, with a cold iron furnace, a rusted hot-water tank and flattened cardboard bales piled against one wall. Between the bales and the furnace two figures sit on the floor with their legs out in front of them, heads down, perfectly still. A workbench carries a pegboard of tools, a pry bar and a hand truck leaning beside it. In the back wall a slanted steel bulkhead rises to a square of grey daylight, held shut with a length of pipe that sits half out of its brackets. The floor drain gurgles. Dry mouse droppings lie in the dust, and the cold air smells of rust and old coal.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The bulkhead door is held shut with a length of pipe that sits half out of its brackets.",
@@ -1960,6 +2014,7 @@
         "walk_order": 11,
         "scene_feature": "A narrow landing at the top of the stair with a closed door to the front room and one to the kitchen.",
         "read_aloud": "A narrow landing at the head of the stair with two doors, one to the front room, one to the kitchen, and a third at the back. A duct-tape line crosses the floorboards at the top step with a kitchen chair set beyond it, as a warning. On the wall a pegboard holds work gloves, a headlamp, a hammer and a hand-lettered sign reading OPEN with the string cut. The air is warm and stale, tinged with cooking and bleach. A thin ribbon of light from under the kitchen door falls across your boots.",
+        "variants": [],
         "look_closer": [
           {
             "text": "A headlamp hangs on the pegboard beside work gloves and a hand-lettered sign.",
@@ -2066,7 +2121,8 @@
         "name": "Front living room",
         "walk_order": 12,
         "scene_feature": "A cluttered living room over the shop with a recliner, a couch with an afghan, a wall of family photos and windows with bars. Under the front window an old man sits with a shotgun across his lap. He is awake.",
-        "read_aloud": "A cluttered living room above the shop, lived in for decades: a sagging recliner, a couch under a crocheted afghan, a console television gone dark and a wall of framed photographs. Bars cover the front windows, and in the one on the left an old man sits in a straight chair with a long-barrelled shotgun resting across his knees, watching the street through the slats. He does not swivel. He tells you, quietly and not unkindly, that he can hear everything that comes up those stairs and that you should state your business.",
+        "read_aloud": "A cluttered living room above the shop, lived in for decades: a sagging recliner, a couch under a crocheted afghan, a console television with its grey screen off and a wall of framed photographs. Bars cover the front windows, and in the one on the left an old man sits in a straight chair with a long-barrelled shotgun resting across his knees, watching the street through the slats. He does not swivel. He tells you, quietly and not unkindly, that he can hear everything that comes up those stairs and that you should state your business.",
+        "variants": [],
         "look_closer": [
           {
             "text": "From the window you can see the corner of McElderry Street and Ellwood Avenue.",
@@ -2171,7 +2227,30 @@
         "name": "Kitchen",
         "walk_order": 13,
         "scene_feature": "A warm kitchen with a Formica table, a gas stove, jugs of water along the counter and a girl at the table doing something with pill bottles and a bandage.",
-        "read_aloud": "A warm, close kitchen with a Formica table, a dead gas stove and a counter lined with gallon jugs of water, each marked with a day number on masking tape. A pantry shelf holds cereal, crackers and a jar of peanut butter. A girl sits at the table with her leg propped on a chair, a bandage on her calf stained yellow and brown, her hand on the handle of a paring knife. A red line runs up from the wrapping toward her knee. She looks at you and says, very flatly, that her grandfather is in the other room.",
+        "read_aloud": "A warm, close kitchen lit by a lamp on the counter, with a Formica table, a gas stove with a kettle on the back burner and a counter lined with gallon jugs of water, each marked with a day number on masking tape. A pantry shelf holds cereal, crackers and a jar of peanut butter. A girl sits at the table with her leg propped on a chair, a bandage on her calf stained yellow and brown, her hand on the handle of a paring knife. A red line runs up from the wrapping toward her knee. She looks at you and says, very flatly, that her grandfather is in the other room.",
+        "variants": [
+          {
+            "id": "u3_power_off",
+            "when": {
+              "power": "off"
+            },
+            "text": "The lamp on the counter is dark, and the kitchen is lit by a camping lantern turned low."
+          },
+          {
+            "id": "u3_gas_off",
+            "when": {
+              "gas": "off"
+            },
+            "text": "The burners will not light, and the kettle on the stove has gone cold."
+          },
+          {
+            "id": "u3_water_none",
+            "when": {
+              "water_pressure": "none"
+            },
+            "text": "The tap gives a cough of air and nothing more."
+          }
+        ],
         "look_closer": [
           {
             "text": "Gallon jugs of water stand along the counter, each marked with a day number.",
@@ -2284,6 +2363,7 @@
         "walk_order": 14,
         "scene_feature": "A back bedroom with a neatly made single bed, a wall of church programs and a window opening onto an iron fire escape.",
         "read_aloud": "A small back bedroom with a neatly made single bed and a wall of church programs in plastic sleeves. A nightstand holds a Bible with a bulletin as a bookmark, a flashlight and a pair of reading glasses. The window is propped half open on an iron fire escape, its ladder rusted down toward a roof of tar and gravel, and past that a yard and an alley. The room smells of lavender and dust. The curtain moves in the draft, and the iron landing outside ticks as it cools in the sun.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The fire escape ladder sits rusted in the down position outside the window.",
@@ -2355,7 +2435,102 @@
           ]
         }
       }
-    ]
+    ],
+    "site_variants": [],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_150",
+      "cell": "c1747_724",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "n/a",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [
+        [
+          376,
+          "street_lamps",
+          "partial"
+        ]
+      ],
+      "backup": null,
+      "site_variants": [],
+      "lights": {
+        "B1": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "B2": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "Y0": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "G1": {
+          "state": "off",
+          "source": "override file"
+        },
+        "G2": {
+          "state": "off",
+          "source": "default: site-default-off"
+        },
+        "G3": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "G4": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "G5": {
+          "state": "off",
+          "source": "default: site-default-off"
+        },
+        "Y1": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "Y2": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "U1": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "U2": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "U3": {
+          "state": "on",
+          "source": "override file"
+        },
+        "U4": {
+          "state": "off",
+          "source": "default: off-pattern"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
   },
   "background": {
     "layout_source": "file",

@@ -1,0 +1,1595 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-11T17:20:51+00:00",
+  "site_id": "poi_180",
+  "title": "I-83 Jones Falls Expressway jam short of the Beltway (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_180",
+    "title": "I-83 Jones Falls Expressway jam short of the Beltway (interior)",
+    "zones": [
+      {
+        "id": "MJ",
+        "name": "Middle of the jam, northbound lanes",
+        "scene_feature": "Four lanes of stopped cars in a wooded valley, doors open, luggage on the asphalt, a creek running beside the road.",
+        "layout": {
+          "x": 775,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam180_mj_charger",
+            "player_text": "A phone charger with a car adapter is plugged into a dashboard socket and wrapped around a gear stick.",
+            "gm_note": "Key hook: a car charger. Roll d6 per car; a live battery on 1-2. One live car charges a phone to about 40 percent in half an hour."
+          },
+          {
+            "id": "jam180_mj_lead",
+            "player_text": "A dog's lead trails from a car door handle, its collar empty and buckled.",
+            "gm_note": "Colour. The dog got loose and joined the feral pack in the trees (see complications)."
+          },
+          {
+            "id": "jam180_mj_creek",
+            "player_text": "A brown creek runs beside the lanes, and someone has set a bucket on a rope down the bank to draw water.",
+            "gm_note": "Creek water: not potable without boiling or tablets (Survive check to find a clean pool)."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "phone charger and car adapter (in dashboards and door pockets)",
+            "qty": 4,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "gasoline, a quarter tank in a stalled sedan (through the fuel flap; needs a hose and a can)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Entrance zone. The valley doubles noise: a single step of noise for anything above Quiet.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "Heat, flies and the smell of twelve days. A shut door that has stood since Day 2 releases a wave of stench when opened.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Opening a shut car door is Quiet to Noticeable.",
+            "avoidance": "Work upwind; hold a cloth over the face; leave the shut ones."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "OE",
+        "name": "Road bridge and wooded embankment",
+        "scene_feature": "A short concrete bridge over the lanes and a wooded embankment above the valley, looking down the green tunnel of the road.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam180_oe_view",
+            "player_text": "The valley road runs both ways in green shade; far ahead a fence and floodlight masts show white through the branches.",
+            "gm_note": "A long view; the soldiers cannot see the embankment from the fence through the trees."
+          },
+          {
+            "id": "jam180_oe_stool",
+            "player_text": "A camp stool, a Bible with a ribbon marker, and a battery lantern sit on the embankment beside a dark suit jacket folded on a rock.",
+            "gm_note": "Deacon Amos Tilghman's place. He sits above the church van and keeps watch."
+          },
+          {
+            "id": "jam180_oe_dronebase",
+            "player_text": "A black cable runs from the fence far ahead to a drone above the trees; it turns slowly but cannot see the embankment.",
+            "gm_note": "Ring 1 drone: sees the open lanes and the deck but not the embankment under the trees."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "rechargeable lantern (on the camp stool, half charged)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Overpass: the view. Deacon Amos Tilghman shelters here.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The deck is open ground under the drone: a figure on it is seen from the fence.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "More than a few minutes on the deck draws the spotlight; a truck follows in 10-20 minutes.",
+            "avoidance": "Use the embankment under the trees."
+          }
+        ],
+        "npcs": [
+          {
+            "id": "jam180_amos_tilghman",
+            "name": "Amos Tilghman",
+            "age": 71,
+            "job": "church deacon and choir driver",
+            "want": "To bury the children from the van before the weather turns; he asks for help with spades and a place",
+            "fear": "That the children will rise; his own part in what happened",
+            "true_fact": "He taped the horn and shut the van on Day 3. He knows the lanes better than anyone: where the water is and where the dogs are.",
+            "mistaken_belief": "He thinks prayer has held the doors shut and that the children are sleeping.",
+            "reason_to_cooperate": "He will share water, a lantern and the dogs' den location if the party will help dig, or promises to keep the van shut.",
+            "gm_notes": "Gentle, formal, never raises his voice. Calls everyone by title. Will not leave the van's watch."
+          }
+        ],
+        "exits": []
+      },
+      {
+        "id": "UND",
+        "name": "Underpass shade",
+        "scene_feature": "A road bridge throws a cold black shade over the lanes; blankets and a tarp are strung between cars, and nothing stirs in the dark.",
+        "layout": {
+          "x": 295,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam180_und_sign",
+            "player_text": "A hand-lettered sign leans on the pier: THE LORD IS OUR REFUGE. Beneath it a row of folded blankets lies in the shade.",
+            "gm_note": "Telegraph for the group of six. Do not describe them moving."
+          },
+          {
+            "id": "jam180_und_books",
+            "player_text": "A stack of hymn books sits on a crate, the top one open at a page marked with a ribbon.",
+            "gm_note": "Colour. The group is from the church whose van is in KV."
+          },
+          {
+            "id": "jam180_und_lamp",
+            "player_text": "A rechargeable lantern lies on a blanket, and its small panel shows a green charge light.",
+            "gm_note": "A working lantern with a USB port; charges a phone to about 50 percent. Take it by reaching in: Quiet."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "rechargeable lantern with a USB port (on a blanket in the shade)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "first-aid kit and a box of bandages (tin kit on a crate)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Dormant group under the bridge.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "A camp of the still: six shapes under blankets. A dropped hymn book is Noticeable; Loud wakes the group.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Noise under the deck: Noticeable; a shout wakes the group.",
+            "avoidance": "Reach and lift; do not walk through."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "QH",
+        "name": "Queue head at the fence",
+        "scene_feature": "The first cars stop at a grey fence of chain-link and trucks across the lanes, floodlight masts above, soldiers beyond, the trees cut back in a raw strip.",
+        "layout": {
+          "x": 535,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam180_qh_drawings",
+            "player_text": "Children's drawings are taped inside a windscreen: a house, a sun and a stick-figure family, 'WE ARE HERE'.",
+            "gm_note": "Day 2 afternoon, to attract the soldiers. Colour; no one is in the car."
+          },
+          {
+            "id": "jam180_qh_stumps",
+            "player_text": "The felled trees are stacked against the wire in a rough fan and the stumps are pale and fresh.",
+            "gm_note": "The cutting of the strip began Day 3: the first step of the clearance."
+          },
+          {
+            "id": "jam180_qh_stripe",
+            "player_text": "A stripe of orange paint crosses all four lanes twenty paces short of the fence.",
+            "gm_note": "Tier 1 (spotlight, two warnings) for anyone past it; lethal only for a person running the last strip."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bottled water in a ruined cooler (under a front bumper, sealed)",
+            "qty": 2,
+            "unit": "potable person-day",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Queue head; inside the 300 m clearance strip.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The soldiers watch the strip. A party in the open draws the spotlight and the loudspeaker; a person who goes at the barrier is shot.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Any figure past the orange stripe is Tier 1 within a minute.",
+            "avoidance": "Stay behind the first car; do not stand up in the open."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "PC",
+        "name": "Packed cars under the trees",
+        "scene_feature": "A tight block of sedans, a pickup and a minivan under overhanging trees, doors shut, glass fogged brown, upright shapes in the seats.",
+        "layout": {
+          "x": 1015,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam180_pc_visor",
+            "player_text": "A sun visor is folded down in a pickup, and a face-shaped shadow sits behind the wheel.",
+            "gm_note": "Telegraph for the dormant group: not alive, not moving. The disturbance is a door or glass."
+          },
+          {
+            "id": "jam180_pc_hazards",
+            "player_text": "A minivan's hazard lights flicker once, weakly, in the shade, and stop.",
+            "gm_note": "A battery just alive; this car can charge a phone (a live battery). Opening the door is the disturbance."
+          },
+          {
+            "id": "jam180_pc_glove",
+            "player_text": "A glove box stands open on a charger cable, a tin of mints and a road atlas.",
+            "gm_note": "A usable charger; reaching in past a seated shape is a Sneak check."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "phone charger and car adapter (in a minivan's centre console and a glove box)",
+            "qty": 2,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Dormant group in shut vehicles.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "Shut cars with figures inside: opening a door or striking the glass is a disturbance for the block.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Door pulled: Noticeable; glass broken: Loud; alarm or horn: Extreme.",
+            "avoidance": "Leave them shut; use the open lane."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "RS",
+        "name": "Ramp and shoulder along the creek",
+        "scene_feature": "A ramp to the valley rim and the breakdown shoulder along the creek, a litter of camp chairs, towels and an overturned cooler.",
+        "layout": {
+          "x": 1255,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam180_rs_tally",
+            "player_text": "Marker lines on the guard rail record the days and a falling count of names: 14, 11, 9, 5, and then no count.",
+            "gm_note": "A party that camped here and lost people nightly after the wave reached the lanes. Tone; no one remains."
+          },
+          {
+            "id": "jam180_rs_cooler",
+            "player_text": "An overturned cooler spills bottles of water, sealed, and a bag of crackers across the mud.",
+            "gm_note": "Water and food: 4 person-days of water, 2 of crackers."
+          },
+          {
+            "id": "jam180_rs_creek",
+            "player_text": "A rope runs from the rail down to a bucket in the creek, still tied.",
+            "gm_note": "Creek water needs boiling or tablets."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bottled water and crackers (from the overturned cooler)",
+            "qty": 4,
+            "unit": "potable person-day",
+            "provisional": true
+          },
+          {
+            "item": "camp stove and a lighter (in a milk crate by the fire pit)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Ramp and creek shoulder; the creek masks noise.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The creek bank is steep and slick; a fall into the creek is Noticeable and soaks gear.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "A slip on the bank: Noticeable splash.",
+            "avoidance": "Use the shoulder; test the mud before stepping."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "KV",
+        "name": "Church van",
+        "scene_feature": "A white fifteen-seat church van with a painted cross, the sliding door shut, the glass dark; a choir's music stands are tied on the roof rack.",
+        "layout": {
+          "x": 1495,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam180_kv_note",
+            "player_text": "A folded note under a wiper reads, in careful capitals, 'DO NOT OPEN. WE ARE NOT SICK. PLEASE PRAY.'",
+            "gm_note": "Written by Deacon Tilghman on Day 3. The choir were bitten in the camp; he shut them in."
+          },
+          {
+            "id": "jam180_kv_horn",
+            "player_text": "The horn button is taped over with black electrical tape, and a hand-written 'NO' is on the tape.",
+            "gm_note": "He taped the horn so no one would blow it. A horn is Extreme."
+          },
+          {
+            "id": "jam180_kv_robes",
+            "player_text": "A box of choir robes and a tray of paper cups and a thermos sit on the roof rack under a tarp.",
+            "gm_note": "The thermos holds old tea; the cups are sealed. Colour and a little food: robes can be used as cloth."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bottled water and snacks for a trip (in a cooler in the front seat, past the glass)",
+            "qty": 3,
+            "unit": "potable person-day",
+            "provisional": true
+          },
+          {
+            "item": "tool kit and a jack (under the van's rear seat)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The vehicle that matters. Dark interior; dormant group.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The van holds five dormant, seated in rows. The note is a warning. Opening the door or touching the glass is the disturbance.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Door opened: Loud; horn: Extreme.",
+            "avoidance": "Leave it shut; read the note and go."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "MJ",
+        "QH"
+      ],
+      [
+        "MJ",
+        "PC"
+      ],
+      [
+        "MJ",
+        "RS"
+      ],
+      [
+        "MJ",
+        "KV"
+      ],
+      [
+        "MJ",
+        "UND"
+      ],
+      [
+        "MJ",
+        "OE"
+      ],
+      [
+        "UND",
+        "OE"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_180",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_180",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-11T17:20:51+00:00",
+    "site_id": "poi_180",
+    "title": "I-83 Jones Falls Expressway jam short of the Beltway (interior)",
+    "zones": [
+      {
+        "id": "MJ",
+        "name": "Middle of the jam, northbound lanes",
+        "walk_order": 1,
+        "scene_feature": "Four lanes of stopped cars in a wooded valley, doors open, luggage on the asphalt, a creek running beside the road.",
+        "read_aloud": "The northbound lanes fill the narrow floor of the valley, wall to wall, stopped nose to tail. Trees lean over the guard rails and the road lies in green shade, dotted with sun. The creek runs fast and brown beside the lanes, too loud for the silence. Most of the doors stand open. A bicycle lies across a bonnet, a laundry basket of clothes has tipped on the asphalt, and a dog leash trails from a door handle. The smell is thick, sweet and warm, and flies hang in the shafts of sun in swarms. Far ahead through the leaves, a white mast and a floodlight burn, and a faint recorded voice carries down the valley.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A phone charger with a car adapter is plugged into a dashboard socket and wrapped around a gear stick.",
+            "discoverable": {
+              "id": "jam180_mj_charger",
+              "player_text": "A phone charger with a car adapter is plugged into a dashboard socket and wrapped around a gear stick.",
+              "gm_note": "Key hook: a car charger. Roll d6 per car; a live battery on 1-2. One live car charges a phone to about 40 percent in half an hour."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A dog's lead trails from a car door handle, its collar empty and buckled.",
+            "discoverable": {
+              "id": "jam180_mj_lead",
+              "player_text": "A dog's lead trails from a car door handle, its collar empty and buckled.",
+              "gm_note": "Colour. The dog got loose and joined the feral pack in the trees (see complications)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A brown creek runs beside the lanes, and someone has set a bucket on a rope down the bank to draw water.",
+            "discoverable": {
+              "id": "jam180_mj_creek",
+              "player_text": "A brown creek runs beside the lanes, and someone has set a bucket on a rope down the bank to draw water.",
+              "gm_note": "Creek water: not potable without boiling or tablets (Survive check to find a clean pool)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Phone charger and car adapter (in dashboards and door pockets).",
+            "discoverable": null,
+            "item": {
+              "id": 590,
+              "name": "phone charger and car adapter (in dashboards and door pockets)",
+              "qty": 4,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Gasoline, a quarter tank in a stalled sedan (through the fuel flap; needs a hose and a can).",
+            "discoverable": null,
+            "item": {
+              "id": 591,
+              "name": "gasoline, a quarter tank in a stalled sedan (through the fuel flap; needs a hose and a can)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "QH",
+            "zone": "Queue head at the fence",
+            "text": "A faint recorded voice, carried down the valley."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "KV",
+            "zone": "Church van",
+            "text": "To the church van"
+          },
+          {
+            "zone_id": "OE",
+            "zone": "Road bridge and wooded embankment",
+            "text": "Up the slope to the overpass"
+          },
+          {
+            "zone_id": "PC",
+            "zone": "Packed cars under the trees",
+            "text": "Into the packed block of cars"
+          },
+          {
+            "zone_id": "QH",
+            "zone": "Queue head at the fence",
+            "text": "Lanes ahead toward the fence"
+          },
+          {
+            "zone_id": "RS",
+            "zone": "Ramp and shoulder along the creek",
+            "text": "Onto the ramp and shoulder"
+          },
+          {
+            "zone_id": "UND",
+            "zone": "Underpass shade",
+            "text": "Under the bridge"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: stepping between cars.",
+            "Noticeable: a horn or a door slam; carries to PC and KV and echoes off the valley walls.",
+            "Loud: glass breaking or an engine; reaches UND. The valley doubles every sound.",
+            "Extreme: a gunshot; a truck leaves the fence in about 10-20 minutes."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The valley walls reflect sound: add one step of noise for anything above Quiet when the party is in the open lanes.",
+            "About 1,700 vehicles queued here at noon on Day 2; the lanes stopped about 12:40."
+          ],
+          "complication": "A deer steps out of the trees onto the lanes, looks at the cars, and bolts; branches crack for a long time after it.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "KV",
+              "zone": "Church van",
+              "min_level": "loud",
+              "note": "A shot or breaking glass carries to the van"
+            },
+            {
+              "zone_id": "PC",
+              "zone": "Packed cars under the trees",
+              "min_level": "noticeable",
+              "note": "A door or a horn in the middle of the jam carries to the packed block under the trees"
+            },
+            {
+              "zone_id": "UND",
+              "zone": "Underpass shade",
+              "min_level": "loud",
+              "note": "A shout or a shot in the open lanes carries into the shade under the bridge"
+            }
+          ],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 590,
+              "name": "phone charger and car adapter (in dashboards and door pockets)",
+              "qty": 4,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 591,
+              "name": "gasoline, a quarter tank in a stalled sedan (through the fuel flap; needs a hose and a can)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "QH",
+        "name": "Queue head at the fence",
+        "walk_order": 2,
+        "scene_feature": "The first cars stop at a grey fence of chain-link and trucks across the lanes, floodlight masts above, soldiers beyond, the trees cut back in a raw strip.",
+        "read_aloud": "The lanes run out at a raw strip where the trees have been cut. Across it, a fence of chain-link panels on concrete feet, a pair of dump trucks, and wire coiled along the top. Floodlight masts on trailers burn in the daylight and a drone hangs high on a cable, humming. Soldiers in tan move along the inside, rifles slung. A recorded woman speaks from a pole: area restricted, return to your shelter, help is being arranged, first in English, then in Spanish. Fresh stumps stand in the cleared ground, and some of the felled trees are piled against the wire. The first row of cars is crowded with shoes, bags and children's drawings taped inside the windscreens.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "Children's drawings are taped inside a windscreen: a house, a sun and a stick-figure family, 'WE ARE HERE'.",
+            "discoverable": {
+              "id": "jam180_qh_drawings",
+              "player_text": "Children's drawings are taped inside a windscreen: a house, a sun and a stick-figure family, 'WE ARE HERE'.",
+              "gm_note": "Day 2 afternoon, to attract the soldiers. Colour; no one is in the car."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The felled trees are stacked against the wire in a rough fan and the stumps are pale and fresh.",
+            "discoverable": {
+              "id": "jam180_qh_stumps",
+              "player_text": "The felled trees are stacked against the wire in a rough fan and the stumps are pale and fresh.",
+              "gm_note": "The cutting of the strip began Day 3: the first step of the clearance."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A stripe of orange paint crosses all four lanes twenty paces short of the fence.",
+            "discoverable": {
+              "id": "jam180_qh_stripe",
+              "player_text": "A stripe of orange paint crosses all four lanes twenty paces short of the fence.",
+              "gm_note": "Tier 1 (spotlight, two warnings) for anyone past it; lethal only for a person running the last strip."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bottled water in a ruined cooler (under a front bumper, sealed).",
+            "discoverable": null,
+            "item": {
+              "id": 595,
+              "name": "bottled water in a ruined cooler (under a front bumper, sealed)",
+              "qty": 2,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound lanes",
+            "text": "The creek and the buzz of flies from the lanes behind."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound lanes",
+            "text": "Lanes back to the middle"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Masked by generators: Quiet to Noticeable; not masked: light and movement.",
+            "Loud: the soldiers answer in tiers."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day 14 canon: improvised fencing, trailer floodlights, tiered ROE, stationary drones, loudspeaker loop.",
+            "Days 21-28: the cars here are bulldozed and the trees cut back to hundreds of metres (GM ruling; the decay model does not clear this cell)."
+          ],
+          "complication": "The recorded voice repeats the same sentence twice, hiccups, and starts over from the beginning in Spanish.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 595,
+              "name": "bottled water in a ruined cooler (under a front bumper, sealed)",
+              "qty": 2,
+              "unit": "potable person-day",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "PC",
+        "name": "Packed cars under the trees",
+        "walk_order": 3,
+        "scene_feature": "A tight block of sedans, a pickup and a minivan under overhanging trees, doors shut, glass fogged brown, upright shapes in the seats.",
+        "read_aloud": "Under the overhanging trees the cars stand packed so tight their mirrors touch. These doors are shut. Leaf-light moves across the roofs, and the glass is fogged brown on the inside; behind it you can see shapes sitting upright, still against the headrests. A hand rests flat on a rear window. A visor is folded down on a face-shaped shadow. Pollen and dead leaves have settled on the roofs and nothing has moved them. The air under the trees is cool and wrong. Birds are silent here, though loud in the valley beyond. A car's hazard lights flick once, dim, and stop.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A sun visor is folded down in a pickup, and a face-shaped shadow sits behind the wheel.",
+            "discoverable": {
+              "id": "jam180_pc_visor",
+              "player_text": "A sun visor is folded down in a pickup, and a face-shaped shadow sits behind the wheel.",
+              "gm_note": "Telegraph for the dormant group: not alive, not moving. The disturbance is a door or glass."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A minivan's hazard lights flicker once, weakly, in the shade, and stop.",
+            "discoverable": {
+              "id": "jam180_pc_hazards",
+              "player_text": "A minivan's hazard lights flicker once, weakly, in the shade, and stop.",
+              "gm_note": "A battery just alive; this car can charge a phone (a live battery). Opening the door is the disturbance."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A glove box stands open on a charger cable, a tin of mints and a road atlas.",
+            "discoverable": {
+              "id": "jam180_pc_glove",
+              "player_text": "A glove box stands open on a charger cable, a tin of mints and a road atlas.",
+              "gm_note": "A usable charger; reaching in past a seated shape is a Sneak check."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Phone charger and car adapter (in a minivan's centre console and a glove box).",
+            "discoverable": null,
+            "item": {
+              "id": 596,
+              "name": "phone charger and car adapter (in a minivan's centre console and a glove box)",
+              "qty": 2,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound lanes",
+            "text": "A bird's call from far up the valley, then silence."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound lanes",
+            "text": "Back out to the open lane"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_180_PC_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 4,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Four in three shut vehicles (two in a pickup, one in a minivan, one in a sedan) under the trees",
+              "wake": [
+                {
+                  "from": "PC",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "MJ",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "earshot"
+                },
+                {
+                  "from": "MJ",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Noticeable: a door pulled; Loud: glass breaking; the block wakes together."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Four dormant in three shut vehicles: two in the pickup, one in the minivan, one in a sedan; they stayed with their cars past Day 3.",
+            "The trees keep the light off the glass."
+          ],
+          "complication": "A branch cracks overhead and drops a shower of leaves onto the roofs with a patter.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "MJ",
+              "zone": "Middle of the jam, northbound lanes",
+              "min_level": "noticeable",
+              "note": "A door or a horn in the middle of the jam carries to the packed block under the trees"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 596,
+              "name": "phone charger and car adapter (in a minivan's centre console and a glove box)",
+              "qty": 2,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "RS",
+        "name": "Ramp and shoulder along the creek",
+        "walk_order": 4,
+        "scene_feature": "A ramp to the valley rim and the breakdown shoulder along the creek, a litter of camp chairs, towels and an overturned cooler.",
+        "read_aloud": "A ramp climbs the valley wall to the right, choked with cars. The shoulder along the creek is where people camped: camp chairs, wet towels strung on the guard rail, an overturned cooler, a rusting grill, a rope knotted to a pail in the water. The creek runs fast and brown, loud over rocks. The smell of smoke and damp ash hangs over a fire pit of blackened cans. Someone has written on the rail with a marker: DAY 3, 14 OF US. And below it, Day 4, 11 of us. Day 5. No number. A line of footprints in the mud leads up the bank into the trees.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "Marker lines on the guard rail record the days and a falling count of names: 14, 11, 9, 5, and then no count.",
+            "discoverable": {
+              "id": "jam180_rs_tally",
+              "player_text": "Marker lines on the guard rail record the days and a falling count of names: 14, 11, 9, 5, and then no count.",
+              "gm_note": "A party that camped here and lost people nightly after the wave reached the lanes. Tone; no one remains."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "An overturned cooler spills bottles of water, sealed, and a bag of crackers across the mud.",
+            "discoverable": {
+              "id": "jam180_rs_cooler",
+              "player_text": "An overturned cooler spills bottles of water, sealed, and a bag of crackers across the mud.",
+              "gm_note": "Water and food: 4 person-days of water, 2 of crackers."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A rope runs from the rail down to a bucket in the creek, still tied.",
+            "discoverable": {
+              "id": "jam180_rs_creek",
+              "player_text": "A rope runs from the rail down to a bucket in the creek, still tied.",
+              "gm_note": "Creek water needs boiling or tablets."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bottled water and crackers (from the overturned cooler).",
+            "discoverable": null,
+            "item": {
+              "id": 597,
+              "name": "bottled water and crackers (from the overturned cooler)",
+              "qty": 4,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Camp stove and a lighter (in a milk crate by the fire pit).",
+            "discoverable": null,
+            "item": {
+              "id": 598,
+              "name": "camp stove and a lighter (in a milk crate by the fire pit)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound lanes",
+            "text": "The loud creek drowns the rest."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound lanes",
+            "text": "Back down to the lanes"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The creek masks Quiet noise on the shoulder (one step down)."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The way back to the surface roads and the best quiet exit: the creek masks footsteps.",
+            "Feral dogs have a den in the trees above the ramp."
+          ],
+          "complication": "A bark echoes down the ramp from the trees, then another from the other side; the dogs are circling.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 597,
+              "name": "bottled water and crackers (from the overturned cooler)",
+              "qty": 4,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            {
+              "id": 598,
+              "name": "camp stove and a lighter (in a milk crate by the fire pit)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "UND",
+        "name": "Underpass shade",
+        "walk_order": 5,
+        "scene_feature": "A road bridge throws a cold black shade over the lanes; blankets and a tarp are strung between cars, and nothing stirs in the dark.",
+        "read_aloud": "A county road crosses over the expressway on a short concrete bridge, and under it the lanes lie in a black cold shade, smelling of damp stone and rot. A tarp is strung between car mirrors and a bridge pier. Blankets lie in rows. A camp stove, a pot, hymn books in a pile. A sign in hand lettering is propped against a pier and quotes a psalm: GOD IS OUR REFUGE. The light does not reach the back among the piers. The blankets are humped as though people sleep under them, very still. A hymn book falls open in the draught and turns a page, then another. Nobody answers when you speak.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A hand-lettered sign leans on the pier: THE LORD IS OUR REFUGE. Beneath it a row of folded blankets lies in the shade.",
+            "discoverable": {
+              "id": "jam180_und_sign",
+              "player_text": "A hand-lettered sign leans on the pier: THE LORD IS OUR REFUGE. Beneath it a row of folded blankets lies in the shade.",
+              "gm_note": "Telegraph for the group of six. Do not describe them moving."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A stack of hymn books sits on a crate, the top one open at a page marked with a ribbon.",
+            "discoverable": {
+              "id": "jam180_und_books",
+              "player_text": "A stack of hymn books sits on a crate, the top one open at a page marked with a ribbon.",
+              "gm_note": "Colour. The group is from the church whose van is in KV."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A rechargeable lantern lies on a blanket, and its small panel shows a green charge light.",
+            "discoverable": {
+              "id": "jam180_und_lamp",
+              "player_text": "A rechargeable lantern lies on a blanket, and its small panel shows a green charge light.",
+              "gm_note": "A working lantern with a USB port; charges a phone to about 50 percent. Take it by reaching in: Quiet."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Rechargeable lantern with a USB port (on a blanket in the shade).",
+            "discoverable": null,
+            "item": {
+              "id": 593,
+              "name": "rechargeable lantern with a USB port (on a blanket in the shade)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "First-aid kit and a box of bandages (tin kit on a crate).",
+            "discoverable": null,
+            "item": {
+              "id": 594,
+              "name": "first-aid kit and a box of bandages (tin kit on a crate)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound lanes",
+            "text": "The loud creek, and a branch cracking far off."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound lanes",
+            "text": "Out to the open lanes"
+          },
+          {
+            "zone_id": "OE",
+            "zone": "Road bridge and wooded embankment",
+            "text": "Slope beside the pier"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_180_UND_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 6,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Six in the camp of blankets under the bridge, choir members who held out until Day 4",
+              "wake": [
+                {
+                  "from": "UND",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "MJ",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "MJ",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "OE",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Noticeable: gravel, a dropped book; Loud: a shout or a tarp torn; the group wakes together."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Six dormant: choir members from the church van who made the camp on Day 2 afternoon and sang until Day 4.",
+            "The lantern is the best find; it is on a blanket beside a sleeper."
+          ],
+          "complication": "A page of a hymn book turns again in the draught; for a moment the whole row of blankets seems to settle.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "OE",
+              "zone": "Road bridge and wooded embankment",
+              "min_level": "noticeable",
+              "note": "Noise under the bridge deck rings up the abutment slope"
+            }
+          ],
+          "earshot_in": [
+            {
+              "zone_id": "MJ",
+              "zone": "Middle of the jam, northbound lanes",
+              "min_level": "loud",
+              "note": "A shout or a shot in the open lanes carries into the shade under the bridge"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 593,
+              "name": "rechargeable lantern with a USB port (on a blanket in the shade)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 594,
+              "name": "first-aid kit and a box of bandages (tin kit on a crate)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "OE",
+        "name": "Road bridge and wooded embankment",
+        "walk_order": 6,
+        "scene_feature": "A short concrete bridge over the lanes and a wooded embankment above the valley, looking down the green tunnel of the road.",
+        "read_aloud": "From the middle of the bridge you can look both ways down the valley. The jam lies below you as a flat glitter between the trees, a mile of cars in the green, running to the curve behind. Ahead, through the branches, the fence and its masts are small and white. The creek is loud under the bridge. On the wooded embankment beside the deck, in a patch of sun, a heavy older man in a dark suit sits on a folding stool, a Bible open on his knee, as though in a pew. He has seen you, and he does not hurry to rise. His shoes are polished.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "The valley road runs both ways in green shade; far ahead a fence and floodlight masts show white through the branches.",
+            "discoverable": {
+              "id": "jam180_oe_view",
+              "player_text": "The valley road runs both ways in green shade; far ahead a fence and floodlight masts show white through the branches.",
+              "gm_note": "A long view; the soldiers cannot see the embankment from the fence through the trees."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A camp stool, a Bible with a ribbon marker, and a battery lantern sit on the embankment beside a dark suit jacket folded on a rock.",
+            "discoverable": {
+              "id": "jam180_oe_stool",
+              "player_text": "A camp stool, a Bible with a ribbon marker, and a battery lantern sit on the embankment beside a dark suit jacket folded on a rock.",
+              "gm_note": "Deacon Amos Tilghman's place. He sits above the church van and keeps watch."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A black cable runs from the fence far ahead to a drone above the trees; it turns slowly but cannot see the embankment.",
+            "discoverable": {
+              "id": "jam180_oe_dronebase",
+              "player_text": "A black cable runs from the fence far ahead to a drone above the trees; it turns slowly but cannot see the embankment.",
+              "gm_note": "Ring 1 drone: sees the open lanes and the deck but not the embankment under the trees."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Rechargeable lantern (on the camp stool, half charged).",
+            "discoverable": null,
+            "item": {
+              "id": 592,
+              "name": "rechargeable lantern (on the camp stool, half charged)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "UND",
+            "zone": "Underpass shade",
+            "text": "A hymn page turning in the dark."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound lanes",
+            "text": "Down the slope to the lanes"
+          },
+          {
+            "zone_id": "UND",
+            "zone": "Underpass shade",
+            "text": "Slope down by the pier"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "The creek masks Quiet noise; Noticeable noise carries to the soldiers only along the open lanes."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": {
+            "id": "jam180_amos_tilghman",
+            "name": "Amos Tilghman",
+            "age": 71,
+            "job": "church deacon and choir driver"
+          },
+          "notes": [
+            "Sightline zone. Deacon Amos Tilghman sits above the van; see People.",
+            "The embankment is the best hiding place on the site: the trees hide it from the drone."
+          ],
+          "complication": "The old man stands slowly, closes his Bible and says, as if to a late arrival, 'You'll want to keep off the road after four.'",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "UND",
+              "zone": "Underpass shade",
+              "min_level": "noticeable",
+              "note": "Noise under the bridge deck rings up the abutment slope"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 592,
+              "name": "rechargeable lantern (on the camp stool, half charged)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "KV",
+        "name": "Church van",
+        "walk_order": 7,
+        "scene_feature": "A white fifteen-seat church van with a painted cross, the sliding door shut, the glass dark; a choir's music stands are tied on the roof rack.",
+        "read_aloud": "A white fifteen-seat van stands among the cars, a painted cross on its flank and the words MOUNT CALVARY YOUTH CHOIR in blue. Music stands and a box of robes are tied to the roof rack. The sliding door is shut and the glass is black with the grime of twelve days. A bumper sticker reads HONK IF YOU LOVE JESUS, and the horn is taped over. Something is pinned to the windscreen under a wiper: a folded handwritten note. In the van's back seats, rows of small shapes sit upright, perfectly still, as if listening to a sermon. The tailgate carries a child's sandal.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A folded note under a wiper reads, in careful capitals, 'DO NOT OPEN. WE ARE NOT SICK. PLEASE PRAY.'",
+            "discoverable": {
+              "id": "jam180_kv_note",
+              "player_text": "A folded note under a wiper reads, in careful capitals, 'DO NOT OPEN. WE ARE NOT SICK. PLEASE PRAY.'",
+              "gm_note": "Written by Deacon Tilghman on Day 3. The choir were bitten in the camp; he shut them in."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The horn button is taped over with black electrical tape, and a hand-written 'NO' is on the tape.",
+            "discoverable": {
+              "id": "jam180_kv_horn",
+              "player_text": "The horn button is taped over with black electrical tape, and a hand-written 'NO' is on the tape.",
+              "gm_note": "He taped the horn so no one would blow it. A horn is Extreme."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A box of choir robes and a tray of paper cups and a thermos sit on the roof rack under a tarp.",
+            "discoverable": {
+              "id": "jam180_kv_robes",
+              "player_text": "A box of choir robes and a tray of paper cups and a thermos sit on the roof rack under a tarp.",
+              "gm_note": "The thermos holds old tea; the cups are sealed. Colour and a little food: robes can be used as cloth."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bottled water and snacks for a trip (in a cooler in the front seat, past the glass).",
+            "discoverable": null,
+            "item": {
+              "id": 599,
+              "name": "bottled water and snacks for a trip (in a cooler in the front seat, past the glass)",
+              "qty": 3,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Tool kit and a jack (under the van's rear seat).",
+            "discoverable": null,
+            "item": {
+              "id": 600,
+              "name": "tool kit and a jack (under the van's rear seat)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound lanes",
+            "text": "A faint hymn on a failing radio battery."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound lanes",
+            "text": "Out to the open lanes"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_180_KV_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 5,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Five in the shut church van, children of the choir",
+              "wake": [
+                {
+                  "from": "KV",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "MJ",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "MJ",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Loud: sliding the door; the group wakes together. Extreme: the horn."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Five dormant: the youth choir's members. Deacon Tilghman tends the van and will ask the party not to open it.",
+            "The cooler holds water; it sits within reach through the front window if the glass is broken (Loud)."
+          ],
+          "complication": "A choir note from the radio inside the van sounds once, thin and sweet, then stops; the dashboard light blinks out.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "MJ",
+              "zone": "Middle of the jam, northbound lanes",
+              "min_level": "loud",
+              "note": "A shot or breaking glass carries to the van"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 599,
+              "name": "bottled water and snacks for a trip (in a cooler in the front seat, past the glass)",
+              "qty": 3,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            {
+              "id": 600,
+              "name": "tool kit and a jack (under the van's rear seat)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      }
+    ],
+    "site_variants": [
+      {
+        "id": "lamps_night",
+        "when": {
+          "time": "night",
+          "street_lamps": [
+            "lit",
+            "partial"
+          ]
+        },
+        "text": "Night. Where the tall lamps still burn along the valley road, their orange light sits in the wet leaves, and the floodlights at the fence make a hard white wall."
+      },
+      {
+        "id": "lamps_dark",
+        "when": {
+          "street_lamps": "dark"
+        },
+        "text": "The lamps along the road are dark. The valley is black, the fence floodlights small and far, and the creek is loud in the silence."
+      }
+    ],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_180",
+      "cell": "c1716_773",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "n/a",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [
+        [
+          217,
+          "street_lamps",
+          "partial"
+        ],
+        [
+          356,
+          "street_lamps",
+          "dark"
+        ],
+        [
+          406,
+          "cell_score",
+          "3"
+        ]
+      ],
+      "backup": null,
+      "site_variants": [
+        {
+          "id": "lamps_night",
+          "when": {
+            "time": "night",
+            "street_lamps": [
+              "lit",
+              "partial"
+            ]
+          },
+          "text": "Night. Where the tall lamps still burn along the valley road, their orange light sits in the wet leaves, and the floodlights at the fence make a hard white wall."
+        },
+        {
+          "id": "lamps_dark",
+          "when": {
+            "street_lamps": "dark"
+          },
+          "text": "The lamps along the road are dark. The valley is black, the fence floodlights small and far, and the creek is loud in the silence."
+        }
+      ],
+      "lights": {
+        "MJ": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "OE": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "UND": {
+          "state": "off",
+          "source": "override file"
+        },
+        "QH": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "PC": {
+          "state": "off",
+          "source": "override file"
+        },
+        "RS": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "KV": {
+          "state": "off",
+          "source": "override file"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Jammed lanes",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "OE",
+          "UND",
+          "QH",
+          "MJ",
+          "PC",
+          "RS",
+          "KV"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

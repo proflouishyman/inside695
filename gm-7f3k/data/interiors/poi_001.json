@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-11T15:53:56+00:00",
+  "generated_at": "2026-12-11T17:20:51+00:00",
   "site_id": "poi_001",
   "title": "Johns Hopkins Hospital",
   "site": {
@@ -483,7 +483,7 @@
       {
         "id": "G",
         "name": "Nelson corridor",
-        "scene_feature": "A long patient-floor corridor of closed doors under emergency lighting; at the far end a window frames the Billings dome; a stairwell door propped open by a laundry cart, a still figure slumped on the landing beyond it; a red case on the wall holds a fire axe.",
+        "scene_feature": "A long patient-floor corridor of closed doors with its ceiling lights off; at the far end a window frames the Billings dome; a stairwell door propped open by a laundry cart, a still figure slumped on the landing beyond it; a red case on the wall holds a fire axe.",
         "layout": {
           "x": 1260,
           "y": 440,
@@ -1610,7 +1610,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-11T15:53:56+00:00",
+    "generated_at": "2026-12-11T17:20:51+00:00",
     "site_id": "poi_001",
     "title": "Johns Hopkins Hospital",
     "zones": [
@@ -1619,7 +1619,31 @@
         "name": "Recovery room",
         "walk_order": 1,
         "scene_feature": "Six awake volunteers in a high-ceilinged room on an upper floor of the old Phipps building; quiet hum; status display.",
-        "read_aloud": "You remember signing the paperwork, putting your clothes and phone away, and counting backward. Now the room is cold. There is a hum beneath the silence, a green light above your bed, and the taste of stale water in your mouth. A screen reads RECOVERY COMPLETE. You can hear other people waking. Nobody is here to greet you. Behind a glass partition, another row of beds is occupied. Those people are still asleep. The floor is pale tile under your bare feet, and a folded blanket waits at the foot of every bed. The ceiling is high and the window tall, set deep in old brick, its blind pulled down to a pale line. Past the open doorway the lights are the same dim green.",
+        "read_aloud": "You remember signing the paperwork, putting your clothes and phone away, and counting backward. Now the room is cold. There is a hum beneath the silence, a green light above your bed, and the taste of stale water in your mouth. A screen reads RECOVERY COMPLETE. You can hear other people waking. Nobody is here to greet you. Behind a glass partition, another row of beds is occupied. Those people are still asleep. Ceiling panels fill the room with an even white light. The floor is pale tile under your bare feet, and a folded blanket waits at the foot of every bed. The ceiling is high and the window tall, set deep in old brick, its blind pulled down to a pale line. Past the open doorway the corridor lights burn the same steady white.",
+        "variants": [
+          {
+            "id": "a_lights_off",
+            "when": {
+              "lights": "off",
+              "power": "on"
+            },
+            "text": "The ceiling panels are switched off, and the room is lit only by the bed screens and the pale seam of the window."
+          },
+          {
+            "id": "a_power_flicker",
+            "when": {
+              "power": "intermittent"
+            },
+            "text": "The ceiling panels hum and dim in slow waves, and the bed screens blink and recover."
+          },
+          {
+            "id": "a_power_off",
+            "when": {
+              "power": "off"
+            },
+            "text": "The ceiling panels are dark. The bed screens are black, the hum has gone, and only the pale seam round the window blind lights the room."
+          }
+        ],
         "look_closer": [
           {
             "text": "The screen above each bed keeps a short log: recovery complete, and how many days have passed.",
@@ -1731,7 +1755,23 @@
         "name": "Suspended subjects",
         "walk_order": 2,
         "scene_feature": "Later cohorts; unopened privacy curtains; support dashboard; blinds shut on tall windows.",
-        "read_aloud": "Beyond the glass partition the air is colder still. Beds stand in rows behind pale blue privacy curtains, every one of them drawn. Old cast-iron radiators sit cold beneath tall windows whose blinds are shut, leaving a thin gray seam at each edge. You can make out the shapes of people lying under blankets, and small green lights blink above each curtain rail, slow and patient. A tall screen glows with columns of figures that mean nothing to you. Nobody stirs when you speak, and you lower your voices without being asked. On a rolling table sits a paper cup with a name written on it in marker and a straw still in it.",
+        "read_aloud": "Beyond the glass partition the air is colder still. Beds stand in rows behind pale blue privacy curtains, every one of them drawn. Old cast-iron radiators tick faintly beneath tall windows whose blinds are shut, leaving a thin gray seam at each edge. You can make out the shapes of people lying under blankets, and small green lights blink above each curtain rail, slow and patient. A tall screen glows with columns of figures that mean nothing to you. Nobody stirs when you speak, and you lower your voices without being asked. On a rolling table sits a paper cup with a name written on it in marker and a straw still in it.",
+        "variants": [
+          {
+            "id": "b_power_flicker",
+            "when": {
+              "power": "intermittent"
+            },
+            "text": "The little lights above the curtain rails stutter, and the tall screen flickers through its columns of figures."
+          },
+          {
+            "id": "b_power_off",
+            "when": {
+              "power": "off"
+            },
+            "text": "The little lights above the curtain rails are out, and the tall screen is black glass. The room has gone dark and very quiet."
+          }
+        ],
         "look_closer": [
           {
             "text": "The tall screen shows routine status for every bed; nothing on it is alarming, and it tells you a service visit is coming due.",
@@ -1825,7 +1865,35 @@
         "name": "Staff commons",
         "walk_order": 3,
         "scene_feature": "Abandoned staff mugs, ration remnants and an incomplete duty roster; a tall window east over Wolfe Street.",
-        "read_aloud": "The staff commons smells of burnt coffee and old microwave popcorn. Mugs are scattered across the table, each with a name or a joke printed on it: WORLD'S OKAYEST NURSE, a chipped one that says only DEV. A whiteboard duty roster is half filled in, the handwriting going loose and fast toward the bottom, and the last squares are blank. A tall window looks east across Wolfe Street to the brick buildings of the School of Nursing, rows of identical windows. A birthday card with a dozen signatures leans against the sugar jar, unopened. The refrigerator is dark and propped open with a chair.",
+        "read_aloud": "The staff commons smells of burnt coffee and old microwave popcorn. Mugs are scattered across the table, each with a name or a joke printed on it: WORLD'S OKAYEST NURSE, a chipped one that says only DEV. A whiteboard duty roster is half filled in, the handwriting going loose and fast toward the bottom, and the last squares are blank. A tall window looks east across Wolfe Street to the brick buildings of the School of Nursing, rows of identical windows. A birthday card with a dozen signatures leans against the sugar jar, unopened. The refrigerator hums, its door propped open with a chair.",
+        "variants": [
+          {
+            "id": "c_power_off",
+            "when": {
+              "power": "off"
+            },
+            "text": "The refrigerator has stopped humming, and from behind its propped door comes a smell of old milk."
+          },
+          {
+            "id": "c_lamps_lit",
+            "when": {
+              "time": "night",
+              "street_lamps": "lit"
+            },
+            "text": "At night the street lamps on Wolfe Street below the tall window make a line of orange."
+          },
+          {
+            "id": "c_lamps_dark",
+            "when": {
+              "time": "night",
+              "street_lamps": [
+                "partial",
+                "dark"
+              ]
+            },
+            "text": "At night Wolfe Street below the tall window lies in unbroken black."
+          }
+        ],
         "look_closer": [
           {
             "text": "The roster stops mid-shift; whose shift is not written on it.",
@@ -1951,10 +2019,30 @@
         "name": "Belongings room",
         "walk_order": 4,
         "scene_feature": "Labeled personal bags; everyday clothing and phones.",
-        "read_aloud": "Rows of metal shelves hold clear plastic bags, each tagged with a name in block capitals and a bar code. Shoes stand in pairs, jeans are folded flat, a winter coat has a bus pass poking from the pocket. Phones lie on top of their owners' clothes with the screens dark, and when someone touches one it lights with a stack of notifications and a time that does not match your memory. The room smells of laundry soap and cold air. Your own name is somewhere on these shelves. A sunflower sticker is stuck to the back of one phone case.",
+        "read_aloud": "Rows of metal shelves hold clear plastic bags, each tagged with a name in block capitals and a bar code. Shoes stand in pairs, jeans are folded flat, a winter coat has a bus pass poking from the pocket. Phones lie on top of their owners' clothes with their screens black, and pressing the button wakes none of them. The room smells of laundry soap and cold air. Your own name is somewhere on these shelves. A sunflower sticker is stuck to the back of one phone case.",
+        "variants": [
+          {
+            "id": "d_power_off",
+            "when": {
+              "power": "off"
+            },
+            "text": "The tube lights are out. The shelves are rows of shapes in the gray light from the door, and the bags rustle faintly in the cold air."
+          },
+          {
+            "id": "d_cell_low",
+            "when": {
+              "cell_score": [
+                "2",
+                "1",
+                "0"
+              ]
+            },
+            "text": "A charged phone held to the window finds one bar of signal, and then none."
+          }
+        ],
         "look_closer": [
           {
-            "text": "Every phone has missed messages and an uneven signal; families outside are asking where everyone is.",
+            "text": "Every phone is flat; each will need a charge before it shows anything.",
             "discoverable": {
               "id": "personal_phones",
               "player_text": "Personal phones: missed messages, date and time, uneven connection.",
@@ -1966,7 +2054,7 @@
             }
           },
           {
-            "text": "Twenty-four of the bags are tagged with the names of volunteers and hold that person's own things: clothes, ID, keys, a wallet, one personal item and a phone with a message from home. The GM reads the contents from the stock list; only the bags of the volunteers who actually wake matter.",
+            "text": "Twenty-four of the bags are tagged with the names of volunteers and hold that person's own things: clothes, ID, keys, a wallet, one personal item and a dead phone. The GM reads the contents from the stock list; only the bags of the volunteers who actually wake matter.",
             "discoverable": null,
             "item": {
               "id": 6,
@@ -2013,10 +2101,10 @@
           "keys": [],
           "survivor": null,
           "notes": [
-            "Individualised belongings only. Phones can be revived with the power banks from J.",
+            "Individualised belongings only. Round 12: every phone is dead until charged; the power banks from J or a wall socket and a cord revive them (power is on at Day 14). Nothing about the outside world appears until one works.",
             "Placement: the ward is on a quiet upper floor of the Henry Phipps Psychiatric Clinic (Adolf Meyer Building, opened 1913, 600 N Wolfe St; verified). That an upper floor sits unused, and every interior detail, is invented; the exterior and age are real."
           ],
-          "complication": "A phone lights up with a voice message from a PC's family member, thirty-one seconds long. The sender's tone is the problem.",
+          "complication": "Once a phone is charged, it holds a voice message from a PC's family member, thirty-one seconds long. The sender's tone is the problem.",
           "sources": [
             "https://www.hopkinsmedicine.org/psychiatry/about",
             "https://en.wikipedia.org/wiki/The_Henry_Phipps_Psychiatric_Clinic",
@@ -2202,7 +2290,16 @@
         "name": "Research records",
         "walk_order": 5,
         "scene_feature": "A/B schedule and interrupted staff correspondence in a narrow office under a high ceiling.",
-        "read_aloud": "A narrow office under a high ceiling, with a long desk and one dead workstation, its cursor frozen on a half-typed line. Printed schedules are pinned in neat rows, then crowded by sticky notes in different hands, then abandoned. A mug of tea has grown a pale skin. A printed email lies face-up on the keyboard, cut off mid-sentence. The blind is down over a deep window set in old brick, and a single tube light overhead flickers every few seconds. A lanyard with a photo of a smiling woman hangs on the back of the chair. Past the door the corridor smells of floor wax and cold radiators.",
+        "read_aloud": "A narrow office under a high ceiling, with a long desk and one workstation with its screen asleep, a cursor blinking on a half-typed line. Printed schedules are pinned in neat rows, then crowded by sticky notes in different hands, then abandoned. A mug of tea has grown a pale skin. A printed email lies face-up on the keyboard, cut off mid-sentence. The blind is down over a deep window set in old brick, and a single tube light overhead flickers every few seconds. A lanyard with a photo of a smiling woman hangs on the back of the chair. Past the door the corridor smells of floor wax and cold radiators.",
+        "variants": [
+          {
+            "id": "e_power_off",
+            "when": {
+              "power": "off"
+            },
+            "text": "The tube light has gone out and the workstation is a black slab; the only light is the pale seam round the blind."
+          }
+        ],
         "look_closer": [
           {
             "text": "A table of dates for the sleepers' later wake-ups, with one schedule left blank.",
@@ -2229,7 +2326,7 @@
             }
           },
           {
-            "text": "The workstation will not run on the battery alone; a service check could change that.",
+            "text": "The workstation sits at a login prompt; whoever knows the user name and password would learn what the ward was told.",
             "discoverable": null,
             "item": {
               "id": 8,
@@ -2285,7 +2382,7 @@
             "Three distinct clue records live in E (item 7); no single one is required. The email is physical evidence only, not the whole story.",
             "Placement: the ward is on a quiet upper floor of the Henry Phipps Psychiatric Clinic (Adolf Meyer Building, opened 1913, 600 N Wolfe St; verified). That an upper floor sits unused, and every interior detail, is invented; the exterior and age are real."
           ],
-          "complication": "The dead workstation wakes for a few seconds when a PC bumps the desk, shows a login prompt with a user name, and dies again.",
+          "complication": "The sleeping workstation wakes when a PC bumps the desk and shows a login prompt with a user name, then times out and sleeps again.",
           "sources": [
             "https://www.hopkinsmedicine.org/psychiatry/about",
             "https://en.wikipedia.org/wiki/The_Henry_Phipps_Psychiatric_Clinic",
@@ -2333,7 +2430,17 @@
         "name": "Phipps stair and Main Loop",
         "walk_order": 6,
         "scene_feature": "A worn stone stair down to a landing and swing doors onto a long historic corridor; paper signs with crossed-out arrows; a person in faded scrubs sits on the bottom step, not moving.",
-        "read_aloud": "A tall stair of worn stone treads, the iron rail polished by more than a century of hands, brings you down from the upper floor to a landing under a high window. Old red brick shows below the plaster line. Beyond the swing doors a long corridor stretches away, its floor a dull terrazzo, with paper signs pointing every way and arrows crossed out and redrawn in marker. A folded coat hangs on a rail with a visitor sticker still on its lapel. On the bottom step a person in faded green scrubs sits with their chin on their chest and a lanyard in their lap. They do not look up.",
+        "read_aloud": "A tall stair of worn stone treads, the iron rail polished by more than a century of hands, brings you down from the upper floor to a landing under a high window. The stair lights are off, and the only bright thing is the pale panel of the swing doors below, where wired glass shows light from a long corridor beyond. Old red brick shows below the plaster line. Paper signs point every way, with arrows crossed out and redrawn in marker, and a folded coat hangs on a rail with a visitor sticker still on its lapel. A faint sour smell hangs low in the stairwell. On the bottom step, in the gloom, a person in faded green scrubs sits with their chin on their chest and a lanyard in their lap. They do not look up.",
+        "variants": [
+          {
+            "id": "f_lights_on",
+            "when": {
+              "lights": "on",
+              "power": "on"
+            },
+            "text": "Someone has left the stair lights on, and the bottom step lies in plain white light."
+          }
+        ],
         "look_closer": [
           {
             "text": "The signs and the abandoned coat: people left in a hurry and not all at once. The arrows point to the Main Loop, the Arcade and Emergency.",
@@ -2440,8 +2547,25 @@
         "id": "G",
         "name": "Nelson corridor",
         "walk_order": 7,
-        "scene_feature": "A long patient-floor corridor of closed doors under emergency lighting; at the far end a window frames the Billings dome; a stairwell door propped open by a laundry cart, a still figure slumped on the landing beyond it; a red case on the wall holds a fire axe.",
-        "read_aloud": "A long patient-floor corridor of closed doors runs away under the yellow wash of emergency lights, a handrail along each wall and a vinyl floor gone dull. At the far west end a tall window frames a red-brick dome with a spire, standing beyond the roofs to the northwest. Handwritten notes are taped to several doors, with times and initials, and chairs are wedged under a few handles. A stairwell door is propped open with a laundry cart, and on the landing beyond it a figure sits slumped with its face to the wall, not moving. A red case on the wall holds a fire axe behind glass; beside it, a posted evacuation diagram says YOU ARE HERE.",
+        "scene_feature": "A long patient-floor corridor of closed doors with its ceiling lights off; at the far end a window frames the Billings dome; a stairwell door propped open by a laundry cart, a still figure slumped on the landing beyond it; a red case on the wall holds a fire axe.",
+        "read_aloud": "A long patient-floor corridor of closed doors runs away with its ceiling panels off, a handrail along each wall and a vinyl floor gone dull. The light is what falls through a tall window at the far west end, which frames a red-brick dome with a spire beyond the roofs to the northwest, and the red glow of an exit sign over the stairwell door. Handwritten notes are taped to several doors, with times and initials, and chairs are wedged under a few handles. A stairwell door is propped open with a laundry cart, and on the landing beyond it a figure sits slumped with its face to the wall, not moving. A red case on the wall holds a fire axe behind glass; beside it, a posted evacuation diagram says YOU ARE HERE.",
+        "variants": [
+          {
+            "id": "g_lights_on",
+            "when": {
+              "lights": "on",
+              "power": "on"
+            },
+            "text": "Every ceiling panel is on, and the whole length of the corridor lies bare in white light."
+          },
+          {
+            "id": "g_power_off",
+            "when": {
+              "power": "off"
+            },
+            "text": "Even the exit sign over the stairwell door is dark."
+          }
+        ],
         "look_closer": [
           {
             "text": "The evacuation diagram marks three routes in colour: a loading dock, a bridge to the garage and the Billings rotunda. Schematic only; it is not a real floor plan.",
@@ -2603,7 +2727,7 @@
           "noise": [
             "Quiet movement: no roll; the stairwell figure stays down.",
             "Noticeable (1 on d6): dragging the laundry cart, smashing the axe-case glass.",
-            "Loud (1-3 on d6): sustained loud activity here. Noise from N at Noticeable or louder reaches G (earshot), but N's generator masking turns Noticeable activity in N to quiet, so in practice a Loud forcing of the grille is what reaches G."
+            "Loud (1-3 on d6): sustained loud activity here. Noise from N at Noticeable or louder reaches G (earshot), but N's plant-room masking turns Noticeable activity in N to quiet, so in practice a Loud forcing of the grille is what reaches G."
           ],
           "locks": [
             {
@@ -2674,7 +2798,35 @@
         "name": "Nurses' station, Nelson",
         "walk_order": 8,
         "scene_feature": "A curved counter of dead monitors, a whiteboard of bed numbers and initials, and a drawer of snacks kept for patients; a window over lower roofs and brick rowhouses.",
-        "read_aloud": "A curved counter of dead monitors wraps the nurses' station. Behind it a whiteboard lists bed numbers and initials in blue marker, and the entries stop mid-afternoon on a Wednesday. Below the last line, in different handwriting, someone has written three words and underlined them twice. A drawer beneath the counter is labelled for patients' snacks. A cardigan hangs on a chair, and a coffee cup with a lipstick mark sits beside a half-finished crossword. The window behind the counter looks over lower roofs to rows of two-storey brick rowhouses, their windows dark, and not one chimney smokes.",
+        "read_aloud": "A curved counter of monitors asleep on their screensavers wraps the nurses' station. Behind it a whiteboard lists bed numbers and initials in blue marker, and the entries stop mid-afternoon on a Wednesday. Below the last line, in different handwriting, someone has written three words and underlined them twice. A drawer beneath the counter is labelled for patients' snacks. A cardigan hangs on a chair, and a coffee cup with a lipstick mark sits beside a half-finished crossword. The window behind the counter looks over lower roofs to rows of two-storey brick rowhouses, their curtains drawn, and not one chimney smokes.",
+        "variants": [
+          {
+            "id": "h_power_off",
+            "when": {
+              "power": "off"
+            },
+            "text": "The monitors are black glass, and the only light comes through the window behind the counter."
+          },
+          {
+            "id": "h_lamps_lit",
+            "when": {
+              "time": "night",
+              "street_lamps": "lit"
+            },
+            "text": "At night the street lamps pick out the rowhouse streets in orange, and not one window among them shows a light."
+          },
+          {
+            "id": "h_lamps_dark",
+            "when": {
+              "time": "night",
+              "street_lamps": [
+                "partial",
+                "dark"
+              ]
+            },
+            "text": "At night the rowhouse streets below lie in black, with no lamp lit along any of them."
+          }
+        ],
         "look_closer": [
           {
             "text": "The three underlined words are a recall order, and the board's last entry is from a Wednesday.",
@@ -2809,7 +2961,47 @@
         "name": "General ward, Nelson",
         "walk_order": 9,
         "scene_feature": "Eight beds behind half-drawn curtains, tall windows east over Wolfe Street; bedside lockers with get-well cards and half-finished crosswords; a sour smell that gets stronger toward the far end, where still shapes lie under blankets and a visitor sits upright in a chair with their mouth hanging open.",
-        "read_aloud": "Eight beds stand behind curtains drawn halfway, under tall windows that look east over Wolfe Street and the brick School of Nursing buildings across it. Near the door the bedside lockers are covered in get-well cards, a child's drawing, a crossword folded open to a half-finished corner. The sour smell is mild at first, then thickens the farther you look down the room. At the far end still shapes lie under blankets, and in a chair at the foot of the last bed a visitor sits upright with their head tipped back and their mouth hanging open. Nothing moves. An empty drip bag sways faintly from its pole.",
+        "read_aloud": "Eight beds stand behind curtains drawn halfway, under tall windows that look east over Wolfe Street and the brick School of Nursing buildings across it. The ceiling lights are off, and grey daylight fills the ward. Near the door the bedside lockers are covered in get-well cards, a child's drawing, a crossword folded open to a half-finished corner. The sour smell is mild at first, then thickens the farther you look down the room. At the far end still shapes lie under blankets, and in a chair at the foot of the last bed a visitor sits upright with their head tipped back and their mouth hanging open. Nothing moves. An empty drip bag sways faintly from its pole.",
+        "variants": [
+          {
+            "id": "i_lights_on",
+            "when": {
+              "lights": "on",
+              "power": "on"
+            },
+            "text": "Every ceiling light is burning, flat and white, and the ward's far end has nowhere to hide."
+          },
+          {
+            "id": "i_night",
+            "when": {
+              "time": [
+                "night",
+                "dusk"
+              ],
+              "lights": "off"
+            },
+            "text": "At night the windows give back nothing, and the ward is a row of shapes behind half-drawn curtains."
+          },
+          {
+            "id": "i_street_lamps",
+            "when": {
+              "time": "night",
+              "street_lamps": "lit"
+            },
+            "text": "Street lamps along Wolfe Street throw orange pools on the pavement far below."
+          },
+          {
+            "id": "i_street_dark",
+            "when": {
+              "time": "night",
+              "street_lamps": [
+                "partial",
+                "dark"
+              ]
+            },
+            "text": "Wolfe Street below is dark, with no lamp lit along the curb."
+          }
+        ],
         "look_closer": [
           {
             "text": "Get-well cards and a child's drawing taped to a locker: a house, a sun, GET BETTER GRANDPA.",
@@ -2988,7 +3180,24 @@
         "name": "Staff locker room",
         "walk_order": 10,
         "scene_feature": "Rows of green lockers, clean scrubs on shelves, badge reels by the door, a shower stall with its curtain drawn and a pair of bare feet showing under it, not moving, and a bulletin board still advertising Friday's potluck.",
-        "read_aloud": "Green metal lockers line both walls, a number of them hanging open. Clean scrubs are stacked on the shelves, sorted by size. Badge reels and lanyards hang from hooks by the door. A lunch bag sits on a bench with a banana inside it gone black and soft. A bulletin board still advertises Friday's potluck, a dozen names signed up and the words bring a dish! in someone's cheerful hand. Water drips somewhere, slow and uneven. At the far end a shower stall has its curtain drawn, and below its hem you can see a pair of bare feet, grey and still, resting on the pale tile.",
+        "read_aloud": "Nobody has switched the lights on in here, and the corridor spills a long pale wedge across the floor. Green metal lockers line both walls, a number of them hanging open. Clean scrubs are stacked on the shelves, sorted by size. Badge reels and lanyards hang from hooks by the door. A lunch bag sits on a bench with a banana inside it gone black and soft. A bulletin board still advertises Friday's potluck, a dozen names signed up and the words bring a dish! in someone's cheerful hand. Water drips somewhere, slow and uneven. At the far end a shower stall has its curtain drawn, and below its hem you can see a pair of bare feet, grey and still, resting on the pale tile.",
+        "variants": [
+          {
+            "id": "j_water_none",
+            "when": {
+              "water_pressure": "none"
+            },
+            "text": "The drip has stopped. The shower stall's pipes give a dry cough when a tap is touched."
+          },
+          {
+            "id": "j_lights_on",
+            "when": {
+              "lights": "on",
+              "power": "on"
+            },
+            "text": "The overhead tubes are on, and every open locker door throws a hard shadow."
+          }
+        ],
         "look_closer": [
           {
             "text": "Several lockers hang open. Most lunch bags are spoiled, but packaged snacks and bottled water survived in a few.",
@@ -3202,6 +3411,7 @@
         "walk_order": 11,
         "scene_feature": "A wide dining hall with chairs stacked on tables, a dark serving line behind sneeze guards, a courtyard garden gone to seed beyond tall glass, and a heavy swinging door to the kitchen. A menu board still shows Wednesday's special.",
         "read_aloud": "Chairs are stacked on the tables in tidy rows, as if someone had meant to mop in the morning. The Cobblestone Cafe sign hangs dark over a long serving line behind sneeze guards, the steam pans scraped clean, one with a label in marker that says Thurs soup. The menu board still announces Wednesday's special in cheerful chalk. Through tall glass at the back, the Arcade runs past, its skylit concourse empty and grey in the daylight. A heavy swinging door, its round window gone cloudy, leads on toward the kitchen, and a paper notice is taped to it. The room smells of floor cleaner and, under that, something sweet and stale.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The serving line is wiped clean; one steam pan has a hand-written label and is empty.",
@@ -3347,7 +3557,16 @@
         "name": "Cafe kitchen and dry store",
         "walk_order": 12,
         "scene_feature": "Stainless counters and hanging pans, a keyed dry-store door, and a walk-in cold-room door with a bent latch. Something thumps behind the cold-room door, slow and irregular.",
-        "read_aloud": "Stainless counters shine faintly under the light from the door windows, pans hanging in rows above them. A heavy door to the dry store has a lock on it. Beside it a heavy refrigerated door is shut with a latch that has been bent and hammered back. From behind that door comes a slow, irregular thump, then a pause, then another, as if something large were leaning on the inside. The thumping stops when you stop moving, and starts again when you take a step. The air smells of spoiled food, thick enough to taste.",
+        "read_aloud": "Stainless counters shine faintly under the light from the door windows, pans hanging in rows above them. A heavy door to the dry store has a lock on it. Beside it a heavy refrigerated door is shut with a latch that has been bent and hammered back. From behind that door comes a slow, irregular thump, then a pause, then another, as if something large were leaning on the inside. The thumping stops when you stop moving, and starts again when you take a step. The cold-room compressor hums steadily under the thumping. The air smells of spoiled food, thick enough to taste.",
+        "variants": [
+          {
+            "id": "l_power_off",
+            "when": {
+              "power": "off"
+            },
+            "text": "The compressor has stopped, and the thumping from the cold room is the only sound in the kitchen."
+          }
+        ],
         "look_closer": [
           {
             "text": "Behind the keyed door: shelves of canned vegetables, rice, pasta and dried beans, picked over but not emptied.",
@@ -3398,7 +3617,7 @@
             }
           },
           {
-            "text": "The reach-in refrigerators hold black, liquefied food; searching them is a stench and nothing more.",
+            "text": "The reach-in refrigerators hold food gone black and slimed even in the cold; searching them is a stench and nothing more.",
             "discoverable": {
               "id": "l_spoilage",
               "player_text": "Reach-in refrigerators hold black, liquefied food. The smell makes the whole room unpleasant to search.",
@@ -3545,7 +3764,16 @@
         "name": "Security office",
         "walk_order": 13,
         "scene_feature": "A small windowless room with a wall of dark monitors, a pegboard of labeled keys and a stale sandwich beside a silent radio.",
-        "read_aloud": "A small windowless room, black without a light. A wall of dark monitors throws back whatever beam you carry, each screen showing only your own faces. A pegboard of labelled key rings hangs by the door, one hook empty. A sandwich on the desk has gone dry as cardboard beside a silent radio. A paper cup of coffee holds a skin of dust. A family photograph is tucked into the edge of a monitor frame: a child on a pony, grinning. The log book lies open, its last entries short, as if the writer's hand had been rushed.",
+        "read_aloud": "A small windowless room under a buzzing tube light. A wall of monitors shows the hospital's corridors and entrances in flat grey, one after another, and nothing in any of them moves. A pegboard of labelled key rings hangs by the door, one hook empty. A sandwich on the desk has gone dry as cardboard beside a silent radio. A paper cup of coffee holds a skin of dust. A family photograph is tucked into the edge of a monitor frame: a child on a pony, grinning. The log book lies open, its last entries short, as if the writer's hand had been rushed.",
+        "variants": [
+          {
+            "id": "p_power_off",
+            "when": {
+              "power": "off"
+            },
+            "text": "The tube light is dead and the monitor wall is black glass. The room is dark without a flashlight, and there are flashlights in a drawer."
+          }
+        ],
         "look_closer": [
           {
             "text": "The pegboard: key rings labelled Dry store, Axe case and Pharmacy cabinet. One hook is empty and labelled Family room.",
@@ -3578,7 +3806,7 @@
             }
           },
           {
-            "text": "One monitor is frozen on the rotunda: the front doors chained, a pale smear across the glass.",
+            "text": "One monitor holds on the rotunda: the front doors chained, a pale smear across the glass, the picture never changing.",
             "discoverable": {
               "id": "p_monitor",
               "player_text": "One monitor is frozen on the main lobby: the entrance doors chained from the inside, and a pale smear across the glass.",
@@ -3656,7 +3884,7 @@
           "groups": [],
           "noise": [
             "No dormant group in P and no earshot row from P: noise here has no wake check unless it is Extreme (K, O and Q then hear it).",
-            "Windowless: dark without a flashlight; flashlights are in the room."
+            "Windowless but lit by its own tube light; if the power fails it is black without a flashlight, and flashlights are in the drawer."
           ],
           "locks": [],
           "keys": [
@@ -3678,7 +3906,7 @@
             "Opening this room should feel like finding the plan that ties L, N and G together.",
             "Invented location: no real-place claim."
           ],
-          "complication": "A flashlight beam crosses the monitor frozen on the lobby. A PC realises the smear is not on the monitor; it is in the picture. The party chooses whether to look closer.",
+          "complication": "A PC studying the monitor that holds on the lobby realises the smear is not on the monitor; it is in the picture. The party chooses whether to look closer.",
           "sources": [
             "Invented location: security office, systems and keys are fiction by policy (no real-place claim, no real security details)"
           ],
@@ -3751,6 +3979,7 @@
         "walk_order": 14,
         "scene_feature": "A quiet room off the chapel of mismatched armchairs, a small altar rail and an electric candle, a window onto a garden with a dry fountain. The door is locked from inside; a voice asks 'Who is it?'",
         "read_aloud": "The door is locked. From behind it a woman's voice, steady but pitched too high, says, I can hear you. Who is it? Are you staff? Are you sick? When she is satisfied the door opens a hand's width, then wide. Mismatched armchairs fill a small quiet room off the chapel, with a little altar rail and an electric candle with a battery flicker. A window looks onto a garden of bare trees and a dry fountain. A guest book lies open on a table, filled with names and short prayers. A pantry shelf stands against one wall, every shelf labelled ask first. The room smells of instant coffee and old cloth.",
+        "variants": [],
         "look_closer": [
           {
             "text": "From behind the locked door the voice asks for something only staff would know. A calm answer or a reference to the hospital opens it.",
@@ -3914,6 +4143,27 @@
         "walk_order": 15,
         "scene_feature": "A glass-walled covered bridge across Orleans Street toward the parking garage. Pigeons nest in the ceiling struts; the street below is silent, and at the far end, in the garage vestibule, two figures stand perfectly still.",
         "read_aloud": "A glass-walled covered bridge carries you across Orleans Street at the fourth level. Pigeons shuffle and coo in the ceiling struts. Through the glass the city lies silent in flat light, and not a car moves on the street below. Behind you the colored curtain wall of the tower shows its patchwork of blues and greens, flecked with white marks like drops of water. A child's drawing is taped to the glass: a hospital with a smiling sun, signed in careful capitals. Ahead, just inside the glass doors of the parking garage, two figures stand perfectly still, side by side. Your reflections walk along the glass beside you.",
+        "variants": [
+          {
+            "id": "t_lamps_lit",
+            "when": {
+              "time": "night",
+              "street_lamps": "lit"
+            },
+            "text": "Orange lamplight from Orleans Street below stains the glass and the pigeons' feathers."
+          },
+          {
+            "id": "t_lamps_dark",
+            "when": {
+              "time": "night",
+              "street_lamps": [
+                "partial",
+                "dark"
+              ]
+            },
+            "text": "Orleans Street below is a trench of black, with no lamp lit anywhere along it."
+          }
+        ],
         "look_closer": [
           {
             "text": "The view through the glass: a still street, far smoke, a stalled line of cars on Orleans Street, no aircraft, and no movement below.",
@@ -4039,6 +4289,23 @@
         "walk_order": 16,
         "scene_feature": "A pharmacy window with its security grille padlocked; behind it, bare shelves and an upturned stool. A queue display still glows red: 417.",
         "read_aloud": "A pharmacy window with a security grille locked by a padlock. Behind it are bare shelves, an upturned stool and a stack of empty trays. A queue display above the window glows red, 417, patient and unchanged. A hand-lettered sheet is taped inside the glass, with tally marks beside each line until the page fills. A small bell on the counter has been taped down. Under the window a narrow locked cabinet shows scratches around its lock. The ceiling panels above are soft and curved, the way they are everywhere on this level. A low hum of machinery comes through the wall.",
+        "variants": [
+          {
+            "id": "n_lights_off",
+            "when": {
+              "lights": "off",
+              "power": "on"
+            },
+            "text": "The counter area is unlit, and the red queue display is the brightest thing in the corridor."
+          },
+          {
+            "id": "n_power_off",
+            "when": {
+              "power": "off"
+            },
+            "text": "The red queue display has gone out, and the pharmacy window is a dark rectangle in the wall."
+          }
+        ],
         "look_closer": [
           {
             "text": "The sheet lists what the pharmacy ran out of: insulin, inhalers, antibiotics, saline. The tally marks fill the page. Nothing is on the shelves.",
@@ -4089,7 +4356,7 @@
             }
           },
           {
-            "text": "The red queue display glows and the bell is taped down: the building still has power.",
+            "text": "The red queue display glows and the bell is taped down: someone meant to come back for this window.",
             "discoverable": {
               "id": "n_queue_display",
               "player_text": "The red number 417 glows on the queue display, and a bell by the window is still taped down.",
@@ -4105,7 +4372,7 @@
           {
             "zone_id": "R",
             "zone": "Plant room",
-            "text": "The steady throb of generators through the wall."
+            "text": "The steady throb of plant machinery through the wall."
           },
           {
             "zone_id": "G",
@@ -4138,7 +4405,7 @@
         "gm_only": {
           "groups": [],
           "noise": [
-            "N is masked up to Noticeable by the plant room's generator noise (zombie_masks): Quiet and Noticeable activity in N counts as quiet.",
+            "N is masked up to Noticeable by the plant room's machinery noise (zombie_masks; the standby generators take over if the grid fails): Quiet and Noticeable activity in N counts as quiet.",
             "Loud activity (smashing or prising the grille, 1-3 on d6 for groups in earshot) carries to the stairwell figure in G (earshot row N to G). Using the key from P is quiet."
           ],
           "locks": [
@@ -4171,7 +4438,7 @@
             "Depleted by design: the Awakening says do not generate medical supplies on demand. The employee in Q wrongly believes the main stock room is intact.",
             "Both cabinet items share the padlock key on the pegboard in P. Forcing the grille is noisy.",
             "Real-place note: placement is generic (an outpatient pharmacy counter on the main level). The grille, cabinet and stock are invented.",
-            "RESOLVED (addendum): the hazard text now matches the earshot model. N is masked up to Noticeable by the plant-room generators, so unlocking or quietly working the grille carries nowhere; only Loud forcing or smashing reaches the stairwell figure in G."
+            "RESOLVED (addendum): the hazard text now matches the earshot model. N is masked up to Noticeable by the plant-room machinery, so unlocking or quietly working the grille carries nowhere; only Loud forcing or smashing reaches the stairwell figure in G."
           ],
           "complication": "If anyone has been told the pharmacy's main stock room is intact, this is where the story stops matching the room: the shelves behind the window are bare and nothing here is to be invented.",
           "sources": [
@@ -4215,10 +4482,22 @@
         "name": "Plant room",
         "walk_order": 17,
         "scene_feature": "A low, loud room of humming generators, gauges and pipes, lit by green work lights. A metal stair leads down to a roll door.",
-        "read_aloud": "Heat and noise hit you together. Two generators fill the low room, one rumbling and one dark, with pipes and gauges on every wall lit by green work lights. A hot-water tank taller than you ticks faintly as it shifts. The whole floor trembles. Your voices vanish into the din, and for the first time since you woke you cannot hear whether anything else is moving. A metal stair leads down to a roll door. A maintenance logbook lies open on a ledge, its hourly readings in neat ballpoint.",
+        "read_aloud": "Heat and noise hit you together. Air handlers and pumps fill the low room, with a pair of caged standby generators idle on their pads and pipes and gauges on every wall under bright work lights. A hot-water tank taller than you ticks faintly as it shifts. The whole floor trembles. Your voices vanish into the din, and for the first time since you woke you cannot hear whether anything else is moving. A metal stair leads down to a roll door. A maintenance logbook lies open on a ledge, its hourly readings in neat ballpoint.",
+        "variants": [
+          {
+            "id": "r_power_off",
+            "when": {
+              "power": [
+                "off",
+                "intermittent"
+              ]
+            },
+            "text": "The grid has failed and the standby generators carry the building: one thunders on its pad, the other waits in reserve, and the work lights hold steady."
+          }
+        ],
         "look_closer": [
           {
-            "text": "One generator runs, one is dark. The gauge on the day tank reads about a third.",
+            "text": "Both standby generators stand idle, test tags on their panels. The gauge on the day tank reads about a third.",
             "discoverable": {
               "id": "r_generators",
               "player_text": "Two generators: one running, one dark. A gauge on the day tank reads about a third.",
@@ -4292,12 +4571,12 @@
           {
             "zone_id": "N",
             "zone": "Outpatient pharmacy counter",
-            "text": "Nothing: the generators drown it out."
+            "text": "Nothing: the machinery drowns it out."
           },
           {
             "zone_id": "S",
             "zone": "Service dock",
-            "text": "Nothing: the generators drown it out."
+            "text": "Nothing: the machinery drowns it out."
           }
         ],
         "exits": [
@@ -4315,17 +4594,17 @@
         "gm_only": {
           "groups": [],
           "noise": [
-            "R is masked up to Noticeable (generator noise): Quiet and Noticeable activity in R counts as quiet; Loud still carries to neighbours. Use the masking to be less careful, not to break glass."
+            "R is masked up to Noticeable (plant machinery noise): Quiet and Noticeable activity in R counts as quiet; Loud still carries to neighbours. Use the masking to be less careful, not to break glass."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
-            "A noise-masking sanctuary. It also underlines that the building runs on a finite fuel supply: perhaps another ten days at the current rate (a narrative estimate; do not tie to the ward support clock).",
+            "A noise-masking sanctuary (air handlers and pumps on the grid; the standby generators take over if it fails). It also underlines that the building runs on a finite fuel supply: perhaps another ten days at the current rate (a narrative estimate; do not tie to the ward support clock).",
             "The potable water is carry-limited: the party has no containers yet.",
             "Invented location: no real-place claim."
           ],
-          "complication": "The running generator coughs, stumbles and recovers. Lights flicker across the building. Nothing wakes, but the party now knows the building is on borrowed power.",
+          "complication": "An air handler stumbles, hitches and recovers, and the lights flicker across the building. Nothing wakes, but the party now knows how much of this place hangs on one supply.",
           "sources": [
             "Invented location: plant room and mechanical systems are fiction by policy (no real-place claim)"
           ],
@@ -4380,6 +4659,7 @@
         "walk_order": 18,
         "scene_feature": "A concrete bay with a lowered steel roll door, a pallet of shrink-wrapped boxes, and a person-sized door with a push bar. Daylight at the seam. A delivery van stands with its driver's door open, and two figures sit slumped against its front wheel, not moving.",
         "read_aloud": "A concrete bay with a lowered steel roll door and a thin seam of daylight along its foot. A pallet of shrink-wrapped boxes stands beside it, a clipboard unsigned on top. A person-sized door with a push bar sits to one side. A delivery van waits with its driver's door open and dust settled on the dashboard, and two figures sit slumped against its front wheel, not moving. Through the seam you can see the grey of a service lane, and a stripe of painted curb. The air smells of diesel and cold concrete. Nothing makes a sound, and you realise you are all listening for traffic.",
+        "variants": [],
         "look_closer": [
           {
             "text": "A pallet of sealed meal trays and boxed milk, with a delivery date from the first Wednesday. Never unloaded.",
@@ -4442,7 +4722,7 @@
           {
             "zone_id": "R",
             "zone": "Plant room",
-            "text": "A throb of generators through the stair."
+            "text": "A throb of plant machinery through the stair."
           },
           {
             "zone_id": "M",
@@ -4502,7 +4782,7 @@
             }
           ],
           "noise": [
-            "S is masked up to Noticeable (generator noise reaches the dock): Quiet and Noticeable activity counts as quiet.",
+            "S is masked up to Noticeable (plant machinery noise reaches the dock): Quiet and Noticeable activity counts as quiet.",
             "Loud (1-3 on d6): operating the roll door's chain motor wakes the van group. The person-sized door is quiet. The manual crank is quiet.",
             "Earshot row M to S at Noticeable: careless crossing of the broken glass in M carries here."
           ],
@@ -4568,7 +4848,17 @@
         "name": "Arcade gift shop",
         "walk_order": 19,
         "scene_feature": "Dark vending machines with forced doors and a gift shop with its grille half down, balloons sagging beneath the huge hanging sculptures of the atrium. Broken glass glitters across the floor. Behind the half-lowered grille a figure in a dark vest and a security badge stands without moving.",
-        "read_aloud": "Vending machines stand against the wall like open mouths, their doors pried off and their shelves bare. Overhead, in the tall base of the building, a very large painted ostrich and a school of puffer fish hang motionless from the ceiling, pale in the dim daylight. The gift shop beyond has its grille half down, and balloons sag on strings, one printed with a cheerful GET WELL SOON. Broken glass glitters across the floor and looks loud even to look at. Behind the half-lowered grille a figure in a dark vest and a security badge stands without moving. The till drawer hangs open.",
+        "read_aloud": "Nothing is switched on in here. Vending machines stand against the wall like open mouths, their doors pried off and their shelves bare. Overhead, in the tall base of the building, a very large painted ostrich and a school of puffer fish hang motionless from the ceiling, pale in the dim daylight. The gift shop beyond has its grille half down, and balloons sag on strings, one printed with a cheerful GET WELL SOON. Broken glass glitters across the floor and looks loud even to look at. Behind the half-lowered grille a figure in a dark vest and a security badge stands without moving. The till drawer hangs open.",
+        "variants": [
+          {
+            "id": "m_lights_on",
+            "when": {
+              "lights": "on",
+              "power": "on"
+            },
+            "text": "The overhead lights are on, and every shard of broken glass throws back a hard white spark."
+          }
+        ],
         "look_closer": [
           {
             "text": "A few snacks hang wedged behind bent flaps at the bottom of one machine. They can be recovered with effort.",
@@ -4623,7 +4913,7 @@
           {
             "zone_id": "N",
             "zone": "Outpatient pharmacy counter",
-            "text": "The generator throb, faint."
+            "text": "The throb of plant machinery, faint."
           },
           {
             "zone_id": "S",
@@ -4760,6 +5050,16 @@
         "walk_order": 20,
         "scene_feature": "A tall octagonal rotunda under a painted-over glass dome: a white marble statue of a robed man with open arms stands on the polished floor, tall front doors are chained from the inside, and pale shapes stand close together beyond the glass. Other shapes lean in the shadows near the doors.",
         "read_aloud": "A tall octagonal rotunda rises into shadow under a glass dome that has been painted over, so the daylight is a dull flat glow. In the middle, on a pale octagon in the polished floor, a white marble figure of a robed man stands with his arms spread, taller than any person in the room. A circular information desk waits at his feet. The tall front doors are chained from the inside with a chair wedged under the push bar. Beyond the glass the terrace is dim with dust, and pale shapes stand close together, not moving. Nearer, among the shadows by the doors, other shapes lean or stand. A wall of missing-person flyers covers a pillar.",
+        "variants": [
+          {
+            "id": "u_lights_on",
+            "when": {
+              "lights": "on",
+              "power": "on"
+            },
+            "text": "The ring of lights round the dome is on, and the marble figure throws a long shadow across the floor."
+          }
+        ],
         "look_closer": [
           {
             "text": "The chained front entrance and its wedged chair. Outside lies the Broadway terrace with its bronze sundial; the crowd out there does not move. Opening these doors is not an option the building offers.",
@@ -4892,7 +5192,35 @@
         "name": "Adult Emergency Department",
         "walk_order": 21,
         "scene_feature": "A wide triage hall beside the main entrance of overturned gurneys and chairs, brown handprints dried on the walls, and a silence like held breath. People sit and lie where they stopped. A curved canopy shelters an empty drop-off beyond the glass.",
-        "read_aloud": "A wide triage hall opens in front of you, quiet as held breath, with glass doors on the far side. Beyond them a huge curved canopy shelters an empty drop-off lane where one car sits with its door open. Gurneys lie overturned and chairs are scattered like dropped toys. A rolling supply stand lies on its side with its drawers spilled. Brown handprints, dry and many, cross the walls at hip and shoulder height. Between the chairs and along the floor, people sit and lie where they stopped. A whiteboard near the ambulance bay door carries a column of bed numbers, a time written in marker, and in another hand, two words beside the door.",
+        "read_aloud": "A wide triage hall opens in front of you, quiet as held breath, its ceiling panels off and the only light the grey spill through the glass doors on the far side. Beyond them a huge curved canopy shelters an empty drop-off lane where one car sits with its door open. Gurneys lie overturned and chairs are scattered like dropped toys. A rolling supply stand lies on its side with its drawers spilled. Brown handprints, dry and many, cross the walls at hip and shoulder height. Between the chairs and along the floor, people sit and lie where they stopped. A whiteboard near the ambulance bay door carries a column of bed numbers, a time written in marker, and in another hand, two words beside the door.",
+        "variants": [
+          {
+            "id": "o_lights_on",
+            "when": {
+              "lights": "on",
+              "power": "on"
+            },
+            "text": "Every light in the hall is burning, flat and white, and it shows more than you wanted to see."
+          },
+          {
+            "id": "o_night",
+            "when": {
+              "time": [
+                "night",
+                "dusk"
+              ],
+              "lights": "off"
+            },
+            "text": "At night the glass doors are black mirrors, and the hall behind your reflection is darker than the dark."
+          },
+          {
+            "id": "o_power_off",
+            "when": {
+              "power": "off"
+            },
+            "text": "Even the spill from the glass doors has failed to reach the middle of the hall; the gurneys are shapes in the gloom."
+          }
+        ],
         "look_closer": [
           {
             "text": "The triage board: bed numbers, the last time-stamp a Wednesday afternoon, and SEALED - DO NOT OPEN beside the ambulance bay door.",
@@ -5089,7 +5417,159 @@
           ]
         }
       }
-    ]
+    ],
+    "site_variants": [],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_001",
+      "cell": "c1740_723",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "on",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [
+        [
+          64,
+          "street_lamps",
+          "partial"
+        ],
+        [
+          87,
+          "street_lamps",
+          "dark"
+        ],
+        [
+          169,
+          "cell_score",
+          "4"
+        ],
+        [
+          185,
+          "cell_score",
+          "3"
+        ]
+      ],
+      "backup": {
+        "generator": true,
+        "fuel_days": 14,
+        "priority_zones": [
+          "A",
+          "B",
+          "G",
+          "H",
+          "I",
+          "N",
+          "O"
+        ],
+        "basis": "assumption",
+        "note": "ASSUMPTION (manager decision for the scene-variants build, 2026-12-11): the hospital has backup generation with 14 days of fuel. Priority zones = the critical-care and ward equivalents among the zones: recovery room A, suspended-subjects ward B, Nelson corridor G, nurses' station H, general ward I, pharmacy N, emergency department O. The plant room R already shows two generators, one running."
+      },
+      "site_variants": [],
+      "lights": {
+        "A": {
+          "state": "on",
+          "source": "override file"
+        },
+        "B": {
+          "state": "on",
+          "source": "override file"
+        },
+        "C": {
+          "state": "on",
+          "source": "override file"
+        },
+        "D": {
+          "state": "on",
+          "source": "default: site-default-on"
+        },
+        "E": {
+          "state": "on",
+          "source": "override file"
+        },
+        "F": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "G": {
+          "state": "off",
+          "source": "override file"
+        },
+        "H": {
+          "state": "on",
+          "source": "default: on-pattern"
+        },
+        "I": {
+          "state": "off",
+          "source": "override file"
+        },
+        "J": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "K": {
+          "state": "on",
+          "source": "default: on-pattern"
+        },
+        "L": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "M": {
+          "state": "off",
+          "source": "override file"
+        },
+        "N": {
+          "state": "on",
+          "source": "default: on-pattern"
+        },
+        "O": {
+          "state": "off",
+          "source": "override file"
+        },
+        "P": {
+          "state": "on",
+          "source": "default: on-pattern"
+        },
+        "Q": {
+          "state": "on",
+          "source": "override file"
+        },
+        "R": {
+          "state": "on",
+          "source": "override file"
+        },
+        "S": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "T": {
+          "state": "off",
+          "source": "override file"
+        },
+        "U": {
+          "state": "off",
+          "source": "override file"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
   },
   "background": {
     "layout_source": "file",

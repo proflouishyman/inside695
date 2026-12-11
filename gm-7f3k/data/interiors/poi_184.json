@@ -1,0 +1,1588 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-11T17:20:51+00:00",
+  "site_id": "poi_184",
+  "title": "US-1 Belair Road jam short of the Beltway (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_184",
+    "title": "US-1 Belair Road jam short of the Beltway (interior)",
+    "zones": [
+      {
+        "id": "MJ",
+        "name": "Middle of the jam, northbound Belair Road",
+        "scene_feature": "Three lanes of stopped traffic beside fast-food signs and shops, doors open, bags and drinks spilled on the asphalt, signals cycling above.",
+        "layout": {
+          "x": 775,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam184_mj_charger",
+            "player_text": "A phone charger and a dashboard cradle sit in a car with its door open, the cord wound round the gear stick.",
+            "gm_note": "Key hook: a car charger. Roll d6 per car; a live battery on 1-2. One live car charges a phone to about 40 percent in half an hour."
+          },
+          {
+            "id": "jam184_mj_signal",
+            "player_text": "The traffic signal at the crossing cycles green, amber and red over the dead cars.",
+            "gm_note": "Power is on at Day 14: the signals, signs and the gas station run. They fail with the grid."
+          },
+          {
+            "id": "jam184_mj_pizza",
+            "player_text": "A pizza box lies open on a bonnet, the cheese gone to a hard crust and a line of ants trailing off the edge.",
+            "gm_note": "Colour: a delivery driver's last run. A delivery bag in the car holds a charger."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "phone charger and car adapter (in dashboards and bags)",
+            "qty": 4,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "gasoline, a quarter tank in a stalled SUV (through the fuel flap; needs a hose and a can)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Entrance zone. The signals and the gas station run on grid power.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "Heat, flies and the smell. A shut door that has stood since Day 2 releases a wave of stench when opened.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Opening a shut car door is Quiet to Noticeable.",
+            "avoidance": "Work upwind; hold a cloth over the face; leave the shut ones."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "OE",
+        "name": "Gas station canopy roof and the ramp bank",
+        "scene_feature": "The flat roof of the gas station canopy and the grassy bank of the Beltway ramp, giving a view down the strip to the fence and over it to the same road beyond.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam184_oe_view",
+            "player_text": "Over the fence a bus pulls out from a shelter, and a woman jogs along the verge in a bright shirt.",
+            "gm_note": "The outside is normal. Do not narrate emotion."
+          },
+          {
+            "id": "jam184_oe_chair",
+            "player_text": "A folding chair, a thermos, binoculars and a notebook of times stand on the bank beside the ramp.",
+            "gm_note": "Pip's lookout when she is not in the store; the notebook logs the soldiers' hourly changes."
+          },
+          {
+            "id": "jam184_oe_dronebase",
+            "player_text": "A black cable runs from the fence to a drone high over the strip; its lens turns toward the canopy roof.",
+            "gm_note": "Ring 1 drone: sees the roof and the lot."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "notebook of times and a pair of binoculars (on the chair at the bank)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Canopy roof: the view. Pip Larkin's lookout.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The roof is open ground under the drone: a figure on it is seen.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "More than a few minutes on the roof draws the spotlight; a truck follows in 10-20 minutes.",
+            "avoidance": "Use the bank; stay below the parapet."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "UND",
+        "name": "Underpass shade",
+        "scene_feature": "A road bridge casts a cold black shade over the lanes; folded chairs, blankets and a cooler stand under it, and nothing stirs among the piers.",
+        "layout": {
+          "x": 295,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam184_und_sheet",
+            "player_text": "A bed sheet tied to a pier reads HELP, and beneath it a row of blankets lies tucked tight in the shade.",
+            "gm_note": "Telegraph for the group of five. Do not describe them moving."
+          },
+          {
+            "id": "jam184_und_boombox",
+            "player_text": "A boombox stands on a chair with its aerial extended and its dial turned to a dead station.",
+            "gm_note": "A battery boombox, dead; a radio with a charger needs a car socket."
+          },
+          {
+            "id": "jam184_und_cooler",
+            "player_text": "A cooler of bottled water and a first-aid kit sit beside a chair.",
+            "gm_note": "Water (4 person-days) and a first-aid kit."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bottled water and a first-aid kit (in a cooler beside a chair)",
+            "qty": 4,
+            "unit": "potable person-day",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Dormant group under the bridge.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "A camp of the still: five shapes under blankets in the shade. A step on gravel is audible; a dropped lid is not forgiven.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Noise under the bridge: Noticeable; Loud wakes the group.",
+            "avoidance": "Reach and lift; do not walk through."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "QH",
+        "name": "Queue head at the fence",
+        "scene_feature": "The lanes stop at a grey fence of chain-link and trucks beneath the Beltway bridge, floodlights on masts, soldiers beyond; a lit gas station and traffic are visible over the wire.",
+        "layout": {
+          "x": 535,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam184_qh_over",
+            "player_text": "Over the wire a woman pushes a stroller across the road at the lights, and a bus pulls out of a stop.",
+            "gm_note": "The outside is normal. The woman is forty metres away and does not look up. Do not narrate emotion."
+          },
+          {
+            "id": "jam184_qh_shoes",
+            "player_text": "Rows of shoes stand at the foot of the wire, toes toward it, beside a child's scooter.",
+            "gm_note": "Day 2: people left their shoes at the wire. Colour."
+          },
+          {
+            "id": "jam184_qh_stripe",
+            "player_text": "A stripe of orange paint crosses the road and the verges twenty paces from the fence.",
+            "gm_note": "Tier 1 for anyone past it; lethal only for a person running the last strip."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bottled water in a ruined cooler (under a front bumper, sealed)",
+            "qty": 2,
+            "unit": "potable person-day",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Queue head; inside the clearance strip. The outside is in plain sight.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The soldiers watch the strip. A party in the open draws the spotlight and the loudspeaker; a person who goes at the barrier is shot.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Any figure past the stripe is Tier 1 within a minute.",
+            "avoidance": "Stay behind the first car; hands visible."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "PC",
+        "name": "Packed cars at the shops",
+        "scene_feature": "A tight block of sedans, SUVs and a delivery van at the shop entrances, doors shut, glass fogged brown, upright shapes in the seats.",
+        "layout": {
+          "x": 1015,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam184_pc_van",
+            "player_text": "A delivery van's roof sign is dark, and behind its windscreen a driver sits upright with a hand on the wheel.",
+            "gm_note": "Telegraph for the dormant group: not alive and not moving. The door is the disturbance."
+          },
+          {
+            "id": "jam184_pc_bags",
+            "player_text": "Grocery bags sit on a back seat beside a child seat, the bread furred green, a carton of milk swollen.",
+            "gm_note": "Colour. Spoiled food."
+          },
+          {
+            "id": "jam184_pc_glove",
+            "player_text": "A glove box hangs open on a charger cable, a pocket flashlight and a roll of cash.",
+            "gm_note": "A charger, a flashlight and $60 in cash. Reaching past the seated shape is a Sneak check."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "flashlight and a charger cable (in an open glove box, past a seated shape)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Dormant group in shut vehicles.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "Shut vehicles with figures inside: opening a door or striking the glass is a disturbance for the block.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Door pulled: Noticeable; glass broken: Loud; alarm or horn: Extreme.",
+            "avoidance": "Leave them shut; use the open lane."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "RS",
+        "name": "Gas station lot and store",
+        "scene_feature": "A gas station with its canopy lights burning, a convenience store with its lights on and its door propped open, pumps humming.",
+        "layout": {
+          "x": 1255,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam184_rs_sign",
+            "player_text": "A card in the store window sets out the rules in marker: no cash, no cheques, water for the taking, and a signature, Pip.",
+            "gm_note": "Pip Larkin's note. She lives in the store; she is alive and listening."
+          },
+          {
+            "id": "jam184_rs_cooler",
+            "player_text": "A cooler hums behind the counter, stacked with cold bottles of water, soda and sports drinks.",
+            "gm_note": "The store has grid power on Day 14: the cooler runs and the wall sockets work. Water: 12 person-days."
+          },
+          {
+            "id": "jam184_rs_socket",
+            "player_text": "Beside the counter a row of sockets and a charging station for phones stand ready, one cable still in.",
+            "gm_note": "A working wall socket: phones charge fully in about an hour. This is the strongest charging hook on the site."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bottled water and sports drinks, cold (in the cooler behind the counter)",
+            "qty": 12,
+            "unit": "potable person-day",
+            "provisional": true
+          },
+          {
+            "item": "phone charging station and cables (beside the counter, wall-powered)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Gas station: wall power, cold water, petrol. Pip Larkin.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The store and its lights are visible from the fence and the drone: a party in the lot is seen. The pumps are live: a spark near a spilled fuel can is a fire.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Standing in the lot for more than a few minutes draws the spotlight; a truck follows in 10-20 minutes.",
+            "avoidance": "Work inside the store; keep fire away from the pumps."
+          }
+        ],
+        "npcs": [
+          {
+            "id": "jam184_pip_larkin",
+            "name": "Pip Larkin",
+            "age": 47,
+            "job": "convenience-store clerk",
+            "want": "To keep the store open and the lights on in case someone needs her; and to see her daughter, who is outside",
+            "fear": "The dark; the night; the shade under the bridge",
+            "true_fact": "She locked the store when the lanes jammed and lived in the back. She knows the pumps run and the sockets work and where the water is. Her daughter is a nurse in Perry Hall, outside the fence; they text.",
+            "mistaken_belief": "She thinks that if the store is kept lit and open, people in the lanes will find it and the soldiers will see there is order.",
+            "reason_to_cooperate": "She will let the party charge phones and drink for free and give them food if they help her keep watch or carry a message to her daughter by phone.",
+            "gm_notes": "Warm, jokey, brisk. Does the voices of the store's regulars. Asks about the news and about home."
+          }
+        ],
+        "exits": []
+      },
+      {
+        "id": "KV",
+        "name": "Propane delivery truck",
+        "scene_feature": "A white propane truck with a fat round tank stands in the middle lane, the cab door open, a hiss escaping faintly at the tank.",
+        "layout": {
+          "x": 1495,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam184_kv_hiss",
+            "player_text": "A thin high hiss comes from a valve on the tank, and the air around the valve has a bad sweet smell.",
+            "gm_note": "A small leak at a bleeder valve: a fire hazard. A spark, flame or gunshot at the tank is an explosion (GM call: the truck is half full)."
+          },
+          {
+            "id": "jam184_kv_rack",
+            "player_text": "The cylinder rack on the tail is stencilled with a warning: no smoking and no flames.",
+            "gm_note": "Six 20-lb cylinders, three full. Fuel for a camp stove or a lantern; barter."
+          },
+          {
+            "id": "jam184_kv_cab",
+            "player_text": "The driver slumps against the wheel, his cap on the dashboard and a thermos by the pedal.",
+            "gm_note": "Telegraph for the single dormant: the driver. Closing the cab door is Quiet; the disturbance is touching him."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "propane cylinders, 20 lb, three full (on the rack at the tail of the truck)",
+            "qty": 3,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "valve wrench and a leak-test spray (hanging at the rear of the cab)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The vehicle that matters. Fire hazard; one dormant driver.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "Leaking propane: a spark, a flame or a gunshot at the tank is an explosion that destroys the truck and everything within 30 m. The smell is a Notice warning.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Any gunshot near the truck is Extreme and an explosion. Fire is Extreme.",
+            "avoidance": "No flames, no shooting near the tank; close the bleeder valve with the wrench (Fix)."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "MJ",
+        "QH"
+      ],
+      [
+        "MJ",
+        "PC"
+      ],
+      [
+        "MJ",
+        "RS"
+      ],
+      [
+        "MJ",
+        "KV"
+      ],
+      [
+        "MJ",
+        "UND"
+      ],
+      [
+        "MJ",
+        "OE"
+      ],
+      [
+        "UND",
+        "OE"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_184",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_184",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-11T17:20:51+00:00",
+    "site_id": "poi_184",
+    "title": "US-1 Belair Road jam short of the Beltway (interior)",
+    "zones": [
+      {
+        "id": "MJ",
+        "name": "Middle of the jam, northbound Belair Road",
+        "walk_order": 1,
+        "scene_feature": "Three lanes of stopped traffic beside fast-food signs and shops, doors open, bags and drinks spilled on the asphalt, signals cycling above.",
+        "read_aloud": "Belair Road runs ahead between fast-food signs and a pharmacy, every lane full of stopped cars. Doors hang open. Burst bags of shopping, a tray of drinks and a pizza box lie baked onto the road. At the crossing the traffic signal turns green over the dead cars, and nothing moves. A sign shows a burger and a price. The smell of the lanes is thick and sweet, and flies hang in clouds over a dumpster. Crows walk the car roofs. A dog's collar lies by a wheel. Ahead the road ends in a line of white floodlights, and a recorded voice repeats in the heat.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A phone charger and a dashboard cradle sit in a car with its door open, the cord wound round the gear stick.",
+            "discoverable": {
+              "id": "jam184_mj_charger",
+              "player_text": "A phone charger and a dashboard cradle sit in a car with its door open, the cord wound round the gear stick.",
+              "gm_note": "Key hook: a car charger. Roll d6 per car; a live battery on 1-2. One live car charges a phone to about 40 percent in half an hour."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The traffic signal at the crossing cycles green, amber and red over the dead cars.",
+            "discoverable": {
+              "id": "jam184_mj_signal",
+              "player_text": "The traffic signal at the crossing cycles green, amber and red over the dead cars.",
+              "gm_note": "Power is on at Day 14: the signals, signs and the gas station run. They fail with the grid."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A pizza box lies open on a bonnet, the cheese gone to a hard crust and a line of ants trailing off the edge.",
+            "discoverable": {
+              "id": "jam184_mj_pizza",
+              "player_text": "A pizza box lies open on a bonnet, the cheese gone to a hard crust and a line of ants trailing off the edge.",
+              "gm_note": "Colour: a delivery driver's last run. A delivery bag in the car holds a charger."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Phone charger and car adapter (in dashboards and bags).",
+            "discoverable": null,
+            "item": {
+              "id": 634,
+              "name": "phone charger and car adapter (in dashboards and bags)",
+              "qty": 4,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Gasoline, a quarter tank in a stalled SUV (through the fuel flap; needs a hose and a can).",
+            "discoverable": null,
+            "item": {
+              "id": 635,
+              "name": "gasoline, a quarter tank in a stalled SUV (through the fuel flap; needs a hose and a can)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "QH",
+            "zone": "Queue head at the fence",
+            "text": "A flat recorded voice carried along the strip."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "KV",
+            "zone": "Propane delivery truck",
+            "text": "To the propane truck"
+          },
+          {
+            "zone_id": "OE",
+            "zone": "Gas station canopy roof and the ramp bank",
+            "text": "Up to the canopy roof"
+          },
+          {
+            "zone_id": "PC",
+            "zone": "Packed cars at the shops",
+            "text": "Into the packed cars"
+          },
+          {
+            "zone_id": "QH",
+            "zone": "Queue head at the fence",
+            "text": "Lanes ahead toward the fence"
+          },
+          {
+            "zone_id": "RS",
+            "zone": "Gas station lot and store",
+            "text": "To the gas station lot"
+          },
+          {
+            "zone_id": "UND",
+            "zone": "Underpass shade",
+            "text": "Under the bridge"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: stepping between cars.",
+            "Noticeable: a door slam or horn; carries to PC and KV.",
+            "Loud: glass breaking or an engine; reaches UND.",
+            "Extreme: a gunshot; a truck leaves the fence in about 10-20 minutes."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "About 500 vehicles on northbound Belair Road at noon on Day 2 (arterial; Beltway exit 32).",
+            "The signals cycle; the lamps are lit by night until the cell goes dark."
+          ],
+          "complication": "The signal clicks to green and a car's turn indicator, long dead, seems to flick in the reflection; no one is in it.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "KV",
+              "zone": "Propane delivery truck",
+              "min_level": "loud",
+              "note": "A shot or breaking glass carries to the propane truck's cab"
+            },
+            {
+              "zone_id": "PC",
+              "zone": "Packed cars at the shops",
+              "min_level": "noticeable",
+              "note": "A door or a horn in the lanes carries to the packed block at the shops"
+            },
+            {
+              "zone_id": "UND",
+              "zone": "Underpass shade",
+              "min_level": "loud",
+              "note": "A shout or a shot in the open lanes carries into the shade under the bridge"
+            }
+          ],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 634,
+              "name": "phone charger and car adapter (in dashboards and bags)",
+              "qty": 4,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 635,
+              "name": "gasoline, a quarter tank in a stalled SUV (through the fuel flap; needs a hose and a can)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "QH",
+        "name": "Queue head at the fence",
+        "walk_order": 2,
+        "scene_feature": "The lanes stop at a grey fence of chain-link and trucks beneath the Beltway bridge, floodlights on masts, soldiers beyond; a lit gas station and traffic are visible over the wire.",
+        "read_aloud": "The lanes end in the shadow of the Beltway bridge. A long grey fence of chain-link panels on concrete feet runs across the road, backed by two dump trucks and coils of wire. Floodlight masts on trailers burn in the daylight. Soldiers in tan walk the inside with rifles slung. A drone hangs on a cable above, its lens turning. A recorded woman speaks from a pole: area restricted, return to your shelter, help is being arranged. And over the fence, plain as a photograph, the same road goes on: a lit gas station with a price board, a burger sign, cars waiting at a signal, a woman with a stroller crossing at the lights.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "Over the wire a woman pushes a stroller across the road at the lights, and a bus pulls out of a stop.",
+            "discoverable": {
+              "id": "jam184_qh_over",
+              "player_text": "Over the wire a woman pushes a stroller across the road at the lights, and a bus pulls out of a stop.",
+              "gm_note": "The outside is normal. The woman is forty metres away and does not look up. Do not narrate emotion."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Rows of shoes stand at the foot of the wire, toes toward it, beside a child's scooter.",
+            "discoverable": {
+              "id": "jam184_qh_shoes",
+              "player_text": "Rows of shoes stand at the foot of the wire, toes toward it, beside a child's scooter.",
+              "gm_note": "Day 2: people left their shoes at the wire. Colour."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A stripe of orange paint crosses the road and the verges twenty paces from the fence.",
+            "discoverable": {
+              "id": "jam184_qh_stripe",
+              "player_text": "A stripe of orange paint crosses the road and the verges twenty paces from the fence.",
+              "gm_note": "Tier 1 for anyone past it; lethal only for a person running the last strip."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bottled water in a ruined cooler (under a front bumper, sealed).",
+            "discoverable": null,
+            "item": {
+              "id": 638,
+              "name": "bottled water in a ruined cooler (under a front bumper, sealed)",
+              "qty": 2,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound Belair Road",
+            "text": "The relay click of the signal and the buzz of flies."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound Belair Road",
+            "text": "Lanes back to the middle"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Masked by generators: Quiet to Noticeable; not masked: light and movement.",
+            "Loud: the soldiers answer in tiers."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day 14 canon: improvised fencing, trailer floodlights, tiered ROE, stationary drones, loudspeaker loop.",
+            "The outside strip beyond the fence is the same street, open and normal: the brutal contrast of the Belair Road gate."
+          ],
+          "complication": "A shout comes from beyond the wire, a child's voice, and a soldier turns his head, then turns it back.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 638,
+              "name": "bottled water in a ruined cooler (under a front bumper, sealed)",
+              "qty": 2,
+              "unit": "potable person-day",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "PC",
+        "name": "Packed cars at the shops",
+        "walk_order": 3,
+        "scene_feature": "A tight block of sedans, SUVs and a delivery van at the shop entrances, doors shut, glass fogged brown, upright shapes in the seats.",
+        "read_aloud": "Where the shops begin, the cars are packed so tight a person must turn sideways between them. These doors are shut. The glass is fogged brown from the inside, and behind it you can see upright shapes against the headrests, still. A hand is flat on a rear window. A delivery van carries a pizza company's logo and a lit roof sign gone dark. Shopping bags lie across a back seat. Above them the traffic signal cycles. Flies walk the seams of the doors. Nothing moves, and the shut cars wait for the green.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A delivery van's roof sign is dark, and behind its windscreen a driver sits upright with a hand on the wheel.",
+            "discoverable": {
+              "id": "jam184_pc_van",
+              "player_text": "A delivery van's roof sign is dark, and behind its windscreen a driver sits upright with a hand on the wheel.",
+              "gm_note": "Telegraph for the dormant group: not alive and not moving. The door is the disturbance."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Grocery bags sit on a back seat beside a child seat, the bread furred green, a carton of milk swollen.",
+            "discoverable": {
+              "id": "jam184_pc_bags",
+              "player_text": "Grocery bags sit on a back seat beside a child seat, the bread furred green, a carton of milk swollen.",
+              "gm_note": "Colour. Spoiled food."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A glove box hangs open on a charger cable, a pocket flashlight and a roll of cash.",
+            "discoverable": {
+              "id": "jam184_pc_glove",
+              "player_text": "A glove box hangs open on a charger cable, a pocket flashlight and a roll of cash.",
+              "gm_note": "A charger, a flashlight and $60 in cash. Reaching past the seated shape is a Sneak check."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Flashlight and a charger cable (in an open glove box, past a seated shape).",
+            "discoverable": null,
+            "item": {
+              "id": 639,
+              "name": "flashlight and a charger cable (in an open glove box, past a seated shape)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound Belair Road",
+            "text": "The relay click of the signal."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound Belair Road",
+            "text": "Back out to the open lane"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_184_PC_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 6,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Six in five shut vehicles at the shops: a delivery driver, a family of three in an SUV and two others",
+              "wake": [
+                {
+                  "from": "PC",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "MJ",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "earshot"
+                },
+                {
+                  "from": "MJ",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Noticeable: a door pulled; Loud: glass breaking; the block wakes together."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Six dormant in five shut vehicles at the shops: a delivery driver, a family of three in an SUV and two others.",
+            "The delivery bag in the van holds a charger."
+          ],
+          "complication": "The signal turns green; a dead hazard light flickers in a window with no one near it.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "MJ",
+              "zone": "Middle of the jam, northbound Belair Road",
+              "min_level": "noticeable",
+              "note": "A door or a horn in the lanes carries to the packed block at the shops"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 639,
+              "name": "flashlight and a charger cable (in an open glove box, past a seated shape)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "RS",
+        "name": "Gas station lot and store",
+        "walk_order": 4,
+        "scene_feature": "A gas station with its canopy lights burning, a convenience store with its lights on and its door propped open, pumps humming.",
+        "read_aloud": "A gas station stands at the roadside, its canopy lights burning in the daylight and its price board lit. The convenience store's door is wedged open by a milk crate and a cold white light shines inside. The pumps hum faintly. A hand-lettered card in the window says NO CASH NO CHECKS. HELP YOURSELF TO WATER. Behind the counter the hot-dog roller turns, empty. A cooler hums with cold drinks. A ladder leans against the canopy wall. On the forecourt a young man's jacket lies folded beside the air pump, and the smell here is only of petrol and warm tarmac, a relief after the lanes.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A card in the store window sets out the rules in marker: no cash, no cheques, water for the taking, and a signature, Pip.",
+            "discoverable": {
+              "id": "jam184_rs_sign",
+              "player_text": "A card in the store window sets out the rules in marker: no cash, no cheques, water for the taking, and a signature, Pip.",
+              "gm_note": "Pip Larkin's note. She lives in the store; she is alive and listening."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A cooler hums behind the counter, stacked with cold bottles of water, soda and sports drinks.",
+            "discoverable": {
+              "id": "jam184_rs_cooler",
+              "player_text": "A cooler hums behind the counter, stacked with cold bottles of water, soda and sports drinks.",
+              "gm_note": "The store has grid power on Day 14: the cooler runs and the wall sockets work. Water: 12 person-days."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Beside the counter a row of sockets and a charging station for phones stand ready, one cable still in.",
+            "discoverable": {
+              "id": "jam184_rs_socket",
+              "player_text": "Beside the counter a row of sockets and a charging station for phones stand ready, one cable still in.",
+              "gm_note": "A working wall socket: phones charge fully in about an hour. This is the strongest charging hook on the site."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bottled water and sports drinks, cold (in the cooler behind the counter).",
+            "discoverable": null,
+            "item": {
+              "id": 640,
+              "name": "bottled water and sports drinks, cold (in the cooler behind the counter)",
+              "qty": 12,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Phone charging station and cables (beside the counter, wall-powered).",
+            "discoverable": null,
+            "item": {
+              "id": 641,
+              "name": "phone charging station and cables (beside the counter, wall-powered)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound Belair Road",
+            "text": "The relay click of the signal at the crossing."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound Belair Road",
+            "text": "Back out to the road"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: walking inside; Noticeable: the cooler door or a dropped bottle."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": {
+            "id": "jam184_pip_larkin",
+            "name": "Pip Larkin",
+            "age": 47,
+            "job": "convenience-store clerk"
+          },
+          "notes": [
+            "The grid runs; the store is Pip's base and the best charging point on the site (a wall socket). Gas pumps work if the attendant's switch is on (it is) and give petrol by the can.",
+            "The store's lights are on by day; the dormant do not come here; the lot is open ground in the drone's sight."
+          ],
+          "complication": "A voice from behind the counter says, 'Cash register's on the left. I don't need it. Just don't touch the pumps without asking.'",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 640,
+              "name": "bottled water and sports drinks, cold (in the cooler behind the counter)",
+              "qty": 12,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            {
+              "id": 641,
+              "name": "phone charging station and cables (beside the counter, wall-powered)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "UND",
+        "name": "Underpass shade",
+        "walk_order": 5,
+        "scene_feature": "A road bridge casts a cold black shade over the lanes; folded chairs, blankets and a cooler stand under it, and nothing stirs among the piers.",
+        "read_aloud": "A road crosses the lanes on a short concrete bridge, and under it lies a cold black shade that smells of wet stone and rot. A camp: folding chairs in a circle, blankets, a cooler, a stack of pizza boxes and a boombox with its aerial extended. A bed sheet reads HELP. The light does not reach the back among the piers. The blankets are humped as though people lie beneath them, very still. A pigeon coos in the girders and stops. A water bottle rolls from a chair, slowly, across the concrete, and comes to rest. Nobody answers when you call.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A bed sheet tied to a pier reads HELP, and beneath it a row of blankets lies tucked tight in the shade.",
+            "discoverable": {
+              "id": "jam184_und_sheet",
+              "player_text": "A bed sheet tied to a pier reads HELP, and beneath it a row of blankets lies tucked tight in the shade.",
+              "gm_note": "Telegraph for the group of five. Do not describe them moving."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A boombox stands on a chair with its aerial extended and its dial turned to a dead station.",
+            "discoverable": {
+              "id": "jam184_und_boombox",
+              "player_text": "A boombox stands on a chair with its aerial extended and its dial turned to a dead station.",
+              "gm_note": "A battery boombox, dead; a radio with a charger needs a car socket."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A cooler of bottled water and a first-aid kit sit beside a chair.",
+            "discoverable": {
+              "id": "jam184_und_cooler",
+              "player_text": "A cooler of bottled water and a first-aid kit sit beside a chair.",
+              "gm_note": "Water (4 person-days) and a first-aid kit."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bottled water and a first-aid kit (in a cooler beside a chair).",
+            "discoverable": null,
+            "item": {
+              "id": 637,
+              "name": "bottled water and a first-aid kit (in a cooler beside a chair)",
+              "qty": 4,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound Belair Road",
+            "text": "The relay click of the signal."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound Belair Road",
+            "text": "Out to the open lanes"
+          },
+          {
+            "zone_id": "OE",
+            "zone": "Gas station canopy roof and the ramp bank",
+            "text": "Slope up by the pier"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_184_UND_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 5,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Five in the camp under the bridge, shoppers and drivers who held out until Day 4",
+              "wake": [
+                {
+                  "from": "UND",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "MJ",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "MJ",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "OE",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Noticeable: gravel, a dropped lid; Loud: a shout; the group wakes together."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Five dormant: shoppers and drivers who made the camp on Day 2 afternoon and held out until Day 4.",
+            "The first-aid kit and the water are the finds."
+          ],
+          "complication": "The water bottle rolls from the chair, comes to rest against a blanket and the blanket sags once, as if settling.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "OE",
+              "zone": "Gas station canopy roof and the ramp bank",
+              "min_level": "noticeable",
+              "note": "Noise under the bridge deck rings up the slope"
+            }
+          ],
+          "earshot_in": [
+            {
+              "zone_id": "MJ",
+              "zone": "Middle of the jam, northbound Belair Road",
+              "min_level": "loud",
+              "note": "A shout or a shot in the open lanes carries into the shade under the bridge"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 637,
+              "name": "bottled water and a first-aid kit (in a cooler beside a chair)",
+              "qty": 4,
+              "unit": "potable person-day",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "OE",
+        "name": "Gas station canopy roof and the ramp bank",
+        "walk_order": 6,
+        "scene_feature": "The flat roof of the gas station canopy and the grassy bank of the Beltway ramp, giving a view down the strip to the fence and over it to the same road beyond.",
+        "read_aloud": "From the canopy roof the whole strip lies open: the lanes below in a long glitter, the signal cycling, the lit signs of a dozen businesses. Ahead the Beltway bridge, the fence, the floodlights. Over the wire, the same road goes on: a lit price board, a bus stop with a shelter, a school bus, a woman jogging along the verge. A plane crosses toward the airport. The roof is warm under your hands, streaked with pigeon droppings. A weather vane turns. On the grassy bank by the ramp a folding chair stands in the grass, a thermos at its leg, with binoculars and a notebook ruled in columns of times.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "Over the fence a bus pulls out from a shelter, and a woman jogs along the verge in a bright shirt.",
+            "discoverable": {
+              "id": "jam184_oe_view",
+              "player_text": "Over the fence a bus pulls out from a shelter, and a woman jogs along the verge in a bright shirt.",
+              "gm_note": "The outside is normal. Do not narrate emotion."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A folding chair, a thermos, binoculars and a notebook of times stand on the bank beside the ramp.",
+            "discoverable": {
+              "id": "jam184_oe_chair",
+              "player_text": "A folding chair, a thermos, binoculars and a notebook of times stand on the bank beside the ramp.",
+              "gm_note": "Pip's lookout when she is not in the store; the notebook logs the soldiers' hourly changes."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A black cable runs from the fence to a drone high over the strip; its lens turns toward the canopy roof.",
+            "discoverable": {
+              "id": "jam184_oe_dronebase",
+              "player_text": "A black cable runs from the fence to a drone high over the strip; its lens turns toward the canopy roof.",
+              "gm_note": "Ring 1 drone: sees the roof and the lot."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Notebook of times and a pair of binoculars (on the chair at the bank).",
+            "discoverable": null,
+            "item": {
+              "id": 636,
+              "name": "notebook of times and a pair of binoculars (on the chair at the bank)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "UND",
+            "zone": "Underpass shade",
+            "text": "A pigeon in the girders under the bridge."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound Belair Road",
+            "text": "Down the ladder to the road"
+          },
+          {
+            "zone_id": "UND",
+            "zone": "Underpass shade",
+            "text": "Slope down by the pier"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: speaking low on the roof; Noticeable: a shout carries to the fence."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Sightline zone: the best view of the strip and of the outside. A ladder on the canopy wall gives the way up.",
+            "The bank beside the ramp is out of the drone's sight."
+          ],
+          "complication": "The binoculars, left on the chair, show the fence in close-up for a moment as the wind turns them.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "UND",
+              "zone": "Underpass shade",
+              "min_level": "noticeable",
+              "note": "Noise under the bridge deck rings up the slope"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 636,
+              "name": "notebook of times and a pair of binoculars (on the chair at the bank)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "KV",
+        "name": "Propane delivery truck",
+        "walk_order": 7,
+        "scene_feature": "A white propane truck with a fat round tank stands in the middle lane, the cab door open, a hiss escaping faintly at the tank.",
+        "read_aloud": "A white propane delivery truck stands in the middle lane, a fat round steel tank on its back and a flame logo on the flank. A thin high hiss escapes a valve at the tank's side, and the air about it smells of rotten eggs and sweetness. A tarry smear runs down the tank's side. The cab door hangs open. Behind the wheel a figure slumps against the wheel, its cap on the dashboard. Steel cylinders racked on the tail carry a sign: NO SMOKING NO FLAMES. A dry brown trail of footprints leads away between the cars from the cab step and back again.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A thin high hiss comes from a valve on the tank, and the air around the valve has a bad sweet smell.",
+            "discoverable": {
+              "id": "jam184_kv_hiss",
+              "player_text": "A thin high hiss comes from a valve on the tank, and the air around the valve has a bad sweet smell.",
+              "gm_note": "A small leak at a bleeder valve: a fire hazard. A spark, flame or gunshot at the tank is an explosion (GM call: the truck is half full)."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The cylinder rack on the tail is stencilled with a warning: no smoking and no flames.",
+            "discoverable": {
+              "id": "jam184_kv_rack",
+              "player_text": "The cylinder rack on the tail is stencilled with a warning: no smoking and no flames.",
+              "gm_note": "Six 20-lb cylinders, three full. Fuel for a camp stove or a lantern; barter."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The driver slumps against the wheel, his cap on the dashboard and a thermos by the pedal.",
+            "discoverable": {
+              "id": "jam184_kv_cab",
+              "player_text": "The driver slumps against the wheel, his cap on the dashboard and a thermos by the pedal.",
+              "gm_note": "Telegraph for the single dormant: the driver. Closing the cab door is Quiet; the disturbance is touching him."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Propane cylinders, 20 lb, three full (on the rack at the tail of the truck).",
+            "discoverable": null,
+            "item": {
+              "id": 642,
+              "name": "propane cylinders, 20 lb, three full (on the rack at the tail of the truck)",
+              "qty": 3,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Valve wrench and a leak-test spray (hanging at the rear of the cab).",
+            "discoverable": null,
+            "item": {
+              "id": 643,
+              "name": "valve wrench and a leak-test spray (hanging at the rear of the cab)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound Belair Road",
+            "text": "The thin hiss of the valve."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, northbound Belair Road",
+            "text": "Out to the open lanes"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_184_KV_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "One in the cab of the propane truck, the driver",
+              "wake": [
+                {
+                  "from": "KV",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "MJ",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "MJ",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Quiet: the rack; Noticeable: the cab door; Loud: the driver's door slammed or the valve wheel dropped."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "One dormant: the driver, who was bitten in the cab on Day 3. He is the group.",
+            "The tank's explosion would be the biggest single noise on the site and draws the soldiers at once (Extreme)."
+          ],
+          "complication": "The hiss rises, falls, and then stops; the wind has turned and the smell has gone away. The leak has not.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "MJ",
+              "zone": "Middle of the jam, northbound Belair Road",
+              "min_level": "loud",
+              "note": "A shot or breaking glass carries to the propane truck's cab"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 642,
+              "name": "propane cylinders, 20 lb, three full (on the rack at the tail of the truck)",
+              "qty": 3,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 643,
+              "name": "valve wrench and a leak-test spray (hanging at the rear of the cab)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      }
+    ],
+    "site_variants": [
+      {
+        "id": "lamps_night",
+        "when": {
+          "time": "night",
+          "street_lamps": [
+            "lit",
+            "partial"
+          ]
+        },
+        "text": "Night. Where the street lamps still burn, orange light lies on the shut windscreens and the shop signs, and the floodlights at the fence stand white and hard."
+      },
+      {
+        "id": "lamps_dark",
+        "when": {
+          "street_lamps": "dark"
+        },
+        "text": "The street lamps are dark. The floodlights at the fence are the only light, and every shop sign along the road is black."
+      }
+    ],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_184",
+      "cell": "c1766_755",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "n/a",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [
+        [
+          185,
+          "power",
+          "intermittent"
+        ],
+        [
+          185,
+          "street_lamps",
+          "partial"
+        ],
+        [
+          185,
+          "broadband",
+          "3"
+        ],
+        [
+          223,
+          "power",
+          "off"
+        ],
+        [
+          223,
+          "street_lamps",
+          "dark"
+        ],
+        [
+          223,
+          "broadband",
+          "0"
+        ],
+        [
+          283,
+          "gas",
+          "unknown"
+        ]
+      ],
+      "backup": null,
+      "site_variants": [
+        {
+          "id": "lamps_night",
+          "when": {
+            "time": "night",
+            "street_lamps": [
+              "lit",
+              "partial"
+            ]
+          },
+          "text": "Night. Where the street lamps still burn, orange light lies on the shut windscreens and the shop signs, and the floodlights at the fence stand white and hard."
+        },
+        {
+          "id": "lamps_dark",
+          "when": {
+            "street_lamps": "dark"
+          },
+          "text": "The street lamps are dark. The floodlights at the fence are the only light, and every shop sign along the road is black."
+        }
+      ],
+      "lights": {
+        "MJ": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "OE": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "UND": {
+          "state": "off",
+          "source": "override file"
+        },
+        "QH": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "PC": {
+          "state": "off",
+          "source": "override file"
+        },
+        "RS": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "KV": {
+          "state": "off",
+          "source": "override file"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Jammed lanes",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "OE",
+          "UND",
+          "QH",
+          "MJ",
+          "PC",
+          "RS",
+          "KV"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

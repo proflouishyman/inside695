@@ -26,13 +26,13 @@
     throw new Error("EncounterRoll: no open-ended density tier");
   }
   function normParams(data, params) {
-    var T = data.tables, req = ["seed", "region_id", "setting", "day", "time", "mode", "party", "noise", "segment_m"], opt = ["site_id", "light"];
+    var T = data.tables, req = ["seed", "region_id", "setting", "day", "time", "mode", "party", "noise", "segment_m"], opt = ["site_id", "light", "street_lamps"];
     need(params && typeof params === "object", "params: object required");
     Object.keys(params).forEach(function (k) { need(req.indexOf(k) >= 0 || opt.indexOf(k) >= 0, "params: unexpected key " + k); });
     req.forEach(function (k) { need(k in params, "params: missing " + k); });
     var p = { seed: params.seed, region_id: params.region_id, site_id: params.site_id === undefined ? null : params.site_id, setting: params.setting,
               day: params.day, time: params.time, mode: params.mode, party: params.party, noise: params.noise, segment_m: params.segment_m,
-              light: params.light === undefined ? "dark" : params.light };
+              light: params.light === undefined ? "dark" : params.light, street_lamps: params.street_lamps === undefined ? null : params.street_lamps };
     need(isInt(p.seed) && p.seed >= 0 && p.seed <= M32, "seed must be an integer 0.." + M32);
     need(Object.prototype.hasOwnProperty.call(data.regions, p.region_id), "unknown region " + p.region_id);
     need(p.site_id === null || typeof p.site_id === "string", "site_id: string or null");
@@ -41,6 +41,8 @@
     need(p.setting === "road" || p.mode === "foot", "indoors you are on foot: mode must be foot when setting is indoor");
     need(NOISES.indexOf(p.noise) >= 0, "noise must be one of " + NOISES);
     need(LIGHTS.indexOf(p.light) >= 0, "light must be one of " + LIGHTS);
+    // no default: required on the road (it sets the night walker weight), unused indoors (null)
+    need(ZL.LAMPS.indexOf(p.street_lamps) >= 0 || (p.street_lamps === null && p.setting === "indoor"), "street_lamps must be one of " + ZL.LAMPS + " and is required when setting is road, got " + JSON.stringify(p.street_lamps));
     need(isInt(p.party) && p.party >= 1 && p.party <= T.party.max, "party must be an integer 1.." + T.party.max);
     need(isInt(p.day) && Object.prototype.hasOwnProperty.call(data.days, String(p.day)), "no weather/sun data for day " + p.day);
     need(typeof p.time === "string" && /^\d\d:\d\d$/.test(p.time) && +p.time.slice(0, 2) < 24 && +p.time.slice(3) < 60, "time must be HH:MM, got " + JSON.stringify(p.time));
@@ -104,7 +106,7 @@
     var ctx = { phase: phase, setting: p.setting, mode: p.mode, day: p.day, wet: wx !== "dry", tier_i: tierIds.indexOf(tier.id), tier_ids: tierIds };
     var srcPct = { table: 100,
       runner_street: Math.floor(ZL.streetWeight("sprinter", phase, cfg) * 100 + 0.5),
-      other_street: Math.floor(ZL.streetWeight("walker", phase, cfg) * 100 + 0.5),
+      other_street: Math.floor(ZL.streetWeight("walker", phase, cfg, p.setting === "road" ? p.street_lamps : null) * 100 + 0.5),
       rise: Math.floor(ZL.riseChance("walker", p.setting === "indoor" ? p.light : "dark", phase, cfg) * 1000 + 0.5) };
     var cats = T.categories.filter(function (c) { return allowed(c, ctx) && c.entries.some(function (e) { return allowed(e, ctx); }); });
     var cat = S("cat").wpick(cats, function (c) { return catWeight(c, phase, p.setting, tier.id, srcPct); });

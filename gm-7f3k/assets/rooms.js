@@ -42,13 +42,14 @@
     });
   }
 
-  var siteId = null;
+  var siteId = null, scenePick = null;
   function card(z) {
     var s = h("section", "zone"); s.id = z.id;
     var t = h("h2"); t.appendChild(h("span", "zid", z.id)); t.appendChild(document.createTextNode(z.name));
     var back = h("a", "backmap", "show on map"); back.href = "interior.html?site=" + encodeURIComponent(siteId) + "#" + z.id; t.appendChild(back); s.appendChild(t);
     s.appendChild(h("h3", "", "Read aloud"));
-    s.appendChild(h("p", "readaloud", z.read_aloud));
+    s.appendChild(h("p", "readaloud", scenePick ? scenePick.text(z) : z.read_aloud));
+    if (scenePick) s.appendChild(scenePick.note(z));
 
     s.appendChild(h("h3", "", "Look closer"));
     s.appendChild(list(z.look_closer.map(function (b) {
@@ -99,6 +100,8 @@
       document.getElementById("clock").textContent = siteId + " · " + zs.length + " rooms in walking order · " + d.title;
       var jump = document.getElementById("jump");
       zs.forEach(function (z) { var a = h("a", "", z.id); a.href = "#" + z.id; a.title = z.name; jump.appendChild(a); });
+      scenePick = window.Scene.picker(d, function () { main.textContent = ""; zs.forEach(function (z) { main.appendChild(card(z)); }); });
+      if (scenePick) main.parentNode.insertBefore(scenePick.el, main);
       zs.forEach(function (z) { main.appendChild(card(z)); });
       // Deep links: rooms.html?site=poi_001#O (and the older #zone-O). The cards are built after load, so scroll once they exist.
       var want = decodeURIComponent(location.hash.slice(1)).replace(/^zone-/, "");

@@ -90,7 +90,7 @@
     var q = new URLSearchParams(location.search), g = function (k, d) { return q.has(k) ? q.get(k) : d; };
     var wt = WORD_TIME[String(data.time_of_day || "").toLowerCase()] || "12:00";
     return { seed: g("seed", String(Math.floor(Math.random() * 1000000))), place: g("place", ""), setting: g("setting", ""), day: g("day", String(data.day)), time: g("time", wt),
-             mode: g("mode", "foot"), party: g("party", "4"), noise: g("noise", "normal"), seg: g("seg", ""), light: g("light", "dark") };
+             mode: g("mode", "foot"), party: g("party", "4"), noise: g("noise", "normal"), seg: g("seg", ""), light: g("light", "dark"), lamps: g("lamps", "") };   // no default: road rolls need an explicit choice
   }
   function toQuery(f) {
     var q = new URLSearchParams();
@@ -114,8 +114,9 @@
     var pl = resolvePlace(f, list);
     var setting = f.setting || (pl.site ? "indoor" : "road");
     var seg = f.seg === "" ? (setting === "indoor" ? 300 : 2000) : intOf(f.seg, "segment");
+    if (f.lamps === "" && setting === "road") throw new Error("choose the street lamps (lit, partial or dark): a road roll has no default; read them from the decay state for that day and place");
     return { seed: intOf(f.seed, "seed"), region_id: pl.region, site_id: pl.site, setting: setting, day: intOf(f.day, "day"), time: f.time,
-             mode: f.mode, party: intOf(f.party, "party"), noise: f.noise, segment_m: seg, light: f.light };
+             mode: f.mode, party: intOf(f.party, "party"), noise: f.noise, segment_m: seg, light: f.light, street_lamps: f.lamps === "" ? null : f.lamps };
   }
 
   function go(f) { history.replaceState(null, "", "?" + toQuery(f)); draw(); }
@@ -144,6 +145,7 @@
     field("noise", "Noise", sel([["quiet", "quiet (sneaking)"], ["normal", "normal"], ["loud", "loud"]]));
     field("seg", "Segment (m)", Object.assign(h("input"), { type: "number", min: "1", placeholder: "auto" }));
     var lightL = field("light", "Interior light", sel([["dark", "dark"], ["dim", "dim (windows)"], ["lit", "lit (fire or lamp)"]]));
+    field("lamps", "Street lamps (road rolls)", sel([["", "choose..."], ["dark", "dark (no lamps)"], ["partial", "partial (dim streets)"], ["lit", "lit (lamplit streets)"]]));
     field("seed", "Seed", Object.assign(h("input"), { type: "number", min: "0" }));
     function sync() {
       var indoor = fields.setting.value === "indoor" || (fields.setting.value === "" && /^poi_/.test(fields.place.value.trim()));
@@ -244,7 +246,7 @@
 
     var cl = panel("Reproduce from the command line");
     var cmd = "python3 tools/roll_encounter.py roll --seed " + pr.seed + (pr.site_id ? " --site " + pr.site_id : " --region " + pr.region_id) + " --setting " + pr.setting + " --day " + pr.day +
-      " --time " + pr.time + " --mode " + pr.mode + " --party " + pr.party + " --noise " + pr.noise + " --segment " + pr.segment_m + " --light " + pr.light;
+      " --time " + pr.time + " --mode " + pr.mode + " --party " + pr.party + " --noise " + pr.noise + " --segment " + pr.segment_m + " --light " + pr.light + (pr.street_lamps ? " --lamps " + pr.street_lamps : "");
     var pre = h("pre", "cmd", cmd); pre.id = "cmd";
     cl.appendChild(pre);
     cl.appendChild(h("p", "legend", "Add --text for one line, or `save` instead of `roll` to log it as a roll_encounter event."));

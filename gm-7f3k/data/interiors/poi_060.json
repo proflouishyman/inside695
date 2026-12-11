@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-11T15:53:56+00:00",
+  "generated_at": "2026-12-11T17:20:51+00:00",
   "site_id": "poi_060",
   "title": "Kelly Avenue artisan studio, Mount Washington (interior)",
   "site": {
@@ -170,7 +170,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-11T15:53:56+00:00",
+    "generated_at": "2026-12-11T17:20:51+00:00",
     "site_id": "poi_060",
     "title": "Kelly Avenue artisan studio, Mount Washington (interior)",
     "zones": [
@@ -180,6 +180,7 @@
         "walk_order": 1,
         "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
         "read_aloud": "A gravel court at the edge of the old mill village, hemmed in by a stone retaining wall and overgrown with sumac. A kiln shed stands against the wall with its doors off the hinges and sculpted figures lined along the sill, faces blank. A hand-lettered sign points to the studio, with OPEN WEEKENDS crossed out and WE ARE INSIDE written beneath it, then crossed out too. The Jones Falls rumbles in the trees below, and a cool damp rises from the stones.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Scuffs, dust and discarded things say who passed through and when.",
@@ -247,6 +248,7 @@
         "walk_order": 2,
         "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
         "read_aloud": "A small roll-up dock at the side of the studio where crates of wood and stone were once delivered. The door is half raised, propped with a milk crate, and a stack of slabs sits wrapped in blankets inside. A hand truck leans in the shadows. Mud and leaves are tracked in, and fresh-looking scuffs on the concrete suggest someone wheeled things in and out. The air smells of cut cedar and wet stone.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Scuffs, dust and discarded things say who passed through and when.",
@@ -314,6 +316,7 @@
         "walk_order": 3,
         "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
         "read_aloud": "A small side room that served as the studio's office and archive, with shelves of commission books, invoices and glazed sample tiles. A drafting table holds a half-inked plan for a mantel. The window looks onto the wall and is stuffed with a quilt. Dozens of photographs of finished work are pinned in rows: staircases, doors, a carved fireplace. The apprentice's diary lies open on the desk, its pages soft with handling. The room is calm, orderly and sad.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Scuffs, dust and discarded things say who passed through and when.",
@@ -381,6 +384,7 @@
         "walk_order": 4,
         "scene_feature": "Cleaning gear and spare pallet wrap.",
         "read_aloud": "A cupboard under the stair where tools and sweepings were kept. Brooms, dustpans, jars of screws and a rack of chisels in a canvas roll stand in neat order. A small camp bed has been made up on the floor, with a thermos, a candle stub and a paperback with a cracked spine. A short plank has been jammed against the inside of the door. Something sharp and sweet, like linseed oil, lingers in the air.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Scuffs, dust and discarded things say who passed through and when.",
@@ -448,6 +452,7 @@
         "walk_order": 5,
         "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
         "read_aloud": "The showroom and front office, with big arched windows glazed in wavy old glass over the sunlit lane. Finished pieces stand about on stands: a walnut chair, a stone bird bath, a small oak chest with inlay. A price card in elegant script says NOT FOR SALE; ASK. Dust has settled on everything but a clear patch on the counter where something heavy was taken. A cowbell on the door hangs silent. The room smells of beeswax and cold ashes.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Scuffs, dust and discarded things say who passed through and when.",
@@ -515,6 +520,7 @@
         "walk_order": 6,
         "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
         "read_aloud": "The workshop is a high, stone-walled hall lit in pale green stripes by a skylight furred with moss. Benches run its length, thick with clamps, planes, carving tools and half-finished panels, all laid out as if the makers had stepped away. A great mantelpiece lies on trestles, one end beautifully carved, the other a rough block. Shavings drift about your boots. The only sound is dripping, and the Falls beyond the wall.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Scuffs, dust and discarded things say who passed through and when.",
@@ -576,7 +582,85 @@
           "inventory": []
         }
       }
-    ]
+    ],
+    "site_variants": [],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_060",
+      "cell": "c1719_755",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "n/a",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [
+        [
+          161,
+          "power",
+          "off"
+        ],
+        [
+          161,
+          "street_lamps",
+          "dark"
+        ],
+        [
+          161,
+          "broadband",
+          "0"
+        ],
+        [
+          221,
+          "gas",
+          "unknown"
+        ]
+      ],
+      "backup": null,
+      "site_variants": [],
+      "lights": {
+        "YAR": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "LD": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "RR": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "OC": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "FO": {
+          "state": "on",
+          "source": "default: on-pattern"
+        },
+        "WF": {
+          "state": "on",
+          "source": "default: on-pattern"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
   },
   "background": {
     "layout_source": "file",

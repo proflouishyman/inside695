@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-11T15:53:56+00:00",
+  "generated_at": "2026-12-11T17:20:51+00:00",
   "site_id": "poi_160",
   "title": "Savings Bank of Baltimore (Charles and Baltimore Sts) (interior)",
   "site": {
@@ -28,7 +28,7 @@
       {
         "id": "CR",
         "name": "Counting room",
-        "scene_feature": "Counting tables, strapped bundles and a cage door.",
+        "scene_feature": "Counting tables, strapped bundles and a cage door, unlit behind the tellers, with slumped figures against the tables.",
         "layout": {
           "x": 55,
           "y": 90,
@@ -45,7 +45,7 @@
       {
         "id": "VAU",
         "name": "Main vault",
-        "scene_feature": "Round steel door on a time lock, deep boxes, the real prize.",
+        "scene_feature": "Round steel door on a time lock, deep boxes in the dark, and shapes slumped along the lower drawers.",
         "layout": {
           "x": 265,
           "y": 90,
@@ -62,7 +62,7 @@
       {
         "id": "SD",
         "name": "Safe-deposit room",
-        "scene_feature": "Walls of numbered steel boxes, a few drilled open already.",
+        "scene_feature": "Walls of numbered steel boxes, a few drilled open already, and two figures sitting against the far wall.",
         "layout": {
           "x": 475,
           "y": 90,
@@ -79,7 +79,7 @@
       {
         "id": "TL",
         "name": "Teller line",
-        "scene_feature": "Marble counter, brass grilles, dead terminals and spilled pens.",
+        "scene_feature": "Marble counter, brass grilles, idle terminals and spilled pens.",
         "layout": {
           "x": 685,
           "y": 90,
@@ -130,7 +130,7 @@
       {
         "id": "STA",
         "name": "Main stairs",
-        "scene_feature": "Marble stair up to the mezzanine and down to the vault level.",
+        "scene_feature": "Marble stair up to the mezzanine and down to the vault level, the lower flight dark, with still shapes at the turn.",
         "layout": {
           "x": 1315,
           "y": 90,
@@ -181,7 +181,7 @@
       {
         "id": "F2REC",
         "name": "Records room",
-        "scene_feature": "Ledgers and deed boxes in steel cabinets.",
+        "scene_feature": "Ledgers and deed boxes in steel cabinets, unlit, with a figure slumped between two of them.",
         "layout": {
           "x": 480,
           "y": 605,
@@ -321,7 +321,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-11T15:53:56+00:00",
+    "generated_at": "2026-12-11T17:20:51+00:00",
     "site_id": "poi_160",
     "title": "Savings Bank of Baltimore (Charles and Baltimore Sts) (interior)",
     "zones": [
@@ -331,6 +331,27 @@
         "walk_order": 1,
         "scene_feature": "Bronze doors, a coat of grime on the glass and a night-deposit slot.",
         "read_aloud": "You climb broad steps between towering stone columns to a pair of tall bronze doors, one standing ajar on its hinge. Inside, the vestibule is a marble box with a coffered ceiling and a bronze letter slot. Your footsteps echo on the stone. A heavy brass door pull is green with age, and a cold draught rolls in behind you. A mail trolley lies on its side, spilling envelopes across the floor. Ahead, through an archway, the great banking hall opens into silence.",
+        "variants": [
+          {
+            "id": "ves_lamps_lit",
+            "when": {
+              "time": "night",
+              "street_lamps": "lit"
+            },
+            "text": "At night the street lamps outside throw the shadows of the columns across the marble."
+          },
+          {
+            "id": "ves_lamps_dark",
+            "when": {
+              "time": "night",
+              "street_lamps": [
+                "partial",
+                "dark"
+              ]
+            },
+            "text": "At night the vestibule is black, and the street beyond the bronze doors shows no lamp."
+          }
+        ],
         "look_closer": [
           {
             "text": "A bronze night-deposit chute and a drift of unopened envelopes and bank bags.",
@@ -396,8 +417,18 @@
         "id": "CR",
         "name": "Counting room",
         "walk_order": 2,
-        "scene_feature": "Counting tables, strapped bundles and a cage door.",
-        "read_aloud": "A caged room behind the tellers, full of steel trolleys and counting tables. A currency counter sits unplugged and a bundle of notes lies strapped on a tray, the stamp half-pressed. Plastic coin tubes have spilled across the floor like fallen toys. A shotgun cabinet hangs open, empty. The grille door has been pried by a bar that lies on the floor. A single cap and a pair of reading glasses lie beside the cage, left by someone who left in a hurry.",
+        "scene_feature": "Counting tables, strapped bundles and a cage door, unlit behind the tellers, with slumped figures against the tables.",
+        "read_aloud": "A caged room behind the tellers, unlit but for what comes through the teller door, full of steel trolleys and counting tables. A currency counter sits unplugged and a bundle of notes lies strapped on a tray, the stamp half-pressed. Plastic coin tubes have spilled across the floor like fallen toys. A shotgun cabinet hangs open, empty. The grille door has been pried by a bar that lies on the floor. In the gloom three figures sit slumped by the counting tables, heads down, perfectly still.",
+        "variants": [
+          {
+            "id": "cr_lights_on",
+            "when": {
+              "lights": "on",
+              "power": "on"
+            },
+            "text": "The cage lights are on, and the counting tables throw hard shadows over the figures slumped against them."
+          }
+        ],
         "look_closer": [
           {
             "text": "A tray of strapped cash, worthless now, beside a heap of rolled coins.",
@@ -436,7 +467,44 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_160_CR_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 3,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Three slumped against the counting tables in the unlit cage room",
+              "wake": [
+                {
+                  "from": "CR",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "TL",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "earshot"
+                },
+                {
+                  "from": "TL",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "VAU",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
             "Forcing doors or dropping things here is Loud and carries through the building."
           ],
@@ -444,12 +512,27 @@
           "keys": [],
           "survivor": null,
           "notes": [
+            "Three dormant sit against the counting tables in the unlit cage room (lights off by design: the dead belong in the dark; throwing the lights on is a tactic).",
             "Invented interior loosely tied to the real building; see run sheet for threats and loot."
           ],
           "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
           "sources": [],
-          "earshot_out": [],
-          "earshot_in": [],
+          "earshot_out": [
+            {
+              "zone_id": "VAU",
+              "zone": "Main vault",
+              "min_level": "loud",
+              "note": "Loud work in the counting room is heard in the vault"
+            }
+          ],
+          "earshot_in": [
+            {
+              "zone_id": "TL",
+              "zone": "Teller line",
+              "min_level": "noticeable",
+              "note": "Noise at the teller line reaches the counting room behind it"
+            }
+          ],
           "mask": null,
           "inventory": []
         }
@@ -458,8 +541,18 @@
         "id": "VAU",
         "name": "Main vault",
         "walk_order": 3,
-        "scene_feature": "Round steel door on a time lock, deep boxes, the real prize.",
-        "read_aloud": "The vault door stands like a steel sun, a metre of bolted metal with wheel and dials, swung a hand's width open on its great hinge. The air inside is cold and dry and smells of iron and dust. Walls of deposit drawers climb into the dark, many yanked open and emptied, some still locked. A bag of tools lies abandoned. On the floor are fragments of drilled metal, spilled coins and the white glint of something small and dropped. Your light finds scratches on the inner door, deep and many.",
+        "scene_feature": "Round steel door on a time lock, deep boxes in the dark, and shapes slumped along the lower drawers.",
+        "read_aloud": "The vault door stands like a steel sun, a metre of bolted metal with wheel and dials, swung a hand's width open on its great hinge. The air inside is cold and dry and smells of iron and dust. Walls of deposit drawers climb into the dark, many yanked open and emptied, some still locked, and shapes sit propped against the lower rows, still as sacks. A bag of tools lies abandoned. On the floor are fragments of drilled metal, spilled coins and the white glint of something small and dropped. Your light finds scratches on the inner door, deep and many.",
+        "variants": [
+          {
+            "id": "vau_lights_on",
+            "when": {
+              "lights": "on",
+              "power": "on"
+            },
+            "text": "The vault lights are on, and the drawer walls glare like a hall of mirrors."
+          }
+        ],
         "look_closer": [
           {
             "text": "The big door and its dials, the timer mechanism stopped at an hour no one can read.",
@@ -498,7 +591,80 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_160_VAU_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 3,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Three propped against the lower drawers in the unlit vault",
+              "wake": [
+                {
+                  "from": "VAU",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "CR",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "CR",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "SD",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            },
+            {
+              "id": "zg_poi_160_VAU_2",
+              "profile_id": "caller",
+              "profile": "Caller",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "A caller among the vault dead; its scream wakes the rest",
+              "wake": [
+                {
+                  "from": "VAU",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "CR",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "CR",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "SD",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
             "Forcing doors or dropping things here is Loud and carries through the building."
           ],
@@ -506,12 +672,20 @@
           "keys": [],
           "survivor": null,
           "notes": [
+            "Three dormant and one caller sit in the unlit vault. The caller screams if woken and wakes the rest.",
             "Invented interior loosely tied to the real building; see run sheet for threats and loot."
           ],
           "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
           "sources": [],
           "earshot_out": [],
-          "earshot_in": [],
+          "earshot_in": [
+            {
+              "zone_id": "CR",
+              "zone": "Counting room",
+              "min_level": "loud",
+              "note": "Loud work in the counting room is heard in the vault"
+            }
+          ],
           "mask": null,
           "inventory": []
         }
@@ -520,8 +694,18 @@
         "id": "SD",
         "name": "Safe-deposit room",
         "walk_order": 4,
-        "scene_feature": "Walls of numbered steel boxes, a few drilled open already.",
-        "read_aloud": "A narrow room lined floor to ceiling with numbered steel boxes, each with its twin keyholes. A table with a lamp stands in the centre for customers to view their contents privately. A handful of boxes hang open, their long steel trays pulled out and left on the table. Drilled holes mark others, and a small drill and a carton of bits sit by the door. Jewellery, papers and a revolver lie where they were dropped. The air smells of metal and old paper, and of fear.",
+        "scene_feature": "Walls of numbered steel boxes, a few drilled open already, and two figures sitting against the far wall.",
+        "read_aloud": "A narrow room lined floor to ceiling with numbered steel boxes, each with its twin keyholes. A table with a lamp stands in the centre for customers to view their contents privately. A handful of boxes hang open, their long steel trays pulled out and left on the table. Drilled holes mark others, and a small drill and a carton of bits sit by the door. Jewellery, papers and a revolver lie where they were dropped. Two figures sit against the far boxes, heads down. The air smells of metal and old paper, and of fear.",
+        "variants": [
+          {
+            "id": "sd_lights_on",
+            "when": {
+              "lights": "on",
+              "power": "on"
+            },
+            "text": "The ceiling lights are on, and the table lamp throws a second shadow behind each figure."
+          }
+        ],
         "look_closer": [
           {
             "text": "A tray of heirloom jewellery, a pistol and a bundle of letters.",
@@ -555,7 +739,32 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_160_SD_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 2,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Two against the far boxes in the unlit safe-deposit room",
+              "wake": [
+                {
+                  "from": "SD",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "VAU",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
             "Forcing doors or dropping things here is Loud and carries through the building."
           ],
@@ -563,6 +772,7 @@
           "keys": [],
           "survivor": null,
           "notes": [
+            "Two dormant against the far boxes; the room is unlit.",
             "Invented interior loosely tied to the real building; see run sheet for threats and loot."
           ],
           "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
@@ -577,8 +787,20 @@
         "id": "TL",
         "name": "Teller line",
         "walk_order": 5,
-        "scene_feature": "Marble counter, brass grilles, dead terminals and spilled pens.",
-        "read_aloud": "A long marble counter runs the length of the hall, topped with brass grilles and a row of teller windows. The terminals are black and the till drawers are open. Pens on chains lie coiled, and deposit slips litter the floor like confetti. Behind the glass, a chair has been knocked back and a jacket hangs on it. Dark stains mark the counter near one window, and a stamp pad lies dried out. A small door beside the last window leads to the cash room, its lock shot back.",
+        "scene_feature": "Marble counter, brass grilles, idle terminals and spilled pens.",
+        "read_aloud": "A long marble counter runs the length of the hall, topped with brass grilles and a row of teller windows. The terminals sit idle on their login screens, and the till drawers are open. Pens on chains lie coiled, and deposit slips litter the floor like confetti. Behind the glass, a chair has been knocked back and a jacket hangs on it. Dark stains mark the counter near one window, and a stamp pad lies dried out. A small door beside the last window leads to the cash room, its lock shot back.",
+        "variants": [
+          {
+            "id": "tl_power_off",
+            "when": {
+              "power": [
+                "off",
+                "intermittent"
+              ]
+            },
+            "text": "The terminal screens are black, and the only light is what the tall windows throw across the counter."
+          }
+        ],
         "look_closer": [
           {
             "text": "Teller drawers: loose coins, a few banknotes and a ring of keys on a lanyard.",
@@ -634,7 +856,14 @@
           ],
           "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
           "sources": [],
-          "earshot_out": [],
+          "earshot_out": [
+            {
+              "zone_id": "CR",
+              "zone": "Counting room",
+              "min_level": "noticeable",
+              "note": "Noise at the teller line reaches the counting room behind it"
+            }
+          ],
           "earshot_in": [],
           "mask": null,
           "inventory": []
@@ -645,7 +874,34 @@
         "name": "Banking hall",
         "walk_order": 6,
         "scene_feature": "Soaring hall under a dome, marble floor, brass lamps and dust.",
-        "read_aloud": "The banking hall is a stone temple, columns marching down both sides toward a coffered ceiling. Tall windows throw grey light across a marble floor tracked with dust and footprints. Brass lamps stand at the counters and a great wooden desk sits at the far end. Everything is quiet and cold. A tipped trolley, an open briefcase and scattered paper show where a crowd once pressed to the counters. Your steps echo off the stone like a bell in a church. At the back, a barred door hangs half open on darkness.",
+        "read_aloud": "The banking hall is a stone temple, columns marching down both sides toward a coffered ceiling. Tall windows throw grey light across a marble floor tracked with dust and footprints. Brass lamps burn at the counters and a great wooden desk sits at the far end. Everything is quiet and cold. A tipped trolley, an open briefcase and scattered paper show where a crowd once pressed to the counters, and long scuff marks lead away across the marble toward the stair down. Your steps echo off the stone like a bell in a church. At the back, a barred door hangs half open on darkness.",
+        "variants": [
+          {
+            "id": "bh_power_flicker",
+            "when": {
+              "power": "intermittent"
+            },
+            "text": "The brass lamps flicker, and the hall dims and brightens like breath."
+          },
+          {
+            "id": "bh_power_off",
+            "when": {
+              "power": "off"
+            },
+            "text": "The brass lamps are cold and the ceiling lights dead. Grey light from the tall windows is all the hall has."
+          },
+          {
+            "id": "bh_lamps_dark",
+            "when": {
+              "time": "night",
+              "street_lamps": [
+                "partial",
+                "dark"
+              ]
+            },
+            "text": "At night the tall windows show no lamp on the street, and the hall is a cave."
+          }
+        ],
         "look_closer": [
           {
             "text": "A queue rope and stanchions, trampled, and a chalked message: 'NO CASH - WE KNOW'.",
@@ -701,7 +957,14 @@
           ],
           "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
           "sources": [],
-          "earshot_out": [],
+          "earshot_out": [
+            {
+              "zone_id": "STA",
+              "zone": "Main stairs",
+              "min_level": "noticeable",
+              "note": "Careless noise in the banking hall carries down the main stair"
+            }
+          ],
           "earshot_in": [],
           "mask": null,
           "inventory": []
@@ -712,7 +975,19 @@
         "name": "Officers' platform",
         "walk_order": 7,
         "scene_feature": "Desks behind a rail, loan files and a locked cabinet.",
-        "read_aloud": "A raised platform of desks stands behind a carved wooden rail, where loan officers once sat. Each desk holds a lamp, a dead computer and a stack of files. A leather chair is turned toward the hall as if its owner was watching. Framed certificates line the wall. A coffee cup has left a dry ring on a loan application. A cabinet stands open, drawers disgorging folders. In the middle of one desk is a banker's lamp, still switched to ON, with no hope of light.",
+        "read_aloud": "A raised platform of desks stands behind a carved wooden rail, where loan officers once sat. Each desk holds a lamp, a computer asleep behind its screensaver and a stack of files. A leather chair is turned toward the hall as if its owner was watching. Framed certificates line the wall. A coffee cup has left a dry ring on a loan application. A cabinet stands open, drawers disgorging folders. In the middle of one desk is a banker's lamp, still switched on, a warm circle on the blotter.",
+        "variants": [
+          {
+            "id": "op_power_off",
+            "when": {
+              "power": [
+                "off",
+                "intermittent"
+              ]
+            },
+            "text": "The banker's lamp is dark, and the computers are black glass."
+          }
+        ],
         "look_closer": [
           {
             "text": "Loan files and property deeds spilled across a desk, some stamped 'FORECLOSURE'.",
@@ -773,8 +1048,9 @@
         "id": "STA",
         "name": "Main stairs",
         "walk_order": 8,
-        "scene_feature": "Marble stair up to the mezzanine and down to the vault level.",
-        "read_aloud": "The marble stair to the mezzanine and down is wide, with a bronze rail polished by a century of hands. A lamp at the foot has fallen over, glass crunching on the stone. The treads show a trail of scuffs and a dark smear down the wall. The stair into the lower vault passage is dark, a damp coolness drifting up. A sign directs customers to safe deposit boxes in cheerful brass letters. Above, a gallery rail looks over the hall.",
+        "scene_feature": "Marble stair up to the mezzanine and down to the vault level, the lower flight dark, with still shapes at the turn.",
+        "read_aloud": "The marble stair to the mezzanine and down is wide, with a bronze rail polished by a century of hands. A lamp at the foot has fallen over, glass crunching on the stone. The treads show a trail of scuffs and a dark smear down the wall. The stair into the lower vault passage is dark, a damp coolness drifting up, and where the lower flight turns, still shapes sit against the wall. A sign directs customers to safe deposit boxes in cheerful brass letters. Above, a gallery rail looks over the hall.",
+        "variants": [],
         "look_closer": [
           {
             "text": "A directory plaque in brass: Safe Deposit, Mezzanine, Trust Dept.",
@@ -818,7 +1094,50 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_160_STA_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 4,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "The hall crowd's survivors, at the turn of the dark lower flight",
+              "wake": [
+                {
+                  "from": "STA",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "BH",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "earshot"
+                },
+                {
+                  "from": "F2STA",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "TL",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "VES",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
             "Forcing doors or dropping things here is Loud and carries through the building."
           ],
@@ -826,12 +1145,20 @@
           "keys": [],
           "survivor": null,
           "notes": [
+            "Four dormant at the turn of the dark lower flight: the hall crowd of Day 1 retreated here. The scuff marks across the lit banking hall lead to them.",
             "Invented interior loosely tied to the real building; see run sheet for threats and loot."
           ],
           "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
           "sources": [],
           "earshot_out": [],
-          "earshot_in": [],
+          "earshot_in": [
+            {
+              "zone_id": "BH",
+              "zone": "Banking hall",
+              "min_level": "noticeable",
+              "note": "Careless noise in the banking hall carries down the main stair"
+            }
+          ],
           "mask": null,
           "inventory": []
         }
@@ -842,6 +1169,18 @@
         "walk_order": 9,
         "scene_feature": "Panelled office, a safe and a framed photo of the founding day.",
         "read_aloud": "A panelled office at the corner of the building, quiet and close. A big desk sits under a portrait of a stern founder, and a leather sofa faces a cold fireplace. The window blinds are drawn. A decanter and two glasses stand on a side table, one glass fallen. The safe behind the desk gapes open. A note on the blotter, in neat copperplate, says 'I am sorry. I could not open it for them.' A suit jacket hangs in the corner, and the room smells of tobacco and fear.",
+        "variants": [
+          {
+            "id": "mo_power_off",
+            "when": {
+              "power": [
+                "off",
+                "intermittent"
+              ]
+            },
+            "text": "The desk lamp is dead, and the drawn blinds leave the office in a brown half-dark."
+          }
+        ],
         "look_closer": [
           {
             "text": "The open office safe, empty but for a sealed envelope and a revolver cartridge.",
@@ -904,6 +1243,7 @@
         "walk_order": 10,
         "scene_feature": "Long table, leather chairs and portraits of old directors.",
         "read_aloud": "The board room is wood-panelled and silent, a huge oval table taking most of it. Leather chairs stand pushed back, and portraits of stern directors in dark coats stare from the walls. A crystal decanter and a tray of glasses stand on a sideboard. A framed map of the city at the end shows the bank's branches in red pins. A pile of folded blankets and a camp stove sit in one corner, and a barricade of chairs blocks the door. Someone made this their refuge, and left.",
+        "variants": [],
         "look_closer": [
           {
             "text": "A stash: blankets, a camp stove, tinned food and a first-aid tin.",
@@ -959,8 +1299,9 @@
         "id": "F2REC",
         "name": "Records room",
         "walk_order": 11,
-        "scene_feature": "Ledgers and deed boxes in steel cabinets.",
-        "read_aloud": "Rows of grey steel cabinets and wooden deed boxes fill a cold records room. Bound ledgers, mortgage files and stock certificates are shelved in neat rows, the labels typed with care. Dust lies thick, but a path has been wiped between two cabinets. A ladder rolls on a rail along the shelves. A lamp stands on a cabinet beside a half-eaten tin of sardines. One drawer is open, a file pulled out and left on the floor: a deed, a map, and a handwritten key.",
+        "scene_feature": "Ledgers and deed boxes in steel cabinets, unlit, with a figure slumped between two of them.",
+        "read_aloud": "Rows of grey steel cabinets and wooden deed boxes fill a cold records room. Bound ledgers, mortgage files and stock certificates are shelved in neat rows, the labels typed with care. Dust lies thick, but a path has been wiped between two cabinets. A ladder rolls on a rail along the shelves. A lamp stands unlit on a cabinet beside a half-eaten tin of sardines, and between two cabinets someone sits slumped in the gloom. One drawer is open, a file pulled out and left on the floor: a deed, a map, and a handwritten key.",
+        "variants": [],
         "look_closer": [
           {
             "text": "A drawer of old deeds and maps of Baltimore property, with one handwritten key to a vault box.",
@@ -994,7 +1335,32 @@
           }
         ],
         "gm_only": {
-          "groups": [],
+          "groups": [
+            {
+              "id": "zg_poi_160_F2REC_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 1,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "One slumped between two cabinets in the unlit records room",
+              "wake": [
+                {
+                  "from": "F2REC",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "F2GAL",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
           "noise": [
             "Forcing doors or dropping things here is Loud and carries through the building."
           ],
@@ -1002,6 +1368,7 @@
           "keys": [],
           "survivor": null,
           "notes": [
+            "One dormant slumped between two cabinets in the unlit records room.",
             "Invented interior loosely tied to the real building; see run sheet for threats and loot."
           ],
           "complication": "Noise carries through the dead quiet; a dropped item draws attention.",
@@ -1018,6 +1385,7 @@
         "walk_order": 12,
         "scene_feature": "Marble landing and a balustrade over the hall.",
         "read_aloud": "The marble steps end at a landing under a long skylight dim with grime. A brass rail curves up to a mezzanine balcony that looks over the banking hall. The air is warmer here, stale with paper. A potted palm has died in a stone urn. A framed bank charter hangs on the wall, its glass cracked. From the landing you see long rows of shadow below and a pale window of daylight over the entry.",
+        "variants": [],
         "look_closer": [
           {
             "text": "A bank charter and an old stock certificate in a cracked frame.",
@@ -1079,7 +1447,19 @@
         "name": "Gallery above the hall",
         "walk_order": 13,
         "scene_feature": "Rail overlooking the dome and the hall below.",
-        "read_aloud": "The mezzanine gallery overlooks the banking hall through a carved stone balustrade. From here you see the floor below in a grey patchwork of tracked dust and abandoned papers. A bank of filing cabinets lines the wall behind you, and a sagging rope of unlit lamps hangs from the ceiling. The quiet is complete. On the rail, someone has hung a long strip of red cloth like a signal flag. Far below at the vault passage something moves slowly in the dark.",
+        "read_aloud": "The mezzanine gallery overlooks the banking hall through a carved stone balustrade. From here you see the floor below in a grey patchwork of tracked dust and abandoned papers. A bank of filing cabinets lines the wall behind you, and a sagging rope of lamps hangs from the ceiling, burning. The quiet is complete. On the rail, someone has hung a long strip of red cloth like a signal flag. Far below, above the stairs that lead down to the vault, a patch of shadow seems to shift.",
+        "variants": [
+          {
+            "id": "f2gal_power_off",
+            "when": {
+              "power": [
+                "off",
+                "intermittent"
+              ]
+            },
+            "text": "The rope of lamps is dark, and the gallery is lit only by the long skylight."
+          }
+        ],
         "look_closer": [
           {
             "text": "A red cloth tied to the rail as a signal, and a dozen empty cans on the floor.",
@@ -1141,7 +1521,108 @@
           "inventory": []
         }
       }
-    ]
+    ],
+    "site_variants": [],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_160",
+      "cell": "c1733_720",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "on",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [
+        [
+          155,
+          "water_pressure",
+          "low"
+        ],
+        [
+          155,
+          "water_potable",
+          "false"
+        ],
+        [
+          426,
+          "water_pressure",
+          "none"
+        ]
+      ],
+      "backup": null,
+      "site_variants": [],
+      "lights": {
+        "VES": {
+          "state": "on",
+          "source": "default: site-default-on"
+        },
+        "CR": {
+          "state": "off",
+          "source": "override file"
+        },
+        "VAU": {
+          "state": "off",
+          "source": "override file"
+        },
+        "SD": {
+          "state": "off",
+          "source": "override file"
+        },
+        "TL": {
+          "state": "on",
+          "source": "default: on-pattern"
+        },
+        "BH": {
+          "state": "on",
+          "source": "default: on-pattern"
+        },
+        "OP": {
+          "state": "on",
+          "source": "default: site-default-on"
+        },
+        "STA": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "MO": {
+          "state": "on",
+          "source": "default: on-pattern"
+        },
+        "F2BR": {
+          "state": "on",
+          "source": "default: site-default-on"
+        },
+        "F2REC": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "F2STA": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "F2GAL": {
+          "state": "on",
+          "source": "default: on-pattern"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
   },
   "background": {
     "layout_source": "file",

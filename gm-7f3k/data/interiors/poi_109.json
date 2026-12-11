@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-11T15:53:56+00:00",
+  "generated_at": "2026-12-11T17:20:51+00:00",
   "site_id": "poi_109",
   "title": "Montebello Filtration Plant (interior)",
   "site": {
@@ -170,7 +170,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-11T15:53:56+00:00",
+    "generated_at": "2026-12-11T17:20:51+00:00",
     "site_id": "poi_109",
     "title": "Montebello Filtration Plant (interior)",
     "zones": [
@@ -180,6 +180,7 @@
         "walk_order": 1,
         "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
         "read_aloud": "The gate stands open a hand's width, chained but not locked, and the hinges have rusted the chain into a hard brown knot. Gravel crunches under every step, so loud in the dead quiet. Beyond the fence the old stone filter buildings squat on the hillside, their arched windows black, and a line of dark pickup trucks with the Department of Public Works door seal sits nose to tail where somebody tried to leave at once. Wind brings the green smell of standing water from somewhere you cannot see. A guard hut window is starred with a single bullet hole. One truck door hangs open and a radio inside gives only static hiss.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The pickup nearest the gate has a clipboard on the dash; the last log entry is Day 5, in a shaking hand: 'chlorine at 40, nobody relieving us'.",
@@ -242,6 +243,7 @@
         "walk_order": 2,
         "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
         "read_aloud": "A concrete bay under a steel canopy, where chemical deliveries once backed in. Yellow bollards are scarred with paint from trucks. Stacked pallets of white bagged chemicals have been torn open and spilled, the powder gone to hard grey crust, and the whole place carries a sharp, clean-swimming-pool smell that makes your eyes water. Hazard diamonds are painted on the roll door. One of the drums has fallen and leaked a dark stain across the floor toward the drain. A pair of hand trucks lie where they were dropped, and the roll door is stuck a yard off the ground, black beneath.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The hazard diamonds are plain enough: do not mix the contents of these drums with each other.",
@@ -304,6 +306,7 @@
         "walk_order": 3,
         "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
         "read_aloud": "This is the old control room, the nerve centre of the plant, and it is dead. Tall grey cabinets and a wall of mimic diagrams stand dark, the little glass lamps showing nothing. A chair has fallen back on its wheels. Printouts curl across the floor in long ribbons and the carpet is stiff and brown near the desk. Pinned over the main panel is a map of the city's water mains, a dozen red thumbtacks marking where the pressure first dropped. Somewhere in the walls water ticks, slowly, through a pipe that will never be pressurised again.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The hand log by the panel records the day the grid failed and the last pressure reading in the mains, then stops mid-line.",
@@ -366,6 +369,7 @@
         "walk_order": 4,
         "scene_feature": "Cleaning gear and spare pallet wrap.",
         "read_aloud": "It is a lab sample closet, narrow and chill, lined with steel shelves of brown glass bottles and sample jars labelled in grease pencil with dates and tap locations across the city. The air has a thin chemical bite that catches the back of your throat. A test kit lies open on the floor, tubes spilled and dried to rings. A small fridge hums nothing, its door bulging slightly, and the whiteboard beside it holds a list of numbers someone gave up on halfway down the column. Beneath the bottom shelf a dusty water jug rolls an inch when you brush it.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The sample jars still hold the last water from the city; the labels show where the first bad readings came from.",
@@ -428,6 +432,7 @@
         "walk_order": 5,
         "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
         "read_aloud": "The admin office smells of burnt coffee and cold carpet. Rain has come through a cracked window and swollen the ceiling tiles into grey bellies. Every chair is pushed back at a different angle, as if the room emptied in one rush, and a county calendar still shows a Tuesday in the first week. Shift schedules are pinned in neat columns, and under them somebody has written in marker, WATER IS SAFE, DO NOT PANIC, and under that, in a different pen, it is not. A mug of black mould sits by a dead phone whose cord hangs to the floor.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The shift board shows who was due on nights; four names are circled, and two have a small cross beside them.",
@@ -490,6 +495,7 @@
         "walk_order": 6,
         "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
         "read_aloud": "The great hall opens in front of you, a cathedral of tanks and pipes, ceilings lost in the dark. The long filter beds run away under a catwalk, each a black square of still water that gives back your torchlight like a mirror. Brass valve wheels as big as tabletops stand along the walls, green with age. The air is cold, wet and mineral, and every sound travels. Water drips somewhere with a patient clock beat. Down the nearest gallery the catwalk planks are slick, and at the far end the dark has a shape in it that might be a person standing in the water, or only a pillar.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The filter beds still hold clean water: hundreds of gallons for anyone willing to carry it out.",
@@ -546,7 +552,75 @@
           "inventory": []
         }
       }
-    ]
+    ],
+    "site_variants": [],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_109",
+      "cell": "c1743_741",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "n/a",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [
+        [
+          212,
+          "cell_score",
+          "4"
+        ],
+        [
+          308,
+          "cell_score",
+          "2"
+        ]
+      ],
+      "backup": null,
+      "site_variants": [],
+      "lights": {
+        "YAR": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "LD": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "RR": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "OC": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "FO": {
+          "state": "on",
+          "source": "default: on-pattern"
+        },
+        "WF": {
+          "state": "on",
+          "source": "default: on-pattern"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
   },
   "background": {
     "layout_source": "file",

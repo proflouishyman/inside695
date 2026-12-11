@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-11T15:53:56+00:00",
+  "generated_at": "2026-12-11T17:20:51+00:00",
   "site_id": "poi_168",
   "title": "LTC Melvin H. Cade Armory (interior)",
   "site": {
@@ -170,7 +170,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-11T15:53:56+00:00",
+    "generated_at": "2026-12-11T17:20:51+00:00",
     "site_id": "poi_168",
     "title": "LTC Melvin H. Cade Armory (interior)",
     "zones": [
@@ -180,6 +180,7 @@
         "walk_order": 1,
         "scene_feature": "Fenced gravel motor pool behind a chain-link gate, a guard hut, trucks on blocks and a stack of sandbags.",
         "read_aloud": "A chain-link gate hangs open on a bent hinge, and a guard hut stands empty behind it with its window blown in. Inside the fence a wide gravel lot holds a few trucks in olive drab, two of them with their hoods up and engines gutted. Sandbags have been stacked chest-high near the main doors, then partly torn down. A flag hangs from a pole in limp, sun-bleached tatters. Tyre ruts and boot prints churn the gravel to mud. Nothing moves, and the silence has weight.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Spent brass glitters in the gravel near the sandbags.",
@@ -250,6 +251,7 @@
         "walk_order": 2,
         "scene_feature": "Desks, a flag, a duty roster and an unit crest above a dead radio.",
         "read_aloud": "An orderly room, tidy until the last hour. A duty roster hangs on the wall with names crossed out down the page. Desks stand in a rough square, their drawers pulled and the files scattered. A unit crest hangs behind the commander's chair, a dead radio and a coffee cup beside it. The window looks over the yard and the broken gate. Papers drift under the draught. Someone has chalked an arrow on the floor pointing to the drill hall and written 'GO' beside it.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The roster has a column headed 'reported' and most boxes are empty.",
@@ -320,6 +322,7 @@
         "walk_order": 3,
         "scene_feature": "Wire cage of cots, helmets, field gear, MRE cases and cleaning kits.",
         "read_aloud": "A cage of wire mesh and metal shelves crammed with the soft stuff of an army: folded cots, olive blankets, helmets stacked like melons, boxes of ration packs split open. The padlock hangs cut. Dust lies thick on the top shelves but not on the middle ones. A radio charger flashes no light. In the corner, a mop and bucket stand beside a stack of unopened cleaning kits. The air smells of canvas and cold oil.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Several MRE cases are intact behind the cots.",
@@ -390,6 +393,7 @@
         "walk_order": 4,
         "scene_feature": "Steel cage door, rifle racks, a sign-out ledger and a wall of ammunition cans (what is left of them).",
         "read_aloud": "The arms room door is a vault door, standing open. Inside, a steel cage of rifle racks runs floor to ceiling, almost all of it empty, chains swinging loose. Ammunition cans are stacked along the back wall in neat rows where they were not taken, and the stencilled lids are scuffed. A sign-out ledger lies open on a bench, the last entries scribbled in a hurry, signatures wandering. It is cold in here, and very quiet, like a bank after hours.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The ledger's last entry reads 'all weapons to rally point' with no signature.",
@@ -460,6 +464,7 @@
         "walk_order": 5,
         "scene_feature": "Roll-up vehicle doors, a deuce-and-a-half and two Humvees (or their empty stalls), tool chests and a fuel point.",
         "read_aloud": "Huge roll-up doors stand shut along one wall, daylight leaking in thin lines at their seams. Tool chests, tyres and fuel drums fill the bay; stalls for vehicles that were driven away leave oil stains the shape of tank treads. The air stinks of diesel and old rubber. A heavy chain hangs from the overhead track and the creak of it, swinging gently, is the only sound. A smear of something dark runs across the concrete toward the drill hall door.",
+        "variants": [],
         "look_closer": [
           {
             "text": "A fuel drum is nearly full; another has a hand pump.",
@@ -530,6 +535,7 @@
         "walk_order": 6,
         "scene_feature": "Vast drill hall with a high arched roof, a basketball hoop, folding cots in rows and long shadows.",
         "read_aloud": "A drill hall as big as a cathedral. The arched roof is lost in shadow, and daylight falls in a few pale shafts from high windows. Rows of folding cots stretch away in lines, many of them occupied by shapes under blankets that do not move. A basketball hoop hangs at one end, a banner above it for a long-gone tournament. The floor is scuffed polished wood. Somewhere in the vast dark a metal chair scrapes once and goes still. The smell is rot and old sweat.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The cots form a field shelter set up in the first days and abandoned.",
@@ -594,7 +600,64 @@
           "inventory": []
         }
       }
-    ]
+    ],
+    "site_variants": [],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_168",
+      "cell": "c1717_726",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "n/a",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [],
+      "backup": null,
+      "site_variants": [],
+      "lights": {
+        "YAR": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "LD": {
+          "state": "off",
+          "source": "default: site-default-off"
+        },
+        "RR": {
+          "state": "off",
+          "source": "default: site-default-off"
+        },
+        "OC": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "FO": {
+          "state": "off",
+          "source": "default: site-default-off"
+        },
+        "WF": {
+          "state": "on",
+          "source": "default: on-pattern"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
   },
   "background": {
     "layout_source": "file",

@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-11T15:53:56+00:00",
+  "generated_at": "2026-12-11T17:20:51+00:00",
   "site_id": "poi_057",
   "title": "Eastern Avenue print shop, Highlandtown (interior)",
   "site": {
@@ -170,7 +170,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-11T15:53:56+00:00",
+    "generated_at": "2026-12-11T17:20:51+00:00",
     "site_id": "poi_057",
     "title": "Eastern Avenue print shop, Highlandtown (interior)",
     "zones": [
@@ -180,6 +180,7 @@
         "walk_order": 1,
         "scene_feature": "A fenced back alley yard with a dumpster, paper bales and a delivery van.",
         "read_aloud": "A narrow fenced yard behind the row, reached by an alley that smells of cold grease and cat. Bales of waste paper stand against the wall, swollen with rain, and a white delivery van with the shop's name half scraped off sits in the middle with its back doors open. A dumpster has tipped. Colourful sheets of paper, printed and unused, have blown into the corners. Above the roofs a sheet flaps from an upper window. The alley is silent, and the silence feels listening.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The van with the shop's name half scraped off.",
@@ -242,6 +243,7 @@
         "walk_order": 2,
         "scene_feature": "A shop counter with sample cards, a service bell and a wall of finished flyers.",
         "read_aloud": "A shop counter with a brass service bell, a laminated price list and a rack of sample cards, all sun-faded. Behind it, a wall pinned with finished flyers for church suppers, lost cats and a street festival, curling at the corners. The front window glows dully, the ink-stained glass throwing a green light over everything. A stack of fresh handbills lies untouched by the register. The door to the back stands ajar. On the counter, a hand-written note under the bell reads BACK SOON, with the hour crossed out.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The handwritten note under the service bell.",
@@ -304,6 +306,7 @@
         "walk_order": 3,
         "scene_feature": "Two printing presses, a paper cutter and racks of stock under sodium lights.",
         "read_aloud": "Two heavy offset presses stand in a long room under old sodium lights, silent and dead. Their rollers are crusted with half-dried ink, red and blue streaked down the housing like old blood. A paper cutter sits with its blade up and its handle chained. Racks of paper stock reach the ceiling, and bundled flyers fill a cart. The air is sharp with solvent. On the nearest press a half-run sheet hangs in the feed, its headline cut off mid-word. Something has been dragged through the ink: a long smear to the back office door.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The half-run sheet in the press feed.",
@@ -366,6 +369,7 @@
         "walk_order": 4,
         "scene_feature": "Job envelopes, proofs on a spike and a locked cabinet of customer files.",
         "read_aloud": "A small crowded room with a desk piled with job envelopes, proofs speared on a spike, and a row of locked filing cabinets. A cork map of the neighbourhood is pinned with coloured dots, as if for deliveries. A kettle, a mug, a cushion on the chair. The room is hot and close and smells of paper and sweat. The door has a chair wedged under its handle from inside, and on the inside of the door a calendar has been marked off, day after day, down to an angry final line. A radio stands unplugged.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The calendar marked off inside the door.",
@@ -428,6 +432,7 @@
         "walk_order": 5,
         "scene_feature": "A steel back door and short ramp where paper stock came in.",
         "read_aloud": "A heavy steel door with a short ramp, wedged ajar on a stack of paper. The delivery bay is dim and cold, with a pallet jack parked next to a pallet of unopened paper reams, shrink-wrapped and dusty. Light sneaks in around the door edge. Oil stains the concrete. A coil of strapping lies on the ground like a dropped belt. A broken lock hangs from the frame, and the marks show it was forced from outside. Bootprints cross the dust. You can smell outside air, alleys and rot.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The forced lock and the bootprints.",
@@ -490,6 +495,7 @@
         "walk_order": 6,
         "scene_feature": "Ink cans, solvents, plates and cleaning gear.",
         "read_aloud": "A closet the size of a wardrobe, crowded with cans of ink, bottles of cleaning solvent, boxes of aluminium printing plates in grey paper, and rolls of tape. Rags hang from a nail, stiff with old ink. The sharp chemical smell makes your eyes water. A hand-written sign reads KEEP LID ON. A cracked flashlight lies on a shelf, and a child's drawing of a dog and a van is taped to the door. It looks like nobody has opened this since the shop shut.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The child's drawing on the door.",
@@ -546,7 +552,75 @@
           "inventory": []
         }
       }
-    ]
+    ],
+    "site_variants": [],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_057",
+      "cell": "c1747_719",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "n/a",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [
+        [
+          146,
+          "water_pressure",
+          "none"
+        ],
+        [
+          146,
+          "water_potable",
+          "false"
+        ]
+      ],
+      "backup": null,
+      "site_variants": [],
+      "lights": {
+        "YAR": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "LD": {
+          "state": "off",
+          "source": "default: site-default-off"
+        },
+        "RR": {
+          "state": "off",
+          "source": "default: site-default-off"
+        },
+        "OC": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "FO": {
+          "state": "off",
+          "source": "default: site-default-off"
+        },
+        "WF": {
+          "state": "off",
+          "source": "default: site-default-off"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
   },
   "background": {
     "layout_source": "file",

@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-11T15:53:56+00:00",
+  "generated_at": "2026-12-11T17:20:51+00:00",
   "site_id": "poi_110",
   "title": "Ashburton Filtration Plant (interior)",
   "site": {
@@ -170,7 +170,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-11T15:53:56+00:00",
+    "generated_at": "2026-12-11T17:20:51+00:00",
     "site_id": "poi_110",
     "title": "Ashburton Filtration Plant (interior)",
     "zones": [
@@ -180,6 +180,7 @@
         "walk_order": 1,
         "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
         "read_aloud": "Behind the high fence the grounds rise in terraces to a long grass bank, and the old reservoir sits above the street like a dark lid. The road in is lined with parked cars that belonged to the night shift. Weeds have come up already through the cracks in the lot. A rusting sign gives the plant's name and a smiling water drop, and someone has spray-painted over it. The gate is open and the guard shack beside it is empty, a thermos on its side. From the hill comes a low hollow note as wind passes across something large and empty. Every car window in the lot is fogged from inside.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Three cars still have people in them, slumped against the glass; none of them is moving.",
@@ -242,6 +243,7 @@
         "walk_order": 2,
         "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
         "read_aloud": "The delivery bay is a concrete apron under a canopy, smelling of damp and bleach. A line of squat grey tanks is chained to the wall, each stencilled with a name and a hazard diamond. A forklift stands with its forks lowered and a lunch box on the seat. The roll door has been dragged shut from outside and wedged with a pipe, and under it a thin line of daylight shows. Hoses lie coiled across the floor like sleeping snakes. A single set of wet boot prints crosses the apron and ends at a closed door.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The chains on the tanks are padlocked, and the key is on the ring in the office.",
@@ -304,6 +306,7 @@
         "walk_order": 3,
         "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
         "read_aloud": "The control room is dark and cold, and the quiet in it presses on your ears. A bank of dead screens reflects your light in grey rectangles. Chairs sit in a semicircle as if a meeting broke up in the middle. The floor is littered with binders spilled open, pages of readings in neat columns. On a desk stands a thermos, a cardigan hung over the chair, and a handwritten card propped against the keyboard: 'Gone to get the family. Do NOT open the gallery doors. Back in an hour. D.' The date on the card is Day 4. Something heavy shifts on the other side of the gallery door, slow and unhurried.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The note from 'D' says the gallery doors were closed on purpose; she was keeping something in.",
@@ -366,6 +369,7 @@
         "walk_order": 4,
         "scene_feature": "Cleaning gear and spare pallet wrap.",
         "read_aloud": "A cramped stores cupboard crowded with the plant's small hardware: hard hats, orange vests, rubber boots in rows, a rack of respirators and a bin of safety glasses. The place smells of rubber and dust. Someone has made a bed on the floor of old coats and left a half-eaten tin of peaches with a spoon in it. A calendar on the wall has the days crossed out up to the sixth, then a drawing of a door with a bar across it. A cheap radio sits in the corner, its battery cover off, the cells long gone.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Respirators and rubber boots here are exactly what is needed for the chemical dock.",
@@ -428,6 +432,7 @@
         "walk_order": 5,
         "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
         "read_aloud": "The front office is tidy in a way that feels wrong. Coats hang on pegs, there are lunch bags in the break area and a birthday card on the desk, signed by half the shift and never given. Light comes in grey through the blinds and lays stripes across a pale carpet. A sun-faded poster of the city's water system hangs beside a door marked CONTROL. The ceiling is quiet, the phones are dead, and a small sign taped to the monitor says CALL THE COUNTY BEFORE ANY SHUTDOWN. On the floor behind the desk, the carpet has been stained dark and dragged a long way toward the back.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The birthday card is made out to 'Dee'; the last signature is dated Day 3.",
@@ -490,6 +495,7 @@
         "walk_order": 6,
         "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
         "read_aloud": "The gallery is a long vault of pale tile and arched ceiling, lit only by the torch in your hand. Gleaming brass pipes run along the wall and disappear into the floor, and a black rectangle of water lies sunk between two walkways, still as glass. Your steps ring off the tile and come back doubled. The air is wet and cold enough to see your breath. Wherever the beam moves, tiny ripples run out across the water as though it were listening. Along one wall a row of lockers stands open, jackets inside, and at the far end the rail around the basin has been bent outward by something heavy.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The basin holds the best clean water in the neighbourhood, if you can get it out.",
@@ -546,7 +552,64 @@
           "inventory": []
         }
       }
-    ]
+    ],
+    "site_variants": [],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_110",
+      "cell": "c1716_735",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "n/a",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [],
+      "backup": null,
+      "site_variants": [],
+      "lights": {
+        "YAR": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "LD": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "RR": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "OC": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "FO": {
+          "state": "on",
+          "source": "default: on-pattern"
+        },
+        "WF": {
+          "state": "on",
+          "source": "default: on-pattern"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
   },
   "background": {
     "layout_source": "file",

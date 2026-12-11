@@ -1,0 +1,1606 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-11T17:20:51+00:00",
+  "site_id": "poi_181",
+  "title": "I-70 Park and Ride jam at the Beltway (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_181",
+    "title": "I-70 Park and Ride jam at the Beltway (interior)",
+    "zones": [
+      {
+        "id": "MJ",
+        "name": "Middle of the jam, I-70 by the Park and Ride",
+        "scene_feature": "Two lanes of stopped traffic and a lot of parked commuter cars side by side, doors open, lunch bags and briefcases on the asphalt.",
+        "layout": {
+          "x": 775,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam181_mj_charger",
+            "player_text": "A commuter's car has a phone charger and a dashboard cradle, the cord looped round the headrest.",
+            "gm_note": "Key hook: a car charger. Roll d6 per car; a live battery on 1-2 (parked since Day 1 cars have drained). A phone gets about 40 percent in half an hour."
+          },
+          {
+            "id": "jam181_mj_badges",
+            "player_text": "Federal ID badges on lanyards hang from rear-view mirrors, faces smiling above a blue-and-white seal.",
+            "gm_note": "Dozens of badges from the campus beyond the trees. Useful for a bluff at a gate; the soldiers do not check them."
+          },
+          {
+            "id": "jam181_mj_mug",
+            "player_text": "A travel mug still stands on a roof, a ring of dried coffee inside, and a laptop bag lies beside it.",
+            "gm_note": "Laptop dead; its charger is in the bag and takes a car charger."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "phone charger and car adapter (in dashboards and bags; five sets in a short search)",
+            "qty": 5,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "gasoline, a third of a tank in a parked hatchback (through the fuel flap; needs a hose and a can)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Entrance zone. Federal campus nearby: badges.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "Heat radiating off the asphalt, flies and the smell. A shut door that has stood since Day 1 or 2 releases a wave of stench when opened.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Opening a shut car door is Quiet to Noticeable.",
+            "avoidance": "Work upwind; leave the shut ones."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "OE",
+        "name": "Security Boulevard bridge and the bank above the lot",
+        "scene_feature": "A road bridge over the spur and a grassy bank above the Park and Ride, with a view over the lot, the lanes and the fence, and the federal roofs beyond.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam181_oe_view",
+            "player_text": "Beyond the fence the campus car park is busy, cars arriving and leaving, a security guard waving them through.",
+            "gm_note": "Outside is normal. The federal campus runs a skeleton staff; the guard waves cars in."
+          },
+          {
+            "id": "jam181_oe_stool",
+            "player_text": "A folding stool, a thermos and a staff lanyard rest on the bank, with a paperback and a pair of reading glasses.",
+            "gm_note": "Lucille Aldous's place. She waits for a bus that will not come."
+          },
+          {
+            "id": "jam181_oe_dronebase",
+            "player_text": "A black cable runs from the fence to a drone high over the lot; it turns slowly to watch the bridge.",
+            "gm_note": "Ring 1 drone: sees the deck and the open lot. The bank is partly hidden by a clump of pines."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "paperback and reading glasses (on the bank beside the stool)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Overpass: the view. Lucille Aldous waits on the bank.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The deck is open ground under the drone.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "More than a few minutes on the deck draws the spotlight; a truck follows in 10-20 minutes.",
+            "avoidance": "Use the pines on the bank."
+          }
+        ],
+        "npcs": [
+          {
+            "id": "jam181_lucille_aldous",
+            "name": "Lucille Aldous",
+            "age": 55,
+            "job": "claims clerk at the federal campus",
+            "want": "To go home to her daughter; the bus will come, and she will be on it",
+            "fear": "Leaving the stop and missing the bus",
+            "true_fact": "She walked here from the campus on Day 2 when the soldiers closed the gate behind her. She knows the staff and the contractors on the campus and what the guards said that morning: 'orders from Annapolis and above'.",
+            "mistaken_belief": "She thinks the bus is delayed, not cancelled, and that she must keep her place at the stop.",
+            "reason_to_cooperate": "She will trade the campus's layout, the guard's names and a working badge for anyone who will check the timetable with her or wait with her.",
+            "gm_notes": "Mild, polite, formal; speaks of the lanes as 'the delay'. Will not go near the shelter's bus."
+          }
+        ],
+        "exits": []
+      },
+      {
+        "id": "UND",
+        "name": "Underpass shade",
+        "scene_feature": "The road bridge casts a cold black shade over folded chairs, blankets and a cooler; nothing stirs in the dark among the piers.",
+        "layout": {
+          "x": 295,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam181_und_sign",
+            "player_text": "Chalk on the pier reads WAIT FOR THE BUS, and beneath it a row of blankets lies tucked under the bridge.",
+            "gm_note": "Telegraph for the group of five. Do not describe them moving."
+          },
+          {
+            "id": "jam181_und_phone",
+            "player_text": "A phone lies on a folding chair with a flashing red battery icon that lights and dies, lights and dies.",
+            "gm_note": "A dying phone: gives the party a charged phone's feel; it is the only one still ringing. Calls from outside show missed calls."
+          },
+          {
+            "id": "jam181_und_cooler",
+            "player_text": "A cooler of bottled water and a box of snack bars sit beside a chair.",
+            "gm_note": "Water and food: 4 person-days of water, 2 of snacks."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bottled water and snack bars (in a cooler beside the chair)",
+            "qty": 4,
+            "unit": "potable person-day",
+            "provisional": true
+          },
+          {
+            "item": "battery pack and a USB cable (on a chair beside the phone)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Dormant group under the bridge; the buzzing phone.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "A camp of the still: five shapes under blankets in the shade. A step is audible; a dropped lid is not forgiven.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Noise under the deck: Noticeable; Loud wakes the group.",
+            "avoidance": "Reach and lift; do not walk through."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "QH",
+        "name": "Queue head at the fence",
+        "scene_feature": "The lanes stop at a grey fence of chain-link and concrete, trucks across the gaps, floodlight masts, soldiers beyond and a drone high on a cable.",
+        "layout": {
+          "x": 535,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam181_qh_briefcase",
+            "player_text": "A briefcase lies open under a bumper with a stack of printed forms and a sandwich inside.",
+            "gm_note": "A worker's last-minute pass: forms from a federal office. Colour."
+          },
+          {
+            "id": "jam181_qh_flowers",
+            "player_text": "A bouquet of wilted flowers in cellophane lies on the asphalt at the foot of the fence with a card.",
+            "gm_note": "A card: 'FOR MOM, SEE YOU SOON'. Colour."
+          },
+          {
+            "id": "jam181_qh_suits",
+            "player_text": "Two men in suits with lanyards and rifles stand among the soldiers, talking in low voices into their phones.",
+            "gm_note": "Federal agency security beside the Guard (the Security Boulevard gate is cp06). They are not unfriendly but speak to nobody on the strip."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bottled water in a ruined cooler (under a front bumper, sealed)",
+            "qty": 2,
+            "unit": "potable person-day",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Queue head; inside the clearance strip.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The soldiers watch the strip. A party in the open draws the spotlight and the loudspeaker; a person who goes at the barrier is shot.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Any figure past the stripe is Tier 1 within a minute.",
+            "avoidance": "Stay behind the first car; hands visible."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "PC",
+        "name": "Rows of parked commuter cars",
+        "scene_feature": "Close rows of parked sedans and SUVs under the lot's tall lights, doors shut, glass fogged brown, upright shapes in the seats.",
+        "layout": {
+          "x": 1015,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam181_pc_lanyard",
+            "player_text": "A work lanyard hangs from a mirror above a figure sitting upright in a driver's seat, a hand on the wheel.",
+            "gm_note": "Telegraph for the dormant group: not alive and not moving. The door is the disturbance."
+          },
+          {
+            "id": "jam181_pc_ants",
+            "player_text": "A thin line of ants runs across a windscreen from a gap in the door seal.",
+            "gm_note": "Day-14 decay colour. Ants do not mean anything else."
+          },
+          {
+            "id": "jam181_pc_glove",
+            "player_text": "A glove box hangs open on a charger cable, a power bank and a phone mount.",
+            "gm_note": "A usable power bank (a quarter charged). Reaching past a seated shape is a Sneak check."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "power bank and charger cable (in an open glove box, a quarter charged)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Dormant group in the parked cars.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "Shut cars with figures inside: opening a door or striking the glass is a disturbance for the block.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Door pulled: Noticeable; glass broken: Loud; alarm or horn: Extreme.",
+            "avoidance": "Leave them shut; use the open aisle."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "RS",
+        "name": "Spur ramp and shoulder",
+        "scene_feature": "A ramp down to local streets and the breakdown shoulder of the spur, strewn with commuters' abandoned bags, thermoses and a toppled bike rack.",
+        "layout": {
+          "x": 1255,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam181_rs_bikes",
+            "player_text": "A bike rack lies tipped on its side with four bicycles tangled in the frame, one still locked to it.",
+            "gm_note": "Four bikes: a way to cover distance quickly on the surface roads, quiet if the chains are oiled."
+          },
+          {
+            "id": "jam181_rs_vest",
+            "player_text": "A reflective vest hangs on the guard rail with an ID card tucked into its pocket.",
+            "gm_note": "A federal employee's ID. Bluff material."
+          },
+          {
+            "id": "jam181_rs_bag",
+            "player_text": "A tote bag by the rail holds a sealed water bottle, two granola bars and a charged power bank.",
+            "gm_note": "Water, food and a power bank at half charge."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "water, granola bars and a power bank (in a tote beside the guard rail)",
+            "qty": 2,
+            "unit": "ration-day",
+            "provisional": true
+          },
+          {
+            "item": "bicycle, locked to the rack (a good commuter bike; the lock needs cutting)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Ramp and shoulder; bicycles.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The ramp crest is open ground in the drone's sight: a person tracked walking the ramp is watched, not stopped.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Walking the crest in the open is seen; standing on it draws the spotlight.",
+            "avoidance": "Stay below the crest; use the cars."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "KV",
+        "name": "Commuter bus",
+        "scene_feature": "A tan and blue commuter coach, doors shut, glass fogged brown, a destination board dark, a fare box inside, rows of upright shapes.",
+        "layout": {
+          "x": 1495,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam181_kv_board",
+            "player_text": "The destination board is dark; behind the windscreen a driver sits upright with a hand on the door lever.",
+            "gm_note": "Telegraph; the driver is dormant. The door lever is shut."
+          },
+          {
+            "id": "jam181_kv_radio",
+            "player_text": "The bus's dispatch radio on the cab dash shows a faint green light, its cable running to a battery under the seat.",
+            "gm_note": "A working dispatch radio on the bus's big battery: charges phones through a USB port. It also hears the soldiers' channel as static and a voice repeating 'hold'."
+          },
+          {
+            "id": "jam181_kv_timetable",
+            "player_text": "The timetable at the shelter is taped under plastic: the next bus is 06:42, Tuesday.",
+            "gm_note": "Colour: the bus that was meant to come on Day 2 morning."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bus battery with a USB charging port (under the driver's seat; hot to the touch)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "fare box with coins (bolted at the front door; coins and a day's cash)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The vehicle that matters. Dark interior; large dormant group; telegraph it clearly.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The coach holds ten dormant, seated in rows. Opening the door or breaking the glass is the disturbance for the whole group.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Door opened: Loud; glass broken: Loud; horn: Extreme.",
+            "avoidance": "Read the board; leave the door; use the shelter."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "MJ",
+        "QH"
+      ],
+      [
+        "MJ",
+        "PC"
+      ],
+      [
+        "MJ",
+        "RS"
+      ],
+      [
+        "MJ",
+        "KV"
+      ],
+      [
+        "MJ",
+        "UND"
+      ],
+      [
+        "MJ",
+        "OE"
+      ],
+      [
+        "UND",
+        "OE"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_181",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_181",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-11T17:20:51+00:00",
+    "site_id": "poi_181",
+    "title": "I-70 Park and Ride jam at the Beltway (interior)",
+    "zones": [
+      {
+        "id": "MJ",
+        "name": "Middle of the jam, I-70 by the Park and Ride",
+        "walk_order": 1,
+        "scene_feature": "Two lanes of stopped traffic and a lot of parked commuter cars side by side, doors open, lunch bags and briefcases on the asphalt.",
+        "read_aloud": "The westbound lanes of the spur are solid with cars, and beside them the Park and Ride lot is full, row on row, as though a workday had started and never finished. Briefcases, laptop bags and lunch boxes lie open on the asphalt. A travel mug stands upright on a roof. Doors hang open all along the lanes, the dashboard stickers and lanyards visible: federal badges, a parking permit, a baby seat. The smell of the lanes lies over the lot like a lid. Flies and crows work the rows of roofs. Beyond the last row, a floodlight mast burns in daylight.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A commuter's car has a phone charger and a dashboard cradle, the cord looped round the headrest.",
+            "discoverable": {
+              "id": "jam181_mj_charger",
+              "player_text": "A commuter's car has a phone charger and a dashboard cradle, the cord looped round the headrest.",
+              "gm_note": "Key hook: a car charger. Roll d6 per car; a live battery on 1-2 (parked since Day 1 cars have drained). A phone gets about 40 percent in half an hour."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Federal ID badges on lanyards hang from rear-view mirrors, faces smiling above a blue-and-white seal.",
+            "discoverable": {
+              "id": "jam181_mj_badges",
+              "player_text": "Federal ID badges on lanyards hang from rear-view mirrors, faces smiling above a blue-and-white seal.",
+              "gm_note": "Dozens of badges from the campus beyond the trees. Useful for a bluff at a gate; the soldiers do not check them."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A travel mug still stands on a roof, a ring of dried coffee inside, and a laptop bag lies beside it.",
+            "discoverable": {
+              "id": "jam181_mj_mug",
+              "player_text": "A travel mug still stands on a roof, a ring of dried coffee inside, and a laptop bag lies beside it.",
+              "gm_note": "Laptop dead; its charger is in the bag and takes a car charger."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Phone charger and car adapter (in dashboards and bags; five sets in a short search).",
+            "discoverable": null,
+            "item": {
+              "id": 601,
+              "name": "phone charger and car adapter (in dashboards and bags; five sets in a short search)",
+              "qty": 5,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Gasoline, a third of a tank in a parked hatchback (through the fuel flap; needs a hose and a can).",
+            "discoverable": null,
+            "item": {
+              "id": 602,
+              "name": "gasoline, a third of a tank in a parked hatchback (through the fuel flap; needs a hose and a can)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "QH",
+            "zone": "Queue head at the fence",
+            "text": "A flat recorded voice from a pole, in two languages."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "KV",
+            "zone": "Commuter bus",
+            "text": "To the commuter bus"
+          },
+          {
+            "zone_id": "OE",
+            "zone": "Security Boulevard bridge and the bank above the lot",
+            "text": "Up the slope to the overpass"
+          },
+          {
+            "zone_id": "PC",
+            "zone": "Rows of parked commuter cars",
+            "text": "Into the rows of parked cars"
+          },
+          {
+            "zone_id": "QH",
+            "zone": "Queue head at the fence",
+            "text": "Lanes ahead toward the fence"
+          },
+          {
+            "zone_id": "RS",
+            "zone": "Spur ramp and shoulder",
+            "text": "Onto the ramp and shoulder"
+          },
+          {
+            "zone_id": "UND",
+            "zone": "Underpass shade",
+            "text": "Under the bridge"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: stepping between parked cars.",
+            "Noticeable: a door slam or horn; carries to PC and KV.",
+            "Loud: breaking glass, starting an engine; reaches UND.",
+            "Extreme: a gunshot; a truck leaves the fence in about 10-20 minutes."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Parked cars date from the Day 1 or Day 2 commute (Labor Day Monday: many workers were off; the lot is only partly full of work cars). About 300 parked cars and 700 queued cars on the lanes.",
+            "The spur lanes stopped at about 12:40 on Day 2."
+          ],
+          "complication": "A loose sign on the shelter rattles in no wind, three times, then stops.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "KV",
+              "zone": "Commuter bus",
+              "min_level": "loud",
+              "note": "A shot or breaking glass carries to the coach"
+            },
+            {
+              "zone_id": "PC",
+              "zone": "Rows of parked commuter cars",
+              "min_level": "noticeable",
+              "note": "A door or a horn in the lanes carries across the lot to the parked rows"
+            },
+            {
+              "zone_id": "UND",
+              "zone": "Underpass shade",
+              "min_level": "loud",
+              "note": "A shout or a shot in the open lanes carries into the shade under the bridge"
+            }
+          ],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 601,
+              "name": "phone charger and car adapter (in dashboards and bags; five sets in a short search)",
+              "qty": 5,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 602,
+              "name": "gasoline, a third of a tank in a parked hatchback (through the fuel flap; needs a hose and a can)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "QH",
+        "name": "Queue head at the fence",
+        "walk_order": 2,
+        "scene_feature": "The lanes stop at a grey fence of chain-link and concrete, trucks across the gaps, floodlight masts, soldiers beyond and a drone high on a cable.",
+        "read_aloud": "The lanes end at a long grey fence of chain-link panels on concrete feet, patched with sheets of plywood and the shells of two dump trucks. A coil of wire runs along the top. Floodlight masts on trailers stand in a line, lit in daylight, and a drone hangs on a cable over them, its lens turning. Soldiers in tan walk the inside, rifles slung, and some wear suits and lanyards and look just as tired. A voice speaks from a pole: area restricted, return to your shelter, help is being arranged. Under the front bumpers lie shoes, a briefcase, wilted flowers in cellophane.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A briefcase lies open under a bumper with a stack of printed forms and a sandwich inside.",
+            "discoverable": {
+              "id": "jam181_qh_briefcase",
+              "player_text": "A briefcase lies open under a bumper with a stack of printed forms and a sandwich inside.",
+              "gm_note": "A worker's last-minute pass: forms from a federal office. Colour."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A bouquet of wilted flowers in cellophane lies on the asphalt at the foot of the fence with a card.",
+            "discoverable": {
+              "id": "jam181_qh_flowers",
+              "player_text": "A bouquet of wilted flowers in cellophane lies on the asphalt at the foot of the fence with a card.",
+              "gm_note": "A card: 'FOR MOM, SEE YOU SOON'. Colour."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Two men in suits with lanyards and rifles stand among the soldiers, talking in low voices into their phones.",
+            "discoverable": {
+              "id": "jam181_qh_suits",
+              "player_text": "Two men in suits with lanyards and rifles stand among the soldiers, talking in low voices into their phones.",
+              "gm_note": "Federal agency security beside the Guard (the Security Boulevard gate is cp06). They are not unfriendly but speak to nobody on the strip."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bottled water in a ruined cooler (under a front bumper, sealed).",
+            "discoverable": null,
+            "item": {
+              "id": 606,
+              "name": "bottled water in a ruined cooler (under a front bumper, sealed)",
+              "qty": 2,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, I-70 by the Park and Ride",
+            "text": "Flies and the rattle of a sign in the lot."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, I-70 by the Park and Ride",
+            "text": "Lanes back to the middle"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Masked by generators: Quiet to Noticeable; not masked: light and movement.",
+            "Loud: the soldiers answer in tiers."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day 14 canon: improvised fencing, trailer floodlights, tiered ROE, stationary drones, loudspeaker loop.",
+            "The federal campus is next to the Security Boulevard gate; soldiers and agency men share the fence."
+          ],
+          "complication": "A man in a suit lifts a phone to his ear, listens, lowers it, and both men turn to look at the lot.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 606,
+              "name": "bottled water in a ruined cooler (under a front bumper, sealed)",
+              "qty": 2,
+              "unit": "potable person-day",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "PC",
+        "name": "Rows of parked commuter cars",
+        "walk_order": 3,
+        "scene_feature": "Close rows of parked sedans and SUVs under the lot's tall lights, doors shut, glass fogged brown, upright shapes in the seats.",
+        "read_aloud": "Across the centre of the lot, row on row of parked cars stand close together, doors shut. The glass is fogged brown on the inside. Behind it you can make out shapes sitting upright, still, against the headrests. From a mirror hangs a lanyard from someone's work, and under it a figure sits behind the wheel. A hand rests on a steering wheel. A visitor's pass is propped on a dashboard. The rows run away like pews. The tall lamps overhead hold crows. Some of these cars were here before the lanes jammed: they carry a week of dust, and ants in a thin file along one windscreen. Nothing moves.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A work lanyard hangs from a mirror above a figure sitting upright in a driver's seat, a hand on the wheel.",
+            "discoverable": {
+              "id": "jam181_pc_lanyard",
+              "player_text": "A work lanyard hangs from a mirror above a figure sitting upright in a driver's seat, a hand on the wheel.",
+              "gm_note": "Telegraph for the dormant group: not alive and not moving. The door is the disturbance."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A thin line of ants runs across a windscreen from a gap in the door seal.",
+            "discoverable": {
+              "id": "jam181_pc_ants",
+              "player_text": "A thin line of ants runs across a windscreen from a gap in the door seal.",
+              "gm_note": "Day-14 decay colour. Ants do not mean anything else."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A glove box hangs open on a charger cable, a power bank and a phone mount.",
+            "discoverable": {
+              "id": "jam181_pc_glove",
+              "player_text": "A glove box hangs open on a charger cable, a power bank and a phone mount.",
+              "gm_note": "A usable power bank (a quarter charged). Reaching past a seated shape is a Sneak check."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Power bank and charger cable (in an open glove box, a quarter charged).",
+            "discoverable": null,
+            "item": {
+              "id": 607,
+              "name": "power bank and charger cable (in an open glove box, a quarter charged)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, I-70 by the Park and Ride",
+            "text": "A crow landing heavily on a car roof."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, I-70 by the Park and Ride",
+            "text": "Back out to the open aisle"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_181_PC_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 8,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Eight in six shut cars in the middle rows of the lot, commuters who sheltered in their cars",
+              "wake": [
+                {
+                  "from": "PC",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "MJ",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "earshot"
+                },
+                {
+                  "from": "MJ",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Noticeable: a door pulled; Loud: glass breaking or an alarm; the block wakes together."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Eight dormant in six shut cars in the middle rows: commuters who sheltered in their cars on Day 2 and Day 3.",
+            "The lot lamps burn but the glass is dark with grime; light does not reach them."
+          ],
+          "complication": "A car alarm chirps once from the far end of the lot and is silent; the chirp is a spent battery, not a person.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "MJ",
+              "zone": "Middle of the jam, I-70 by the Park and Ride",
+              "min_level": "noticeable",
+              "note": "A door or a horn in the lanes carries across the lot to the parked rows"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 607,
+              "name": "power bank and charger cable (in an open glove box, a quarter charged)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "RS",
+        "name": "Spur ramp and shoulder",
+        "walk_order": 4,
+        "scene_feature": "A ramp down to local streets and the breakdown shoulder of the spur, strewn with commuters' abandoned bags, thermoses and a toppled bike rack.",
+        "read_aloud": "A ramp curves up to the surface road, jammed with cars and buses. The shoulder below is full of things left by people who set off on foot: lunch bags, a pair of heels, thermoses, an umbrella, a bike rack tipped over and its bikes lying like fish. A reflective vest is draped over a guard rail. The sign over the ramp gives the exit name and a number in white on green. A line of footprints in dust leads up the ramp and away. Over the barrier you can see long low rooftops and a flagpole with a flag hanging limp.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A bike rack lies tipped on its side with four bicycles tangled in the frame, one still locked to it.",
+            "discoverable": {
+              "id": "jam181_rs_bikes",
+              "player_text": "A bike rack lies tipped on its side with four bicycles tangled in the frame, one still locked to it.",
+              "gm_note": "Four bikes: a way to cover distance quickly on the surface roads, quiet if the chains are oiled."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A reflective vest hangs on the guard rail with an ID card tucked into its pocket.",
+            "discoverable": {
+              "id": "jam181_rs_vest",
+              "player_text": "A reflective vest hangs on the guard rail with an ID card tucked into its pocket.",
+              "gm_note": "A federal employee's ID. Bluff material."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A tote bag by the rail holds a sealed water bottle, two granola bars and a charged power bank.",
+            "discoverable": {
+              "id": "jam181_rs_bag",
+              "player_text": "A tote bag by the rail holds a sealed water bottle, two granola bars and a charged power bank.",
+              "gm_note": "Water, food and a power bank at half charge."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Water, granola bars and a power bank (in a tote beside the guard rail).",
+            "discoverable": null,
+            "item": {
+              "id": 608,
+              "name": "water, granola bars and a power bank (in a tote beside the guard rail)",
+              "qty": 2,
+              "unit": "ration-day",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bicycle, locked to the rack (a good commuter bike; the lock needs cutting).",
+            "discoverable": null,
+            "item": {
+              "id": 609,
+              "name": "bicycle, locked to the rack (a good commuter bike; the lock needs cutting)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, I-70 by the Park and Ride",
+            "text": "The rattle of a loose sign in the lot."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, I-70 by the Park and Ride",
+            "text": "Back down to the lanes"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: walking the shoulder.",
+            "Noticeable: a bike chain cut or a rack kicked."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "The way back to the surface streets. Bicycles are the best means of travel in the quiet of Day 14.",
+            "The way to the federal campus is along the ramp; it is fenced and guarded."
+          ],
+          "complication": "A flag on the pole beyond the barrier lifts in a breath of air and drops again, and a window across the road flashes in the sun.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 608,
+              "name": "water, granola bars and a power bank (in a tote beside the guard rail)",
+              "qty": 2,
+              "unit": "ration-day",
+              "taken": 0
+            },
+            {
+              "id": 609,
+              "name": "bicycle, locked to the rack (a good commuter bike; the lock needs cutting)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "UND",
+        "name": "Underpass shade",
+        "walk_order": 5,
+        "scene_feature": "The road bridge casts a cold black shade over folded chairs, blankets and a cooler; nothing stirs in the dark among the piers.",
+        "read_aloud": "Security Boulevard crosses over the spur on a short bridge, and under it the lanes lie in a hard black shade, smelling of wet concrete and rot. Commuters made a camp here: folding chairs, blankets, a cooler of water bottles, snack bars in a box, a laptop bag. A sign is chalked on the pier: WAIT FOR THE BUS. The light does not reach the back among the piers. The blankets are humped like people asleep. A phone buzzes once on a chair, its screen lighting a ceiling of concrete and then going dark. Nobody answers when you call.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "Chalk on the pier reads WAIT FOR THE BUS, and beneath it a row of blankets lies tucked under the bridge.",
+            "discoverable": {
+              "id": "jam181_und_sign",
+              "player_text": "Chalk on the pier reads WAIT FOR THE BUS, and beneath it a row of blankets lies tucked under the bridge.",
+              "gm_note": "Telegraph for the group of five. Do not describe them moving."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A phone lies on a folding chair with a flashing red battery icon that lights and dies, lights and dies.",
+            "discoverable": {
+              "id": "jam181_und_phone",
+              "player_text": "A phone lies on a folding chair with a flashing red battery icon that lights and dies, lights and dies.",
+              "gm_note": "A dying phone: gives the party a charged phone's feel; it is the only one still ringing. Calls from outside show missed calls."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A cooler of bottled water and a box of snack bars sit beside a chair.",
+            "discoverable": {
+              "id": "jam181_und_cooler",
+              "player_text": "A cooler of bottled water and a box of snack bars sit beside a chair.",
+              "gm_note": "Water and food: 4 person-days of water, 2 of snacks."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bottled water and snack bars (in a cooler beside the chair).",
+            "discoverable": null,
+            "item": {
+              "id": 604,
+              "name": "bottled water and snack bars (in a cooler beside the chair)",
+              "qty": 4,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Battery pack and a USB cable (on a chair beside the phone).",
+            "discoverable": null,
+            "item": {
+              "id": 605,
+              "name": "battery pack and a USB cable (on a chair beside the phone)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, I-70 by the Park and Ride",
+            "text": "A crow landing on a bonnet."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, I-70 by the Park and Ride",
+            "text": "Out to the open lanes"
+          },
+          {
+            "zone_id": "OE",
+            "zone": "Security Boulevard bridge and the bank above the lot",
+            "text": "Slope beside the pier"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_181_UND_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 5,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Five in the camp under the bridge deck, commuters who waited for the bus",
+              "wake": [
+                {
+                  "from": "UND",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "MJ",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "MJ",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "OE",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Noticeable: gravel, a dropped lid; Loud: a shout or a tarp torn; the group wakes together."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Five dormant: commuters who waited for the bus that did not come. The phone is a sample of the Round 12 hook: the outside world still calls.",
+            "The battery pack here is the strongest charger on the site."
+          ],
+          "complication": "The phone lights again; the screen shows a name, a photograph of a smiling child, and the word 'Mom'.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "OE",
+              "zone": "Security Boulevard bridge and the bank above the lot",
+              "min_level": "noticeable",
+              "note": "Noise under the bridge deck rings up the abutment slope"
+            }
+          ],
+          "earshot_in": [
+            {
+              "zone_id": "MJ",
+              "zone": "Middle of the jam, I-70 by the Park and Ride",
+              "min_level": "loud",
+              "note": "A shout or a shot in the open lanes carries into the shade under the bridge"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 604,
+              "name": "bottled water and snack bars (in a cooler beside the chair)",
+              "qty": 4,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            {
+              "id": 605,
+              "name": "battery pack and a USB cable (on a chair beside the phone)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "OE",
+        "name": "Security Boulevard bridge and the bank above the lot",
+        "walk_order": 6,
+        "scene_feature": "A road bridge over the spur and a grassy bank above the Park and Ride, with a view over the lot, the lanes and the fence, and the federal roofs beyond.",
+        "read_aloud": "From the bridge the lot spreads below you like a field of metal: hundreds of roofs in rows, the bus, the shelter, the lane of stopped traffic, the fence and its floodlights. Beyond the fence the federal campus lies in the afternoon heat: long low roofs, a flagpole, a visitor lot of ordinary cars moving in and out. Traffic hums on the surface road beyond. A plane crosses toward the airport. A woman in a cardigan and lanyard sits on a folding stool on the grassy bank above the lot, her hands in her lap, looking at the federal roofs as though waiting for a shift to end.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "Beyond the fence the campus car park is busy, cars arriving and leaving, a security guard waving them through.",
+            "discoverable": {
+              "id": "jam181_oe_view",
+              "player_text": "Beyond the fence the campus car park is busy, cars arriving and leaving, a security guard waving them through.",
+              "gm_note": "Outside is normal. The federal campus runs a skeleton staff; the guard waves cars in."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A folding stool, a thermos and a staff lanyard rest on the bank, with a paperback and a pair of reading glasses.",
+            "discoverable": {
+              "id": "jam181_oe_stool",
+              "player_text": "A folding stool, a thermos and a staff lanyard rest on the bank, with a paperback and a pair of reading glasses.",
+              "gm_note": "Lucille Aldous's place. She waits for a bus that will not come."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A black cable runs from the fence to a drone high over the lot; it turns slowly to watch the bridge.",
+            "discoverable": {
+              "id": "jam181_oe_dronebase",
+              "player_text": "A black cable runs from the fence to a drone high over the lot; it turns slowly to watch the bridge.",
+              "gm_note": "Ring 1 drone: sees the deck and the open lot. The bank is partly hidden by a clump of pines."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Paperback and reading glasses (on the bank beside the stool).",
+            "discoverable": null,
+            "item": {
+              "id": 603,
+              "name": "paperback and reading glasses (on the bank beside the stool)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "UND",
+            "zone": "Underpass shade",
+            "text": "A phone buzzing once in the shade below."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, I-70 by the Park and Ride",
+            "text": "Down the slope to the lanes"
+          },
+          {
+            "zone_id": "UND",
+            "zone": "Underpass shade",
+            "text": "Slope down by the pier"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: speaking low on the bank; Noticeable: a shout carries to the fence."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": {
+            "id": "jam181_lucille_aldous",
+            "name": "Lucille Aldous",
+            "age": 55,
+            "job": "claims clerk at the federal campus"
+          },
+          "notes": [
+            "Sightline zone: the best view of the federal campus and the outside. Lucille Aldous waits on the bank; see People.",
+            "The pines hide the bank from the drone."
+          ],
+          "complication": "Lucille turns, shades her eyes, and calls, softly and carefully, 'Is the 995 running yet?'",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "UND",
+              "zone": "Underpass shade",
+              "min_level": "noticeable",
+              "note": "Noise under the bridge deck rings up the abutment slope"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 603,
+              "name": "paperback and reading glasses (on the bank beside the stool)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "KV",
+        "name": "Commuter bus",
+        "walk_order": 7,
+        "scene_feature": "A tan and blue commuter coach, doors shut, glass fogged brown, a destination board dark, a fare box inside, rows of upright shapes.",
+        "read_aloud": "A tan and blue commuter coach stands by the shelter, a transit logo on its flank, the doors folded shut. The route sign above the windscreen is dark. The glass is fogged brown from inside, and behind it rows of upright shapes sit against the seats, evenly spaced, still as a photograph of a morning commute. A hand is flat on the glass at the second window. An umbrella leans against the driver's seat. At the shelter a timetable gives the departure of the next bus. The step is littered with ticket stubs, and a green lanyard hangs from the rear-view mirror in the cab, swinging a very little.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "The destination board is dark; behind the windscreen a driver sits upright with a hand on the door lever.",
+            "discoverable": {
+              "id": "jam181_kv_board",
+              "player_text": "The destination board is dark; behind the windscreen a driver sits upright with a hand on the door lever.",
+              "gm_note": "Telegraph; the driver is dormant. The door lever is shut."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The bus's dispatch radio on the cab dash shows a faint green light, its cable running to a battery under the seat.",
+            "discoverable": {
+              "id": "jam181_kv_radio",
+              "player_text": "The bus's dispatch radio on the cab dash shows a faint green light, its cable running to a battery under the seat.",
+              "gm_note": "A working dispatch radio on the bus's big battery: charges phones through a USB port. It also hears the soldiers' channel as static and a voice repeating 'hold'."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The timetable at the shelter is taped under plastic: the next bus is 06:42, Tuesday.",
+            "discoverable": {
+              "id": "jam181_kv_timetable",
+              "player_text": "The timetable at the shelter is taped under plastic: the next bus is 06:42, Tuesday.",
+              "gm_note": "Colour: the bus that was meant to come on Day 2 morning."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bus battery with a USB charging port (under the driver's seat; hot to the touch).",
+            "discoverable": null,
+            "item": {
+              "id": 610,
+              "name": "bus battery with a USB charging port (under the driver's seat; hot to the touch)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Fare box with coins (bolted at the front door; coins and a day's cash).",
+            "discoverable": null,
+            "item": {
+              "id": 611,
+              "name": "fare box with coins (bolted at the front door; coins and a day's cash)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, I-70 by the Park and Ride",
+            "text": "A faint creak of the lanyard swinging."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, I-70 by the Park and Ride",
+            "text": "Out to the open lanes"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_181_KV_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 10,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Ten in the shut commuter coach, passengers of the 6:42 and the driver",
+              "wake": [
+                {
+                  "from": "KV",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "MJ",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "MJ",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Loud: opening the door or breaking glass; the group wakes together. Extreme: the horn."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Ten dormant: commuters who boarded the 6:42 on Day 2 and waited; the driver shut the doors when the wave came and was bitten.",
+            "The radio's USB port is the best charger on the site, but it needs the cab door: a Loud noise."
+          ],
+          "complication": "The lanyard in the cab swings once, then twice, as if from a draught inside the shut coach.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "MJ",
+              "zone": "Middle of the jam, I-70 by the Park and Ride",
+              "min_level": "loud",
+              "note": "A shot or breaking glass carries to the coach"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 610,
+              "name": "bus battery with a USB charging port (under the driver's seat; hot to the touch)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 611,
+              "name": "fare box with coins (bolted at the front door; coins and a day's cash)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      }
+    ],
+    "site_variants": [
+      {
+        "id": "lamps_night",
+        "when": {
+          "time": "night",
+          "street_lamps": [
+            "lit",
+            "partial"
+          ]
+        },
+        "text": "Night. Where the lot's tall lamps still burn, orange light pools on the roofs of a thousand parked cars, and the floodlights at the fence beyond stand white and hard."
+      },
+      {
+        "id": "lamps_dark",
+        "when": {
+          "street_lamps": "dark"
+        },
+        "text": "The lamps over the lot and the road are dark. The only light is the floodlights at the fence, small and cold, and the lot is a black sea of roofs."
+      }
+    ],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_181",
+      "cell": "c1690_728",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "n/a",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [
+        [
+          127,
+          "power",
+          "off"
+        ],
+        [
+          127,
+          "street_lamps",
+          "dark"
+        ],
+        [
+          127,
+          "broadband",
+          "0"
+        ],
+        [
+          127,
+          "road_condition",
+          "degraded"
+        ],
+        [
+          187,
+          "gas",
+          "unknown"
+        ]
+      ],
+      "backup": null,
+      "site_variants": [
+        {
+          "id": "lamps_night",
+          "when": {
+            "time": "night",
+            "street_lamps": [
+              "lit",
+              "partial"
+            ]
+          },
+          "text": "Night. Where the lot's tall lamps still burn, orange light pools on the roofs of a thousand parked cars, and the floodlights at the fence beyond stand white and hard."
+        },
+        {
+          "id": "lamps_dark",
+          "when": {
+            "street_lamps": "dark"
+          },
+          "text": "The lamps over the lot and the road are dark. The only light is the floodlights at the fence, small and cold, and the lot is a black sea of roofs."
+        }
+      ],
+      "lights": {
+        "MJ": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "OE": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "UND": {
+          "state": "off",
+          "source": "override file"
+        },
+        "QH": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "PC": {
+          "state": "off",
+          "source": "override file"
+        },
+        "RS": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "KV": {
+          "state": "off",
+          "source": "override file"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Jammed lanes",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "OE",
+          "UND",
+          "QH",
+          "MJ",
+          "PC",
+          "RS",
+          "KV"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}

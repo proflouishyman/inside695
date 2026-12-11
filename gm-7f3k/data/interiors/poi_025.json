@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-11T15:53:56+00:00",
+  "generated_at": "2026-12-11T17:20:51+00:00",
   "site_id": "poi_025",
   "title": "Warner Street warehouses, Sowebo (interior)",
   "site": {
@@ -170,7 +170,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-11T15:53:56+00:00",
+    "generated_at": "2026-12-11T17:20:51+00:00",
     "site_id": "poi_025",
     "title": "Warner Street warehouses, Sowebo (interior)",
     "zones": [
@@ -180,6 +180,7 @@
         "walk_order": 1,
         "scene_feature": "Fenced gravel yard with trailers, a gate and a guard hut.",
         "read_aloud": "A gravel yard behind a chain-link gate sags with weeds and oily puddles. Pallets lie stacked along the fence, and a pickup with a flat tire sits nose down against a dumpster. The brick warehouse wall rises two stories, its freight door rolled half shut. In the distance, over the rooftops, the stadium lights hang dark. The air smells of diesel and hot tar. A crow lifts off a fence post as you step in.",
+        "variants": [],
         "look_closer": [
           {
             "text": "A pickup truck with keys in the ignition and a dead battery.",
@@ -242,6 +243,7 @@
         "walk_order": 2,
         "scene_feature": "Raised dock with roll-up doors, bumpers and a dock leveller.",
         "read_aloud": "A raised concrete dock runs the back of the building, with two roll-up doors and a ramp. A forklift sits with its forks lowered through a pallet of paint cans. Light spills through a gap under one door in a hard white bar. The air smells of oil and rubber, cool and damp. Dock plates clank in the draft, a hollow metallic rhythm, and a faint trail of drag marks crosses the floor toward the dark warehouse.",
+        "variants": [],
         "look_closer": [
           {
             "text": "A forklift with a half tank of propane and a tool chest on the dock.",
@@ -304,6 +306,7 @@
         "walk_order": 3,
         "scene_feature": "Filing cabinets, a copier and old shipping manifests.",
         "read_aloud": "Metal filing cabinets line the walls of a windowless records room, drawers half open and folders strewn over the floor. A heavy fireproof safe stands in the corner with its door ajar. The air is stale and cool and smells of paper dust. Shipping logs, invoices and manifests sprawl across a table beside a fat ledger. A single pair of reading glasses lies folded on top of it, as neat as if their owner had just stepped away.",
+        "variants": [],
         "look_closer": [
           {
             "text": "A manifest lists crates for 'Camden Yards Annex': strange, heavy items.",
@@ -366,6 +369,7 @@
         "walk_order": 4,
         "scene_feature": "Cleaning gear and spare pallet wrap.",
         "read_aloud": "A narrow supply closet is crammed with toner boxes, paper reams and a pallet of bottled water. Cleaning supplies line the lowest shelf: bleach, a jug of floor wax, rubber gloves. The door has a deadbolt, hanging open. On the wall, a first-aid cabinet has been emptied except for adhesive bandages and a single tube of burn cream. The air smells of chemicals and paper, sharp enough to sting your eyes, and the dark between the shelves is deep.",
+        "variants": [],
         "look_closer": [
           {
             "text": "A case of bottled water and a half-case of canned chili someone hid.",
@@ -428,6 +432,7 @@
         "walk_order": 5,
         "scene_feature": "Dispatcher's desk, a window onto the yard and a calendar stopped on a Friday.",
         "read_aloud": "A small front office sits behind a glass door with peeling gold letters. A reception desk faces two plastic chairs and a coffee table of faded magazines. A calendar on the wall is stuck on the week the power failed. Papers have been swept from the desk and scattered across the carpet, as if someone searched in a hurry. A phone cord dangles. The room smells of old coffee, dust and cold air.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The desk drawers are pried; a ring of keys hangs on a hook behind the door.",
@@ -490,6 +495,7 @@
         "walk_order": 6,
         "scene_feature": "Racks of pallets under high steel beams and sodium lights; forklifts parked in the aisles.",
         "read_aloud": "A cavernous floor of steel racks rises into the dark, their pallets heavy with shrink-wrapped goods. High clerestory windows cast pale rectangles across the concrete. Forklifts sit parked in the aisles, and the air is cool and thick with dust, cardboard and engine oil. Your footsteps echo against the far wall and return slightly changed. Somewhere between the racks a pallet jack's wheel ticks, as if disturbed, and then stops.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Racks hold cases of auto parts, paint thinner and tools.",
@@ -546,7 +552,110 @@
           "inventory": []
         }
       }
-    ]
+    ],
+    "site_variants": [],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_025",
+      "cell": "c1729_714",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "n/a",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [
+        [
+          62,
+          "broadband",
+          "3"
+        ],
+        [
+          111,
+          "power",
+          "intermittent"
+        ],
+        [
+          111,
+          "street_lamps",
+          "partial"
+        ],
+        [
+          148,
+          "power",
+          "off"
+        ],
+        [
+          148,
+          "street_lamps",
+          "dark"
+        ],
+        [
+          148,
+          "broadband",
+          "0"
+        ],
+        [
+          148,
+          "road_condition",
+          "degraded"
+        ],
+        [
+          208,
+          "gas",
+          "unknown"
+        ],
+        [
+          210,
+          "cell_score",
+          "2"
+        ]
+      ],
+      "backup": null,
+      "site_variants": [],
+      "lights": {
+        "YAR": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "LD": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "RR": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "OC": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "FO": {
+          "state": "on",
+          "source": "default: on-pattern"
+        },
+        "WF": {
+          "state": "on",
+          "source": "default: on-pattern"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
   },
   "background": {
     "layout_source": "file",

@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-11T15:53:56+00:00",
+  "generated_at": "2026-12-11T17:20:51+00:00",
   "site_id": "poi_165",
   "title": "First Cash Pawn, Eastern Avenue (interior)",
   "site": {
@@ -170,7 +170,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-11T15:53:56+00:00",
+    "generated_at": "2026-12-11T17:20:51+00:00",
     "site_id": "poi_165",
     "title": "First Cash Pawn, Eastern Avenue (interior)",
     "zones": [
@@ -180,6 +180,7 @@
         "walk_order": 1,
         "scene_feature": "Glass counters of watches and rings, walls of guitars, tools and TVs, and a sticker-covered front door.",
         "read_aloud": "The front window is plastered with stickers and neon signs, all dead, and the glass door has a gate dragged halfway down. Inside, the light is brown and thin. Glass counters run in rows, their tops shattered and their trays empty or tipped, with rings and watches scattered on the floor. Guitars hang on every wall like a flock of roosting birds, and TVs are stacked face to the wall. The smell is cold metal, dust and old cigarette smoke. A row of tools stands on a pegboard, gleaming, left because they are heavy. Someone has been here, and something may still be.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Counter trays of rings and watches, left by looters in a hurry.",
@@ -237,6 +238,7 @@
         "walk_order": 2,
         "scene_feature": "A fenced lot with a dumpster, pallets and a steel door with three locks.",
         "read_aloud": "A fenced lot behind the shop with a dumpster, pallets of broken crates, and a steel door with three heavy locks, two of which have been cut. A van has been parked nose-in against the fence as a blockade, its tyres flat. Bicycles lie in a heap. A coil of razor wire sits on the fence like a dead snake. The air smells of rust and rotting cardboard, and a patch of weeds has pushed up through the asphalt. At the far corner a gap in the fence leads to an alley; a dark stain runs toward it.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The cut padlocks: bolt cutters, and a dropped glove.",
@@ -294,6 +296,7 @@
         "walk_order": 3,
         "scene_feature": "A cluttered desk, a monitor wall of dead cameras and a floor safe.",
         "read_aloud": "A cramped office with a steel desk, a floor safe and a wall of dead monitors that once showed every corner of the shop. The desk is covered in loan slips, a calculator and a cold mug. A calendar shows the days crossed off through Day 5. A floor safe sits open with its door off its hinges; a crowbar and a rope lie beside it. The room smells of cigarettes and sweat. A cot has been wedged against the door, and on it lies a folded jacket with a wallet and a pocketknife in the pocket.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The floor safe, open and empty but for a few loose papers.",
@@ -356,6 +359,7 @@
         "walk_order": 4,
         "scene_feature": "Chain-link cage of tagged loans: guitars, tools, bicycles, boxes of paper tickets.",
         "read_aloud": "A chain-link cage fills the back room, floor to ceiling, with a padlocked gate hanging open. Inside are shelves of tagged loans: guitars in cases, power tools, bicycles, boxes of paper tickets, a rack of long cases that once held guns. Many shelves are bare and the floor is a mess of tags and packing. A flashlight lies on the floor, dead. The air is cold and smells of oil and old cardboard. Chalk marks on the concrete show where someone dragged a heavy case out. A shadow in the corner turns out to be a coat.",
+        "variants": [],
         "look_closer": [
           {
             "text": "Long gun cases, empty, and a shelf of ammunition boxes with torn labels.",
@@ -423,6 +427,7 @@
         "walk_order": 5,
         "scene_feature": "Soldering iron, tool wall and a rack of half-tested power tools.",
         "read_aloud": "A cramped bench under a gooseneck lamp, with a soldering iron, a vice, a tray of tiny screws and a half-tested power drill. A pegboard of tools hangs above, outlines drawn around each. Several outlines are empty. A radio with its back off and an unfinished cup of tea sit beside a stool. The air smells of flux and machine oil. On the bench, a handwritten ticket reads PICK UP FRIDAY, and the date is Day 3. A drawer is crowded with batteries, wire and a small revolver in a rag.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The outlines of tools missing from the pegboard: someone took the best.",
@@ -485,6 +490,7 @@
         "walk_order": 6,
         "scene_feature": "Bandit glass, a scale and a tray for rings, with a pass-through drawer.",
         "read_aloud": "A long counter with bandit glass, a pass-through drawer and a brass scale on a cloth. Behind it a stool stands pushed back and a ledger lies open to a page of names, items and numbers in cramped handwriting. Rings sit in a tray, tagged. The glass has a single neat bullet hole and a spider-web of cracks around it. Cold air from the back room moves the tags. The place smells of metal polish and cold sweat. A hand-lettered sign says WE BUY GOLD, and below it, in marker, WE DO NOT BUY ANYTHING TODAY.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The bullet-holed glass and a drag mark toward the cage.",
@@ -546,7 +552,80 @@
           "inventory": []
         }
       }
-    ]
+    ],
+    "site_variants": [],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_165",
+      "cell": "c1749_719",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "n/a",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [
+        [
+          102,
+          "water_pressure",
+          "low"
+        ],
+        [
+          102,
+          "water_potable",
+          "false"
+        ],
+        [
+          125,
+          "water_pressure",
+          "none"
+        ]
+      ],
+      "backup": null,
+      "site_variants": [],
+      "lights": {
+        "SHO": {
+          "state": "on",
+          "source": "default: on-pattern"
+        },
+        "BL": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "BO": {
+          "state": "on",
+          "source": "default: on-pattern"
+        },
+        "CAG": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "RB": {
+          "state": "on",
+          "source": "default: site-default-on"
+        },
+        "IC": {
+          "state": "on",
+          "source": "default: site-default-on"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
   },
   "background": {
     "layout_source": "file",

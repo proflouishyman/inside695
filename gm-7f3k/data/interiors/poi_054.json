@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-11T15:53:56+00:00",
+  "generated_at": "2026-12-11T17:20:51+00:00",
   "site_id": "poi_054",
   "title": "Jones Falls valley workshop, Clipper Mill Rd (interior)",
   "site": {
@@ -170,7 +170,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-11T15:53:56+00:00",
+    "generated_at": "2026-12-11T17:20:51+00:00",
     "site_id": "poi_054",
     "title": "Jones Falls valley workshop, Clipper Mill Rd (interior)",
     "zones": [
@@ -180,6 +180,7 @@
         "walk_order": 1,
         "scene_feature": "Gravel yard between the workshop and the Jones Falls, with a stalled pickup and stacks of scrap.",
         "read_aloud": "Gravel crunches under your feet. The yard sits low against the brick wall of an old mill, and past the fence you can hear the Jones Falls running over its stones, louder than it should be in the silence. A pickup stands with its door open and a pile of small engines sagging on its bed. Oil stains the gravel black. Pallets and scrap tube lie in untidy stacks. A cat's dish by the door is empty and dry. Nothing moves on the expressway above the trees, and nothing has for days.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The pickup's job tag, with a customer name and a promised date.",
@@ -242,6 +243,7 @@
         "walk_order": 2,
         "scene_feature": "A counter, a dead phone and a wall of customer tags on hooks.",
         "read_aloud": "A dusty counter, a phone with no dial tone, and a wall of hooks hung with paper tags in careful handwriting: names, engine models, promised dates. The calendar is open to the second week of the month, three days circled. A mug of tea has grown a grey skin. The window shows the yard in washed-out light. Someone has dragged a filing cabinet across the inner door and then, you see, dragged it half back again. A pen lies on the floor with its cap off. The room smells of coffee, oil and old cigarette smoke.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The cabinet dragged across the inner door.",
@@ -304,6 +306,7 @@
         "walk_order": 3,
         "scene_feature": "Benches of half-rebuilt engines and generators under old mill beams.",
         "read_aloud": "High old beams, brick walls with tall dim windows, and a long space cut into pools of grey and black. Workbenches run down both sides, each holding an engine in pieces: pistons in a tray, a carburetor in a dozen parts on a clean rag, a generator with its cover off. One job is half done, tools still laid out in order. A stool lies on its side. Dark patches stain the concrete between the benches, and from the back of the shop comes a faint dragging scratch, stop and start.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The half-done job: a generator with its cover off, the carburetor set out in order.",
@@ -366,6 +369,7 @@
         "walk_order": 4,
         "scene_feature": "A tall roll-up door bay for engines on pallets, jammed half open.",
         "read_aloud": "A wide roll-up door stands about waist high off the ground, jammed on its track. Daylight slides under it in a hard white bar. Bumpers are scuffed black, and a hand truck lies on its side with a gas can strapped to it, half emptied. Someone tried to load something out in a hurry: there is a dropped crate of spark plugs, shiny and scattered across the boards. Cold air flows in from the bar of light and carries the river smell. A rope has been tied to the door handle and cut.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The cut rope on the door handle.",
@@ -428,6 +432,7 @@
         "walk_order": 5,
         "scene_feature": "Parts bins, hand-lettered job tags and a ring-bound repair notebook.",
         "read_aloud": "A narrow room lined to the ceiling with parts bins, each lettered by hand. A desk lamp with nothing behind it. On the desk, a ring-bound notebook lies open, pages swollen and ruffled, columns of dates, engine models and what look like street names. The chair has been pushed back and not pushed in. A tin of mints and a framed photo of a younger woman beside a boat sit by the lamp. The air is stale and warm, and a faint smell of spilled fuel hangs in it.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The repair notebook, open on the desk.",
@@ -490,6 +495,7 @@
         "walk_order": 6,
         "scene_feature": "Shelves of oil, gaskets, filters and cleaning gear.",
         "read_aloud": "A tight closet, shelves to the ceiling, smelling of rubber and solvent. Quart cans of oil stand in neat rows, filters in their boxes, gasket paper on rolls, spark plugs in labelled trays. Someone has already been through here: a shelf is swept bare and a flashlight lies on the floor, dead. A mop leans in a bucket of grey water. On a hook behind the door hangs a canvas apron, the pockets heavy with something that clinks.",
+        "variants": [],
         "look_closer": [
           {
             "text": "The canvas apron with the clinking pockets.",
@@ -546,7 +552,100 @@
           "inventory": []
         }
       }
-    ]
+    ],
+    "site_variants": [],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_054",
+      "cell": "c1724_737",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "n/a",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [
+        [
+          183,
+          "street_lamps",
+          "partial"
+        ],
+        [
+          185,
+          "power",
+          "intermittent"
+        ],
+        [
+          185,
+          "broadband",
+          "3"
+        ],
+        [
+          197,
+          "power",
+          "off"
+        ],
+        [
+          197,
+          "street_lamps",
+          "dark"
+        ],
+        [
+          197,
+          "broadband",
+          "0"
+        ],
+        [
+          257,
+          "gas",
+          "unknown"
+        ]
+      ],
+      "backup": null,
+      "site_variants": [],
+      "lights": {
+        "YAR": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "LD": {
+          "state": "off",
+          "source": "default: site-default-off"
+        },
+        "RR": {
+          "state": "off",
+          "source": "default: site-default-off"
+        },
+        "OC": {
+          "state": "off",
+          "source": "default: off-pattern"
+        },
+        "FO": {
+          "state": "on",
+          "source": "default: on-pattern"
+        },
+        "WF": {
+          "state": "off",
+          "source": "default: site-default-off"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
   },
   "background": {
     "layout_source": "file",

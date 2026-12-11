@@ -1,0 +1,1533 @@
+{
+  "schema": "inside695.gm.interior/1",
+  "generated_at": "2026-12-11T17:20:51+00:00",
+  "site_id": "poi_185",
+  "title": "MD-295 Russell Street jam short of the Baltimore-Washington Parkway (interior)",
+  "site": {
+    "schema": "inside695.site.gm/1",
+    "site_id": "poi_185",
+    "title": "MD-295 Russell Street jam short of the Baltimore-Washington Parkway (interior)",
+    "zones": [
+      {
+        "id": "MJ",
+        "name": "Middle of the jam, southbound Russell Street",
+        "scene_feature": "Three lanes of stopped traffic on a low viaduct beside the light-rail line, doors open, luggage and funeral flowers on the asphalt, a procession's flags on the bonnets.",
+        "layout": {
+          "x": 775,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam185_mj_charger",
+            "player_text": "A phone charger and a dashboard cradle sit in a car with its door open and its headlights still faintly burning.",
+            "gm_note": "Key hook: a car charger. The procession cars ran their headlights on Day 2: a live battery on 1-3 in this stretch, 1-2 elsewhere. One live car charges a phone to about 40 percent in half an hour."
+          },
+          {
+            "id": "jam185_mj_flowers",
+            "player_text": "A spilled box of lilies lies on the asphalt, the petals browned to paper, beside a printed order of service.",
+            "gm_note": "Colour. The order of service names the deceased: Mrs. Ardith Winslow, 84."
+          },
+          {
+            "id": "jam185_mj_flags",
+            "player_text": "Small purple flags on stalks stand on the bonnets of nine cars in a line, headlights dim.",
+            "gm_note": "The cortege's marker flags. The cars were the mourners'."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "phone charger and car adapter (in dashboards and centre consoles; headlights suggest a live battery)",
+            "qty": 5,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "gasoline, a third of a tank in a stalled sedan (through the fuel flap; needs a hose and a can)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Entrance zone. The funeral cortege is the story.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "Heat, flies and the smell. A shut door that has stood since Day 2 releases a wave of stench when opened.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Opening a shut car door is Quiet to Noticeable.",
+            "avoidance": "Work upwind; hold a cloth over the face; leave the shut ones."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "OE",
+        "name": "Viaduct deck and the embankment",
+        "scene_feature": "The lip of the low viaduct and a steep grass embankment above the rail tracks, overlooking the road, the stadium, the harbour front and the gate yard ahead.",
+        "layout": {
+          "x": 55,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam185_oe_view",
+            "player_text": "Beyond the gate the parkway runs on south with traffic in both directions, tail-lights and a green sign for Washington.",
+            "gm_note": "The outside is normal. Do not narrate emotion."
+          },
+          {
+            "id": "jam185_oe_ledger",
+            "player_text": "A bound ledger lies open on a blanket with a column of names and times in a careful hand.",
+            "gm_note": "Merritt's ledger: every funeral he did in the days since Day 2, a list of the dead he moved off the road by hand and the times."
+          },
+          {
+            "id": "jam185_oe_dronebase",
+            "player_text": "A black cable runs from the fence to a drone over the road; its lens turns slowly toward the viaduct.",
+            "gm_note": "Ring 1 drone: sees the deck and the open road."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bound ledger of names and times (open on a blanket on the embankment)",
+            "qty": 1,
+            "unit": "record",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Viaduct edge: the view. Merritt Dunleavy's evening seat.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The edge of the viaduct is open ground under the drone: a figure on it is seen.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "More than a few minutes on the edge draws the spotlight; a truck follows in 10-20 minutes.",
+            "avoidance": "Use the embankment under the viaduct wall."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "UND",
+        "name": "Viaduct shade",
+        "scene_feature": "The viaduct deck casts a cold black shade over the lanes; tarps, blankets and folded chairs stand beneath it, and nothing stirs among the piers.",
+        "layout": {
+          "x": 295,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam185_und_sheet",
+            "player_text": "A sheet on a pier reads WE ARE WITH THE FUNERAL, and beneath it a row of blankets lies tucked tight in the shade.",
+            "gm_note": "Telegraph for the group of six. Do not describe them moving."
+          },
+          {
+            "id": "jam185_und_urn",
+            "player_text": "A coffee urn on a folding table has its tap shut and a stack of paper cups beside it.",
+            "gm_note": "Colour: mourners' refreshments."
+          },
+          {
+            "id": "jam185_und_pack",
+            "player_text": "A jump-starter pack with a USB port sits on the table, its indicator light green.",
+            "gm_note": "A jump pack, two-thirds full; charges a phone to about 60 percent. Taking it is Quiet."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "jump-starter pack with a USB port (on the folding table)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "program booklets and paper cups (stacked on the table)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Dormant group under the viaduct.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "A camp of the still: six shapes under blankets in the shade. A dropped tin tray is Noticeable; Loud wakes the group.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Noise under the viaduct: Noticeable; Loud wakes the group.",
+            "avoidance": "Reach and lift; do not walk through."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "QH",
+        "name": "Queue head at the gate",
+        "scene_feature": "The lanes end at a staging yard of white trailers and a blacked-out bus, a fence of chain-link and trucks, floodlights on masts, soldiers and dogs beyond.",
+        "layout": {
+          "x": 535,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam185_qh_plywood",
+            "player_text": "A sheet of plywood propped on a trailer is painted SHELTER with an arrow pointing back toward the city.",
+            "gm_note": "The soldiers' own sign: shelter is back inside. Colour."
+          },
+          {
+            "id": "jam185_qh_dogs",
+            "player_text": "Two handlers hold big dogs on short leads at the fence; the dogs stare at the lanes and do not bark.",
+            "gm_note": "Tier 2: dogs are loosed at the strip. The dogs are trained and silent. The handlers do not speak."
+          },
+          {
+            "id": "jam185_qh_stripe",
+            "player_text": "A line of cones and a stripe of orange paint cross the road twenty paces from the gate.",
+            "gm_note": "Tier 1 for anyone past it; lethal only for a person running the last strip."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "bottled water in a ruined cooler (under a front bumper, sealed)",
+            "qty": 2,
+            "unit": "potable person-day",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Queue head and the main gate's staging yard; inside the clearance strip.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The soldiers watch the strip with dogs. A party in the open draws the spotlight and the loudspeaker; a person who goes at the barrier is shot or taken by the dogs.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Any figure past the stripe is Tier 1 within a minute; Tier 2 sends the dogs.",
+            "avoidance": "Stay behind the first car; hands visible."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "PC",
+        "name": "The funeral cars",
+        "scene_feature": "A line of nine cars with purple flags and a long black limousine, doors shut, glass tinted dark, shapes upright in the seats.",
+        "layout": {
+          "x": 1015,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam185_pc_limo",
+            "player_text": "The limousine's windows are tinted so dark that only the outlines of upright figures show, one of them in a hat.",
+            "gm_note": "Telegraph for the dormant group (mourners). Opening a door is the disturbance."
+          },
+          {
+            "id": "jam185_pc_glove",
+            "player_text": "A black glove rests on a window ledge, its fingers curled, on the other side of a cracked pane.",
+            "gm_note": "Colour; a hand."
+          },
+          {
+            "id": "jam185_pc_console",
+            "player_text": "In a cracked-open front door of the third car a console holds a charger cable, a prayer card and a roll of mints.",
+            "gm_note": "A usable charger; a prayer card with the order-of-service name (Mrs. Winslow). Reaching past the seated shape is a Sneak check."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "phone charger and a prayer card (in a console, past a seated shape)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Dormant group in the limousine and the car behind it.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "Shut vehicles with figures inside: opening a door or striking the glass is a disturbance for the whole line.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Door pulled: Noticeable; glass broken: Loud; alarm or horn: Extreme.",
+            "avoidance": "Leave them shut; use the open lane."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      },
+      {
+        "id": "RS",
+        "name": "Light-rail platform and the shoulder",
+        "scene_feature": "A light-rail platform beside the road with a stopped train, its doors open on an empty carriage, and a bench with a blanket and a black umbrella.",
+        "layout": {
+          "x": 1255,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam185_rs_train",
+            "player_text": "A light-rail carriage stands open and empty, its electronic sign reading OUT OF SERVICE, the interior lights on.",
+            "gm_note": "Power is on: the car's lights and fans run, and the seats have USB sockets: a working charge point."
+          },
+          {
+            "id": "jam185_rs_bench",
+            "player_text": "A bench on the platform holds a folded blanket, a black umbrella, a thermos and a top hat set neatly on a pillow.",
+            "gm_note": "Merritt Dunleavy's bed. He sleeps here in a platform shelter."
+          },
+          {
+            "id": "jam185_rs_map",
+            "player_text": "A route map in the carriage shows the line from the airport to the north of the city, with the stops marked.",
+            "gm_note": "Colour. A route out of the city on the rails is blocked at the gate."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "USB charging at the seats of the carriage (working sockets, the carriage's lights on)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "blanket and umbrella (on the bench)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "Light-rail platform: the lit carriage is a charging point and a refuge.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "The platform is open ground under the drone and the viaduct: a person on it is seen from the gate.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Standing on the platform for more than a few minutes draws the spotlight.",
+            "avoidance": "Use the carriage and the canopy; stay low."
+          }
+        ],
+        "npcs": [
+          {
+            "id": "jam185_merritt_dunleavy",
+            "name": "Merritt Dunleavy",
+            "age": 66,
+            "job": "funeral director",
+            "want": "To deliver Mrs. Winslow to the cemetery beyond the line, or at least to see her buried decently; he cannot hold the vigil much longer",
+            "fear": "That he will be too late; the dogs; the dark under the viaduct",
+            "true_fact": "He moved sixty bodies off the road to the verge on Days 3 to 8, wrapped in the funeral flags and blankets, and logged each in a ledger. He knows the road and the camp's dead.",
+            "mistaken_belief": "He thinks the soldiers will open the gate for a hearse if someone gives the word to the right officer.",
+            "reason_to_cooperate": "He will give the party the platform carriage, the hearse's charger and his ledger in return for help carrying the casket to the verge and saying a few words.",
+            "gm_notes": "Dignified, formal, a little unreal; speaks to the dead by name. Never swears. Keeps his hat on indoors and out."
+          }
+        ],
+        "exits": []
+      },
+      {
+        "id": "KV",
+        "name": "The hearse",
+        "scene_feature": "A long black hearse with the rear door shut and curtains drawn, purple flags on its wings, a wreath above and a coffin showing through the back window.",
+        "layout": {
+          "x": 1495,
+          "y": 90,
+          "w": 225,
+          "h": 955
+        },
+        "discoverables": [
+          {
+            "id": "jam185_kv_casket",
+            "player_text": "A polished casket lies on its bier under a spray of dried flowers, the lid closed, visible through the rear glass.",
+            "gm_note": "Mrs. Ardith Winslow, 84, died of natural causes on Day 0 and was embalmed. She is a plain body, not a danger. The family put her pearls and a ring in with her."
+          },
+          {
+            "id": "jam185_kv_hat",
+            "player_text": "A top hat sits on the driver's seat beside a leather case holding a phone charger, a rosary and a small bottle of aftershave.",
+            "gm_note": "Merritt's kit: a working charger (the hearse battery still has charge), a rosary. A quiet find."
+          },
+          {
+            "id": "jam185_kv_gloves",
+            "player_text": "A pair of white cotton gloves lies folded on the bonnet beside a cut-glass bowl of mints, as though set out for a ceremony.",
+            "gm_note": "Colour: how he left it on Day 2."
+          }
+        ],
+        "inventory": [
+          {
+            "item": "phone charger and a rosary (in a leather case on the driver's seat)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "pearl necklace and a gold ring (inside the casket, for anyone willing to open it)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          }
+        ],
+        "gm_notes": "The vehicle that matters. No dormant group.",
+        "hazards": [
+          {
+            "kind": "environment",
+            "summary": "Opening the casket is a grave matter: Merritt will not forgive it, and the smell is old formaldehyde.",
+            "state": "none",
+            "counts": {},
+            "stat_ref": null,
+            "noise_trigger": "Opening the rear door: Noticeable; the lid: Quiet but grim; Merritt, nearby, hears.",
+            "avoidance": "Leave it; or ask."
+          }
+        ],
+        "npcs": [],
+        "exits": []
+      }
+    ],
+    "edges": [
+      [
+        "MJ",
+        "QH"
+      ],
+      [
+        "MJ",
+        "PC"
+      ],
+      [
+        "MJ",
+        "RS"
+      ],
+      [
+        "MJ",
+        "KV"
+      ],
+      [
+        "MJ",
+        "UND"
+      ],
+      [
+        "MJ",
+        "OE"
+      ],
+      [
+        "UND",
+        "OE"
+      ]
+    ],
+    "clocks": {
+      "support_status": "critical",
+      "maintenance_due_day": 0
+    }
+  },
+  "parties": [
+    {
+      "id": "demo",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_185",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    },
+    {
+      "id": "main",
+      "knowledge": {
+        "schema": "inside695.knowledge/1",
+        "site_id": "poi_185",
+        "day": 14,
+        "time_of_day": "morning",
+        "party_location": null,
+        "visited": [],
+        "found": []
+      }
+    }
+  ],
+  "rooms": {
+    "schema": "inside695.gm.rooms/1",
+    "generated_at": "2026-12-11T17:20:51+00:00",
+    "site_id": "poi_185",
+    "title": "MD-295 Russell Street jam short of the Baltimore-Washington Parkway (interior)",
+    "zones": [
+      {
+        "id": "MJ",
+        "name": "Middle of the jam, southbound Russell Street",
+        "walk_order": 1,
+        "scene_feature": "Three lanes of stopped traffic on a low viaduct beside the light-rail line, doors open, luggage and funeral flowers on the asphalt, a procession's flags on the bonnets.",
+        "read_aloud": "Russell Street runs ahead of you on its long low viaduct, three lanes of stopped cars, and beside them the light-rail tracks with a stopped train. Doors hang open. Suitcases and a spilled box of flowers lie on the asphalt, the lilies browned to paper. A tall lamp tower of the stadium stands to the east, burning white in the daylight. Along the lanes little purple flags on wire stalks wave limply from bonnets, and headlights burn dim on a string of cars. The smell of the road is thick and sweet. Flies hang in the viaduct wall's shade. Ahead the road ends at a line of white floodlights and the barking of dogs.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A phone charger and a dashboard cradle sit in a car with its door open and its headlights still faintly burning.",
+            "discoverable": {
+              "id": "jam185_mj_charger",
+              "player_text": "A phone charger and a dashboard cradle sit in a car with its door open and its headlights still faintly burning.",
+              "gm_note": "Key hook: a car charger. The procession cars ran their headlights on Day 2: a live battery on 1-3 in this stretch, 1-2 elsewhere. One live car charges a phone to about 40 percent in half an hour."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A spilled box of lilies lies on the asphalt, the petals browned to paper, beside a printed order of service.",
+            "discoverable": {
+              "id": "jam185_mj_flowers",
+              "player_text": "A spilled box of lilies lies on the asphalt, the petals browned to paper, beside a printed order of service.",
+              "gm_note": "Colour. The order of service names the deceased: Mrs. Ardith Winslow, 84."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Small purple flags on stalks stand on the bonnets of nine cars in a line, headlights dim.",
+            "discoverable": {
+              "id": "jam185_mj_flags",
+              "player_text": "Small purple flags on stalks stand on the bonnets of nine cars in a line, headlights dim.",
+              "gm_note": "The cortege's marker flags. The cars were the mourners'."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Phone charger and car adapter (in dashboards and centre consoles; headlights suggest a live battery).",
+            "discoverable": null,
+            "item": {
+              "id": 644,
+              "name": "phone charger and car adapter (in dashboards and centre consoles; headlights suggest a live battery)",
+              "qty": 5,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Gasoline, a third of a tank in a stalled sedan (through the fuel flap; needs a hose and a can).",
+            "discoverable": null,
+            "item": {
+              "id": 645,
+              "name": "gasoline, a third of a tank in a stalled sedan (through the fuel flap; needs a hose and a can)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "QH",
+            "zone": "Queue head at the gate",
+            "text": "Dogs barking, small and far, and a flat recorded voice."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "KV",
+            "zone": "The hearse",
+            "text": "To the hearse"
+          },
+          {
+            "zone_id": "OE",
+            "zone": "Viaduct deck and the embankment",
+            "text": "Up the stairs to the viaduct"
+          },
+          {
+            "zone_id": "PC",
+            "zone": "The funeral cars",
+            "text": "Into the funeral cars"
+          },
+          {
+            "zone_id": "QH",
+            "zone": "Queue head at the gate",
+            "text": "Lanes ahead toward the gate"
+          },
+          {
+            "zone_id": "RS",
+            "zone": "Light-rail platform and the shoulder",
+            "text": "To the light-rail platform"
+          },
+          {
+            "zone_id": "UND",
+            "zone": "Viaduct shade",
+            "text": "Under the bridge"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: stepping between cars.",
+            "Noticeable: a door slam or horn; carries to PC and KV.",
+            "Loud: glass breaking or an engine; reaches UND.",
+            "Extreme: a gunshot; a truck leaves the gate in about 10-20 minutes and the dogs are brought."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "About 500 vehicles on southbound Russell Street at noon on Day 2 (an arterial cluster; the road is the main gate toward Washington).",
+            "The cortege had set out from a funeral home near the stadium at 11:20 for a cemetery south of the line."
+          ],
+          "complication": "A string of headlights goes dim and flickers, one after the other, like a ripple; the batteries are giving out one by one.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "PC",
+              "zone": "The funeral cars",
+              "min_level": "noticeable",
+              "note": "A door or a horn in the road carries to the funeral cars"
+            },
+            {
+              "zone_id": "UND",
+              "zone": "Viaduct shade",
+              "min_level": "loud",
+              "note": "A shout or a shot in the open lanes carries into the shade under the viaduct"
+            }
+          ],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 644,
+              "name": "phone charger and car adapter (in dashboards and centre consoles; headlights suggest a live battery)",
+              "qty": 5,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 645,
+              "name": "gasoline, a third of a tank in a stalled sedan (through the fuel flap; needs a hose and a can)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "QH",
+        "name": "Queue head at the gate",
+        "walk_order": 2,
+        "scene_feature": "The lanes end at a staging yard of white trailers and a blacked-out bus, a fence of chain-link and trucks, floodlights on masts, soldiers and dogs beyond.",
+        "read_aloud": "The lanes end at a staging yard. Rows of white trailers stand in lines behind a fence of chain-link panels on concrete feet, a blacked-out bus parked broadside, a gate of two lanes closed with steel and trucks. A drone hangs overhead on a cable. Floodlight masts burn in daylight. Soldiers in tan stand along the fence and two handlers hold dogs on short leads, big dogs that stare at the lanes without a sound. A recorded woman speaks from a pole: area restricted, return to your shelter, help is being arranged, in English and then Spanish. A line of cones marks a stripe across the road, and beyond it a sheet of plywood is propped against a trailer, painted with the word SHELTER.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A sheet of plywood propped on a trailer is painted SHELTER with an arrow pointing back toward the city.",
+            "discoverable": {
+              "id": "jam185_qh_plywood",
+              "player_text": "A sheet of plywood propped on a trailer is painted SHELTER with an arrow pointing back toward the city.",
+              "gm_note": "The soldiers' own sign: shelter is back inside. Colour."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Two handlers hold big dogs on short leads at the fence; the dogs stare at the lanes and do not bark.",
+            "discoverable": {
+              "id": "jam185_qh_dogs",
+              "player_text": "Two handlers hold big dogs on short leads at the fence; the dogs stare at the lanes and do not bark.",
+              "gm_note": "Tier 2: dogs are loosed at the strip. The dogs are trained and silent. The handlers do not speak."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A line of cones and a stripe of orange paint cross the road twenty paces from the gate.",
+            "discoverable": {
+              "id": "jam185_qh_stripe",
+              "player_text": "A line of cones and a stripe of orange paint cross the road twenty paces from the gate.",
+              "gm_note": "Tier 1 for anyone past it; lethal only for a person running the last strip."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bottled water in a ruined cooler (under a front bumper, sealed).",
+            "discoverable": null,
+            "item": {
+              "id": 649,
+              "name": "bottled water in a ruined cooler (under a front bumper, sealed)",
+              "qty": 2,
+              "unit": "potable person-day",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, southbound Russell Street",
+            "text": "Flies, and the quiet whine of a leashed dog."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, southbound Russell Street",
+            "text": "Lanes back to the middle"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Masked by generators: Quiet to Noticeable; not masked: light and movement.",
+            "Loud: the soldiers answer in tiers."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Day 14 canon: improvised fencing, trailer floodlights, tiered ROE (warnings, then dogs and shield line, then lethal), stationary drones, loudspeaker loop.",
+            "This is the road's main gate: the white trailers are staging for aid and goods inward only; no one is processed and no one goes out.",
+            "The Russell Street gate is the one on the line with a real staging yard (Red Line design cp03)."
+          ],
+          "complication": "A dog whines once, softly; its handler says a single word and it stops, and every head along the fence turns toward the lanes.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 649,
+              "name": "bottled water in a ruined cooler (under a front bumper, sealed)",
+              "qty": 2,
+              "unit": "potable person-day",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "PC",
+        "name": "The funeral cars",
+        "walk_order": 3,
+        "scene_feature": "A line of nine cars with purple flags and a long black limousine, doors shut, glass tinted dark, shapes upright in the seats.",
+        "read_aloud": "A line of cars with purple flags on their bonnets stands closed up behind a long black limousine. These doors are shut. The glass is tinted so dark that you see the shapes behind it only as outlines, upright in the seats, still. A black hat lies on a back window. A hand in a black glove lies along a window sill. The headlights on the cars have burned down to a dim orange. A neat bunch of lilies sits on the limousine's roof, gone to paper. The silence among the cars is heavy and complete, the silence of a church before the service. Flies walk the seams of the doors.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "The limousine's windows are tinted so dark that only the outlines of upright figures show, one of them in a hat.",
+            "discoverable": {
+              "id": "jam185_pc_limo",
+              "player_text": "The limousine's windows are tinted so dark that only the outlines of upright figures show, one of them in a hat.",
+              "gm_note": "Telegraph for the dormant group (mourners). Opening a door is the disturbance."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A black glove rests on a window ledge, its fingers curled, on the other side of a cracked pane.",
+            "discoverable": {
+              "id": "jam185_pc_glove",
+              "player_text": "A black glove rests on a window ledge, its fingers curled, on the other side of a cracked pane.",
+              "gm_note": "Colour; a hand."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "In a cracked-open front door of the third car a console holds a charger cable, a prayer card and a roll of mints.",
+            "discoverable": {
+              "id": "jam185_pc_console",
+              "player_text": "In a cracked-open front door of the third car a console holds a charger cable, a prayer card and a roll of mints.",
+              "gm_note": "A usable charger; a prayer card with the order-of-service name (Mrs. Winslow). Reaching past the seated shape is a Sneak check."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Phone charger and a prayer card (in a console, past a seated shape).",
+            "discoverable": null,
+            "item": {
+              "id": 650,
+              "name": "phone charger and a prayer card (in a console, past a seated shape)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, southbound Russell Street",
+            "text": "The dim click of a dying headlight relay."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, southbound Russell Street",
+            "text": "Back out to the open lane"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_185_PC_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 4,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Four in the limousine and the car behind it: Mrs. Winslow's mourners, the family",
+              "wake": [
+                {
+                  "from": "PC",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "MJ",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "earshot"
+                },
+                {
+                  "from": "MJ",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Noticeable: a door pulled; Loud: glass breaking; the line wakes together."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Four dormant in the limousine and the next car: the mourners (the family of the deceased). The rest of the cortege cars are empty.",
+            "The family stayed with the hearse when the lanes closed and the funeral director could not make them leave."
+          ],
+          "complication": "The last headlight in the line dims to nothing with a soft click; the silence deepens.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "MJ",
+              "zone": "Middle of the jam, southbound Russell Street",
+              "min_level": "noticeable",
+              "note": "A door or a horn in the road carries to the funeral cars"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 650,
+              "name": "phone charger and a prayer card (in a console, past a seated shape)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "RS",
+        "name": "Light-rail platform and the shoulder",
+        "walk_order": 4,
+        "scene_feature": "A light-rail platform beside the road with a stopped train, its doors open on an empty carriage, and a bench with a blanket and a black umbrella.",
+        "read_aloud": "A light-rail platform runs beside the road, a long concrete slab under a sloping canopy, and a stopped train stands at it with its doors open. The carriage is empty: seats, hand-straps, a route map and a display reading OUT OF SERVICE. On the platform a bench holds a blanket folded small, a black umbrella with a hooked handle and a thermos, and beside them a funeral director's top hat set neatly upon a pillow. Below the platform the shoulder is strewn with luggage. A route map shows the line running south to the airport and north through the city. Overhead wires run along the platform and hum faintly.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A light-rail carriage stands open and empty, its electronic sign reading OUT OF SERVICE, the interior lights on.",
+            "discoverable": {
+              "id": "jam185_rs_train",
+              "player_text": "A light-rail carriage stands open and empty, its electronic sign reading OUT OF SERVICE, the interior lights on.",
+              "gm_note": "Power is on: the car's lights and fans run, and the seats have USB sockets: a working charge point."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A bench on the platform holds a folded blanket, a black umbrella, a thermos and a top hat set neatly on a pillow.",
+            "discoverable": {
+              "id": "jam185_rs_bench",
+              "player_text": "A bench on the platform holds a folded blanket, a black umbrella, a thermos and a top hat set neatly on a pillow.",
+              "gm_note": "Merritt Dunleavy's bed. He sleeps here in a platform shelter."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A route map in the carriage shows the line from the airport to the north of the city, with the stops marked.",
+            "discoverable": {
+              "id": "jam185_rs_map",
+              "player_text": "A route map in the carriage shows the line from the airport to the north of the city, with the stops marked.",
+              "gm_note": "Colour. A route out of the city on the rails is blocked at the gate."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "USB charging at the seats of the carriage (working sockets, the carriage's lights on).",
+            "discoverable": null,
+            "item": {
+              "id": 651,
+              "name": "USB charging at the seats of the carriage (working sockets, the carriage's lights on)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Blanket and umbrella (on the bench).",
+            "discoverable": null,
+            "item": {
+              "id": 652,
+              "name": "blanket and umbrella (on the bench)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, southbound Russell Street",
+            "text": "The hum of the overhead wires."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, southbound Russell Street",
+            "text": "Back out to the road"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: walking the platform; Noticeable: a door of the train slamming."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": {
+            "id": "jam185_merritt_dunleavy",
+            "name": "Merritt Dunleavy",
+            "age": 66,
+            "job": "funeral director"
+          },
+          "notes": [
+            "The train's carriage has power and USB sockets: a second strong charging point (power on at Day 14). The dormant avoid light: the carriage is lit.",
+            "Merritt Dunleavy keeps the platform; see People."
+          ],
+          "complication": "The train's door chime sounds once, a bright electronic two-note chime, and every head along the fence turns.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 651,
+              "name": "USB charging at the seats of the carriage (working sockets, the carriage's lights on)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 652,
+              "name": "blanket and umbrella (on the bench)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "UND",
+        "name": "Viaduct shade",
+        "walk_order": 5,
+        "scene_feature": "The viaduct deck casts a cold black shade over the lanes; tarps, blankets and folded chairs stand beneath it, and nothing stirs among the piers.",
+        "read_aloud": "Where the road dips under a railway viaduct, the lanes lie in a cold black shade that smells of wet stone and rot. A camp stands there: tarps from mirrors to the piers, folded chairs, blankets, a stack of programs, a coffee urn. A sheet knotted to a pier says WE'RE WITH THE FUNERAL. The light does not reach the back among the columns. The blankets are humped as though people lie beneath them, very still. Water drips off the girders onto a tin tray, ringing. Nobody answers when you speak.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A sheet on a pier reads WE ARE WITH THE FUNERAL, and beneath it a row of blankets lies tucked tight in the shade.",
+            "discoverable": {
+              "id": "jam185_und_sheet",
+              "player_text": "A sheet on a pier reads WE ARE WITH THE FUNERAL, and beneath it a row of blankets lies tucked tight in the shade.",
+              "gm_note": "Telegraph for the group of six. Do not describe them moving."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A coffee urn on a folding table has its tap shut and a stack of paper cups beside it.",
+            "discoverable": {
+              "id": "jam185_und_urn",
+              "player_text": "A coffee urn on a folding table has its tap shut and a stack of paper cups beside it.",
+              "gm_note": "Colour: mourners' refreshments."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A jump-starter pack with a USB port sits on the table, its indicator light green.",
+            "discoverable": {
+              "id": "jam185_und_pack",
+              "player_text": "A jump-starter pack with a USB port sits on the table, its indicator light green.",
+              "gm_note": "A jump pack, two-thirds full; charges a phone to about 60 percent. Taking it is Quiet."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Jump-starter pack with a USB port (on the folding table).",
+            "discoverable": null,
+            "item": {
+              "id": 647,
+              "name": "jump-starter pack with a USB port (on the folding table)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Program booklets and paper cups (stacked on the table).",
+            "discoverable": null,
+            "item": {
+              "id": 648,
+              "name": "program booklets and paper cups (stacked on the table)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, southbound Russell Street",
+            "text": "A drip ringing on a tin tray."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, southbound Russell Street",
+            "text": "Out to the open lanes"
+          },
+          {
+            "zone_id": "OE",
+            "zone": "Viaduct deck and the embankment",
+            "text": "Steps up by the pier"
+          }
+        ],
+        "gm_only": {
+          "groups": [
+            {
+              "id": "zg_poi_185_UND_1",
+              "profile_id": "dormant",
+              "profile": "Dormant",
+              "count": 6,
+              "state": "dormant",
+              "phase": "dormant",
+              "ac": null,
+              "note": "Six in the camp of tarps under the viaduct: mourners who held out until Day 5",
+              "wake": [
+                {
+                  "from": "UND",
+                  "level": "noticeable",
+                  "d6": 1,
+                  "via": "same zone"
+                },
+                {
+                  "from": "MJ",
+                  "level": "loud",
+                  "d6": 3,
+                  "via": "earshot"
+                },
+                {
+                  "from": "MJ",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                },
+                {
+                  "from": "OE",
+                  "level": "extreme",
+                  "d6": 5,
+                  "via": "adjacent (extreme only)"
+                }
+              ]
+            }
+          ],
+          "noise": [
+            "Noticeable: gravel or a dropped tray; Loud: a shout; the group wakes together."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Six dormant: mourners who left the cars and made the camp on Day 2 afternoon, held out until Day 5.",
+            "The jump pack is the best find."
+          ],
+          "complication": "A drop falls onto the tray; the ring goes on a long time under the span.",
+          "sources": [],
+          "earshot_out": [
+            {
+              "zone_id": "OE",
+              "zone": "Viaduct deck and the embankment",
+              "min_level": "noticeable",
+              "note": "Noise under the viaduct rings up the slope to the embankment"
+            }
+          ],
+          "earshot_in": [
+            {
+              "zone_id": "MJ",
+              "zone": "Middle of the jam, southbound Russell Street",
+              "min_level": "loud",
+              "note": "A shout or a shot in the open lanes carries into the shade under the viaduct"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 647,
+              "name": "jump-starter pack with a USB port (on the folding table)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 648,
+              "name": "program booklets and paper cups (stacked on the table)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "OE",
+        "name": "Viaduct deck and the embankment",
+        "walk_order": 6,
+        "scene_feature": "The lip of the low viaduct and a steep grass embankment above the rail tracks, overlooking the road, the stadium, the harbour front and the gate yard ahead.",
+        "read_aloud": "The viaduct's lip looks out over the southern end of the city. The stadium's lamp towers stand beside you, vast and white, burning in daylight. Ahead are the gate yard, the white trailers, the fence and its masts. Beyond them the parkway continues south, lit, traffic moving both ways. Eastward the harbour edge lies flat and grey, the cranes of the port still. A plane climbs. On the grassy embankment below, a thin old man in a black suit and a purple armband sits on a folded blanket with a bound ledger on his knees, facing the hearse.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "Beyond the gate the parkway runs on south with traffic in both directions, tail-lights and a green sign for Washington.",
+            "discoverable": {
+              "id": "jam185_oe_view",
+              "player_text": "Beyond the gate the parkway runs on south with traffic in both directions, tail-lights and a green sign for Washington.",
+              "gm_note": "The outside is normal. Do not narrate emotion."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A bound ledger lies open on a blanket with a column of names and times in a careful hand.",
+            "discoverable": {
+              "id": "jam185_oe_ledger",
+              "player_text": "A bound ledger lies open on a blanket with a column of names and times in a careful hand.",
+              "gm_note": "Merritt's ledger: every funeral he did in the days since Day 2, a list of the dead he moved off the road by hand and the times."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A black cable runs from the fence to a drone over the road; its lens turns slowly toward the viaduct.",
+            "discoverable": {
+              "id": "jam185_oe_dronebase",
+              "player_text": "A black cable runs from the fence to a drone over the road; its lens turns slowly toward the viaduct.",
+              "gm_note": "Ring 1 drone: sees the deck and the open road."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Bound ledger of names and times (open on a blanket on the embankment).",
+            "discoverable": null,
+            "item": {
+              "id": 646,
+              "name": "bound ledger of names and times (open on a blanket on the embankment)",
+              "qty": 1,
+              "unit": "record",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "UND",
+            "zone": "Viaduct shade",
+            "text": "A drip ringing on a tin tray under the span."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, southbound Russell Street",
+            "text": "Down the stairs to the road"
+          },
+          {
+            "zone_id": "UND",
+            "zone": "Viaduct shade",
+            "text": "Steps down by the pier"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Quiet: speaking low on the embankment; Noticeable: a shout carries to the gate."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "Sightline zone: the best view of the stadium, the harbour edge and the outside. The stadium lamps are on; the dormant shelter by day in the shade of the span.",
+            "Merritt Dunleavy sits here in the evening to watch the hearse; he sleeps on the platform."
+          ],
+          "complication": "The old man does not turn; he says, to the hearse, 'Mrs. Winslow, we are almost there.'",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [
+            {
+              "zone_id": "UND",
+              "zone": "Viaduct shade",
+              "min_level": "noticeable",
+              "note": "Noise under the viaduct rings up the slope to the embankment"
+            }
+          ],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 646,
+              "name": "bound ledger of names and times (open on a blanket on the embankment)",
+              "qty": 1,
+              "unit": "record",
+              "taken": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "KV",
+        "name": "The hearse",
+        "walk_order": 7,
+        "scene_feature": "A long black hearse with the rear door shut and curtains drawn, purple flags on its wings, a wreath above and a coffin showing through the back window.",
+        "read_aloud": "A long black hearse stands first in the cortege with purple flags on its wings and a wreath of lilies, browned, on the roof. Gold script on the flank reads DUNLEAVY AND SONS. The curtains of the rear glass are half drawn, and behind them a casket, polished, rests on its bier beneath dried flowers. The driver's door is open and a top hat lies on the seat. The rear door is shut. White cotton gloves lie folded on the bonnet by a cut-crystal bowl of mints. A fly walks slowly across the casket's brass handle and does not seem to mind the glass.",
+        "variants": [],
+        "look_closer": [
+          {
+            "text": "A polished casket lies on its bier under a spray of dried flowers, the lid closed, visible through the rear glass.",
+            "discoverable": {
+              "id": "jam185_kv_casket",
+              "player_text": "A polished casket lies on its bier under a spray of dried flowers, the lid closed, visible through the rear glass.",
+              "gm_note": "Mrs. Ardith Winslow, 84, died of natural causes on Day 0 and was embalmed. She is a plain body, not a danger. The family put her pearls and a ring in with her."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A top hat sits on the driver's seat beside a leather case holding a phone charger, a rosary and a small bottle of aftershave.",
+            "discoverable": {
+              "id": "jam185_kv_hat",
+              "player_text": "A top hat sits on the driver's seat beside a leather case holding a phone charger, a rosary and a small bottle of aftershave.",
+              "gm_note": "Merritt's kit: a working charger (the hearse battery still has charge), a rosary. A quiet find."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "A pair of white cotton gloves lies folded on the bonnet beside a cut-glass bowl of mints, as though set out for a ceremony.",
+            "discoverable": {
+              "id": "jam185_kv_gloves",
+              "player_text": "A pair of white cotton gloves lies folded on the bonnet beside a cut-glass bowl of mints, as though set out for a ceremony.",
+              "gm_note": "Colour: how he left it on Day 2."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Phone charger and a rosary (in a leather case on the driver's seat).",
+            "discoverable": null,
+            "item": {
+              "id": 653,
+              "name": "phone charger and a rosary (in a leather case on the driver's seat)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "Pearl necklace and a gold ring (inside the casket, for anyone willing to open it).",
+            "discoverable": null,
+            "item": {
+              "id": 654,
+              "name": "pearl necklace and a gold ring (inside the casket, for anyone willing to open it)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            "gate": {
+              "kind": "none"
+            }
+          }
+        ],
+        "sounds": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, southbound Russell Street",
+            "text": "A string of headlights ticking as the batteries fail."
+          }
+        ],
+        "exits": [
+          {
+            "zone_id": "MJ",
+            "zone": "Middle of the jam, southbound Russell Street",
+            "text": "Out to the open lanes"
+          }
+        ],
+        "gm_only": {
+          "groups": [],
+          "noise": [
+            "Noticeable: the rear door; Quiet: the lid."
+          ],
+          "locks": [],
+          "keys": [],
+          "survivor": null,
+          "notes": [
+            "No dormant group here: the occupant is a plain embalmed body. The vehicle matters to Merritt: his duty is to deliver her to the cemetery beyond the line.",
+            "The pearls and ring are the valuables; taking them costs the party Merritt's trust."
+          ],
+          "complication": "A fly lands on the casket's handle, walks the length of it and goes in at a crack: the lid is not tight. A fine thread of smell follows.",
+          "sources": [],
+          "earshot_out": [],
+          "earshot_in": [],
+          "mask": null,
+          "inventory": [
+            {
+              "id": 653,
+              "name": "phone charger and a rosary (in a leather case on the driver's seat)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 654,
+              "name": "pearl necklace and a gold ring (inside the casket, for anyone willing to open it)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            }
+          ]
+        }
+      }
+    ],
+    "site_variants": [
+      {
+        "id": "lamps_night",
+        "when": {
+          "time": "night",
+          "street_lamps": [
+            "lit",
+            "partial"
+          ]
+        },
+        "text": "Night. The stadium's tall lamps stand over the road in white, the road lamps burn orange, and the floodlights at the fence are a hard line ahead."
+      }
+    ],
+    "scene": {
+      "schema": "inside695.gm.scene/1",
+      "site_id": "poi_185",
+      "cell": "c1727_713",
+      "run": {
+        "id": 2,
+        "seed": 695,
+        "day_max": 457
+      },
+      "initial": {
+        "power": "on",
+        "street_lamps": "lit",
+        "water_pressure": "normal",
+        "water_potable": "true",
+        "gas": "on",
+        "steam": "n/a",
+        "cell_score": "5",
+        "broadband": "5",
+        "road_condition": "open",
+        "structure": "intact"
+      },
+      "changes": [
+        [
+          28,
+          "cell_score",
+          "4"
+        ],
+        [
+          452,
+          "street_lamps",
+          "partial"
+        ]
+      ],
+      "backup": null,
+      "site_variants": [
+        {
+          "id": "lamps_night",
+          "when": {
+            "time": "night",
+            "street_lamps": [
+              "lit",
+              "partial"
+            ]
+          },
+          "text": "Night. The stadium's tall lamps stand over the road in white, the road lamps burn orange, and the floodlights at the fence are a hard line ahead."
+        }
+      ],
+      "lights": {
+        "MJ": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "OE": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "UND": {
+          "state": "off",
+          "source": "override file"
+        },
+        "QH": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "PC": {
+          "state": "off",
+          "source": "override file"
+        },
+        "RS": {
+          "state": "off",
+          "source": "n/a outdoors"
+        },
+        "KV": {
+          "state": "off",
+          "source": "override file"
+        }
+      },
+      "campaign": {
+        "day": 14,
+        "time_of_day": "morning",
+        "phase": "day"
+      }
+    }
+  },
+  "background": {
+    "layout_source": "file",
+    "blocks": [
+      {
+        "id": "s1",
+        "label": "Jammed lanes",
+        "x": 40,
+        "y": 40,
+        "w": 1720,
+        "h": 1020,
+        "zones": [
+          "OE",
+          "UND",
+          "QH",
+          "MJ",
+          "PC",
+          "RS",
+          "KV"
+        ]
+      }
+    ],
+    "streets": [],
+    "bands": []
+  }
+}
