@@ -286,7 +286,7 @@
       ["Brief", s.brief], ["Coordinates", s.lat === null ? "not placed on the map yet" : s.lat.toFixed(5) + ", " + s.lon.toFixed(5) + (s.fictional_placement ? " (fictional placement)" : "")],
       ["Region", s.region ? s.region.name + " (" + s.region.kind + ", " + (s.region.county || "?") + ")" : "no region (no coordinates, or outside the ring)"],
       ["Region context", s.region ? fmtDemo(s.region.demographics) : null],
-      ["Line", s.beyond_line ? "BEYOND the military line (I-695): not visitable in play" : "inside the line"],
+      ["Line", s.beyond_line ? "BEYOND the Red Line (boundary v2): not visitable in play" : "inside the line"],
       ["Party knowledge", s.status === "current" ? "the party is here" : s.status === "visited" ? "visited (day " + s.visited_day + ")" : s.status === "known" ? "known since day " + s.known_day : "unknown to the party"],
       ["From the party (" + here.id + ")", s.distance ? s.distance.km + " km straight line, about " + s.distance.walk_minutes + " min on foot (x1.3 detour, 4.5 km/h)" : "no coordinates"]]);
     var rel = h("p");

@@ -78,7 +78,6 @@
 <li><strong>Hit points:</strong> 1d6 + Constitution modifier, minimum 1. With Hard to Kill, 1d6+2 + Constitution modifier. Roll with the GM or bring a recorded roll.</li>
 <li><strong>Attack bonus:</strong> +0 (+1 with On Target).</li>
 <li><strong>Armor Class:</strong> 10 + Dexterity modifier when unarmored.</li>
-<li><strong>Trauma Target:</strong> 6 (7 with Hard to Kill). Traumatic Hits are in use in this campaign.</li>
 <li><strong>System Strain:</strong> starts at 0. Your maximum is your Constitution score.</li>
 <li><strong>Saves at level 1:</strong> Physical 15 minus the better of your Strength or Constitution modifier; Evasion 15 minus the better of Dexterity or Intelligence; Mental 15 minus the better of Wisdom or Charisma; Luck 15. Roll d20, equal or over the target succeeds.</li>
 </ul>
@@ -165,9 +164,9 @@
 <h3>Attack and damage</h3>
 <ul>
 <li><strong>Hit roll:</strong> d20 + base attack bonus + relevant combat skill (Stab, Shoot, Punch) + the weapon's attribute modifier. Meet or beat the target's AC to hit <span class="cite">p. 41</span>. No skill at all with the weapon: &minus;2 <span class="cite">p. 33</span>.</li>
-<li><strong>Damage:</strong> the weapon's damage die + your attribute modifier. Punches can add Punch skill to damage, but unarmed damage (and clubs) is always non-lethal unless you actually want to kill, and non-lethal hits roll no Trauma Die <span class="cite">pp. 45, 79</span>.</li>
-<li><strong>Shock:</strong> on a <em>miss</em> with a melee weapon, you still deal Shock damage if the target's AC is at or below the weapon's Shock number. Add the weapon's attribute modifier to Shock. A "Shock 2/13" weapon does 2 damage to anyone with AC 13 or less, hit or miss. A hit never does less than the weapon's Shock <span class="cite">p. 44</span>. Shields cancel the first Shock you would take each round; Total Defense makes you immune for the round <span class="cite">pp. 37, 43</span>.</li>
-<li><strong>Trauma (in use):</strong> with Traumatic Hit rules, a hit also rolls the weapon's Trauma Die. Equal or over the target's Trauma Target (6 for most people) multiplies the damage by the weapon's Trauma Rating. This can turn an ordinary stab into a kill <span class="cite">p. 45</span>.</li>
+<li><strong>Damage:</strong> the weapon's damage die + your attribute modifier. Punches can add Punch skill to damage, but unarmed damage (and clubs) is always non-lethal unless you actually want to kill <span class="cite">pp. 45, 79</span>.</li>
+<li><strong>Shock:</strong> on a <em>miss</em> with a melee weapon, you still deal Shock damage if the target's AC is at or below the weapon's Shock number. Add the weapon's attribute modifier to Shock. A "Shock 2/13" weapon does 2 damage to anyone with AC 13 or less, hit or miss. A hit never does less than the weapon's Shock <span class="cite">p. 44</span>. Shields cancel the first Shock you would take each round; Total Defense stops all Shock against you for the round <span class="cite">pp. 37, 43</span>.</li>
+<li><strong>Natural 20 (house rule):</strong> there are no Trauma Dice or Trauma Targets in this campaign. Instead, a natural 20 on an attack roll <strong>doubles the total damage</strong>, modifiers included: roll the die, add the modifier, then multiply by two. No attack roll means no critical hit (see automatic hold damage below).</li>
 </ul>
 
 <h3>Moving, shooting, gear in hand</h3>
@@ -181,6 +180,47 @@
 </ul>
 <p>Unlike most D&amp;D tables, <strong>PCs never roll morale</strong>; NPCs do, so a fight can end when the other side breaks <span class="cite">AWN Deluxe p. 37</span>.</p>
 
+<h3 id="p-grab">Grabs and holds (house rules)</h3>
+<ul>
+<li><strong>Grabbing:</strong> a grab uses the attacker's Main action and is an unarmed attack against your AC. A hit does <em>no damage</em>. Instead the grabber and the victim make an opposed roll: the victim rolls 2d6 + Strength modifier + Punch, the grabber rolls 2d6 + its own Punch (or its listed skill), and the grabber must win outright. A tie leaves the victim free.</li>
+<li><strong>Being held:</strong> a held person and the holders cannot move or use weapons, though they can still make unarmed attacks. A holder that is downed or knocked out lets go at once.</li>
+<li><strong>Hold damage:</strong> at the end of the round, every holder still gripping its victim deals its normal unarmed damage automatically. There is no attack roll, so there is no natural 20 and no doubling.</li>
+<li><strong>Escaping:</strong> breaking free is your Main action. You roll once; all your holders together roll once, using the best skill among them. You take &minus;1 for each holder beyond the first. If you tie or win, you are free of <em>all</em> of them. Recount the penalty whenever a hold ends.</li>
+<li><strong>Help from friends:</strong> an ally who downs a holder breaks that hold immediately. A shove that pushes a holder off also breaks it, at the GM's call.</li>
+</ul>
+
+<h3 id="p-example">Worked example: a fight with three street toughs</h3>
+<p>Dana and Marcus are cornered in an alley by three toughs who want to hurt them and drag them down. These numbers are invented for this one example and are not a template for your own character.</p>
+<div class="tablewrap"><table>
+<tr><th>Who</th><th class="num">HP</th><th class="num">AC</th><th>Attacks and numbers</th></tr>
+<tr><td>Dana (PC)</td><td class="num">7</td><td class="num">10</td><td>Crowbar: attack +1 (Str +1), damage 1d6+1. Punch 0: unarmed attack +1, damage 1d2+1. Dex mod 0.</td></tr>
+<tr><td>Marcus (PC)</td><td class="num">6</td><td class="num">11</td><td>Hammer: attack +1 (Str +1), damage 1d6+1. Dex 14 gives +1 to AC and initiative.</td></tr>
+<tr><td>Tough 1 (bat)</td><td class="num">4</td><td class="num">10</td><td>Attack +1, damage 1d6+1, Shock 1/15 (+1 from Str, so 2 on a miss).</td></tr>
+<tr><td>Tough 2 (knife)</td><td class="num">3</td><td class="num">10</td><td>Attack +1, damage 1d4, Shock 1/13. Unarmed attack +0, damage 1d2.</td></tr>
+<tr><td>Tough 3 (brawler)</td><td class="num">4</td><td class="num">10</td><td>Unarmed attack +1 (Punch 1), damage 1d2, grab roll 2d6+1.</td></tr>
+</table></div>
+<p><strong>Initiative (once, kept for the whole fight).</strong> The PCs roll 1d8 = 3, plus the best Dex modifier on their side (Marcus, +1) = 4. The toughs roll 1d8 = 5, plus 0 = 5. The toughs go first.</p>
+<h4>Round 1</h4>
+<div class="tablewrap"><table>
+<tr><th>Actor</th><th>What happens</th><th>Arithmetic</th><th>Result</th></tr>
+<tr><td>Tough 1 (bat)</td><td>Swings at Dana</td><td>d20 8 + 1 = 9 against AC 10: a miss. Dana's AC 10 is at or under the bat's Shock number 15, so Shock lands: 1 + 1 = 2</td><td>Dana 7 &minus; 2 = 5</td></tr>
+<tr><td>Tough 2 (knife)</td><td>Stabs Marcus</td><td>d20 14 + 1 = 15 against AC 11: a hit. Damage 1d4 = 3, +0</td><td>Marcus 6 &minus; 3 = 3</td></tr>
+<tr><td>Tough 3 (brawler)</td><td>Grabs Dana</td><td>Unarmed d20 12 + 1 = 13 against AC 10: a hit, no damage. Opposed: Dana 2d6 (4+3) = 7 + Str 1 + Punch 0 = 8; brawler 2d6 (5+5) = 10 + 1 = 11. 11 beats 8</td><td>Dana is held by Tough 3</td></tr>
+<tr><td>Dana</td><td>Held, so no weapon and no moving; her Main action is an unarmed punch at her holder</td><td>d20 11 + 1 = 12 against AC 10: a hit. Damage 1d2 = 2, +1 Str, +0 Punch = 3</td><td>Tough 3 4 &minus; 3 = 1</td></tr>
+<tr><td>Marcus</td><td>Moves up (Move action), then hammers Tough 1</td><td>Natural 20: a hit and a critical. Damage 1d6 = 2, +1 = 3, doubled = 6</td><td>Tough 1 (4 HP) is down</td></tr>
+<tr><td>End of round</td><td>Tough 3 still holds Dana, so it deals its unarmed damage automatically (no roll to hit, no doubling)</td><td>1d2 = 1, +0</td><td>Dana 5 &minus; 1 = 4</td></tr>
+</table></div>
+<h4>Round 2 (same order: toughs first)</h4>
+<div class="tablewrap"><table>
+<tr><th>Actor</th><th>What happens</th><th>Arithmetic</th><th>Result</th></tr>
+<tr><td>Tough 2 (knife)</td><td>Holders cannot use weapons, so it grabs Dana with bare hands</td><td>Unarmed d20 13 + 0 = 13 against AC 10: a hit, no damage. Opposed: Dana 2d6 (2+3) = 5 + 1 + 0 = 6; Tough 2 2d6 (4+5) = 9 + 0 = 9. 9 beats 6</td><td>Dana is held by Tough 2 and Tough 3</td></tr>
+<tr><td>Tough 3</td><td>Keeps its hold</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>Dana</td><td>Spends her Main action trying to break free. Two holders, so &minus;1</td><td>Dana 2d6 (3+2) = 5 + Str 1 + Punch 0 &minus; 1 = 5. The holders roll once, using their best skill (Tough 3, +1): 2d6 (4+3) = 7 + 1 = 8. 5 is under 8</td><td>Escape fails; still held by two</td></tr>
+<tr><td>Marcus</td><td>Hits Tough 3, the holder, to free his friend</td><td>d20 10 + 1 = 11 against AC 10: a hit. Damage 1d6 = 4, +1 = 5</td><td>Tough 3 (1 HP) is down; its hold ends at once. Dana is held by Tough 2 only</td></tr>
+<tr><td>End of round</td><td>Tough 2 still holds Dana: automatic unarmed damage</td><td>1d2 = 2, +0</td><td>Dana 4 &minus; 2 = 2</td></tr>
+</table></div>
+<p>What to notice: Dana was never hit by a weapon in round 2, yet the two holds cost her 1 HP at the end of round 1 and 2 HP at the end of round 2, with no roll to hit. Her friend ending a hold by downing the holder was worth more than her own failed escape. Next round Tough 2 holds her alone, so there is no penalty: her escape roll is 2d6 + 1 against 2d6 + 0, and a tie frees her. Nobody has been Mortally Wounded yet, so no Physical save for a Major Injury has come up.</p>
+
 <h3 id="p-hurt">Getting hurt: thin hit points, slow recovery</h3>
 <p>At level 1 you have about 1d6 hit points. Reaching zero from a lethal attack means you are <strong>Mortally Wounded</strong> (important characters) or just dead (unnamed NPCs) <span class="cite">AWN Deluxe p. 52</span>.</p>
 <ul>
@@ -190,9 +230,9 @@
 <li><strong>Natural healing:</strong> a good night's rest, fed, warm and comfortable, restores your level in HP, and removes one point of System Strain <span class="cite">pp. 37, 52</span>.</li>
 <li><strong>System Strain:</strong> a body only takes so much medicine, hardship and abuse. Maximum equals your Constitution score; healing, certain drugs, privation and some other effects add Strain. At your maximum you get no benefit from further healing or such effects <span class="cite">p. 52</span>.</li>
 <li><strong>First aid (in use):</strong> a few minutes with bandages heals 1d6 + the medic's Heal skill (a medic with no Heal skill at all rolls 1d6&minus;1), and adds 1 System Strain to the patient each time. It can restore hit points to a Frail patient but cannot remove Frailty <span class="cite">p. 52</span>.</li>
-<li><strong>Major Injuries (in use):</strong> because Traumatic Hits are in use, you risk a Major Injury if you drop to zero hit points in the same fight in which you took a Traumatic Hit, even if a later wound is what put you down. When that happens you make a Physical save as soon as you drop; on a failure you roll on the d12 injury table <span class="cite">p. 53</span>.</li>
+<li><strong>Major Injuries (house rule):</strong> every time you are Mortally Wounded, make a Physical save right away; on a failure you roll on the d12 injury table <span class="cite">p. 53</span>. This is stricter than the book, which only risks one after a Traumatic Hit or a very large final blow.</li>
 </ul>
-<div class="callout"><p>Optional rules in this campaign: Traumatic Hits, first aid, Major Injuries and Stress are <strong>on</strong>. Gear damage is <strong>off</strong>: your equipment doesn't degrade from use or hits.</p></div>
+<div class="callout"><p>Optional rules in this campaign: first aid, Major Injuries and Stress are <strong>on</strong>. Traumatic Hits are <strong>off</strong> (a natural 20 doubles damage instead). Gear damage is <strong>off</strong>: your equipment doesn't degrade from use or hits.</p></div>
 
 <h3 id="p-stress">Stress and breakdowns</h3>
 <p>Ordinary people are not built for what happens in a collapse. When the group does something fundamentally repugnant or horrifying to people from your background, every PC involved gains Stress at the end of the scene. Killing a person is 2 Stress (+1d6 if it is your first kill, more if they were not threatening you or were helpless); a friend mortally wounded is 1, and dying is 2 more; being mortally wounded yourself is 2; witnessing a massacre is 1; hunger or great privation is 2 per week <span class="cite">AWN Deluxe p. 56</span>.</p>
@@ -259,7 +299,7 @@
 <li><strong>Skill check:</strong> 2d6 + skill + attribute mod &ge; difficulty (6 / 8 / 10 / 12 / 14+). Untrained &minus;1. Cap &plusmn;2 for circumstances.</li>
 <li><strong>Save:</strong> d20 &ge; target. Target = 16 &minus; level &minus; best of the two attribute mods. Luck uses no attribute. Natural 1 fails, natural 20 succeeds.</li>
 <li><strong>Attack:</strong> d20 + attack bonus + skill + attribute mod &ge; AC. Natural 1 misses, natural 20 hits. No skill: &minus;2.</li>
-<li><strong>Damage:</strong> weapon die + attribute mod.</li>
+<li><strong>Damage:</strong> weapon die + attribute mod. Natural 20 on the attack: double the total, modifiers included.</li>
 <li><strong>Shock:</strong> on a miss, melee weapon, target AC &le; Shock number: damage anyway (add the weapon's attribute mod).</li>
 </ul>
 <h3>Modifiers</h3>
@@ -274,12 +314,13 @@
 <li>Moving off a melee foe without Fighting Withdrawal: free attack for each.</li>
 <li>Move: 10 m. Prone: ranged &minus;2 to hit you, adjacent attackers +2.</li>
 <li>Cover: &minus;2 half, &minus;4 almost full.</li>
+<li>Grab: unarmed hit, no damage, then opposed 2d6 + Str + Punch (grabber must win). Held: no moving, no weapons. Escape: Main action, &minus;1 per extra holder.</li>
 </ul>
 </div>
 <div>
 <h3>Hurt</h3>
 <ul>
-<li>0 HP: Mortally Wounded; dead at end of round 6, or instantly on more damage.</li>
+<li>0 HP: Mortally Wounded (Physical save at once: fail = Major Injury table); dead at end of round 6, or instantly on more damage.</li>
 <li>Stabilize: Main action, Int/Heal or Dex/Heal, difficulty 8 + full rounds elapsed (+2 without a medkit).</li>
 <li>Stabilized: back up after 10 minutes at 1 HP, Frail. Frail: no natural healing, dies at 0. A week of bed rest or a medic clears it.</li>
 <li>A night's rest (fed, warm): heal your level in HP, lose 1 System Strain.</li>

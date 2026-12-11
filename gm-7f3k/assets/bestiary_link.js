@@ -9,7 +9,7 @@ var BestiaryLink = (function () {
       if (!r.ok) throw new Error("data/bestiary.json: HTTP " + r.status);
       return r.json();
     }).then(function (d) {
-      if (d.schema !== "inside695.gm.bestiary/1" || !Array.isArray(d.profiles)) throw new Error("data/bestiary.json: unexpected schema " + d.schema);
+      if (d.schema !== "inside695.gm.bestiary/2" || !Array.isArray(d.profiles)) throw new Error("data/bestiary.json: unexpected schema " + d.schema);
       var by = { id: {}, name: {} };
       d.profiles.forEach(function (p) { by.id[p.id] = p; by.name[String(p.name).toLowerCase()] = p; });
       return by;

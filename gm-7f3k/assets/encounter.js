@@ -59,7 +59,7 @@
     box.appendChild(title);
     var rows = [["HD / HP", (p.hd !== null && p.hd !== undefined ? "HD " + p.hd : "") + (p.hp !== null && p.hp !== undefined ? (p.hd !== null && p.hd !== undefined ? ", " : "") + p.hp + " HP" : "") || "-"],
       ["AC", p.ac === null || p.ac === undefined ? "none (hits automatically)" : p.ac], ["Attack", p.atk === null || p.atk === undefined ? "-" : "+" + p.atk], ["Damage", val(p.dmg)],
-      ["Trauma", val(p.trauma)], ["Move", p.move_m === null || p.move_m === undefined ? "-" : p.move_m + " m"], ["Morale", val(p.morale)], ["Skill", val(p.skill)], ["Save", val(p.save)]];
+      ["Move", p.move_m === null || p.move_m === undefined ? "-" : p.move_m + " m"], ["Morale", val(p.morale)], ["Skill", val(p.skill)], ["Save", val(p.save)]];
     if (kind === "profile") rows.push(["Specials", specials(p.specials)], ["Behaviour", p.behaviour], ["In light", BestiaryLink.lightLine(p)], ["What it is", p.text], ["Book", p.book_page]);
     else rows.push(["Gear", p.gear], ["Wants", p.want], ["Behaviour", p.behaviour], ["Look", p.look]);
     box.appendChild(kv(rows));
@@ -281,7 +281,7 @@
       return d;
     });
   }
-  Promise.all([getJson("data/encounter.json", "inside695.gm.encounter/1"), getJson("data/bestiary.json", "inside695.gm.bestiary/1"),
+  Promise.all([getJson("data/encounter.json", "inside695.gm.encounter/1"), getJson("data/bestiary.json", "inside695.gm.bestiary/2"),
                getJson("data/people.json", "inside695.gm.people/1")]).then(function (r) {
     data = r[0];
     r[1].profiles.forEach(function (p) { bestiary[p.id] = p; });

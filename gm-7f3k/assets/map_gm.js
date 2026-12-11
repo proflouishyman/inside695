@@ -42,14 +42,15 @@
     d.enclaves.forEach(function (e) { if (e.site_id) (enc[e.site_id] = enc[e.site_id] || []).push(e); });
     var sites = d.sites.filter(function (s) { return s.lat !== null; }).map(function (s) {
       return { id: s.id, name: s.name, lat: s.lat, lon: s.lon, brief: s.brief, category: s.category, region: s.region_id,
-        enclaves: enc[s.id] || [], beyond: !!s.beyond_line, label: !!s.beyond_line, known: p.known_sites.indexOf(s.id) >= 0, visited: p.visited_sites.indexOf(s.id) >= 0,
+        enclaves: enc[s.id] || [], beyond: !!s.beyond_line, status: s.boundary_status, label: !!s.beyond_line, known: p.known_sites.indexOf(s.id) >= 0, visited: p.visited_sites.indexOf(s.id) >= 0,
         notes: notes[s.id] || [] };
     });
     var info = {};
     d.regions.forEach(function (r) { info[r.id] = r; });
     view = { day: p.day, time: p.time_of_day, loc: p.site_id, revealed: revealed, sites: sites, trail: p.trail, enclaves: d.enclaves,
       regionInfo: info, unplaced: d.sites.length - sites.length,
-      line: { label: d.cordon.label, outside_label: d.cordon.outside_label, closures: d.cordon.closure_segments } };
+      line: { label: d.cordon.label, outside_label: d.cordon.outside_label, closures: d.cordon.closure_segments },
+      v1: Array.isArray(d.cordon.v1_ring) ? d.cordon.v1_ring : [] };   // v1 = the old full-Beltway ring, drawn faint for comparison
     CHORO.forEach(function (m) {
       scales[m[0]] = { key: m[1], fn: quantileScale(Object.keys(info).map(function (id) { return info[id].demographics[m[1]]; })) };
     });
@@ -98,7 +99,7 @@
     siteStyle: function (s, o) {
       var color = CATEGORY_COLORS[cats.indexOf(s.category) % CATEGORY_COLORS.length];
       var dim = !s.known;
-      if (s.beyond) color = "#8a8a8a";   // beyond the military line: grey
+      if (s.beyond) color = "#8a8a8a";   // beyond the Red Line: grey
       o.color = color;
       o.fillColor = color;
       o.weight = s.enclaves.length ? 3 : 2;
@@ -126,7 +127,9 @@
     sitePanel: function (ctx, s) {
       ctx.panel.appendChild(ctx.h("h3", "GM: brief"));
       ctx.panel.appendChild(ctx.h("p", s.brief, "brief"));
-      if (s.beyond) ctx.panel.appendChild(ctx.h("p", "BEYOND THE LINE: outside the I-695 military limit. Can be known, never visited; a natural military staging or picket point.", "brief"));
+      if (s.beyond) ctx.panel.appendChild(ctx.h("p", "BEYOND THE RED LINE (boundary v2). Status: " + (s.status || "unclassified") +
+        (s.status === "ignored" ? " - kept in the database but excluded from play lists." : " - kept in play lists pending GM review.") +
+        " Never visitable; a natural military staging or picket point.", "brief"));
       ctx.dl([["category", s.category], ["region", s.region ? (view.regionInfo[s.region] || {}).name : "none (outside regions)"]]);
       s.enclaves.forEach(function (e) { ctx.panel.appendChild(ctx.h("h3", "Enclave: " + e.name)); enclaveRows(ctx, e); });
       return true;
@@ -147,7 +150,12 @@
         lg.appendChild(dot); lg.appendChild(ctx.h("span", c));
       });
       var bd = ctx.h("i"); bd.style.background = "#8a8a8a";
-      lg.appendChild(bd); lg.appendChild(ctx.h("span", "beyond the line (" + view.sites.filter(function (s) { return s.beyond; }).length + " sites, grey)"));
+      lg.appendChild(bd); lg.appendChild(ctx.h("span", "beyond the Red Line (" + view.sites.filter(function (s) { return s.beyond; }).length + " sites, grey)"));
+      if (view.v1.length) {   // v1 ring, faint dotted grey (the line itself is drawn by map.js from the v2 ring layer)
+        L.polyline(view.v1.map(function (c) { return [c[1], c[0]]; }), { pane: "line", renderer: L.svg({ pane: "line" }), interactive: false,
+          color: "#8a8a8a", weight: 1.5, dashArray: "2 5", opacity: 0.55 }).addTo(ctx.map);
+        lg.appendChild(ctx.h("div", "faint dotted grey: v1 full-Beltway ring (kept for reference)"));
+      }
       if (view.unplaced) lg.appendChild(ctx.h("div", view.unplaced + " sites have no coordinates and are not shown."));
     }
   };

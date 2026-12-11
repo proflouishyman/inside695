@@ -21,7 +21,7 @@
       need(typeof t.id === "string" && Array.isArray(t.names) && typeof t.hd === "number", "people.json: bad type " + t.id);
       var card = h("article", "beast");
       card.appendChild(h("h3", "", t.name + " [" + t.short + "] (" + t.stance + ")"));
-      card.appendChild(h("p", "lead", ["HD " + t.hd, "HP " + t.hp, "AC " + t.ac, "atk " + signed(t.atk) + " " + t.dmg, "trauma " + t.trauma,
+      card.appendChild(h("p", "lead", ["HD " + t.hd, "HP " + t.hp, "AC " + t.ac, "atk " + signed(t.atk) + " " + t.dmg,
         t.shock ? "shock " + t.shock : null, "move " + t.move_m + " m", "morale " + t.morale, "skill " + signed(t.skill), "save " + t.save + "+"].filter(Boolean).join(" · ")));
       card.appendChild(h("p", "", t.look));
       card.appendChild(h("p", "", "Gear: " + t.gear));

@@ -1,4 +1,4 @@
-// GM zombie stat blocks page (zombies.html). Reads data/bestiary.json (schema inside695.gm.bestiary/1, exported from the zombie_profiles table).
+// GM zombie stat blocks page (zombies.html). Reads data/bestiary.json (schema inside695.gm.bestiary/2, exported from the zombie_profiles table).
 // Layout: filter box, one-screen comparison table, then sections: ordinary zombies, special types, hordes (with a plain-words explainer).
 // Every profile card has id="<profile id>" so other GM pages link to zombies.html#<id>. All text goes through textContent.
 // Any failure (bad schema, a profile missing a field, a #hash naming no profile) is a visible FAILED banner.
@@ -6,7 +6,7 @@
   "use strict";
   var main = document.getElementById("main");
   var ORDINARY = ["sprinter", "walker", "shambler", "dormant"];   // kinds that are the everyday zombie states
-  var REQUIRED = ["id", "name", "kind", "hd", "hp", "ac", "atk", "dmg", "trauma", "move_m", "morale", "skill", "save", "specials", "text", "behaviour", "book_page"];
+  var REQUIRED = ["id", "name", "kind", "hd", "hp", "ac", "atk", "dmg", "move_m", "morale", "skill", "save", "specials", "text", "behaviour", "book_page"];
 
   function fail(msg) {
     var e = document.getElementById("error");
@@ -39,7 +39,7 @@
   function group(p) { return p.kind === "horde" ? "horde" : (ORDINARY.indexOf(p.kind) >= 0 ? "ordinary" : "special"); }
 
   function validate(d) {
-    if (!d || d.schema !== "inside695.gm.bestiary/1" || !Array.isArray(d.profiles)) throw new Error("data/bestiary.json: unexpected schema " + (d && d.schema));
+    if (!d || d.schema !== "inside695.gm.bestiary/2" || !Array.isArray(d.profiles)) throw new Error("data/bestiary.json: unexpected schema " + (d && d.schema));
     if (!d.profiles.length) throw new Error("data/bestiary.json has no profiles");
     var seen = {};
     d.profiles.forEach(function (p) {
@@ -55,7 +55,7 @@
     var box = h("section", "zsec"); box.id = "compare";
     box.appendChild(h("h2", "", "All profiles at a glance"));
     var sc = h("div", "tscroll"), t = h("table", "ztable"), head = h("tr");
-    ["Profile", "HD / HP", "AC", "Atk", "Dmg", "Trauma", "Move", "Morale", "Skill", "Save", "Book"].forEach(function (c) { head.appendChild(h("th", "", c)); });
+    ["Profile", "HD / HP", "AC", "Atk", "Dmg", "Move", "Morale", "Skill", "Save", "Book"].forEach(function (c) { head.appendChild(h("th", "", c)); });
     t.appendChild(head);
     [["ordinary", "Ordinary zombies"], ["special", "Special types"], ["horde", "Hordes"]].forEach(function (g) {
       var rows = profiles.filter(function (p) { return group(p) === g[0]; });
@@ -64,14 +64,14 @@
       rows.forEach(function (p) {
         var tr = h("tr"), name = h("td"), a = h("a", "beastlink", p.name);
         a.href = "#" + p.id; name.appendChild(a); tr.appendChild(name);
-        [hdhp(p), isNil(p.ac) ? "none" : p.ac, isNil(p.atk) ? "-" : "+" + p.atk, val(p.dmg), val(p.trauma), isNil(p.move_m) ? "-" : p.move_m + " m", val(p.morale), val(p.skill), val(p.save), val(p.book_page)]
+        [hdhp(p), isNil(p.ac) ? "none" : p.ac, isNil(p.atk) ? "-" : "+" + p.atk, val(p.dmg), isNil(p.move_m) ? "-" : p.move_m + " m", val(p.morale), val(p.skill), val(p.save), val(p.book_page)]
           .forEach(function (c) { tr.appendChild(h("td", "", String(c))); });
         tr.setAttribute("data-row", p.id); tr.setAttribute("data-zgroup", g[0]);
         t.appendChild(tr);
       });
     });
     sc.appendChild(t); box.appendChild(sc);
-    box.appendChild(h("p", "legend", "AC none = every attack hits, no d20 (sprinters and armored kinds roll against their AC). Trauma d8/x2 is the Traumatic Hits die and multiplier. Move is metres per round; hordes are scene-level and have no Move."));
+    box.appendChild(h("p", "legend", "AC none = every attack hits, no d20 (sprinters and armored kinds roll against their AC). Traumatic Hits are off: a natural 20 doubles damage. Move is metres per round; hordes are scene-level and have no Move."));
     return box;
   }
 
@@ -81,7 +81,7 @@
     var t = h("h3", "", p.name); t.appendChild(h("small", "", p.kind));
     c.appendChild(t);
     var dl = h("dl");
-    [["HD / HP", hdhp(p)], ["AC", acText(p)], ["Attack", isNil(p.atk) ? "-" : "+" + p.atk], ["Damage", val(p.dmg)], ["Trauma", val(p.trauma)],
+    [["HD / HP", hdhp(p)], ["AC", acText(p)], ["Attack", isNil(p.atk) ? "-" : "+" + p.atk], ["Damage", val(p.dmg)],
      ["Move", isNil(p.move_m) ? "-" : p.move_m + " m"], ["Morale", val(p.morale)], ["Skill", val(p.skill)], ["Save", val(p.save)],
      ["Specials", specials(p.specials)], ["Behaviour", p.behaviour], ["In light", BestiaryLink.lightLine(p)], ["What it is", p.text], ["Book", p.book_page]].forEach(function (r) {
       if (isNil(r[1])) return;
@@ -114,7 +114,7 @@
       t.appendChild(tr);
     });
     ex.appendChild(t);
-    sec("When it reaches you", ["It has no armor class: it hits every creature it touches, automatically, with no d20 per target. Anyone inside its reach takes the damage in the table, so the question is never \"do I get hit\" but \"how do I not be there\". Trauma works as for any zombie (see the Trauma column)."]);
+    sec("When it reaches you", ["A horde has no armor class and is one creature, so what it does to the people in its reach is three separate things. Ravenous: everyone in reach takes 1d8 automatically each round (no roll, no crit). Savage: one attack roll against every victim in reach; a natural 20 doubles the damage. Grasping: moving through it means an opposed grapple check vs 2d6+3."]);
     sec("What cannot hurt it", ["Single-target weapons: a bullet, a blade, a bat, a shot at one body. It is a crowd, so removing one zombie changes nothing. The attack command refuses a horde as a target on purpose (bk 223); resolve it as a scene."]);
     sec("What does work", [["Area effects: explosions, grenades, spreading fire. They hit the mass, not one body (how much of it falls is GM judgement).",
       "Light and fire as a deterrent: no damage, but the whole mass makes ONE morale check, and a failure means it backs off or turns away.",

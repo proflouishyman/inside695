@@ -32,8 +32,8 @@
   function mount(parent, c) {
     var box = h("div", "gm-attack");
     var opts = h("div", "dice-opts");
-    var ac = num("Target AC ", "Target AC"), tt = num("Target's Trauma Target ", "Target Trauma Target", "6");
-    var auto = check(" Auto-hit (no AC) ", "", "Auto-hit: target has no AC"), lethal = check(" Lethal ", "", "Lethal attack: roll the Trauma Die");
+    var ac = num("Target AC ", "Target AC");
+    var auto = check(" Auto-hit (no AC) ", "", "Auto-hit: target has no AC"), critRoll = check(" Crit check (auto-hit only) ", "", "Roll a d20 only to check for a critical on an auto-hit");
     var light = sel(" Light ", "light-select", "Light level at the target", [["bright", "Bright"], ["dim", "Dim"], ["very_dim", "Very dim (-4)"], ["dark", "Complete darkness (-8)"]]);
     var lit = check(" Target lit ", "target-lit", "Target is lit (needed for a headshot in complete darkness)");
     var far = check(" Ranged beyond 30 ft ", "ranged-far", "Ranged attack beyond 30 feet (Dim light, minus 2)");
@@ -45,7 +45,7 @@
       lit.input.disabled = light.input.value !== "dark"; if (lit.input.disabled) lit.input.checked = false;
       far.input.disabled = light.input.value !== "dim"; if (far.input.disabled) far.input.checked = false;
     });
-    [ac.label, tt.label, auto.label, lethal.label, light.label, lit.label, far.label, hs.label, kind.label, visor.label].forEach(function (n) { opts.appendChild(n); });
+    [ac.label, auto.label, critRoll.label, light.label, lit.label, far.label, hs.label, kind.label, visor.label].forEach(function (n) { opts.appendChild(n); });
     opts.appendChild(h("span", "hint", "(Complete darkness: -8 to hit, no headshot unless the target is lit. Very dim: -4. Dim: -2 for ranged beyond 30 ft. Headshot: -4; a hit kills a zombie, a helmet needs a natural 20 or a visor shot.)"));
     box.appendChild(opts);
 
@@ -63,10 +63,10 @@
         DiceUI.run(c.name, "Attack: " + w.name, function () {
           if (!auto.input.checked && ac.input.value === "") throw new Error("enter the target's AC first (or tick auto-hit for a target with no AC)");
           return Dice.attack({ attackBonus: w.attack_bonus, targetAC: auto.input.checked ? null : parseInt(ac.input.value, 10), autoHit: auto.input.checked,
-            weaponName: w.name, lethal: lethal.input.checked, damage: w.damage,
+            critRoll: auto.input.checked && critRoll.input.checked, damage: w.damage,
             headshot: hs.input.checked, targetKind: hs.input.checked ? kind.input.value || null : null, visor: hs.input.checked && visor.input.checked,
             light: light.input.value, targetLit: light.input.value === "dark" && lit.input.checked, far: light.input.value === "dim" && far.input.checked,
-            shock: w.shock, traumaDie: w.trauma_die, traumaMult: w.trauma_mult, traumaTarget: tt.input.value === "" ? null : parseInt(tt.input.value, 10) }, Dice.cryptoRng);
+            shock: w.shock }, Dice.cryptoRng);
         });
       });
       td.appendChild(b); r.appendChild(td); wt.appendChild(r);

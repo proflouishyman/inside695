@@ -4,7 +4,7 @@
 // All text goes through textContent (never innerHTML).
 (function () {
   "use strict";
-  var SCHEMAS = { characters: "inside695.gm.characters/1", enclaves: "inside695.gm.enclaves/1", log: "inside695.gm.log/1", ward: "inside695.gm.ward/1", news: "inside695.gm.news/1", bestiary: "inside695.gm.bestiary/1", house_rules: "inside695.gm.house_rules/1", turns: "inside695.gm.turns/1", weather: "inside695.gm.weather/1" };
+  var SCHEMAS = { characters: "inside695.gm.characters/1", enclaves: "inside695.gm.enclaves/1", log: "inside695.gm.log/1", ward: "inside695.gm.ward/1", news: "inside695.gm.news/1", bestiary: "inside695.gm.bestiary/2", house_rules: "inside695.gm.house_rules/1", turns: "inside695.gm.turns/1", weather: "inside695.gm.weather/1" };
   var UNKNOWN = "—unknown—";
   var ATTRS = ["str", "dex", "con", "int", "wis", "cha"];
   var SAVES = ["physical", "evasion", "mental", "luck"];
@@ -185,7 +185,7 @@
       }
       var ct = h("h3"); ct.appendChild(BestiaryLink.link(z.id, z.name)); ct.appendChild(document.createTextNode(" (" + z.kind + ")")); card.appendChild(ct);
       var stat = [z.hd !== null ? "HD " + z.hd : null, z.hp !== null ? "HP " + z.hp : null, "AC " + (z.ac === null ? "none" : z.ac),
-        z.atk === null ? "no attack" : "atk " + signed(z.atk) + " " + z.dmg, "trauma " + z.trauma, z.move_m === null ? null : "move " + z.move_m + " m",
+        z.atk === null ? "no attack" : "atk " + signed(z.atk) + " " + z.dmg, z.move_m === null ? null : "move " + z.move_m + " m",
         "morale " + z.morale, "skill " + z.skill, "save " + z.save].filter(Boolean).join(" · ");
       card.appendChild(h("p", "lead", stat));
       card.appendChild(h("p", "", z.text));
@@ -367,7 +367,7 @@
 
     sect(s, "Defence and saves");
     var d = h("div", "grid attrs");
-    [["AC", c.ac], ["Base attack", signed(c.base_attack)], ["Trauma target", c.trauma_target]].concat(
+    [["AC", c.ac], ["Base attack", signed(c.base_attack)]].concat(
       SAVES.map(function (k) { return [k + " save", c.saves[k] + "+"]; })).forEach(function (p) {
       var st = h("div", "stat");
       st.appendChild(h("b", "", String(p[1])));
@@ -385,8 +385,8 @@
     s.appendChild(fu);
 
     sect(s, "Weapons");
-    s.appendChild(table(["Weapon", "Attack", "Damage", "Shock", "Trauma"], c.weapons.map(function (w) {
-      return [w.name + (w.range ? " (" + w.range + ")" : "") + (w.ammo ? " ammo " + w.ammo : ""), signed(w.attack_bonus), w.damage, w.shock, w.trauma_die + " x" + w.trauma_mult];
+    s.appendChild(table(["Weapon", "Attack", "Damage", "Shock"], c.weapons.map(function (w) {
+      return [w.name + (w.range ? " (" + w.range + ")" : "") + (w.ammo ? " ammo " + w.ammo : ""), signed(w.attack_bonus), w.damage, w.shock];
     }), [1, 2, 3, 4]));
     GMAttack.mount(s, c);   // GM-only roller with the situational modifiers (gm_attack.js); rolls go to the roll tray
     sect(s, "Readied");
