@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.ward/1",
-  "generated_at": "2026-12-11T17:20:51+00:00",
+  "generated_at": "2026-12-11T18:53:18+00:00",
   "sites": [
     {
       "schema": "inside695.site.gm/1",
@@ -429,6 +429,11 @@
               "id": "interrupted_message",
               "player_text": "Interrupted message: Group B emergency; A subjects not to be disturbed.",
               "gm_note": "B was related to the outbreak; not evidence of the whole conspiracy."
+            },
+            {
+              "id": "e_lanyard_key",
+              "player_text": "The lanyard on the chair back carries a photo ID reading RENATA OYELARAN RN and a small brass key on a green tag marked SUPPLY 4N.",
+              "gm_note": "The key to lock_supply_closet (zone V off G). A discoverable, not a stock item: when a PC pockets it and opens the closet, the GM passes --force-open \"brass key from the lanyard in E\" (logged as the way the lock was opened)."
             }
           ],
           "inventory": [
@@ -465,7 +470,7 @@
         {
           "id": "F",
           "name": "Phipps stair and Main Loop",
-          "scene_feature": "A worn stone stair down to a landing and swing doors onto a long historic corridor; paper signs with crossed-out arrows; a person in faded scrubs sits on the bottom step, not moving.",
+          "scene_feature": "A worn stone stair down to a landing and swing doors onto a long historic corridor; paper signs with crossed-out arrows; two long scuff smears in the dust from the bottom step toward the doors.",
           "layout": {
             "x": 1260,
             "y": 230,
@@ -482,7 +487,7 @@
         {
           "id": "G",
           "name": "Nelson corridor",
-          "scene_feature": "A long patient-floor corridor of closed doors with its ceiling lights off; at the far end a window frames the Billings dome; a stairwell door propped open by a laundry cart, a still figure slumped on the landing beyond it; a red case on the wall holds a fire axe.",
+          "scene_feature": "A long lit patient-floor corridor of closed doors; at the far end a window frames the Billings dome; a stairwell door propped open by a laundry cart, the landing beyond it empty; a plain door near the stair taped shut with a low sound behind it; a red case on the wall holds a fire axe.",
           "layout": {
             "x": 1260,
             "y": 440,
@@ -499,6 +504,11 @@
               "id": "g_door_notes",
               "player_text": "Handwritten notes taped to several doors: 'Do not open', a time, initials. Chairs are wedged under a few handles.",
               "gm_note": "Staff isolation attempts, Days 2-3. The rooms behind are not modelled; opening one is a GM improvisation, not a stock source."
+            },
+            {
+              "id": "g_closet_door",
+              "player_text": "A plain door near the stair, taped shut across its lock, a card at eye level: 'DO NOT OPEN. 9/2 3:40 am. He is not himself. Sorry, Cal. R.O.' Beside it a key hook holds a green tag marked SUPPLY 4N and no key.",
+              "gm_note": "The clues to the supply closet V: tape over the latch, a note signed R.O. (Renata Oyelaran RN, the smiling woman on the lanyard in E), the empty key hook, the moaning (and later the scratches inside). The key is on her lanyard in E (discoverable e_lanyard_key)."
             }
           ],
           "inventory": [
@@ -522,19 +532,7 @@
             }
           ],
           "gm_notes": "Hub of the hospital: F, H, K and N all open off it. The axe is the one real weapon in the building and is deliberately gated behind a noise-or-key choice. The stairwell leads to unmodelled floors; do not generate content there unless a manager decides to add zones.",
-          "hazards": [
-            {
-              "kind": "zombies",
-              "summary": "One motionless figure slumped on the stairwell landing, face to the wall.",
-              "state": "dormant",
-              "counts": {
-                "dormant": 1
-              },
-              "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
-              "noise_trigger": "Loud sustained activity (1-3 on d6): a local group awakens. Dragging the laundry cart or smashing the axe-case glass is Noticeable activity. Quiet movement (no roll): dormants stay asleep.",
-              "avoidance": "Leave the stairwell alone; nothing needed is up or down it. The axe case can be opened with the key from P without noise."
-            }
-          ],
+          "hazards": [],
           "npcs": [],
           "exits": []
         },
@@ -588,7 +586,7 @@
         {
           "id": "I",
           "name": "General ward, Nelson",
-          "scene_feature": "Eight beds behind half-drawn curtains, tall windows east over Wolfe Street; bedside lockers with get-well cards and half-finished crosswords; a sour smell that gets stronger toward the far end, where still shapes lie under blankets and a visitor sits upright in a chair with their mouth hanging open.",
+          "scene_feature": "Eight beds behind half-drawn curtains under bright ceiling lights, tall windows east over Wolfe Street; bedside lockers with get-well cards and half-finished crosswords; a sour smell that gets stronger toward the far end, where the last beds stand empty and scuffed prints lead to a door left ajar on the dark.",
           "layout": {
             "x": 660,
             "y": 440,
@@ -608,8 +606,8 @@
             },
             {
               "id": "i_curtains",
-              "player_text": "Behind two of the drawn curtains at the far end comes a faint, slow, rattling breath. The floor beneath is dark and dry.",
-              "gm_note": "Telegraph for the dormant concentration. Gives clear warning without a roll."
+              "player_text": "Behind the far beds the curtains are pulled aside on empty mattresses, blankets thrown back and slippers left. Bare feet have scuffed a path to the door at the end of the ward, open a hand's breadth on black, and a faint, slow, rattling breath comes from it.",
+              "gm_note": "Telegraph for the group now in the sluice room W (five patients and the Caller visitor). Gives clear warning without a roll."
             }
           ],
           "inventory": [
@@ -633,19 +631,7 @@
             }
           ],
           "gm_notes": "The far beds hold the staff-and-patient casualties of Days 2-3 who were never moved. Optional zone: the supplies are all near the door.",
-          "hazards": [
-            {
-              "kind": "zombies",
-              "summary": "Five motionless patients and one visitor in the far beds, behind curtains.",
-              "state": "dormant",
-              "counts": {
-                "dormant": 5
-              },
-              "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
-              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Searching the far lockers or opening a curtain is Noticeable activity; dropping equipment or arguing aloud is Loud. Quiet movement (no roll): dormants stay asleep.",
-              "avoidance": "Take the near lockers and leave; the party gets everything of value without going past the middle curtain."
-            }
-          ],
+          "hazards": [],
           "npcs": [],
           "exits": []
         },
@@ -732,6 +718,17 @@
               "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
               "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Pulling the curtain or searching the stall area is Noticeable activity. Quiet movement (no roll): dormants stay asleep.",
               "avoidance": "The curtain's bottom edge shows feet and a dark stain; no need to open it."
+            },
+            {
+              "kind": "zombies",
+              "summary": "One more motionless figure slumped on the dark back-stair landing at the back of the locker room.",
+              "state": "dormant",
+              "counts": {
+                "dormant": 1
+              },
+              "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
+              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Pulling the curtain or searching the stall area is Noticeable activity. Quiet movement (no roll): dormants stay asleep.",
+              "avoidance": "Leave the back corner alone; the lockers and shelves are all near the door."
             }
           ],
           "npcs": [],
@@ -877,7 +874,7 @@
         {
           "id": "M",
           "name": "Arcade gift shop",
-          "scene_feature": "Dark vending machines with forced doors and a gift shop with its grille half down, balloons sagging beneath the huge hanging sculptures of the atrium. Broken glass glitters across the floor. Behind the half-lowered grille a figure in a dark vest and a security badge stands without moving.",
+          "scene_feature": "Vending machines with forced doors and a gift shop with its grille half down, balloons sagging beneath the huge hanging sculptures of the atrium, all under bright lights. Broken glass glitters across the floor. A stockroom door behind the counter stands ajar on the dark, a security lanyard on the floor before it.",
           "layout": {
             "x": 1520,
             "y": 775,
@@ -995,7 +992,7 @@
         {
           "id": "O",
           "name": "Adult Emergency Department",
-          "scene_feature": "A wide triage hall beside the main entrance of overturned gurneys and chairs, brown handprints dried on the walls, and a silence like held breath. People sit and lie where they stopped. A curved canopy shelters an empty drop-off beyond the glass.",
+          "scene_feature": "A wide triage hall beside the main entrance under bright lights, overturned gurneys and chairs, brown handprints dried on the walls, drag marks and bare footprints leading to one steel door marked sealed, and a silence like held breath. A curved canopy shelters an empty drop-off beyond the glass.",
           "layout": {
             "x": 960,
             "y": 775,
@@ -1017,6 +1014,11 @@
               "id": "o_straps",
               "player_text": "Four gurneys with restraint straps neatly cut through rather than unbuckled.",
               "gm_note": "GM ONLY: Group B subjects were restrained here on Day 2 and broke or were cut loose. Physical evidence only."
+            },
+            {
+              "id": "o_drag_marks",
+              "player_text": "Drag marks and many bare footprints in the dust cross the floor from the chairs to one steel door; the bolt on its hall side is drawn back and a SEALED - DO NOT OPEN sign hangs on it.",
+              "gm_note": "Trace for the holding room Y behind the door: the ED concentration walked or was pushed in there when the lights came on. Clear warning, no roll."
             }
           ],
           "inventory": [
@@ -1034,19 +1036,7 @@
             }
           ],
           "gm_notes": "GM ONLY: Group B aftermath. The first incidents of Day 2 happened here. Players see only the wreckage. Nothing of supply value; the zone exists for evidence and as the hospital's obvious danger. An extreme scene event here must be telegraphed before combat.",
-          "hazards": [
-            {
-              "kind": "zombies",
-              "summary": "A dormant concentration among the chairs and gurneys: staff, patients and others who never left.",
-              "state": "dormant",
-              "counts": {
-                "dormant": 14
-              },
-              "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
-              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Loud sustained activity (1-3 on d6): a local group awakens. Extreme scene event (GM judgment / 1-5 on d6): concentration becomes an active encounter. If it becomes an active encounter treat it as a Small horde (Handbook v7 s01: 5 HD, AC none, +5, 1d6, Save 13+; AWN p. 223 horde rules) after clear telegraphing. Quiet movement (no roll): dormants stay asleep.",
-              "avoidance": "Entirely avoidable: it can be bypassed via K-L-U or N-M-U. Entering means walking between sleepers; only the evidence is worth it."
-            }
-          ],
+          "hazards": [],
           "npcs": [],
           "exits": []
         },
@@ -1353,7 +1343,7 @@
         {
           "id": "T",
           "name": "Orleans Street bridge",
-          "scene_feature": "A glass-walled covered bridge across Orleans Street toward the parking garage. Pigeons nest in the ceiling struts; the street below is silent, and at the far end, in the garage vestibule, two figures stand perfectly still.",
+          "scene_feature": "A glass-walled covered bridge across Orleans Street toward the parking garage. Pigeons nest in the ceiling struts; the street below is silent, and at the far end the garage vestibule is empty but for a grey maintenance door left ajar on the dark.",
           "layout": {
             "x": 660,
             "y": 950,
@@ -1373,8 +1363,8 @@
             },
             {
               "id": "t_far_door",
-              "player_text": "The far door into the parking structure is visible and closed. Two figures stand motionless in its vestibule.",
-              "gm_note": "Telegraphed. Exit 2: the far door opens quietly by its push bar (Sneak check if uncertain) or loudly; no key is modelled. T is reached only through Q."
+              "player_text": "The far door into the parking structure is visible and closed. In the empty vestibule beside it a grey maintenance door stands ajar on black, with drag marks and a dropped vest before it.",
+              "gm_note": "Telegraphed. Exit 2: the far door opens quietly by its push bar (Sneak check if uncertain) or loudly; no key is modelled. The two figures (zg_poi_001_T_1) are in the cupboard Z behind the maintenance door. T is reached only through Q."
             }
           ],
           "inventory": [
@@ -1392,19 +1382,7 @@
             }
           ],
           "gm_notes": "Exit 2. A glass bridge means the party is visible from the street; keep the crossing quiet. Do not describe the world beyond line of sight. Route: reachable only through Q (locked from inside; opened by Gloria's trust or forced). The garage door needs no key.",
-          "hazards": [
-            {
-              "kind": "zombies",
-              "summary": "Two motionless figures in the far vestibule of the parking structure.",
-              "state": "dormant",
-              "counts": {
-                "dormant": 2
-              },
-              "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
-              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Loud sustained activity (1-3 on d6): a local group awakens. Crossing the bridge and opening the far door is a quiet action with a Sneak check if uncertain. Quiet movement (no roll): dormants stay asleep.",
-              "avoidance": "Look first from the glass; the far end is visible and unambiguous."
-            }
-          ],
+          "hazards": [],
           "npcs": [],
           "exits": [
             {
@@ -1416,7 +1394,7 @@
         {
           "id": "U",
           "name": "Billings rotunda",
-          "scene_feature": "A tall octagonal rotunda under a painted-over glass dome: a white marble statue of a robed man with open arms stands on the polished floor, tall front doors are chained from the inside, and pale shapes stand close together beyond the glass. Other shapes lean in the shadows near the doors.",
+          "scene_feature": "A tall octagonal rotunda under a painted-over glass dome: a white marble statue of a robed man with open arms stands on the polished floor, tall front doors are chained from the inside, and pale shapes stand close together beyond the glass. A small panelled door behind the information desk stands ajar on the dark.",
           "layout": {
             "x": 60,
             "y": 230,
@@ -1449,17 +1427,340 @@
             }
           ],
           "gm_notes": "Dead end by design: it tells the party why the quiet exits (S, T) matter. The street crowd is a provisional GM concentration, not a count.",
+          "hazards": [],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "V",
+          "name": "Supply closet",
+          "scene_feature": "A windowless supply closet off the Nelson corridor behind a door taped shut: steel shelves of linen and dressing packs, a tipped laundry cart, a dead ceiling light, pale scratches cut into the door's inner face, and a man in faded blue scrubs hunched in the gloom beyond the light.",
+          "layout": {
+            "x": 1540,
+            "y": 440,
+            "w": 190,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "v_scratches",
+              "player_text": "Pale scratches low on the inside of the door, in groups of four, and a brown handprint at shoulder height.",
+              "gm_note": "Calvin clawed at the door in the first days; the handprint is old blood. Visible from the doorway once the door is open."
+            },
+            {
+              "id": "v_badge",
+              "player_text": "A hospital badge on his collar: CALVIN TUBMAN, PATIENT TRANSPORT, with a photo of a heavyset man laughing.",
+              "gm_note": "Calvin Tubman, 41, patient transport at the Phipps Clinic; bitten in the emergency department on Day 2. Never stated to players."
+            },
+            {
+              "id": "v_shelves",
+              "player_text": "Steel shelves of folded linen, sealed dressing packs, boxed nitrile gloves and a pair of trauma shears, all within an arm's reach of the doorway.",
+              "gm_note": "The reward for opening the closet: the zone's stock. The shears are an improvised blade (combat_tables key trauma_shears)."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "sealed wound-dressing sets (on the shelves, within reach of the doorway)",
+              "qty": 6,
+              "unit": "set",
+              "provisional": true
+            },
+            {
+              "item": "trauma shears (in a tray on the shelf)",
+              "qty": 2,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "boxed nitrile gloves (sealed)",
+              "qty": 3,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "folded linen sheets (clean; usable as bandage cloth or bedding)",
+              "qty": 20,
+              "unit": "set",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "INTRO ENCOUNTER (Round 16 addendum 2). Calvin Tubman, 41, patient transport (badge CALVIN TUBMAN), was bitten in the emergency department on Day 2. His colleague Renata Oyelaran RN (the smiling woman on the lanyard in E) locked him in here at 3:40 am on 9/2, taped the latch, left her note and did not come back. He is the PCs' FIRST zombie (group zg_poi_001_F_1, moved here from the Phipps stair). Dormant: faint moaning through the door and a slow bump at its base now and then; he is not rolled for noise. He wakes when the door is opened or forced (GM: zombies.py wake zg_poi_001_F_1): WALKER stats for his first round awake (grab first, 1d8, no AC), then a full Sprinter (AC 15, 1d10, Latch On). He will not come out into the light: the closet is dark (the ceiling tube is dead and cannot be lit) and the corridor G is lit. In combat keep him at the threshold (never `advance` him past the doorway); a PC who steps back into the corridor is out of his reach. Anyone may slam the door: a Main Action, Str mod + Exert (untrained -1) + 2d6 against 2d6 + his Skill, the PC wins ties; he does not open doors. Nothing else is in earshot of G, so even forcing the lock (Loud) wakes nothing else. The shelves (dressings, shears, gloves, linen) are the reward.",
           "hazards": [
             {
-              "kind": "zombies",
-              "summary": "Six motionless figures near the chained doors inside, and a dense still crowd outside.",
-              "state": "dormant",
-              "counts": {
-                "dormant": 6
-              },
-              "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
-              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Loud sustained activity (1-3 on d6): a local group awakens. Extreme scene event (GM judgment / 1-5 on d6): concentration becomes an active encounter. The street concentration outside is provisional (no population budget supplied): do not commit a count; if it ever wakes treat it as a Medium horde (Handbook v7 s01: 15 HD, +10, 2d6, Save 8+) after telegraphing. Quiet movement (no roll): dormants stay asleep.",
-              "avoidance": "Not an exit; there is no reason to open the doors. Stay quiet and move on."
+              "kind": "environment",
+              "summary": "A locked supply closet, taped shut; a man stands in the dark at the back.",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": "Forcing the latch (Exert) is Loud in the corridor G; picking it (Sneak) is quiet. Nothing else is in earshot of G.",
+              "avoidance": "Leave the door shut and walk on: the latch holds and he does not open doors."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "W",
+          "name": "Ward sluice room",
+          "scene_feature": "A windowless sluice room off the far end of the ward behind a door left ajar: steel sinks over a rack of bedpans, shelves of linen and pale blue disposal bags, a ceiling light switched off at the door, and shapes standing and sitting packed together in the dark.",
+          "layout": {
+            "x": 905,
+            "y": 440,
+            "w": 50,
+            "h": 150
+          },
+          "discoverables": [
+            {
+              "id": "w_door",
+              "player_text": "The door stands open a hand's breadth. The floor before it is scuffed in a broad path from the far beds, and a faint, slow rattle of breath comes from the dark.",
+              "gm_note": "Clear warning, no roll. The door is not locked."
+            },
+            {
+              "id": "w_floor",
+              "player_text": "Hospital slippers, socks and a pair of lace-up shoes lie jumbled under the sinks, and a visitor's coat hangs from the last hook.",
+              "gm_note": "The five patients and the visitor (the Caller) walked in here. Never stated to players."
+            },
+            {
+              "id": "w_shelves",
+              "player_text": "Shelves of folded linen, rolls of pale blue disposal bags and boxes of gloves, within reach of the doorway.",
+              "gm_note": "The reward for opening the door, and a poor trade for the noise: the linen and gloves are also in the ward lockers' wake."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "folded linen sheets (clean; usable as bandage cloth or bedding)",
+              "qty": 10,
+              "unit": "set",
+              "provisional": true
+            },
+            {
+              "item": "rolls of disposal bags (sealed)",
+              "qty": 4,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "boxed nitrile gloves (sealed)",
+              "qty": 2,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Round 16 addendum 5: the ward is lit on Day 14, so the five patients (zg_poi_001_I_1) and the visitor, the Caller (zg_poi_001_I_2), moved out of the lit ward into this dark, enclosed sluice room. The runner zg_poi_001_G_2 stays in I (runners are exempt from the light canon). Invented interior: no real-place claim.",
+          "hazards": [
+            {
+              "kind": "environment",
+              "summary": "A dark sluice room with the door left ajar; shapes are packed inside.",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Opening the door wide, searching the shelves or dropping equipment is Noticeable; arguing aloud is Loud. If the Caller wakes it screams once (Extreme for dormants in W and the adjacent zone I; zombies.py scream). Quiet movement (no roll): they stay asleep.",
+              "avoidance": "Leave the door alone: everything of value is near the ward door."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "X",
+          "name": "Gift shop stockroom",
+          "scene_feature": "A windowless stockroom behind the gift-shop counter: metal shelves of boxed souvenirs and balloon canisters, a mop in a bucket, the light switched off at the door, and a figure in a dark vest standing still in the dark at the back.",
+          "layout": {
+            "x": 610,
+            "y": 615,
+            "w": 170,
+            "h": 90
+          },
+          "discoverables": [
+            {
+              "id": "x_door",
+              "player_text": "The stockroom door behind the counter is open a hand's breadth. A security lanyard lies on the tiles before it, a name badge reading D. KEMP, SECURITY.",
+              "gm_note": "Clear warning, no roll. The guard's name is never stated to players beyond the badge."
+            },
+            {
+              "id": "x_shelves",
+              "player_text": "Metal shelves of boxed plush animals, flat-packed cards, helium canisters and cartons of spare batteries, within reach of the door.",
+              "gm_note": "The stock: the batteries and totes."
+            },
+            {
+              "id": "x_vest",
+              "player_text": "At the back, a figure in a dark vest with a security badge stands with its face to the wall and one hand raised as if to knock.",
+              "gm_note": "The armored guard, zg_poi_001_M_1."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "boxed AA batteries (sealed)",
+              "qty": 4,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "folded canvas tote bags (new)",
+              "qty": 6,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Round 16 addendum 5: the arcade is lit on Day 14, so the security guard (zg_poi_001_M_1, armored profile) moved from behind the grille into this dark, enclosed stockroom. Invented interior: no real-place claim.",
+          "hazards": [
+            {
+              "kind": "environment",
+              "summary": "A dark stockroom behind the gift-shop counter; a guard stands at the back.",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs (earshot rows M to X at Noticeable carry the broken glass to this room). Quiet movement (no roll): he stays still.",
+              "avoidance": "Do not go behind the counter; the stock in M is the better trade."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "Y",
+          "name": "Ambulance bay holding room",
+          "scene_feature": "A windowless holding room behind the sealed steel door off the triage hall: tiled walls, drains in the floor, a drop-ceiling with its light panels switched off, and a crowd of still shapes standing and sitting packed together in the dark.",
+          "layout": {
+            "x": 785,
+            "y": 615,
+            "w": 170,
+            "h": 90
+          },
+          "discoverables": [
+            {
+              "id": "y_door",
+              "player_text": "The steel door is shut, a SEALED - DO NOT OPEN sign taped over its window and the bolt on the hall side drawn back.",
+              "gm_note": "Not locked: the bolt is drawn. Opening it is Noticeable (1 on d6)."
+            },
+            {
+              "id": "y_drains",
+              "player_text": "Floor drains in the tiles, dark and sticky, and a hose coiled on a wall hook.",
+              "gm_note": "Atmosphere; no mechanical effect."
+            },
+            {
+              "id": "y_crowd",
+              "player_text": "In the spill of light from the hall: bare feet, socks, knees, gowns and scrubs, and the pale blur of faces tipped to the ceiling, packed shoulder to shoulder back into the dark.",
+              "gm_note": "zg_poi_001_O_1 (14 dormant), O_2 (two active shamblers) and O_3 (armored officer) are all here."
+            }
+          ],
+          "inventory": [],
+          "gm_notes": "Round 16 addendum 5: the ED is lit on Day 14, so the concentration (zg_poi_001_O_1, 14 dormant), the two active shamblers (O_2) and the armored officer (O_3) moved off the lit triage hall into this dark, windowless room behind the sealed steel door. Invented interior: no real-place claim.",
+          "hazards": [
+            {
+              "kind": "environment",
+              "summary": "A dark windowless holding room packed with still shapes.",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Loud sustained activity (1-3 on d6): a local group awakens. Extreme scene event (GM judgment / 1-5 on d6): concentration becomes an active encounter. If it becomes an active encounter treat it as a Small horde (Handbook v7 s01: 5 HD, AC none, +5, 1d6, Save 13+; AWN p. 223 horde rules) after clear telegraphing. Quiet movement (no roll): dormants stay asleep.",
+              "avoidance": "Entirely avoidable: do not open the sealed door. The triage hall holds only evidence; K-L or N-M bypasses it."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "Z",
+          "name": "Bridge maintenance cupboard",
+          "scene_feature": "A windowless maintenance cupboard off the garage vestibule: a mop sink, shelves of cleaning bottles and spare light tubes, a dead bulb, and two figures in reflective vests standing close together in the dark.",
+          "layout": {
+            "x": 910,
+            "y": 955,
+            "w": 170,
+            "h": 90
+          },
+          "discoverables": [
+            {
+              "id": "z_door",
+              "player_text": "The grey maintenance door is open a hand's breadth. A hi-vis vest and a clipboard lie on the floor before it, and drag marks lead to it from the glass doors.",
+              "gm_note": "Clear warning, no roll."
+            },
+            {
+              "id": "z_shelves",
+              "player_text": "Shelves of floor cleaner, spare light tubes, a coil of orange extension cord and a box of yellow wet-floor signs.",
+              "gm_note": "The stock."
+            },
+            {
+              "id": "z_vests",
+              "player_text": "Two figures in work clothes and reflective vests stand shoulder to shoulder at the back facing the wall, a key ring rattling faintly on one belt.",
+              "gm_note": "zg_poi_001_T_1: two garage workers."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "bottles of floor cleaner (bleach-based; sealed)",
+              "qty": 3,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "orange extension cord (10 m, serviceable)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Round 16 addendum 5: the bridge is lit on Day 14, so the two garage workers (zg_poi_001_T_1) moved from the garage vestibule into this dark, enclosed maintenance cupboard. Invented interior: no real-place claim.",
+          "hazards": [
+            {
+              "kind": "environment",
+              "summary": "A dark maintenance cupboard with two figures at the back.",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Loud sustained activity (1-3 on d6): a local group awakens. Opening the garage door loudly tests them (earshot row T to Z at Noticeable). Quiet movement (no roll): dormants stay asleep.",
+              "avoidance": "Look first from the glass; the maintenance door is plain and the far garage door is quiet by its push bar."
+            }
+          ],
+          "npcs": [],
+          "exits": []
+        },
+        {
+          "id": "AA",
+          "name": "Rotunda storeroom",
+          "scene_feature": "A windowless storeroom behind the information desk: stacked folding chairs, rolled banners, a floor polisher, the light switched off, and figures packed together in the dark.",
+          "layout": {
+            "x": 35,
+            "y": 45,
+            "w": 170,
+            "h": 90
+          },
+          "discoverables": [
+            {
+              "id": "aa_door",
+              "player_text": "The small panelled door behind the information desk is open a hand's breadth. Scuffed trails cross the floor to it from the front doors, and a visitor's lanyard lies on the sill.",
+              "gm_note": "Clear warning, no roll."
+            },
+            {
+              "id": "aa_banners",
+              "player_text": "Rolled cloth banners leaning in a corner, and folding chairs stacked against the wall.",
+              "gm_note": "The stock: cloth."
+            },
+            {
+              "id": "aa_crowd",
+              "player_text": "In the spill of light: coats, scrubs and a security jacket, shoulder to shoulder, heads sunk on their chests, perfectly still.",
+              "gm_note": "zg_poi_001_U_1: six figures."
+            }
+          ],
+          "inventory": [
+            {
+              "item": "rolled cloth banners (usable as cloth or bandage)",
+              "qty": 4,
+              "unit": "item",
+              "provisional": true
+            }
+          ],
+          "gm_notes": "Round 16 addendum 5: the rotunda is lit on Day 14, so the six figures (zg_poi_001_U_1) moved from beside the chained doors into this dark, enclosed storeroom behind the information desk. Invented interior: no real-place claim.",
+          "hazards": [
+            {
+              "kind": "environment",
+              "summary": "A dark storeroom behind the desk with figures packed inside.",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Loud sustained activity (1-3 on d6): a local group awakens. Extreme scene event (GM judgment / 1-5 on d6): the street concentration outside becomes an active encounter (provisional; Medium horde if woken; telegraph first). Quiet movement (no roll): dormants stay asleep.",
+              "avoidance": "Not an exit; there is no reason to open the door. Stay quiet and move on."
             }
           ],
           "npcs": [],
@@ -1566,6 +1867,30 @@
         [
           "M",
           "S"
+        ],
+        [
+          "G",
+          "V"
+        ],
+        [
+          "I",
+          "W"
+        ],
+        [
+          "M",
+          "X"
+        ],
+        [
+          "O",
+          "Y"
+        ],
+        [
+          "T",
+          "Z"
+        ],
+        [
+          "U",
+          "AA"
         ]
       ],
       "clocks": {

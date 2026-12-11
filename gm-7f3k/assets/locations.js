@@ -356,6 +356,7 @@
     var it = sec(main, "interior", 6, "Interior", secStatus(s, "interior")), host = h("div", "interior");
     if (s.has_interior) {
       if (P.interior) it.appendChild(para("", P.interior.note));
+      if (P.interior && P.interior.intro_sequence && P.interior.intro_sequence.length) { it.appendChild(h("h3", "", "Intro sequence (run sheet)")); list(it, P.interior.intro_sequence); }
       var lk = h("p", "actions");
       lk.appendChild(link("Open table map", "table.html?site=" + encodeURIComponent(s.id), "btn"));
       lk.appendChild(link("Open interior full-screen", "interior.html?site=" + encodeURIComponent(s.id), "btn"));
