@@ -112,7 +112,7 @@
     need(home === "dormant" || home === "active", "bad home_state " + home);
     var sw = streetWeight(kind, phase, cfg), state, note;
     if (RUNNERS.indexOf(kind) >= 0) {
-      note = (phase === "day" && light !== "dark") ? "keeps to shade and dark interiors near the street, but still moves" : "roams";
+      note = "roams at any hour; light is no problem for it (Round 17 (5))";
       return { state: "active", rise_per_turn: 0, street_weight: sw, violation: false, morale_check: false, note: note };
     }
     var viol = phase === "day" && light === "lit";
