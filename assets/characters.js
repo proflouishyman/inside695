@@ -150,18 +150,15 @@
   }
 
   // Attack (bk 44-45). Target AC is required unless "auto-hit (no AC)" is ticked (GM-declared no-AC target, bk 222: no d20 is rolled);
-  // Trauma Target defaults to the field's visible 6 (bk 45). Weapons that are non-lethal by default (unarmed, clubs,
-  // bk 79) roll no Trauma Die unless "lethal" is ticked. Sheet fields that are absent are reported as "not on sheet"
+  // Round 11: no Trauma Die; a natural 20 doubles damage. Sheet fields that are absent are reported as "not on sheet"
   // by dice.js, never defaulted here. The player rolls with the sheet bonus only: situational modifiers (light, headshot, visor,
   // target type) are applied by the GM on the GM site and are deliberately absent from this page.
-  function rollAttack(c, w, acIn, ttIn, autoIn, lethalIn) {
+  function rollAttack(c, w, acIn, autoIn) {
     DiceUI.run(c.name, "Attack: " + w.name, function () {
       var auto = autoIn.checked;
       if (!auto && acIn.value === "") throw new Error("enter the target's AC first (or tick auto-hit for a target with no AC)");
-      var tt = ttIn.value === "" ? null : parseInt(ttIn.value, 10);
       return Dice.attack({ attackBonus: w.attack_bonus, targetAC: auto ? null : parseInt(acIn.value, 10), autoHit: auto,
-        weaponName: w.name, lethal: lethalIn.checked, damage: w.damage,
-        shock: w.shock, traumaDie: w.trauma_die, traumaMult: w.trauma_mult, traumaTarget: tt }, Dice.cryptoRng);
+        damage: w.damage, shock: w.shock }, Dice.cryptoRng);
     });
   }
 
@@ -215,7 +212,7 @@
 
     section(s, "Defence and saves");
     var d = h("div", "grid attrs");
-    [["AC", c.ac], ["Base attack", signed(c.base_attack)], ["Trauma target", c.trauma_target]].concat(
+    [["AC", c.ac], ["Base attack", signed(c.base_attack)]].concat(
       SAVES.map(function (k) { return [k[0].toUpperCase() + k.slice(1) + " save", c.saves[k] + "+", k]; })).forEach(function (p) {
       var st = h("div", "stat");
       st.appendChild(h("b", "", String(p[1])));
@@ -248,17 +245,17 @@
     section(s, "Weapons");
     var wt = h("table");
     var wh = h("tr");
-    ["Weapon", "Attack", "Damage", "Shock", "Trauma"].forEach(function (x, i) { wh.appendChild(h("th", i ? "n" : "", x)); });
+    ["Weapon", "Attack", "Damage", "Shock"].forEach(function (x, i) { wh.appendChild(h("th", i ? "n" : "", x)); });
     wt.appendChild(wh);
     if (rollsOn) wh.appendChild(h("th", "n", "Roll"));
-    var acIn, ttIn, autoIn, lethalIn;
+    var acIn, autoIn;
     c.weapons.forEach(function (w) {
       var r = h("tr");
       r.appendChild(h("td", "", w.name + (w.range ? " (" + w.range + ")" : "") + (w.ammo ? " ammo " + w.ammo : "")));
-      [signed(w.attack_bonus), w.damage, w.shock, w.trauma_die + " x" + w.trauma_mult].forEach(function (x) { r.appendChild(h("td", "n", x)); });
+      [signed(w.attack_bonus), w.damage, w.shock].forEach(function (x) { r.appendChild(h("td", "n", x)); });
       if (rollsOn) {
         var td = h("td", "n");
-        td.appendChild(rollButton("Attack", function () { rollAttack(c, w, acIn, ttIn, autoIn, lethalIn); }));
+        td.appendChild(rollButton("Attack", function () { rollAttack(c, w, acIn, autoIn); }));
         r.appendChild(td);
       }
       wt.appendChild(r);
@@ -268,18 +265,10 @@
       opts.appendChild(h("label", "", "Target AC "));
       acIn = h("input"); acIn.type = "number"; acIn.inputMode = "numeric"; acIn.setAttribute("aria-label", "Target AC");
       opts.lastChild.appendChild(acIn);
-      opts.appendChild(h("label", "", "Target's Trauma Target "));
-      ttIn = h("input"); ttIn.type = "number"; ttIn.inputMode = "numeric"; ttIn.value = "6"; ttIn.setAttribute("aria-label", "Target Trauma Target");
-      opts.lastChild.appendChild(ttIn);
-      opts.appendChild(h("span", "hint", "(6 for an ordinary creature, bk 45)"));
       opts.appendChild(h("label", "", " Auto-hit (no AC) "));
       autoIn = h("input"); autoIn.type = "checkbox"; autoIn.setAttribute("aria-label", "Auto-hit: target has no AC");
       opts.lastChild.appendChild(autoIn);
       opts.appendChild(h("span", "hint", "(tick when the GM says the target has no AC: no attack roll)"));
-      opts.appendChild(h("label", "", " Lethal "));
-      lethalIn = h("input"); lethalIn.type = "checkbox"; lethalIn.setAttribute("aria-label", "Lethal attack: roll the Trauma Die");
-      opts.lastChild.appendChild(lethalIn);
-      opts.appendChild(h("span", "hint", "(unarmed and clubs are non-lethal and roll no Trauma Die unless ticked, bk 45, 79)"));
       s.appendChild(opts);
     }
     s.appendChild(wt);
