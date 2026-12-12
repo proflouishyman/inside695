@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.log/1",
-  "generated_at": "2026-12-11T20:21:25+00:00",
+  "generated_at": "2026-12-12T03:04:57+00:00",
   "events": [
     {
       "id": 1,
@@ -84442,6 +84442,600 @@
       "after": null,
       "party": null,
       "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2947,
+      "ts": "2026-12-12T02:53:11+00:00",
+      "day": 14,
+      "cmd": "import_encounter_tables",
+      "args": {
+        "file": "gm/encounter_tables.json",
+        "sha256": "d83b1c456de72c3956b5353ddcf2ea6c83aeb90ecfe7e5f98c776e16b3ac55a1",
+        "categories": [
+          "runners",
+          "walkers_out",
+          "risen",
+          "dormant_building",
+          "sheltering",
+          "survivors",
+          "events",
+          "finds",
+          "hazards"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2948,
+      "ts": "2026-12-12T02:59:24+00:00",
+      "day": 14,
+      "cmd": "round19_apply",
+      "args": {
+        "purpose": "Round 19 (2026-12-11): pistol/flashlight/charger in X, Calvin scare, S push-bar, A/F/G notes, L shambler, orphan earshot rows",
+        "old": {
+          "zones.poi_001.A.scene_feature": "Six awake volunteers",
+          "zones.poi_001.A.gm_notes": "The six PCs the players chose",
+          "zones.poi_001.F.gm_notes": "One dormant hospital employee in scrubs on the Phipps stair (zg_poi_001_F_1); avoidable, no forced fight. The ward A-E is an upper floor of the Henry Phipps Psychiatric Clinic.",
+          "zones.poi_001.G.gm_notes": "Hub of the hospital: F, H, K and N all open off it.",
+          "zones.poi_001.V.gm_notes": "INTRO ENCOUNTER (Round 16 addendum 2). Calvin Tubman, 41, patient transport (badge CALVIN TUBMAN), was bitten in the emergency department on Day 2. His colleague Renata Oyelaran RN (the smiling woman on the lanyard in E) locked him in here at 3:40 am on 9/2, taped the latch, left her note and did not come back. He is the PCs' FIRST zombie (group zg_poi_001_F_1, moved here from the Phipps stair). Dormant: faint moaning through the door and a slow bump at its base now and then; he is not rolled for noise. He wakes when the door is opened or forced (GM: zombies.py wake zg_poi_001_F_1): WALKER stats for his first round awake (grab first, 1d8, no AC), then a full Sprinter (AC 15, 1d10, Latch On). He will not come out into the light: the closet is dark (the ceiling tube is dead and cannot be lit) and the corridor G is lit. In combat keep him at the threshold (never `advance` him past the doorway); a PC who steps back into the corridor is out of his reach. Anyone may slam the door: a Main Action, Str mod + Exert (untrained -1) + 2d6 against 2d6 + his Skill, the PC wins ties; he does not open doors. Nothing else is in earshot of G, so even forcing the lock (Loud) wakes nothing else. The shelves (dressings, shears, gloves, linen) are the reward.",
+          "zones.poi_001.X.gm_notes": "Round 16 addendum 5: the arcade is lit on Day 14, so the security guard (zg_poi_001_M_1, armored profile) moved from behind the grille into this dark, enclosed stockroom. Invented interior: no real-place claim.",
+          "discoverables.poi_001.p_pegboard.gm_note": "S is a crank or a loud roll door, T",
+          "discoverables.poi_001.r_logbook.player_text": "The last line: 'Dock roll door manual crank - hook by stair'.",
+          "discoverables.poi_001.r_logbook.gm_note": "Shows how to open the dock roll door (S) without noise: the crank, not the chain motor.",
+          "zone_hazards.poi_001.avoidance": "Use the person-sized door or the manual crank from R.",
+          "zone_npcs.poi_001.gloria_tennant.reason_to_cooperate": "the manual crank for the loading dock roll door",
+          "zone_hazards.poi_001.noise_trigger": "Noticeable activity (1 on d6): nearby group stirs (earshot rows M to X at Noticeable carry the broken glass to this room). Quiet movement (no roll): he stays still.",
+          "zone_hazards.poi_001.summary": "Emergency department (O) and Main lobby (U)",
+          "zombie_groups.zg_poi_001_F_1.note": "Calvin Tubman, patient transport, in faded blue scrubs, locked in the supply closet V off the lit Nelson corridor by a colleague on Day 2 (the PCs' first zombie, Round 16 addendum 2). Dormant: moans faintly behind the door. Wakes when the door is opened or forced (zombies.py wake): Walker line for his first round awake, then a full Sprinter. He will not come out into the light: keep him at the threshold.",
+          "earshot_deleted": [
+            {
+              "site_id": "poi_001",
+              "from_zone": "L",
+              "to_zone": "O",
+              "min_level": "loud",
+              "note": "Loud work in the kitchen (forcing the dry-store lock) is heard in the Emergency department"
+            },
+            {
+              "site_id": "poi_001",
+              "from_zone": "M",
+              "to_zone": "U",
+              "min_level": "noticeable",
+              "note": "Careless crossing of the broken glass carries to the Main lobby"
+            },
+            {
+              "site_id": "poi_001",
+              "from_zone": "N",
+              "to_zone": "G",
+              "min_level": "noticeable",
+              "note": "Forcing the pharmacy grille carries to the stairwell"
+            }
+          ]
+        },
+        "new": {
+          "zones.poi_001.A.scene_feature": "Seven awake volunteers",
+          "zones.poi_001.A.gm_notes": "The seven PCs the players chose",
+          "zones.poi_001.F.gm_notes": "Nothing sits on the Phipps stair now: Calvin Tubman (zg_poi_001_F_1) was moved to the supply closet V off the Nelson corridor G (Round 16 addendum 2); the drag smears on the stair are the trace of his being taken there. Avoidable, no fight here. The ward A-E is an upper floor of the Henry Phipps Psychiatric Clinic.",
+          "zones.poi_001.G.gm_notes": "Hub of the hospital: F, H, K, N and the supply closet V all open off it. The corridor is LIT and holds no group (the runner moved to I and the stairwell figure to J, Round 16 addendum 2); the taped door V is the intro encounter.",
+          "zones.poi_001.V.gm_notes": "INTRO ENCOUNTER (Round 16 addendum 2). Calvin Tubman, 41, patient transport (badge CALVIN TUBMAN), was bitten in the emergency department on Day 2. His colleague Renata Oyelaran RN (the smiling woman on the lanyard in E) locked him in here at 3:40 am on 9/2, taped the latch, left her note and did not come back. He is the PCs' FIRST zombie (group zg_poi_001_F_1, moved here from the Phipps stair). Dormant: faint moaning through the door and a slow bump at its base now and then; he is not rolled for noise. He wakes when the door is opened or forced (GM: zombies.py wake zg_poi_001_F_1): WALKER stats for his first round awake (grab first, 1d8, no AC), then a full Sprinter (AC 15, 1d10, Latch On). He will not come out into the light: the closet is dark (the ceiling tube is dead and cannot be lit) and the corridor G is lit. In combat keep him at the threshold (never `advance` him past the doorway); a PC who steps back into the corridor is out of his reach. Anyone may slam the door: a Main Action, Str mod + Exert (untrained -1) + 2d6 against 2d6 + his Skill, the PC wins ties; he does not open doors. Nothing else is in earshot of G, so even forcing the lock (Loud) wakes nothing else. The shelves (dressings, shears, gloves, linen) are the reward. ROUND 19 (Louis): Calvin always plays the scare. Whenever the door opens, narrate him lurching to the light line and stopping there, whatever the initiative result; the dice decide only whether someone is grabbed (a PC in the doorway or reaching in). A PC who stays back in the lit corridor is never grabbed.",
+          "zones.poi_001.X.gm_notes": "Round 16 addendum 5: the arcade is lit on Day 14, so the security guard (zg_poi_001_M_1, armored profile) moved from behind the grille into this dark, enclosed stockroom. Invented interior: no real-place claim. Round 19: the guard's body (badge D. KEMP) carries a Heavy Pistol with 5 rounds in an 8-round magazine, a USB-rechargeable flashlight (about half charged) and a USB-C charger (discoverable x_guard_kit; items in X). They are on the body at the back of the dark room: a PC must get within his reach to take them. Round 19: a gunshot is EXTREME noise. Run `zombies.py disturb poi_001 <room of the shot> extreme` (1-5 on d6 for every group in earshot); a group in the same room wakes outright, so a shot in X wakes the guard.",
+          "discoverables.poi_001.p_pegboard.gm_note": "S is the quiet push-bar door or the loud roll door (chain motor), T",
+          "discoverables.poi_001.r_logbook.player_text": "The last line: 'Dock - use the side door by the push bar. Roll door motor is LOUD.'",
+          "discoverables.poi_001.r_logbook.gm_note": "Shows how to leave by the dock quietly (S): the person-sized push-bar door, not the roll door chain motor.",
+          "zone_hazards.poi_001.avoidance": "Use the person-sized push-bar door.",
+          "zone_npcs.poi_001.gloria_tennant.reason_to_cooperate": "the way to the dock's person-sized push-bar door",
+          "zone_hazards.poi_001.noise_trigger": "Noticeable activity (1 on d6): nearby group stirs (earshot rows M to X at Noticeable carry the broken glass to this room). Quiet movement (no roll): he stays still. Round 19: a gunshot is EXTREME noise. Run `zombies.py disturb poi_001 <room of the shot> extreme` (1-5 on d6 for every group in earshot); a group in the same room wakes outright, so a shot in X wakes the guard.",
+          "zone_hazards.poi_001.summary": "holding room Y behind the Emergency department triage hall",
+          "zombie_groups.zg_poi_001_F_1.note": "Calvin Tubman, patient transport, in faded blue scrubs, locked in the supply closet V off the lit Nelson corridor by a colleague on Day 2 (the PCs' first zombie, Round 16 addendum 2). Dormant: moans faintly behind the door. Wakes when the door is opened or forced (zombies.py wake): Walker line for his first round awake, then a full Sprinter. He will not come out into the light: keep him at the threshold. ROUND 19 (Louis): Calvin always plays the scare. Whenever the door opens, narrate him lurching to the light line and stopping there, whatever the initiative result; the dice decide only whether someone is grabbed (a PC in the doorway or reaching in). A PC who stays back in the lit corridor is never grabbed.",
+          "added": {
+            "items": [
+              "Heavy Pistol from the guard's belt (AWN: 1d8, range 10/100, Dex, Enc 1, trauma die 1d6 x3; a shot is Extreme noise) (5 rounds in an 8-round magazine)",
+              "USB-rechargeable flashlight on the guard's belt (charged about half)",
+              "USB-C charger, wall block and cable, in the guard's vest pocket (works; the sockets are live)"
+            ],
+            "discoverables": [
+              "x_guard_kit",
+              "i_taped_door"
+            ]
+          }
+        }
+      },
+      "before": null,
+      "after": {
+        "zones.poi_001.A.scene_feature": "Seven awake volunteers",
+        "zones.poi_001.A.gm_notes": "The seven PCs the players chose",
+        "zones.poi_001.F.gm_notes": "Nothing sits on the Phipps stair now: Calvin Tubman (zg_poi_001_F_1) was moved to the supply closet V off the Nelson corridor G (Round 16 addendum 2); the drag smears on the stair are the trace of his being taken there. Avoidable, no fight here. The ward A-E is an upper floor of the Henry Phipps Psychiatric Clinic.",
+        "zones.poi_001.G.gm_notes": "Hub of the hospital: F, H, K, N and the supply closet V all open off it. The corridor is LIT and holds no group (the runner moved to I and the stairwell figure to J, Round 16 addendum 2); the taped door V is the intro encounter.",
+        "zones.poi_001.V.gm_notes": "INTRO ENCOUNTER (Round 16 addendum 2). Calvin Tubman, 41, patient transport (badge CALVIN TUBMAN), was bitten in the emergency department on Day 2. His colleague Renata Oyelaran RN (the smiling woman on the lanyard in E) locked him in here at 3:40 am on 9/2, taped the latch, left her note and did not come back. He is the PCs' FIRST zombie (group zg_poi_001_F_1, moved here from the Phipps stair). Dormant: faint moaning through the door and a slow bump at its base now and then; he is not rolled for noise. He wakes when the door is opened or forced (GM: zombies.py wake zg_poi_001_F_1): WALKER stats for his first round awake (grab first, 1d8, no AC), then a full Sprinter (AC 15, 1d10, Latch On). He will not come out into the light: the closet is dark (the ceiling tube is dead and cannot be lit) and the corridor G is lit. In combat keep him at the threshold (never `advance` him past the doorway); a PC who steps back into the corridor is out of his reach. Anyone may slam the door: a Main Action, Str mod + Exert (untrained -1) + 2d6 against 2d6 + his Skill, the PC wins ties; he does not open doors. Nothing else is in earshot of G, so even forcing the lock (Loud) wakes nothing else. The shelves (dressings, shears, gloves, linen) are the reward. ROUND 19 (Louis): Calvin always plays the scare. Whenever the door opens, narrate him lurching to the light line and stopping there, whatever the initiative result; the dice decide only whether someone is grabbed (a PC in the doorway or reaching in). A PC who stays back in the lit corridor is never grabbed.",
+        "zones.poi_001.X.gm_notes": "Round 16 addendum 5: the arcade is lit on Day 14, so the security guard (zg_poi_001_M_1, armored profile) moved from behind the grille into this dark, enclosed stockroom. Invented interior: no real-place claim. Round 19: the guard's body (badge D. KEMP) carries a Heavy Pistol with 5 rounds in an 8-round magazine, a USB-rechargeable flashlight (about half charged) and a USB-C charger (discoverable x_guard_kit; items in X). They are on the body at the back of the dark room: a PC must get within his reach to take them. Round 19: a gunshot is EXTREME noise. Run `zombies.py disturb poi_001 <room of the shot> extreme` (1-5 on d6 for every group in earshot); a group in the same room wakes outright, so a shot in X wakes the guard.",
+        "discoverables.poi_001.p_pegboard.gm_note": "S is the quiet push-bar door or the loud roll door (chain motor), T",
+        "discoverables.poi_001.r_logbook.player_text": "The last line: 'Dock - use the side door by the push bar. Roll door motor is LOUD.'",
+        "discoverables.poi_001.r_logbook.gm_note": "Shows how to leave by the dock quietly (S): the person-sized push-bar door, not the roll door chain motor.",
+        "zone_hazards.poi_001.avoidance": "Use the person-sized push-bar door.",
+        "zone_npcs.poi_001.gloria_tennant.reason_to_cooperate": "the way to the dock's person-sized push-bar door",
+        "zone_hazards.poi_001.noise_trigger": "Noticeable activity (1 on d6): nearby group stirs (earshot rows M to X at Noticeable carry the broken glass to this room). Quiet movement (no roll): he stays still. Round 19: a gunshot is EXTREME noise. Run `zombies.py disturb poi_001 <room of the shot> extreme` (1-5 on d6 for every group in earshot); a group in the same room wakes outright, so a shot in X wakes the guard.",
+        "zone_hazards.poi_001.summary": "holding room Y behind the Emergency department triage hall",
+        "zombie_groups.zg_poi_001_F_1.note": "Calvin Tubman, patient transport, in faded blue scrubs, locked in the supply closet V off the lit Nelson corridor by a colleague on Day 2 (the PCs' first zombie, Round 16 addendum 2). Dormant: moans faintly behind the door. Wakes when the door is opened or forced (zombies.py wake): Walker line for his first round awake, then a full Sprinter. He will not come out into the light: keep him at the threshold. ROUND 19 (Louis): Calvin always plays the scare. Whenever the door opens, narrate him lurching to the light line and stopping there, whatever the initiative result; the dice decide only whether someone is grabbed (a PC in the doorway or reaching in). A PC who stays back in the lit corridor is never grabbed.",
+        "added": {
+          "items": [
+            "Heavy Pistol from the guard's belt (AWN: 1d8, range 10/100, Dex, Enc 1, trauma die 1d6 x3; a shot is Extreme noise) (5 rounds in an 8-round magazine)",
+            "USB-rechargeable flashlight on the guard's belt (charged about half)",
+            "USB-C charger, wall block and cable, in the guard's vest pocket (works; the sockets are live)"
+          ],
+          "discoverables": [
+            "x_guard_kit",
+            "i_taped_door"
+          ]
+        }
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 2949,
+      "ts": "2026-12-12T02:59:32+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_001_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 2950,
+      "ts": "2026-12-12T02:59:32+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_141_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_141",
+      "legacy_line": null
+    },
+    {
+      "id": 2951,
+      "ts": "2026-12-12T02:59:32+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_142_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_142",
+      "legacy_line": null
+    },
+    {
+      "id": 2952,
+      "ts": "2026-12-12T02:59:32+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_143_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_143",
+      "legacy_line": null
+    },
+    {
+      "id": 2953,
+      "ts": "2026-12-12T02:59:32+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_144_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_144",
+      "legacy_line": null
+    },
+    {
+      "id": 2954,
+      "ts": "2026-12-12T02:59:32+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_145_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_145",
+      "legacy_line": null
+    },
+    {
+      "id": 2955,
+      "ts": "2026-12-12T02:59:32+00:00",
+      "day": 14,
+      "cmd": "import_site_prep",
+      "args": {
+        "file": "gm/sites/poi_146_prep.json",
+        "filled": [
+          "at_a_glance",
+          "approach",
+          "threats",
+          "people",
+          "salvage",
+          "interior",
+          "secrets_leads",
+          "consequences",
+          "party_record",
+          "exits"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": "poi_146",
+      "legacy_line": null
+    },
+    {
+      "id": 2956,
+      "ts": "2026-12-12T02:59:32+00:00",
+      "day": 14,
+      "cmd": "import_descriptions",
+      "args": {
+        "file": "poi_001_descriptions.json",
+        "sha256": "8ea556b520f7bf232c6fa6b4cc94b22992002f38099b33b95432a5cf9f5b21c6",
+        "zones": 27,
+        "replaced_rows": 27,
+        "untied_look_closer": 2,
+        "variants": 36,
+        "site_variants": 0,
+        "variant_warnings": [
+          "poi_001/A variant 'a_power_flicker': can never match in the decay run (Days 14..457) given its keys {'power': 'intermittent'}",
+          "poi_001/A variant 'a_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/B variant 'b_power_flicker': can never match in the decay run (Days 14..457) given its keys {'power': 'intermittent'}",
+          "poi_001/B variant 'b_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/C variant 'c_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/D variant 'd_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/D variant 'd_cell_low': can never match in the decay run (Days 14..457) given its keys {'cell_score': ['2', '1', '0']}",
+          "poi_001/E variant 'e_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/G variant 'g_power_flicker': can never match in the decay run (Days 14..457) given its keys {'power': 'intermittent'}",
+          "poi_001/G variant 'g_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/H variant 'h_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/J variant 'j_water_none': can never match in the decay run (Days 14..457) given its keys {'water_pressure': 'none'}",
+          "poi_001/L variant 'l_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/P variant 'p_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/N variant 'n_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/R variant 'r_power_off': can never match in the decay run (Days 14..457) given its keys {'power': ['off', 'intermittent']}",
+          "poi_001/O variant 'o_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}"
+        ]
+      },
+      "before": null,
+      "after": {
+        "zones": [
+          "A",
+          "AA",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V",
+          "W",
+          "X",
+          "Y",
+          "Z"
+        ]
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 2957,
+      "ts": "2026-12-12T02:59:33+00:00",
+      "day": 14,
+      "cmd": "import_descriptions",
+      "args": {
+        "file": "poi_181_descriptions.json",
+        "sha256": "9685ddc9b47a5e170dd710356ba663edf98f1e90b6c2a60598a42c3a5c9004c0",
+        "zones": 7,
+        "replaced_rows": 7,
+        "untied_look_closer": 0,
+        "variants": 0,
+        "site_variants": 2,
+        "variant_warnings": []
+      },
+      "before": null,
+      "after": {
+        "zones": [
+          "KV",
+          "MJ",
+          "OE",
+          "PC",
+          "QH",
+          "RS",
+          "UND"
+        ]
+      },
+      "party": null,
+      "site_id": "poi_181",
+      "legacy_line": null
+    },
+    {
+      "id": 2958,
+      "ts": "2026-12-12T02:59:33+00:00",
+      "day": 14,
+      "cmd": "headcount_set",
+      "args": {
+        "holder": "party",
+        "value": 7,
+        "source": "Louis: seven PCs chosen (opening ward); Round 19 review fix 2026-12-11"
+      },
+      "before": 6,
+      "after": 7,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2959,
+      "ts": "2026-12-12T02:59:35+00:00",
+      "day": 14,
+      "cmd": "import_descriptions",
+      "args": {
+        "file": "poi_001_descriptions.json",
+        "sha256": "8ea556b520f7bf232c6fa6b4cc94b22992002f38099b33b95432a5cf9f5b21c6",
+        "zones": 27,
+        "replaced_rows": 27,
+        "untied_look_closer": 2,
+        "variants": 36,
+        "site_variants": 0,
+        "variant_warnings": [
+          "poi_001/A variant 'a_power_flicker': can never match in the decay run (Days 14..457) given its keys {'power': 'intermittent'}",
+          "poi_001/A variant 'a_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/B variant 'b_power_flicker': can never match in the decay run (Days 14..457) given its keys {'power': 'intermittent'}",
+          "poi_001/B variant 'b_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/C variant 'c_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/D variant 'd_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/D variant 'd_cell_low': can never match in the decay run (Days 14..457) given its keys {'cell_score': ['2', '1', '0']}",
+          "poi_001/E variant 'e_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/G variant 'g_power_flicker': can never match in the decay run (Days 14..457) given its keys {'power': 'intermittent'}",
+          "poi_001/G variant 'g_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/H variant 'h_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/J variant 'j_water_none': can never match in the decay run (Days 14..457) given its keys {'water_pressure': 'none'}",
+          "poi_001/L variant 'l_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/P variant 'p_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/N variant 'n_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}",
+          "poi_001/R variant 'r_power_off': can never match in the decay run (Days 14..457) given its keys {'power': ['off', 'intermittent']}",
+          "poi_001/O variant 'o_power_off': can never match in the decay run (Days 14..457) given its keys {'power': 'off'}"
+        ]
+      },
+      "before": null,
+      "after": {
+        "zones": [
+          "A",
+          "AA",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V",
+          "W",
+          "X",
+          "Y",
+          "Z"
+        ]
+      },
+      "party": null,
+      "site_id": "poi_001",
+      "legacy_line": null
+    },
+    {
+      "id": 2960,
+      "ts": "2026-12-12T02:59:42+00:00",
+      "day": 14,
+      "cmd": "populate_person_add",
+      "args": {
+        "id": "pp_poi_143_gym_frightened_civilian_1",
+        "site_id": "poi_143",
+        "zone_id": "GYM",
+        "type_id": "frightened_civilian",
+        "name": null,
+        "count": 14,
+        "x": null,
+        "y": null,
+        "note": "Children who were in class on Day 3, with the minders who sleep on gym mats beside them. They go silent if anyone calls out."
+      },
+      "before": null,
+      "after": {
+        "id": "pp_poi_143_gym_frightened_civilian_1"
+      },
+      "party": null,
+      "site_id": "poi_143",
+      "legacy_line": null
+    },
+    {
+      "id": 2961,
+      "ts": "2026-12-12T02:59:42+00:00",
+      "day": 14,
+      "cmd": "populate_person_add",
+      "args": {
+        "id": "pp_poi_143_gym_desperate_parent_1",
+        "site_id": "poi_143",
+        "zone_id": "GYM",
+        "type_id": "desperate_parent",
+        "name": null,
+        "count": 8,
+        "x": null,
+        "y": null,
+        "note": "School staff and parents of the children, the group's working adults: they cook, carry water and keep the hockey stick and the pans by the door."
+      },
+      "before": null,
+      "after": {
+        "id": "pp_poi_143_gym_desperate_parent_1"
+      },
+      "party": null,
+      "site_id": "poi_143",
+      "legacy_line": null
+    },
+    {
+      "id": 2962,
+      "ts": "2026-12-12T02:59:42+00:00",
+      "day": 14,
+      "cmd": "populate_person_add",
+      "args": {
+        "id": "pp_poi_143_lib_frightened_civilian_1",
+        "site_id": "poi_143",
+        "zone_id": "LIB",
+        "type_id": "frightened_civilian",
+        "name": null,
+        "count": 8,
+        "x": null,
+        "y": null,
+        "note": "Neighbours let in during the first week; they sleep in the library and keep the roof-lantern rota through the loft."
+      },
+      "before": null,
+      "after": {
+        "id": "pp_poi_143_lib_frightened_civilian_1"
+      },
+      "party": null,
+      "site_id": "poi_143",
+      "legacy_line": null
+    },
+    {
+      "id": 2963,
+      "ts": "2026-12-12T02:59:42+00:00",
+      "day": 14,
+      "cmd": "populate_person_add",
+      "args": {
+        "id": "pp_poi_143_adm_desperate_parent_1",
+        "site_id": "poi_143",
+        "zone_id": "ADM",
+        "type_id": "desperate_parent",
+        "name": null,
+        "count": 3,
+        "x": null,
+        "y": null,
+        "note": "The gate watch at the Duncan Street gate: two take turns behind the glass wall, one with the flare pistol from the PE closet. The gate opens for a healer (Alex Mercer, Nell Haldane) or for medical supplies (Round 19); everyone else is turned away."
+      },
+      "before": null,
+      "after": {
+        "id": "pp_poi_143_adm_desperate_parent_1"
+      },
+      "party": null,
+      "site_id": "poi_143",
       "legacy_line": null
     }
   ],

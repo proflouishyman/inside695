@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.encounter/1",
-  "generated_at": "2026-12-11T20:21:25+00:00",
+  "generated_at": "2026-12-12T03:04:58+00:00",
   "tables": {
     "schema": "inside695.encounter_tables/1",
     "status": "draft",
@@ -275,13 +275,26 @@
           },
           {
             "id": "runner_pair",
-            "w": 35,
+            "w": 25,
             "profile": "sprinter",
             "size": [
               2,
-              3
+              2
             ],
             "text": "a few Sprinters running together",
+            "hook": "{n} {name}s {dist} away, loping together; they run at anything that makes noise.",
+            "no_add": true
+          },
+          {
+            "id": "runner_trio",
+            "w": 10,
+            "profile": "sprinter",
+            "size": [
+              3,
+              3
+            ],
+            "min_day": 15,
+            "text": "three Sprinters running together",
             "hook": "{n} {name}s {dist} away, loping together; they run at anything that makes noise.",
             "no_add": true
           },
@@ -295,7 +308,23 @@
             ],
             "density_min": "medium",
             "text": "a pack of Sprinters",
-            "hook": "A pack of {n} {name}s {dist} off. Run, hide in the dark or fight at a door.",
+            "hook": "A pack of {n} {name}s {dist} off. Run or fight at a door.",
+            "no_add": true,
+            "min_day": 21
+          },
+          {
+            "id": "runner_pack_dense",
+            "w": 15,
+            "profile": "sprinter",
+            "size": [
+              4,
+              7
+            ],
+            "min_day": 15,
+            "max_day": 20,
+            "density_min": "dense",
+            "text": "a pack of Sprinters (dense blocks, early weeks)",
+            "hook": "A pack of {n} {name}s {dist} off. Run or fight at a door.",
             "no_add": true
           }
         ]
@@ -1226,8 +1255,8 @@
             "id": "collapse",
             "w": 9,
             "text": "a collapsing facade",
-            "gm": "Falls in a few rounds. Evasion save or 2d6 damage.",
-            "hook": "A rowhouse front sags {dist} away; bricks are already coming down."
+            "gm": "Falls in a few rounds. Only characters standing under or against the facade are at risk: Evasion save or 2d6 damage. Anyone who moves clear (about 5 m from the wall) in the warning rounds is not hit; do not roll for the rest of the party.",
+            "hook": "A rowhouse front sags {dist} away; bricks are already coming down. Keep clear of the wall."
           },
           {
             "id": "rotten_floor",
@@ -1274,7 +1303,7 @@
       }
     ]
   },
-  "tables_sha": "4e51cdf47836cbcb2d714afcdc00cf5c61c3bdf8736bfe7fb0c13ea0e4b47759",
+  "tables_sha": "d83b1c456de72c3956b5353ddcf2ea6c83aeb90ecfe7e5f98c776e16b3ac55a1",
   "regions": {
     "reg_nbhd_abell": {
       "name": "Abell",

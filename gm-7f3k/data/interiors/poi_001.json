@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.interior/1",
-  "generated_at": "2026-12-11T20:21:25+00:00",
+  "generated_at": "2026-12-12T03:04:57+00:00",
   "site_id": "poi_001",
   "title": "Johns Hopkins Hospital",
   "site": {
@@ -11,7 +11,7 @@
       {
         "id": "A",
         "name": "Recovery room",
-        "scene_feature": "Six awake volunteers in a high-ceilinged room on an upper floor of the old Phipps building; quiet hum; status display.",
+        "scene_feature": "Seven awake volunteers in a high-ceilinged room on an upper floor of the old Phipps building; quiet hum; status display.",
         "layout": {
           "x": 660,
           "y": 230,
@@ -45,7 +45,7 @@
             "provisional": true
           }
         ],
-        "gm_notes": "The six PCs the players chose awaken with memory intact; immunity is secret. The other pregens are not in the ward (the roster is a menu). Ordinary clinical furniture; no useful weapons by default.",
+        "gm_notes": "The seven PCs the players chose awaken with memory intact; immunity is secret. The other pregens are not in the ward (the roster is a menu). Ordinary clinical furniture; no useful weapons by default.",
         "hazards": [],
         "npcs": [],
         "exits": []
@@ -480,7 +480,7 @@
         },
         "discoverables": [],
         "inventory": [],
-        "gm_notes": "One dormant hospital employee in scrubs on the Phipps stair (zg_poi_001_F_1); avoidable, no forced fight. The ward A-E is an upper floor of the Henry Phipps Psychiatric Clinic.",
+        "gm_notes": "Nothing sits on the Phipps stair now: Calvin Tubman (zg_poi_001_F_1) was moved to the supply closet V off the Nelson corridor G (Round 16 addendum 2); the drag smears on the stair are the trace of his being taken there. Avoidable, no fight here. The ward A-E is an upper floor of the Henry Phipps Psychiatric Clinic.",
         "hazards": [],
         "npcs": [],
         "exits": []
@@ -532,7 +532,7 @@
             "provisional": true
           }
         ],
-        "gm_notes": "Hub of the hospital: F, H, K and N all open off it. The axe is the one real weapon in the building and is deliberately gated behind a noise-or-key choice. The stairwell leads to unmodelled floors; do not generate content there unless a manager decides to add zones.",
+        "gm_notes": "Hub of the hospital: F, H, K, N and the supply closet V all open off it. The corridor is LIT and holds no group (the runner moved to I and the stairwell figure to J, Round 16 addendum 2); the taped door V is the intro encounter. The axe is the one real weapon in the building and is deliberately gated behind a noise-or-key choice. The stairwell leads to unmodelled floors; do not generate content there unless a manager decides to add zones.",
         "hazards": [],
         "npcs": [],
         "exits": []
@@ -609,6 +609,11 @@
             "id": "i_curtains",
             "player_text": "Behind the far beds the curtains are pulled aside on empty mattresses, blankets thrown back and slippers left. Bare feet have scuffed a path to the door at the end of the ward, open a hand's breadth on black, and a faint, slow, rattling breath comes from it.",
             "gm_note": "Telegraph for the group now in the sluice room W (five patients and the Caller visitor). Gives clear warning without a roll."
+          },
+          {
+            "id": "i_taped_door",
+            "player_text": "A patient-room door midway along the wall, taped shut round all four edges, a chair jammed under the handle and a card on it reading DO NOT OPEN. Something inside bumps against it, slow and heavy, every few seconds.",
+            "gm_note": "The runner zg_poi_001_G_2 is behind this door. Clear warning, no roll. Opening or shifting the chair releases it; the door is the same one the GM notes call the chair jam."
           }
         ],
         "inventory": [
@@ -856,16 +861,16 @@
               "shambler": 1
             },
             "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
-            "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs. Banging, shouting or opening the latch releases or stirs it. If released: 1 shambler, 1 HP, +0 attack, 1d6 damage, Move 5 m. Quiet movement (no roll): dormants stay asleep.",
+            "noise_trigger": "Noticeable activity (1 on d6): the shambler stirs. Banging or shouting stirs it (it thumps and presses harder), but noise alone does not open the latched door: only opening the latch releases it. If released: 1 shambler, 1 HP, +0 attack, 1d6 damage, Move 5 m. Quiet movement (no roll): it keeps its slow thump.",
             "avoidance": "Leave the latch shut. It does not open doors; nothing in the cold room is worth the risk."
           },
           {
             "kind": "environment",
-            "summary": "Loud work here is heard in the neighbouring Emergency department (O) and Main lobby (U).",
+            "summary": "Loud work here is heard in the neighbouring holding room Y behind the Emergency department triage hall.",
             "state": "none",
             "counts": {},
             "stat_ref": null,
-            "noise_trigger": "Loud sustained activity in L (for example forcing the dry-store lock) requires a wake check of 1 on d6 for the group in O and for the group in U. Quiet movement (no roll): dormants stay asleep.",
+            "noise_trigger": "Loud sustained activity in L (for example forcing the dry-store lock) requires a wake check of 1 on d6 for the group in Y (the ED crowd; earshot row L to Y at Loud). Quiet movement (no roll): dormants stay asleep.",
             "avoidance": "Use the dry-store key from P. This is the intended 'do it quietly' choice."
           }
         ],
@@ -1055,7 +1060,7 @@
           {
             "id": "p_pegboard",
             "player_text": "A pegboard of labeled key rings: 'Dry store', 'Axe case', 'Pharmacy cabinet'. One hook is empty and labeled 'Family room'.",
-            "gm_note": "The key chain that gates L (dry store), G (axe) and N (cabinet). No Dock or Roof key exists: S is a crank or a loud roll door, T is reached only through Q."
+            "gm_note": "The key chain that gates L (dry store), G (axe) and N (cabinet). No Dock or Roof key exists: S is the quiet push-bar door or the loud roll door (chain motor), T is reached only through Q."
           },
           {
             "id": "p_log",
@@ -1186,7 +1191,7 @@
             "fear": "The crowd she saw gathering at the main lobby doors, and the dark of the plant room stairs.",
             "true_fact": "On the second Thursday she locked the kitchen dry store herself to stop the stock being fought over; the key is on the security pegboard.",
             "mistaken_belief": "That the outpatient pharmacy's main stock room is still full and locked, because 'nobody had a key to it'. It was emptied.",
-            "reason_to_cooperate": "She knows every service route in the building and the manual crank for the loading dock roll door, and she wants company for the trip to the street.",
+            "reason_to_cooperate": "She knows every service route in the building and the way to the dock's person-sized push-bar door, and she wants company for the trip to the street.",
             "gm_notes": "Frightened, practical, kind. Uses lightweight NPC stats if needed (no combat training). Speaks to the party in what she knows firsthand; she has no idea what happened beyond the ward doors."
           }
         ],
@@ -1210,8 +1215,8 @@
           },
           {
             "id": "r_logbook",
-            "player_text": "A maintenance logbook of hourly readings that stop on a Saturday. The last line: 'Dock roll door manual crank - hook by stair'.",
-            "gm_note": "Shows how to open the dock roll door (S) without noise: the crank, not the chain motor."
+            "player_text": "A maintenance logbook of hourly readings that stop on a Saturday. The last line: 'Dock - use the side door by the push bar. Roll door motor is LOUD.'",
+            "gm_note": "Shows how to leave by the dock quietly (S): the person-sized push-bar door, not the roll door chain motor."
           },
           {
             "id": "r_water_tank",
@@ -1330,7 +1335,7 @@
             },
             "stat_ref": "Handbook v7 s01 (Dormant row; shambler profile from AWN Deluxe p. 222: 1 HP, AC none, +0, 1d6, Move 5 m, ML 12, Save 20+)",
             "noise_trigger": "Loud sustained activity (1-3 on d6): a local group awakens. Operating the roll door's chain motor is Loud; the person-sized door is quiet. Quiet movement (no roll): dormants stay asleep.",
-            "avoidance": "Use the person-sized door or the manual crank from R."
+            "avoidance": "Use the person-sized push-bar door."
           }
         ],
         "npcs": [],
@@ -1485,7 +1490,7 @@
             "provisional": true
           }
         ],
-        "gm_notes": "INTRO ENCOUNTER (Round 16 addendum 2). Calvin Tubman, 41, patient transport (badge CALVIN TUBMAN), was bitten in the emergency department on Day 2. His colleague Renata Oyelaran RN (the smiling woman on the lanyard in E) locked him in here at 3:40 am on 9/2, taped the latch, left her note and did not come back. He is the PCs' FIRST zombie (group zg_poi_001_F_1, moved here from the Phipps stair). Dormant: faint moaning through the door and a slow bump at its base now and then; he is not rolled for noise. He wakes when the door is opened or forced (GM: zombies.py wake zg_poi_001_F_1): WALKER stats for his first round awake (grab first, 1d8, no AC), then a full Sprinter (AC 15, 1d10, Latch On). He will not come out into the light: the closet is dark (the ceiling tube is dead and cannot be lit) and the corridor G is lit. In combat keep him at the threshold (never `advance` him past the doorway); a PC who steps back into the corridor is out of his reach. Anyone may slam the door: a Main Action, Str mod + Exert (untrained -1) + 2d6 against 2d6 + his Skill, the PC wins ties; he does not open doors. Nothing else is in earshot of G, so even forcing the lock (Loud) wakes nothing else. The shelves (dressings, shears, gloves, linen) are the reward.",
+        "gm_notes": "INTRO ENCOUNTER (Round 16 addendum 2). Calvin Tubman, 41, patient transport (badge CALVIN TUBMAN), was bitten in the emergency department on Day 2. His colleague Renata Oyelaran RN (the smiling woman on the lanyard in E) locked him in here at 3:40 am on 9/2, taped the latch, left her note and did not come back. He is the PCs' FIRST zombie (group zg_poi_001_F_1, moved here from the Phipps stair). Dormant: faint moaning through the door and a slow bump at its base now and then; he is not rolled for noise. He wakes when the door is opened or forced (GM: zombies.py wake zg_poi_001_F_1): WALKER stats for his first round awake (grab first, 1d8, no AC), then a full Sprinter (AC 15, 1d10, Latch On). He will not come out into the light: the closet is dark (the ceiling tube is dead and cannot be lit) and the corridor G is lit. In combat keep him at the threshold (never `advance` him past the doorway); a PC who steps back into the corridor is out of his reach. Anyone may slam the door: a Main Action, Str mod + Exert (untrained -1) + 2d6 against 2d6 + his Skill, the PC wins ties; he does not open doors. Nothing else is in earshot of G, so even forcing the lock (Loud) wakes nothing else. The shelves (dressings, shears, gloves, linen) are the reward. ROUND 19 (Louis): Calvin always plays the scare. Whenever the door opens, narrate him lurching to the light line and stopping there, whatever the initiative result; the dice decide only whether someone is grabbed (a PC in the doorway or reaching in). A PC who stays back in the lit corridor is never grabbed.",
         "hazards": [
           {
             "kind": "environment",
@@ -1587,6 +1592,11 @@
             "id": "x_vest",
             "player_text": "At the back, a figure in a dark vest with a security badge stands with its face to the wall and one hand raised as if to knock.",
             "gm_note": "The armored guard, zg_poi_001_M_1."
+          },
+          {
+            "id": "x_guard_kit",
+            "player_text": "Looking over the still figure from the doorway: a holstered pistol on the belt, a slim torch with a charging port clipped beside it, and a cable with a small wall block poking from a vest pocket.",
+            "gm_note": "Round 19: the guard's body carries a Heavy Pistol (5 rounds), a USB-rechargeable flashlight and a USB-C charger. Taking them means getting within reach of the dormant guard zg_poi_001_M_1, at the back of the room. A shot is Extreme noise."
           }
         ],
         "inventory": [
@@ -1601,9 +1611,27 @@
             "qty": 6,
             "unit": "item",
             "provisional": true
+          },
+          {
+            "item": "Heavy Pistol from the guard's belt (AWN: 1d8, range 10/100, Dex, Enc 1, trauma die 1d6 x3; a shot is Extreme noise) (5 rounds in an 8-round magazine)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "USB-rechargeable flashlight on the guard's belt (charged about half)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
+          },
+          {
+            "item": "USB-C charger, wall block and cable, in the guard's vest pocket (works; the sockets are live)",
+            "qty": 1,
+            "unit": "item",
+            "provisional": true
           }
         ],
-        "gm_notes": "Round 16 addendum 5: the arcade is lit on Day 14, so the security guard (zg_poi_001_M_1, armored profile) moved from behind the grille into this dark, enclosed stockroom. Invented interior: no real-place claim.",
+        "gm_notes": "Round 16 addendum 5: the arcade is lit on Day 14, so the security guard (zg_poi_001_M_1, armored profile) moved from behind the grille into this dark, enclosed stockroom. Invented interior: no real-place claim. Round 19: the guard's body (badge D. KEMP) carries a Heavy Pistol with 5 rounds in an 8-round magazine, a USB-rechargeable flashlight (about half charged) and a USB-C charger (discoverable x_guard_kit; items in X). They are on the body at the back of the dark room: a PC must get within his reach to take them. Round 19: a gunshot is EXTREME noise. Run `zombies.py disturb poi_001 <room of the shot> extreme` (1-5 on d6 for every group in earshot); a group in the same room wakes outright, so a shot in X wakes the guard.",
         "hazards": [
           {
             "kind": "environment",
@@ -1611,7 +1639,7 @@
             "state": "none",
             "counts": {},
             "stat_ref": null,
-            "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs (earshot rows M to X at Noticeable carry the broken glass to this room). Quiet movement (no roll): he stays still.",
+            "noise_trigger": "Noticeable activity (1 on d6): nearby group stirs (earshot rows M to X at Noticeable carry the broken glass to this room). Quiet movement (no roll): he stays still. Round 19: a gunshot is EXTREME noise. Run `zombies.py disturb poi_001 <room of the shot> extreme` (1-5 on d6 for every group in earshot); a group in the same room wakes outright, so a shot in X wakes the guard.",
             "avoidance": "Do not go behind the counter; the stock in M is the better trade."
           }
         ],
@@ -1935,7 +1963,7 @@
   ],
   "rooms": {
     "schema": "inside695.gm.rooms/1",
-    "generated_at": "2026-12-11T20:21:25+00:00",
+    "generated_at": "2026-12-12T03:04:57+00:00",
     "site_id": "poi_001",
     "title": "Johns Hopkins Hospital",
     "zones": [
@@ -1943,7 +1971,7 @@
         "id": "A",
         "name": "Recovery room",
         "walk_order": 1,
-        "scene_feature": "Six awake volunteers in a high-ceilinged room on an upper floor of the old Phipps building; quiet hum; status display.",
+        "scene_feature": "Seven awake volunteers in a high-ceilinged room on an upper floor of the old Phipps building; quiet hum; status display.",
         "read_aloud": "You remember signing the paperwork, putting your clothes and phone away, and counting backward. Now the room is cold. There is a hum beneath the silence, a green light above your bed, and the taste of stale water in your mouth. A screen reads RECOVERY COMPLETE. You can hear other people waking. Nobody is here to greet you. Behind a glass partition, another row of beds is occupied. Those people are still asleep. Ceiling panels fill the room with an even white light. The floor is pale tile under your bare feet, and a folded blanket waits at the foot of every bed. The ceiling is high and the window tall, set deep in old brick, its blind pulled down to a pale line. Past the open doorway the corridor lights burn the same steady white.",
         "variants": [
           {
@@ -3032,14 +3060,7 @@
             "Interior layout invented for the game; no real-place claim"
           ],
           "earshot_out": [],
-          "earshot_in": [
-            {
-              "zone_id": "N",
-              "zone": "Outpatient pharmacy counter",
-              "min_level": "noticeable",
-              "note": "Forcing the pharmacy grille carries to the stairwell"
-            }
-          ],
+          "earshot_in": [],
           "mask": null,
           "inventory": [
             {
@@ -3136,7 +3157,7 @@
               "state": "dormant",
               "phase": "dormant",
               "ac": null,
-              "note": "Calvin Tubman, patient transport, in faded blue scrubs, locked in the supply closet V off the lit Nelson corridor by a colleague on Day 2 (the PCs' first zombie, Round 16 addendum 2). Dormant: moans faintly behind the door. Wakes when the door is opened or forced (zombies.py wake): Walker line for his first round awake, then a full Sprinter. He will not come out into the light: keep him at the threshold.",
+              "note": "Calvin Tubman, patient transport, in faded blue scrubs, locked in the supply closet V off the lit Nelson corridor by a colleague on Day 2 (the PCs' first zombie, Round 16 addendum 2). Dormant: moans faintly behind the door. Wakes when the door is opened or forced (zombies.py wake): Walker line for his first round awake, then a full Sprinter. He will not come out into the light: keep him at the threshold. ROUND 19 (Louis): Calvin always plays the scare. Whenever the door opens, narrate him lurching to the light line and stopping there, whatever the initiative result; the dice decide only whether someone is grabbed (a PC in the doorway or reaching in). A PC who stays back in the lit corridor is never grabbed.",
               "wake": [
                 {
                   "from": "V",
@@ -3170,10 +3191,11 @@
           "keys": [],
           "survivor": null,
           "notes": [
-            "INTRO ENCOUNTER (Round 16 addendum 2). Calvin Tubman, 41, patient transport (badge CALVIN TUBMAN), was bitten in the emergency department on Day 2. His colleague Renata Oyelaran RN (the smiling woman on the lanyard in E) locked him in here at 3:40 am on 9/2, taped the latch, left her note and did not come back. He is the PCs' FIRST zombie (group zg_poi_001_F_1, moved here from the Phipps stair). Dormant: faint moaning through the door and a slow bump at its base now and then; he is not rolled for noise. He wakes when the door is opened or forced (GM: zombies.py wake zg_poi_001_F_1): WALKER stats for his first round awake (grab first, 1d8, no AC), then a full Sprinter (AC 15, 1d10, Latch On); his hit points are the WALKER's 1d8, not the Sprinter's 2d8 (group hp_dice override; Round 16 addendum 4). He will not come out into the light: the closet is dark (the ceiling tube is dead and cannot be lit) and the corridor G is lit. In combat keep him at the threshold (never `advance` him past the doorway); a PC who steps back into the corridor is out of his reach. Anyone may slam the door: a Main Action, Str mod + Exert (untrained -1) + 2d6 against 2d6 + his Skill, the PC wins ties; he does not open doors. Nothing else is in earshot of G, so even forcing the lock (Loud) wakes nothing else. The shelves (dressings, shears, gloves, linen) are the reward.",
+            "INTRO ENCOUNTER (Round 16 addendum 2). Calvin Tubman, 41, patient transport (badge CALVIN TUBMAN), was bitten in the emergency department on Day 2. His colleague Renata Oyelaran RN (the smiling woman on the lanyard in E) locked him in here at 3:40 am on 9/2, taped the latch, left her note and did not come back. He is the PCs' FIRST zombie (group zg_poi_001_F_1, moved here from the Phipps stair). Dormant: faint moaning through the door and a slow bump at its base now and then; he is not rolled for noise. He wakes when the door is opened or forced (GM: zombies.py wake zg_poi_001_F_1): WALKER stats for his first round awake (grab first, 1d8, no AC), then a full Sprinter (AC 15, 1d10, Latch On); his hit points are the WALKER's 1d8, not the Sprinter's 2d8 (group hp_dice override; Round 16 addendum 4). He will not come out into the light: the closet is dark (the ceiling tube is dead and cannot be lit) and the corridor G is lit. In combat keep him at the threshold (never `advance` him past the doorway); a PC who steps back into the corridor is out of his reach. Anyone may slam the door: a Main Action, Str mod + Exert (untrained -1) + 2d6 against 2d6 + his Skill, the PC wins ties; he does not open doors. Nothing else is in earshot of G, so even forcing the lock (Loud) wakes nothing else. The shelves (dressings, shears, gloves, linen) are the reward. ROUND 19 (Louis): Calvin always plays the scare. Whenever the door opens, narrate him lurching to the light line and stopping there, whatever the initiative result; the dice decide only whether someone is grabbed (a PC in the doorway or reaching in). A PC who stays back in the lit corridor is never grabbed.",
             "Light: the closet is dark and its ceiling tube is dead (it cannot be lit); the corridor G is lit. He will not step out of the dark into the lit corridor: the GM keeps him at the threshold, and a PC who steps back into the light is out of his reach.",
             "Door: a cheap keyed latch with tape across it. Key = the brass SUPPLY 4N key on the lanyard in E. Pick: Sneak (Dex) difficulty 9, quiet. Force: Exert (Str) difficulty 8, Loud.",
-            "Invented interior: no real-place claim."
+            "Invented interior: no real-place claim.",
+            "ROUND 19 (Louis): Calvin always plays the scare. Whenever the door opens, narrate him lurching to the light line and stopping there, whatever the initiative result; the dice decide only whether someone is grabbed (a PC in the doorway or reaching in). A PC who stays back in the lit corridor is never grabbed."
           ],
           "complication": "The first thing through the open door is the smell, then the sound; the man's head comes up before anyone has spoken. The party has one round of walker-slow lunging before the speed arrives: let them see the light stop him.",
           "sources": [
@@ -3382,7 +3404,7 @@
         "name": "General ward, Nelson",
         "walk_order": 10,
         "scene_feature": "Eight beds behind half-drawn curtains under bright ceiling lights, tall windows east over Wolfe Street; bedside lockers with get-well cards and half-finished crosswords; a sour smell that gets stronger toward the far end, where the last beds stand empty and scuffed prints lead to a door left ajar on the dark.",
-        "read_aloud": "Eight beds stand behind curtains drawn halfway, under tall windows that look east over Wolfe Street and the brick School of Nursing buildings across it. The ceiling lights burn flat and white, and the ward has nowhere to hide. Near the door the bedside lockers are covered in get-well cards, a child's drawing, a crossword folded open to a half-finished corner. The sour smell is mild at first, then thickens toward the far end. There the last beds are empty, blankets thrown back and slippers left on the floor, and scuffed prints cross the vinyl to the last door along the wall, ajar on black.",
+        "read_aloud": "Eight beds stand behind curtains drawn halfway, under tall windows that look east over Wolfe Street and the brick School of Nursing buildings across it. The ceiling lights burn flat and white, and the ward has nowhere to hide. Near the door the bedside lockers are covered in get-well cards, a child's drawing, a crossword folded open to a half-finished corner. The sour smell is mild at first, then thickens toward the far end. There the last beds are empty, blankets thrown back and slippers left on the floor, and scuffed prints cross the vinyl to the last door along the wall, ajar on black. Midway along the wall one patient-room door is taped across its edges, a chair wedged hard under its handle, and every little while something inside thumps against it, slow and heavy.",
         "variants": [
           {
             "id": "i_night",
@@ -3474,6 +3496,18 @@
               "id": "i_curtains",
               "player_text": "Behind the far beds the curtains are pulled aside on empty mattresses, blankets thrown back and slippers left. Bare feet have scuffed a path to the door at the end of the ward, open a hand's breadth on black, and a faint, slow, rattling breath comes from it.",
               "gm_note": "Telegraph for the group now in the sluice room W (five patients and the Caller visitor). Gives clear warning without a roll."
+            },
+            "item": null,
+            "gate": {
+              "kind": "none"
+            }
+          },
+          {
+            "text": "The taped door midway down the ward: DO NOT OPEN on a card, a chair jammed under the handle, a slow heavy bump inside.",
+            "discoverable": {
+              "id": "i_taped_door",
+              "player_text": "A patient-room door midway along the wall, taped shut round all four edges, a chair jammed under the handle and a card on it reading DO NOT OPEN. Something inside bumps against it, slow and heavy, every few seconds.",
+              "gm_note": "The runner zg_poi_001_G_2 is behind this door. Clear warning, no roll. Opening or shifting the chair releases it; the door is the same one the GM notes call the chair jam."
             },
             "item": null,
             "gate": {
@@ -4287,8 +4321,8 @@
             }
           ],
           "noise": [
-            "Loud sustained activity in L (forcing the dry-store lock) carries by earshot to O and to U: a wake check (1-3 on d6) for the dormant group in each. (O and U are far apart in the real campus; the Loud sound carries through the service passages.)",
-            "The trapped shambler is active, not dormant: it is not woken by noise; banging or opening the latch stirs or releases it."
+            "Loud sustained activity in L (forcing the dry-store lock) carries by earshot to Y (earshot row L to Y at Loud): a wake check (1-3 on d6) for the dormant ED crowd in the holding room.",
+            "The trapped shambler is active, not dormant, and noise stirs it: Noticeable activity in L (1 on d6) makes it thump and press harder at the door. Noise alone never opens the latched door; only opening the latch releases it."
           ],
           "locks": [
             {
@@ -4316,12 +4350,6 @@
             "Interior invented: kitchen/back-of-house is NO PUBLIC INFO per https://www.hopkinsmedicine.org/-/media/jhm/documents/location-maps/jhh-campus-map-english.pdf"
           ],
           "earshot_out": [
-            {
-              "zone_id": "O",
-              "zone": "Adult Emergency Department",
-              "min_level": "loud",
-              "note": "Loud work in the kitchen (forcing the dry-store lock) is heard in the Emergency department"
-            },
             {
               "zone_id": "Y",
               "zone": "Ambulance bay holding room",
@@ -4391,7 +4419,7 @@
             "discoverable": {
               "id": "p_pegboard",
               "player_text": "A pegboard of labeled key rings: 'Dry store', 'Axe case', 'Pharmacy cabinet'. One hook is empty and labeled 'Family room'.",
-              "gm_note": "The key chain that gates L (dry store), G (axe) and N (cabinet). No Dock or Roof key exists: S is a crank or a loud roll door, T is reached only through Q."
+              "gm_note": "The key chain that gates L (dry store), G (axe) and N (cabinet). No Dock or Roof key exists: S is the quiet push-bar door or the loud roll door (chain motor), T is reached only through Q."
             },
             "item": {
               "id": 44,
@@ -4513,7 +4541,7 @@
           "survivor": null,
           "notes": [
             "The key room. The labelled key set opens the dry store, the axe case and the pharmacy cabinet, and deliberately lacks the family-room key.",
-            "RESOLVED (addendum): the pegboard no longer lists 'Dock' and 'Roof' keys; they opened nothing modelled. Exit S is a manual crank or a loud roll door; exit T is reached only through Q.",
+            "RESOLVED (addendum): the pegboard no longer lists 'Dock' and 'Roof' keys; they opened nothing modelled. Exit S is the quiet push-bar door or the loud roll door (chain motor); exit T is reached only through Q.",
             "Opening this room should feel like finding the plan that ties L, N and G together.",
             "Invented location: no real-place claim."
           ],
@@ -4716,7 +4744,7 @@
           "notes": [
             "Survivor zone: Gloria Tennant (see the NPC record). She is frightened, practical and kind; the stash is hers to give, not to loot. Stealing it ends cooperation and costs the party her knowledge.",
             "The family-room key is missing from the set on purpose; the occupant bolted the door herself. She opens it for someone she trusts. Forcing it is possible and ends the encounter badly.",
-            "She wrongly believes the main pharmacy stock room is intact, and she knows the manual crank for the loading-dock roll door.",
+            "She wrongly believes the main pharmacy stock room is intact, and she knows the way to the dock's person-sized push-bar door.",
             "Real-place note: the chapel and the Laitman garden are real; the family room off it, its lock and its occupant are invented.",
             "ROUTE (stated plainly): T (the garage bridge) connects to the hospital only through Q. Q is locked from inside; it opens only by Gloria's trust or by forcing the door. Forcing is possible but ends her cooperation. So reaching T means passing Q."
           ],
@@ -5144,7 +5172,7 @@
           "groups": [],
           "noise": [
             "N is masked up to Noticeable by the plant room's machinery noise (zombie_masks; the standby generators take over if the grid fails): Quiet and Noticeable activity in N counts as quiet.",
-            "Loud activity (smashing or prising the grille, 1-3 on d6 for groups in earshot) carries to the stairwell figure in G (earshot row N to G). Using the key from P is quiet."
+            "Loud activity (smashing or prising the grille) reaches no group now: nothing sits in G or in earshot of N (the N to G earshot row was removed, Round 19). Using the key from P is quiet."
           ],
           "locks": [
             {
@@ -5176,7 +5204,7 @@
             "Depleted by design: the Awakening says do not generate medical supplies on demand. The employee in Q wrongly believes the main stock room is intact.",
             "Both cabinet items share the padlock key on the pegboard in P. Forcing the grille is noisy.",
             "Real-place note: placement is generic (an outpatient pharmacy counter on the main level). The grille, cabinet and stock are invented.",
-            "RESOLVED (addendum): the hazard text now matches the earshot model. N is masked up to Noticeable by the plant-room machinery, so unlocking or quietly working the grille carries nowhere; only Loud forcing or smashing reaches the stairwell figure in G."
+            "RESOLVED (addendum): the hazard text now matches the earshot model. N is masked up to Noticeable by the plant-room machinery, so unlocking or quietly working the grille carries nowhere; Loud forcing or smashing reaches no group either, now that the stairwell figure has left G (earshot row N to G removed, Round 19)."
           ],
           "complication": "If anyone has been told the pharmacy's main stock room is intact, this is where the story stops matching the room: the shelves behind the window are bare and nothing here is to be invented.",
           "sources": [
@@ -5184,14 +5212,7 @@
             "https://www.iands.design/materials-and-products/article/10174237/the-two-towers (sound-absorptive ceilings, fabric-wrapped panels)",
             "Pharmacy interior, storage and access are invented by policy (no real access details)"
           ],
-          "earshot_out": [
-            {
-              "zone_id": "G",
-              "zone": "Nelson corridor",
-              "min_level": "noticeable",
-              "note": "Forcing the pharmacy grille carries to the stairwell"
-            }
-          ],
+          "earshot_out": [],
           "earshot_in": [],
           "mask": {
             "masks_up_to": "noticeable",
@@ -5247,11 +5268,11 @@
             }
           },
           {
-            "text": "The logbook: hourly readings stopped on a Saturday. The last line explains how the dock roll door can be cranked open by hand.",
+            "text": "The logbook: hourly readings stopped on a Saturday. The last line is a reminder to use the dock side door by its push bar, because the roll door motor is loud.",
             "discoverable": {
               "id": "r_logbook",
-              "player_text": "A maintenance logbook of hourly readings that stop on a Saturday. The last line: 'Dock roll door manual crank - hook by stair'.",
-              "gm_note": "Shows how to open the dock roll door (S) without noise: the crank, not the chain motor."
+              "player_text": "A maintenance logbook of hourly readings that stop on a Saturday. The last line: 'Dock - use the side door by the push bar. Roll door motor is LOUD.'",
+              "gm_note": "Shows how to leave by the dock quietly (S): the person-sized push-bar door, not the roll door chain motor."
             },
             "item": null,
             "gate": {
@@ -5521,7 +5542,7 @@
           ],
           "noise": [
             "S is masked up to Noticeable (plant machinery noise reaches the dock): Quiet and Noticeable activity counts as quiet.",
-            "Loud (1-3 on d6): operating the roll door's chain motor wakes the van group. The person-sized door is quiet. The manual crank is quiet.",
+            "Loud (1-3 on d6): operating the roll door's chain motor wakes the van group. The person-sized push-bar door is quiet.",
             "Earshot row M to S at Noticeable: careless crossing of the broken glass in M carries here."
           ],
           "locks": [],
@@ -5530,7 +5551,7 @@
           "notes": [
             "Exit 1: through the person-sized door (quiet) or the roll door (loud). Leaving does not update the city map: run the documented citymap step.",
             "The street beyond is not modelled; keep to what can be seen from the door.",
-            "Invented location: a generic loading dock on the service side; no real-place claim. The crank is the quiet way, the roll-door chain motor the loud way."
+            "Invented location: a generic loading dock on the service side; no real-place claim. The push-bar door is the quiet way, the roll-door chain motor the loud way."
           ],
           "complication": "A gust through the roll door's seam rattles the chain. The van group does not move, but the party has been reminded the dock is also the way out.",
           "sources": [
@@ -5728,12 +5749,6 @@
               "note": "Careless crossing of the broken glass carries to the loading dock"
             },
             {
-              "zone_id": "U",
-              "zone": "Billings rotunda",
-              "min_level": "noticeable",
-              "note": "Careless crossing of the broken glass carries to the Main lobby"
-            },
-            {
               "zone_id": "X",
               "zone": "Gift shop stockroom",
               "min_level": "noticeable",
@@ -5810,6 +5825,19 @@
             "gate": {
               "kind": "none"
             }
+          },
+          {
+            "text": "On the figure's belt and in its vest: the holstered pistol, a slim torch with a charging port, a cable and wall block.",
+            "discoverable": {
+              "id": "x_guard_kit",
+              "player_text": "Looking over the still figure from the doorway: a holstered pistol on the belt, a slim torch with a charging port clipped beside it, and a cable with a small wall block poking from a vest pocket.",
+              "gm_note": "Round 19: the guard's body carries a Heavy Pistol (5 rounds), a USB-rechargeable flashlight and a USB-C charger. Taking them means getting within reach of the dormant guard zg_poi_001_M_1, at the back of the room. A shot is Extreme noise."
+            },
+            "item": null,
+            "gate": {
+              "kind": "check",
+              "detail": "Notice, GM call: needs the beam of a light or a step inside"
+            }
           }
         ],
         "sounds": [
@@ -5860,14 +5888,16 @@
             }
           ],
           "noise": [
-            "Earshot row M to X at Noticeable: careless crossing of the glass in M tests the guard here. A woken armored guard is a Sprinter after its Walker first round, with AC from its vest (not auto-hit)."
+            "Earshot row M to X at Noticeable: careless crossing of the glass in M tests the guard here. A woken armored guard is a Sprinter after its Walker first round, with AC from its vest (not auto-hit).",
+            "Round 19: a gunshot is EXTREME noise. Run `zombies.py disturb poi_001 <room of the shot> extreme` (1-5 on d6 for every group in earshot); a group in the same room wakes outright, so a shot in X wakes the guard."
           ],
           "locks": [],
           "keys": [],
           "survivor": null,
           "notes": [
             "Moved from the lit gift shop M on 2026-12-11 (Round 16 addendum 5). Light: the stockroom is dark; the shop M is lit.",
-            "Invented interior: no real-place claim."
+            "Invented interior: no real-place claim.",
+            "Round 19: the guard's body carries a Heavy Pistol (5 rounds in an 8-round magazine, 1d8, range 10/100), a USB-rechargeable flashlight and a USB-C charger (discoverable x_guard_kit). Reaching them means getting within the guard's reach; the shot is Extreme noise."
           ],
           "complication": "A helium canister rolls on its side as the shelf settles. It is Quiet; the guard's head turns only as far as his shoulder.",
           "sources": [
@@ -5895,6 +5925,27 @@
               "id": 663,
               "name": "folded canvas tote bags (new)",
               "qty": 6,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 667,
+              "name": "Heavy Pistol from the guard's belt (AWN: 1d8, range 10/100, Dex, Enc 1, trauma die 1d6 x3; a shot is Extreme noise) (5 rounds in an 8-round magazine)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 668,
+              "name": "USB-rechargeable flashlight on the guard's belt (charged about half)",
+              "qty": 1,
+              "unit": "item",
+              "taken": 0
+            },
+            {
+              "id": 669,
+              "name": "USB-C charger, wall block and cable, in the guard's vest pocket (works; the sockets are live)",
+              "qty": 1,
               "unit": "item",
               "taken": 0
             }
@@ -5983,7 +6034,7 @@
           "groups": [],
           "noise": [
             "Earshot rows U to AA and M to AA at Noticeable: noise in the rotunda, or the glass in M, tests the six in the storeroom. Extreme (GM judgment, 1-5 on d6): the street concentration outside becomes an active encounter.",
-            "Earshot rows L to U (Loud) and M to U (Noticeable) remain for the room itself but nothing sleeps in U now."
+            "Nothing sleeps in U now: the group moved to AA, and the stale M to U earshot row was removed (Round 19)."
           ],
           "locks": [],
           "keys": [],
@@ -6010,14 +6061,7 @@
               "note": "Noise in the rotunda carries to the storeroom behind the information desk"
             }
           ],
-          "earshot_in": [
-            {
-              "zone_id": "M",
-              "zone": "Arcade gift shop",
-              "min_level": "noticeable",
-              "note": "Careless crossing of the broken glass carries to the Main lobby"
-            }
-          ],
+          "earshot_in": [],
           "mask": null,
           "inventory": [
             {
@@ -6318,14 +6362,7 @@
               "note": "Noise in the triage hall carries to the holding room behind the steel door"
             }
           ],
-          "earshot_in": [
-            {
-              "zone_id": "L",
-              "zone": "Cafe kitchen and dry store",
-              "min_level": "loud",
-              "note": "Loud work in the kitchen (forcing the dry-store lock) is heard in the Emergency department"
-            }
-          ],
+          "earshot_in": [],
           "mask": null,
           "inventory": [
             {
