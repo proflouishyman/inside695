@@ -28,10 +28,19 @@ body.postpage main { max-width: 980px; margin: 0 auto; padding: 16px 12px 48px; 
   .paper .section .sectionhead { column-span: all; }
 }
 .paper .newsroom { margin-top: 18px; border-top: 4px double #1b1a17; padding-top: 6px; font-size: .78rem; text-align: center; color: #4a463c; }
-.pagefoot { max-width: 980px; margin: 0 auto; padding: 8px 12px 24px; color: #6f8681; font-size: .8rem; }
-/* GM preview only */
-.gmtag { margin: 0 0 4px; font: .72rem "SF Mono", Menlo, Consolas, monospace; color: #7a1f1f; }
-.status.draft { color: #a05a00; font-weight: bold; }
-.status.approved { color: #1f6f3a; font-weight: bold; }
-.gmnote { margin: 8px 0; padding: 6px 10px; background: #e9dfc6; border-left: 3px solid #a05a00; font: .78rem/1.4 "SF Mono", Menlo, Consolas, monospace; color: #3a2f12; }
-.gmnote p { max-width: none; margin: 2px 0; }
+/* "How it unfolded": NYT-style timeline. A vertical rule runs down the left; each entry has a bold date, the time, a small-caps day tag, then tight serif text. */
+.paper .has-timeline { border: 1px solid #1b1a17; border-top: 4px solid #1b1a17; padding: 10px 16px 6px; background: #f7f1e3; column-span: all; }
+.paper .has-timeline h3 { font-size: 1.5rem; }
+.paper .timeline { list-style: none; margin: 10px 0 6px; padding: 0 0 0 18px; border-left: 2px solid #1b1a17; }
+.paper .timeline li { position: relative; margin: 0 0 12px; padding: 0 0 0 4px; }
+.paper .timeline li::before { content: ""; position: absolute; left: -24px; top: .42em; width: 8px; height: 8px; background: #f7f1e3; border: 2px solid #1b1a17; border-radius: 50%; }
+.paper .tl-when { margin: 0 0 1px; max-width: none; font: .82rem/1.3 Georgia, serif; }
+.paper .tl-date { font-weight: bold; font-size: .92rem; }
+.paper .tl-time { color: #3a372f; white-space: nowrap; }
+.paper .tl-day { white-space: nowrap; font-variant: small-caps; letter-spacing: .08em; color: #7a1f1f; margin-left: 4px; font-size: .78rem; }
+.paper .tl-text { margin: 0; max-width: none; font-size: .95rem; line-height: 1.4; }
+@media (min-width: 760px) {
+  .paper .timeline li { display: grid; grid-template-columns: 8.5em 1fr; column-gap: 14px; }
+  .paper .tl-when { text-align: right; }
+  .paper .tl-date { display: block; }
+}
