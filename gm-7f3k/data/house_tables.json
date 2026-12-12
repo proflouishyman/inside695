@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.house_tables/1",
-  "generated_at": "2026-12-12T04:06:40+00:00",
+  "generated_at": "2026-12-12T04:49:39+00:00",
   "tables": {
     "schema": "inside695.house_tables/1",
     "status": "draft",
@@ -814,6 +814,16 @@
             ],
             "unit": "item",
             "w": 3
+          },
+          {
+            "k": "vehicle",
+            "text": "a smart key for a connected car parked a block away: it starts, but the dash beeps 'Outside authorized area' at the line and the car will not leave the zone",
+            "qty": [
+              1,
+              1
+            ],
+            "unit": "item",
+            "w": 3
           }
         ]
       },
@@ -1189,6 +1199,16 @@
             ],
             "unit": "item",
             "w": 5
+          },
+          {
+            "k": "vehicle",
+            "text": "a Lime scooter left by the stairs: free to unlock with a charged phone and the app, battery only partly charged (1d6 miles)",
+            "qty": [
+              1,
+              1
+            ],
+            "unit": "item",
+            "w": 2
           }
         ]
       },
@@ -1252,6 +1272,16 @@
           {
             "k": "weapons",
             "text": "a rusted machete",
+            "qty": [
+              1,
+              1
+            ],
+            "unit": "item",
+            "w": 2
+          },
+          {
+            "k": "vehicle",
+            "text": "a Lime scooter against the fence: free to unlock with a charged phone and the app, battery only partly charged (1d6 miles), and the company can lock it remotely",
             "qty": [
               1,
               1
@@ -1347,6 +1377,16 @@
             ],
             "unit": "item",
             "w": 4
+          },
+          {
+            "k": "meds",
+            "text": "a drugstore display of over-the-counter packets with a printed sign: FREE, aid stock, over-the-counter only (pain relievers, antacids, bandages)",
+            "qty": [
+              1,
+              1
+            ],
+            "unit": "item",
+            "w": 3
           }
         ]
       },
@@ -1415,6 +1455,16 @@
               1
             ],
             "unit": "item",
+            "w": 3
+          },
+          {
+            "k": "food",
+            "text": "{n} days of food on a supermarket pallet with a printed notice: 'Take what you need, one household each. Not liable.'",
+            "qty": [
+              2,
+              6
+            ],
+            "unit": "ration-day",
             "w": 3
           }
         ]
@@ -1750,6 +1800,84 @@
         "clue": "A school notebook with a child's diary: day-by-day, ending at Day 6: 'Mama says we go to the hospital tomorrow.'",
         "gm": "A poignant, sad find; the writer ran toward the hospital.",
         "lead": "hospital"
+      },
+      {
+        "id": "phone_insurer",
+        "w": 8,
+        "kind": "phone",
+        "rooms": [
+          "bedroom",
+          "living",
+          "kitchen"
+        ],
+        "clue": "A phone, dead until charged. Once it wakes it shows an insurer's email: 'Your claim is denied: civil-authority exclusion', or 'We regret to inform you of a presumed death benefit'.",
+        "gm": "A corporate message in a stranger's name. Outside insurers cite the war or civil-authority exclusion or pay on presumed death. A hook for NPCs and grief; it costs nothing at the table.",
+        "lead": "none"
+      },
+      {
+        "id": "phone_gig",
+        "w": 6,
+        "kind": "phone",
+        "rooms": [
+          "bedroom",
+          "living",
+          "stair"
+        ],
+        "clue": "A phone with a gig app still open: 'Baltimore relief tasks available: label images, $0.40 each, paid by Venmo'.",
+        "gm": "A PC with a charged phone and a signal can do microtasks for small digital pay; every task is logged by the platform.",
+        "lead": "none"
+      },
+      {
+        "id": "locker_slip",
+        "w": 8,
+        "kind": "note",
+        "rooms": [
+          "kitchen",
+          "stair",
+          "hall"
+        ],
+        "clue": "A parcel locker slip on the fridge, with a six-digit pickup code and a bank of compartment numbers.",
+        "gm": "The locker operator opened all lockers as aid and the app code works. Each compartment holds one stranger's pre-lockdown order: a birthday present, insulin, a gun. Taking it is the choice.",
+        "lead": "none"
+      },
+      {
+        "id": "storage_code",
+        "w": 6,
+        "kind": "note",
+        "rooms": [
+          "stair",
+          "hall",
+          "bedroom"
+        ],
+        "clue": "A self-storage rental agreement, a unit number circled, and a text printout: 'Emergency override active, unit codes waived until further notice'.",
+        "gm": "The chain waived fees and the override code opens any roll-up door. A corridor of dark units, each a household's life; dormant dead may be nesting inside.",
+        "lead": "none"
+      },
+      {
+        "id": "store_notice",
+        "w": 8,
+        "kind": "lead",
+        "rooms": [
+          "kitchen",
+          "stair",
+          "shop"
+        ],
+        "clue": "A flyer from a supermarket chain: 'Take what you need. One household each. Not liable.'",
+        "gm": "A lead to a nearby supermarket whose stock is declared donated. Spoilage is the clock; the shelves hold dormant dead.",
+        "lead": "market"
+      },
+      {
+        "id": "pharmacy_flyer",
+        "w": 6,
+        "kind": "lead",
+        "rooms": [
+          "bath",
+          "bedroom",
+          "kitchen"
+        ],
+        "clue": "A pharmacy flyer: 'Over-the-counter items free in store. Prescription counter closed; call the pharmacist hotline.'",
+        "gm": "A lead to a pharmacy. OTC shelves are free; the counter is locked and no app code releases controlled drugs. The hotline is a telehealth line.",
+        "lead": "clinic"
       }
     ],
     "dressing": {
@@ -70908,7 +71036,7 @@
       ]
     }
   },
-  "tables_sha": "6f5d6cb8168cbf8ff6513fa930b4b3051b5bc5745081f106918d36f096e70a87",
+  "tables_sha": "46e7d4bfe876becb0ace6e6b54617d0d422fece76e3c009bdd41d1cf25f9a05b",
   "profiles": [
     {
       "id": "sprinter",
@@ -71054,25 +71182,6 @@
       "text": "Waterlogged, bloated host from the harbor. Book Spewer line: vomits toxic spittle as a ranged attack up to 30 m; some burst on death with an automatic attack on all within 5 m (p. 222). Waterfront only."
     }
   ],
-  "polish": {
-    "105": {
-      "read_aloud": "You approach a vacant rowhouse in East Baltimore, its doors and windows boarded with gray plywood. A faded city notice is nailed beside the door, and a child's drawing is taped to it. The door is locked from the inside. The sweet, thick smell of death hangs in the air as you step inside, and the sound of flies fills the quiet with a low hum. Gloom envelops you, and a pale rectangle of light marks where the door opens.",
-      "rooms": {
-        "front_room": "The front room is dimly lit, with a worn sofa and a television with a dead screen. Family photos hang on the walls, and a bowl of fruit has gone soft, along with some snacks scattered about. The air is thick with the scent of decay. The room has exits to the stair hall and the dining nook.",
-        "yard": "The back yard is a bricked area with a dead tomato planter and a trash can. The yard is empty, with nothing useful left. The air is still and quiet, with only the faint hum of flies breaking the silence. The yard has an exit to the kitchen.",
-        "kitchen": "The kitchen has a stained linoleum floor, a gas range, and a refrigerator humming nothing. Canned soup, beans, and crackers are scattered about, along with a few cans of tuna and corn. The air is thick with the scent of decay. The kitchen has exits to the back yard, the stair hall, and the dining nook.",
-        "stair_hall": "The stair hall and dining nook are dimly lit, with a steep stair, a coat rack, and a table with a landline phone. The air is thick with the scent of decay, and the sound of flies fills the quiet. The room has exits to the kitchen, the front room, and the landing on the second floor.",
-        "f2_bath": "The bathroom on the second floor has a clawfoot tub, a pedestal sink, and a medicine cabinet. The cabinet contains antibiotic cream, bandages, and painkillers. The air is thick with the scent of decay, and the sound of flies fills the quiet. The bathroom has an exit to the landing on the second floor.",
-        "f2_back_bedroom": "The back bedroom on the second floor has a heavy wardrobe, a rosary on the bedpost, and shoes lined up. The air is thick with the scent of decay, and the sound of flies fills the quiet. The room has an exit to the landing on the second floor.",
-        "f2_landing": "The landing on the second floor is short, with a linen closet and a window on the alley. The air is thick with the scent of decay, and the sound of flies fills the quiet. The landing has exits to the bathroom, the back bedroom, the front bedroom, the stair hall and dining nook, and the landing on the third floor.",
-        "f2_front_bedroom": "The front bedroom on the second floor has an unmade bed, a dresser with a mirror, and a closet door ajar. The air is thick with the scent of decay, and the sound of flies fills the quiet. The room has an exit to the landing on the second floor.",
-        "f3_bath": "The bathroom on the third floor has a clawfoot tub, a pedestal sink, and a medicine cabinet. The cabinet contains antibiotic cream, bandages, and painkillers. The air is thick with the scent of decay, and the sound of flies fills the quiet. The bathroom has an exit to the landing on the third floor.",
-        "f3_back_bedroom": "The back bedroom on the third floor is narrow, with a twin bed, a school poster, and a pile of laundry. The air is thick with the scent of decay, and the sound of flies fills the quiet. The room has an exit to the landing on the third floor.",
-        "f3_landing": "The landing on the third floor is short, with a linen closet and a window on the alley. A fire extinguisher and a first-aid kit are found here, along with a broom handle and a heavy shoe. The air is thick with the scent of decay, and the sound of flies fills the quiet. The landing has exits to the bathroom, the back bedroom, the front bedroom, and the landing on the second floor.",
-        "f3_front_bedroom": "The front bedroom on the third floor has an unmade bed, a dresser with a mirror, and a closet door ajar. A drawer contains snack bars. The air is thick with the scent of decay, and the sound of flies fills the quiet. The room has an exit to the landing on the third floor."
-      },
-      "model": "Qwen2.5-32B-Instruct-4bit"
-    }
-  },
-  "polish_stale": 0
+  "polish": {},
+  "polish_stale": 1
 }

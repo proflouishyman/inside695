@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.log/1",
-  "generated_at": "2026-12-12T04:06:40+00:00",
+  "generated_at": "2026-12-12T04:49:39+00:00",
   "events": [
     {
       "id": 1,
@@ -86070,6 +86070,176 @@
       "after": null,
       "party": null,
       "site_id": "poi_185",
+      "legacy_line": null
+    },
+    {
+      "id": 2979,
+      "ts": "2026-12-12T04:44:44+00:00",
+      "day": 14,
+      "cmd": "populate_import_catalog",
+      "args": {
+        "file": "gm/people_types.json"
+      },
+      "before": null,
+      "after": {
+        "people_types": 12,
+        "surnames": 26,
+        "item_categories": 9,
+        "prop_types": 35
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2980,
+      "ts": "2026-12-12T04:46:05+00:00",
+      "day": 14,
+      "cmd": "import_house_tables",
+      "args": {
+        "file": "gm/house_tables.json",
+        "sha256": "580c2cc4e9daac58953094d262cee4e3046559d5a521156b6bf069d3398a91cc",
+        "tables": [
+          "types",
+          "looted",
+          "states",
+          "households",
+          "first_names",
+          "surnames",
+          "loot",
+          "traps",
+          "trap_chance",
+          "dog",
+          "survivor",
+          "hooks",
+          "dressing",
+          "room_read",
+          "room_filler",
+          "exit_text",
+          "lead_cats",
+          "nearby_words",
+          "zone_w",
+          "layouts"
+        ],
+        "layouts": {
+          "rh2": 30,
+          "rh3": 30,
+          "end": 30,
+          "apt": 30,
+          "store": 30,
+          "rehab": 30
+        }
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2981,
+      "ts": "2026-12-12T04:46:05+00:00",
+      "day": 14,
+      "cmd": "import_encounter_tables",
+      "args": {
+        "file": "gm/encounter_tables.json",
+        "sha256": "90f6e366304816e680e5dff987813da972f3cb5bbbb9df99c4eca032342ff72e",
+        "categories": [
+          "runners",
+          "walkers_out",
+          "risen",
+          "dormant_building",
+          "sheltering",
+          "survivors",
+          "events",
+          "finds",
+          "hazards"
+        ]
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2982,
+      "ts": "2026-12-12T04:48:40+00:00",
+      "day": 14,
+      "cmd": "news_draft",
+      "args": {
+        "day": 14,
+        "items": [
+          "news_d014_1",
+          "news_d014_2",
+          "news_d014_3"
+        ],
+        "file": "gm/news/day_14.json"
+      },
+      "before": null,
+      "after": null,
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2983,
+      "ts": "2026-12-12T04:48:46+00:00",
+      "day": 14,
+      "cmd": "news_approve",
+      "args": {
+        "id": "news_d014_2",
+        "day": 14,
+        "content_sha256": "5868fff5a880d1b66bf6e78849ead8f244ee436376e14e9a45539b8ec3851008"
+      },
+      "before": {
+        "approved": false
+      },
+      "after": {
+        "approved": true
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2984,
+      "ts": "2026-12-12T04:48:46+00:00",
+      "day": 14,
+      "cmd": "news_approve",
+      "args": {
+        "id": "news_d014_3",
+        "day": 14,
+        "content_sha256": "1c4dbed13e7d33d965359aa1db0779deb0dc0efc8220edfc66a330be48b98676"
+      },
+      "before": {
+        "approved": false
+      },
+      "after": {
+        "approved": true
+      },
+      "party": null,
+      "site_id": null,
+      "legacy_line": null
+    },
+    {
+      "id": 2985,
+      "ts": "2026-12-12T04:48:56+00:00",
+      "day": 14,
+      "cmd": "news_approve",
+      "args": {
+        "id": "news_d014_1",
+        "day": 14,
+        "content_sha256": "116b188ddd3400f20fe0d34add3f190145d3e56da06c8960ae3c89879be99e38"
+      },
+      "before": {
+        "approved": false
+      },
+      "after": {
+        "approved": true
+      },
+      "party": null,
+      "site_id": null,
       "legacy_line": null
     }
   ],
