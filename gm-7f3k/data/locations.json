@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.locations/1",
-  "generated_at": "2026-12-12T03:34:44+00:00",
+  "generated_at": "2026-12-12T04:00:47+00:00",
   "party": {
     "id": "main",
     "site_id": "poi_001",
@@ -82658,6 +82658,45 @@
       "map_notes": [],
       "events": [
         {
+          "id": 2976,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_181_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2975,
+          "day": 14,
+          "cmd": "import_descriptions",
+          "party": null,
+          "args": {
+            "file": "poi_181_descriptions.json",
+            "sha256": "4cde373da06383755b3b7b019642f5e1c8be12435d30fd0ee9908e72151f8131",
+            "zones": 7,
+            "replaced_rows": 7,
+            "untied_look_closer": 0,
+            "variants": 0,
+            "site_variants": 2,
+            "variant_warnings": []
+          },
+          "maintenance": true
+        },
+        {
           "id": 2957,
           "day": 14,
           "cmd": "import_descriptions",
@@ -82852,47 +82891,9 @@
             ]
           },
           "maintenance": true
-        },
-        {
-          "id": 2826,
-          "day": 14,
-          "cmd": "import_descriptions",
-          "party": null,
-          "args": {
-            "file": "poi_181_descriptions.json",
-            "sha256": "6706207465019dbee0eb82cea0ea92f017a40a6e7082984e36309a411e275e80",
-            "zones": 7,
-            "replaced_rows": 0,
-            "untied_look_closer": 0,
-            "variants": 0,
-            "site_variants": 2,
-            "variant_warnings": []
-          },
-          "maintenance": true
-        },
-        {
-          "id": 2825,
-          "day": 14,
-          "cmd": "zombies_import_setup",
-          "party": null,
-          "args": {
-            "file": "poi_181_zombie_setup.json",
-            "sha256": "9ee36fcb303c7386fe33cda877b94da54fd47ef362e53dd5922c7cb41fe8000b",
-            "provenance": "Round 16 (2) lockdown jam, 2026-12-11: dormant groups sit only in dark interiors (packed cars, the key vehicle, the underpass shade); standard Handbook wake rules; the telegraph is in each zone's scene text.",
-            "earshot": 4,
-            "masks": 0,
-            "groups": [
-              "zg_poi_181_PC_1",
-              "zg_poi_181_UND_1",
-              "zg_poi_181_KV_1"
-            ],
-            "scene_only": false,
-            "scene_features": []
-          },
-          "maintenance": true
         }
       ],
-      "event_count": 34,
+      "event_count": 36,
       "news": [],
       "salvage": [
         {
@@ -83011,7 +83012,7 @@
         ],
         "status": "draft",
         "source": "Authored 2026-12-11 (Round 16 (2) lockdown jam; tools/populate_sites/jam/poi_181.py); road position from data/geo/basemap_roads.geojson against boundary v2",
-        "updated_at": "2026-12-11T17:19:28+00:00",
+        "updated_at": "2026-12-12T03:49:50+00:00",
         "sections": {
           "at_a_glance": {
             "hook": "The commuter Park and Ride beside the I-70 spur, full of the cars of people who never made it to work, and the westbound lanes jammed to the fence. A commuter bus stands full and shut among the cars.",
@@ -83054,7 +83055,7 @@
             "complications": [
               "The lot's lamps come on at dusk and draw crows and worse to the rows",
               "Lucille follows the party and asks whether the bus has come",
-              "A federal agency truck from the Security Boulevard gate drives the perimeter at the quarter hour"
+              "A federal agency truck from the campus drives the perimeter at the quarter hour"
             ],
             "book_refs": [
               {
@@ -83074,7 +83075,7 @@
                 "role": "A federal office worker who waits for the commuter bus, the last person on the lot who believes in a schedule",
                 "want": "To go home to her daughter; the bus will come, and she will be on it",
                 "fear": "Leaving the stop and missing the bus",
-                "secret": "She carries a badge that opens a service door in the campus fence at the Security Boulevard gate, never reported and never used.",
+                "secret": "She carries a badge that opens a service door in the campus fence by Security Boulevard, never reported and never used.",
                 "attitude": "Polite, gently stubborn, a little lost; offers coffee she does not have",
                 "trade": "The campus layout, a working badge, the soldiers' schedule"
               }
@@ -83100,17 +83101,17 @@
                 "leads_to_site": null
               },
               {
-                "text": "Lucille Aldous's staff badge: the federal campus gate was closed behind her at 12:15 on Day 2 by men in suits",
+                "text": "Lucille Aldous's staff badge: the federal campus fence door was closed behind her at 12:15 on Day 2 by men in suits",
                 "leads_to_site": null
               },
               {
-                "text": "The dispatch radio on the coach hears a repeated 'hold' on the soldiers' channel, from a cop on the Security Boulevard gate",
+                "text": "The dispatch radio on the coach hears a repeated 'hold' on the soldiers' channel, from a cop on the fence line at Security Boulevard",
                 "leads_to_site": null
               }
             ],
             "gm_secrets": [
               "No one is allowed out; there is no test. The federal campus carries on with a skeleton staff behind the fence.",
-              "Lucille's badge opens a service door at the Security Boulevard gate: a plot hook, not a promise.",
+              "Lucille's badge opens a service door in the campus fence by Security Boulevard: a plot hook, not a promise.",
               "Do not explain what the still figures are."
             ]
           },
@@ -84815,6 +84816,45 @@
       "map_notes": [],
       "events": [
         {
+          "id": 2978,
+          "day": 14,
+          "cmd": "import_site_prep",
+          "party": null,
+          "args": {
+            "file": "gm/sites/poi_185_prep.json",
+            "filled": [
+              "at_a_glance",
+              "approach",
+              "threats",
+              "people",
+              "salvage",
+              "interior",
+              "secrets_leads",
+              "consequences",
+              "party_record",
+              "exits"
+            ]
+          },
+          "maintenance": true
+        },
+        {
+          "id": 2977,
+          "day": 14,
+          "cmd": "import_descriptions",
+          "party": null,
+          "args": {
+            "file": "poi_185_descriptions.json",
+            "sha256": "f2f037b07fb9a12b06b89af922ac7e7e1e7201da9c24000c4c74b093488ec5cc",
+            "zones": 7,
+            "replaced_rows": 7,
+            "untied_look_closer": 0,
+            "variants": 0,
+            "site_variants": 1,
+            "variant_warnings": []
+          },
+          "maintenance": true
+        },
+        {
           "id": 2927,
           "day": 14,
           "cmd": "import_site_prep",
@@ -85013,39 +85053,9 @@
             "scene_features": []
           },
           "maintenance": true
-        },
-        {
-          "id": 2854,
-          "day": 14,
-          "cmd": "zombies_group_add",
-          "party": null,
-          "args": {
-            "group": "zg_poi_185_UND_1",
-            "zone": "UND",
-            "profile": "dormant",
-            "count": 6,
-            "state": "dormant",
-            "note": "Six in the camp of tarps under the viaduct: mourners who held out until Day 5"
-          },
-          "maintenance": true
-        },
-        {
-          "id": 2853,
-          "day": 14,
-          "cmd": "zombies_group_add",
-          "party": null,
-          "args": {
-            "group": "zg_poi_185_PC_1",
-            "zone": "PC",
-            "profile": "dormant",
-            "count": 4,
-            "state": "dormant",
-            "note": "Four in the limousine and the car behind it: Mrs. Winslow's mourners, the family"
-          },
-          "maintenance": true
         }
       ],
-      "event_count": 30,
+      "event_count": 32,
       "news": [],
       "salvage": [
         {
@@ -85164,10 +85174,10 @@
         ],
         "status": "draft",
         "source": "Authored 2026-12-11 (Round 16 (2) lockdown jam; tools/populate_sites/jam/poi_185.py); road position from data/geo/basemap_roads.geojson against boundary v2",
-        "updated_at": "2026-12-11T17:19:34+00:00",
+        "updated_at": "2026-12-12T03:49:50+00:00",
         "sections": {
           "at_a_glance": {
-            "hook": "Russell Street running down onto the parkway, stopped solid since noon on Day 2 by the road's main gate. Among the cars a funeral procession stands with its flags: a hearse, a limousine and nine cars, and a funeral director who will not leave them.",
+            "hook": "Russell Street running down onto the parkway, stopped solid since noon on Day 2 by the Russell Street gate. Among the cars a funeral procession stands with its flags: a hearse, a limousine and nine cars, and a funeral director who will not leave them.",
             "status": "overrun",
             "held_by": "Nobody holds the lanes. The soldiers hold the fence ahead; the road behind them is dead traffic.",
             "threat_level": "high",
