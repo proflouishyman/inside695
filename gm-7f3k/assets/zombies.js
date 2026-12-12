@@ -121,7 +121,7 @@
       "Blocking: a horde fills streets and doorways, so a shut door or a barricade holds it for a while (the Roadblock special on the stat block is the same idea from its side).",
       "Running: get out of its way before it arrives. The far_horde clock below gives the party minutes of warning.",
       "Hiding in the dark: quiet, unlit, out of the street or inside a building, a passing horde usually does not notice you (see the contact rule below)."]]);
-    sec("Light and morale", ["House rule for all zombies, hordes included: they avoid light and see only in the dark, so a bright beam or open flame forces a morale check, not damage. The stat blocks keep Morale 12 for every horde; light does not change it. Instead the check takes a penalty by how strong the light is: roll 2d6, and the horde fails (backs off or turns away) when the roll is higher than Morale minus the penalty. A horde pushed from behind still shoves through at the front even after backing off, so light buys time, not safety. By day a horde is packed into a dark building; it spills out together at dusk."]);
+    sec("Light and morale", ["House rule for all zombies, hordes included: they avoid light and see only in the dark, so full bright light (room lights on with power, daylight) or open flame makes it fail the check automatically, with no roll, and it backs off. A flashlight or strong beam forces a check only when it is trained on the horde's front, not otherwise. The stat blocks keep Morale 12 for every horde; light does not change it. For a beam the check takes a penalty by how strong the light is: roll 2d6, and the horde fails (backs off or turns away) when the roll is higher than Morale minus the penalty. A horde pushed from behind still shoves through at the front even after backing off, so light buys time, not safety. By day a horde is packed into a dark building; it spills out together at dusk."]);
     var lm = hordes[0] && hordes[0].light_morale;
     if (!lm || !lm.tiers) throw new Error("horde profile " + (hordes[0] && hordes[0].id) + " has no light_morale data");
     if (lm.draft) ex.appendChild(h("p", "legend", "DRAFT: these penalties are a first guess for Louis to tune (gm/rules_config.json light_morale)."));
@@ -132,7 +132,7 @@
     });
     lm.tiers.forEach(function (t) {
       var tr = h("tr");
-      [t.label, "-" + t.penalty, String(hordes[0].morale) + " - " + t.penalty + " = " + t.morale, t.fail_on === null ? "never" : t.fail_on + " or more", t.fail_pct + "%"].forEach(function (c) { tr.appendChild(h("td", "", c)); });
+      (t.auto_fail ? [t.label, "automatic", "no roll", "automatic", "100%"] : [t.label + (t.needs_face ? " (only on the face)" : ""), "-" + t.penalty, String(hordes[0].morale) + " - " + t.penalty + " = " + t.morale, t.fail_on === null ? "never" : t.fail_on + " or more", t.fail_pct + "%"]).forEach(function (c) { tr.appendChild(h("td", "", c)); });
       lt.appendChild(tr);
     });
     ex.appendChild(lt);

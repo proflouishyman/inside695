@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.bestiary/2",
-  "generated_at": "2026-12-12T03:04:57+00:00",
+  "generated_at": "2026-12-12T03:33:59+00:00",
   "profiles": [
     {
       "id": "sprinter",
@@ -24,7 +24,7 @@
       "armor_name": null,
       "text": "Freshly fed (feeding age under 24 h) or just woken. Leaper line from the book without jumping or climbing (Handbook v7 s01). A woken dormant is a Sprinter for the scene (round-4 ruling a).",
       "book_page": "bk 222",
-      "behaviour": "Day: sheltering in a dark interior. Dusk: emerging. Strong beam or fire: morale check or it backs off or turns away; no damage. Pushes through when cornered or frenzied.",
+      "behaviour": "Day: sheltering in a dark interior. Dusk: emerging. Bright light or fire: automatic failed morale check, it backs off; a flashlight forces a morale check only on its face; no damage. Pushes through when cornered or frenzied.",
       "light_morale": {
         "draft": true,
         "tiers": [
@@ -32,6 +32,8 @@
             "id": "flashlight",
             "label": "Flashlight beam",
             "penalty": 2,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 10,
             "fail_on": 11,
             "fail_pct": 8
@@ -40,6 +42,8 @@
             "id": "strong_beam",
             "label": "Strong beam or floodlight",
             "penalty": 4,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 8,
             "fail_on": 9,
             "fail_pct": 28
@@ -48,9 +52,21 @@
             "id": "fire_or_daylight",
             "label": "Open fire or daylight",
             "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
             "morale": 6,
-            "fail_on": 7,
-            "fail_pct": 58
+            "fail_on": 2,
+            "fail_pct": 100
+          },
+          {
+            "id": "lights_on",
+            "label": "Room lights switched on or full bright light",
+            "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
+            "morale": 6,
+            "fail_on": 2,
+            "fail_pct": 100
           }
         ],
         "runner_exempt": true
@@ -77,7 +93,7 @@
       "armor_name": null,
       "text": "Feeding age 24 to under 72 h; a woken dormant for the exploration turn after its sprint.",
       "book_page": "bk 222",
-      "behaviour": "Day: sheltering in a dark interior. Dusk: emerging, slow. Strong beam or fire: morale check or it backs off or turns away; no damage. Pushes through when cornered.",
+      "behaviour": "Day: sheltering in a dark interior. Dusk: emerging, slow. Bright light or fire: automatic failed morale check, it backs off; a flashlight forces a morale check only on its face; no damage. Pushes through when cornered.",
       "light_morale": {
         "draft": true,
         "tiers": [
@@ -85,6 +101,8 @@
             "id": "flashlight",
             "label": "Flashlight beam",
             "penalty": 2,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 10,
             "fail_on": 11,
             "fail_pct": 8
@@ -93,6 +111,8 @@
             "id": "strong_beam",
             "label": "Strong beam or floodlight",
             "penalty": 4,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 8,
             "fail_on": 9,
             "fail_pct": 28
@@ -101,9 +121,21 @@
             "id": "fire_or_daylight",
             "label": "Open fire or daylight",
             "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
             "morale": 6,
-            "fail_on": 7,
-            "fail_pct": 58
+            "fail_on": 2,
+            "fail_pct": 100
+          },
+          {
+            "id": "lights_on",
+            "label": "Room lights switched on or full bright light",
+            "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
+            "morale": 6,
+            "fail_on": 2,
+            "fail_pct": 100
           }
         ]
       },
@@ -133,7 +165,7 @@
       "armor_name": null,
       "text": "Feeding age 72 to under 120 h, or a stimulated dormant that has not woken to sprint. 1 HP.",
       "book_page": "bk 222",
-      "behaviour": "Day: sheltering, near-motionless. Dusk: drifts out toward sound. Strong beam or fire: morale check or it backs off or turns away; no damage. Pushes through when cornered.",
+      "behaviour": "Day: sheltering, near-motionless. Dusk: drifts out toward sound. Bright light or fire: automatic failed morale check, it backs off; a flashlight forces a morale check only on its face; no damage. Pushes through when cornered.",
       "light_morale": {
         "draft": true,
         "tiers": [
@@ -141,6 +173,8 @@
             "id": "flashlight",
             "label": "Flashlight beam",
             "penalty": 2,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 10,
             "fail_on": 11,
             "fail_pct": 8
@@ -149,6 +183,8 @@
             "id": "strong_beam",
             "label": "Strong beam or floodlight",
             "penalty": 4,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 8,
             "fail_on": 9,
             "fail_pct": 28
@@ -157,9 +193,21 @@
             "id": "fire_or_daylight",
             "label": "Open fire or daylight",
             "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
             "morale": 6,
-            "fail_on": 7,
-            "fail_pct": 58
+            "fail_on": 2,
+            "fail_pct": 100
+          },
+          {
+            "id": "lights_on",
+            "label": "Room lights switched on or full bright light",
+            "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
+            "morale": 6,
+            "fail_on": 2,
+            "fail_pct": 100
           }
         ]
       },
@@ -188,7 +236,7 @@
       "armor_name": null,
       "text": "Feeding age 120 h or more: motionless. A state, not a species (Handbook v7 s01). Wakes as a Sprinter (round-4 ruling a); stats while stimulated are the shambler line.",
       "book_page": "bk 222",
-      "behaviour": "Day and night: motionless where it stands, in the dark. Light does not wake it; sound can. Strong beam or fire: morale check or it backs off or turns away; no damage. (applies once awake)",
+      "behaviour": "Day and night: motionless where it stands, in the dark. Light does not wake it; sound can. Bright light or fire: automatic failed morale check, it backs off; a flashlight forces a morale check only on its face; no damage. (applies once awake)",
       "light_morale": {
         "draft": true,
         "tiers": [
@@ -196,6 +244,8 @@
             "id": "flashlight",
             "label": "Flashlight beam",
             "penalty": 2,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 10,
             "fail_on": 11,
             "fail_pct": 8
@@ -204,6 +254,8 @@
             "id": "strong_beam",
             "label": "Strong beam or floodlight",
             "penalty": 4,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 8,
             "fail_on": 9,
             "fail_pct": 28
@@ -212,9 +264,21 @@
             "id": "fire_or_daylight",
             "label": "Open fire or daylight",
             "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
             "morale": 6,
-            "fail_on": 7,
-            "fail_pct": 58
+            "fail_on": 2,
+            "fail_pct": 100
+          },
+          {
+            "id": "lights_on",
+            "label": "Room lights switched on or full bright light",
+            "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
+            "morale": 6,
+            "fail_on": 2,
+            "fail_pct": 100
           }
         ]
       },
@@ -243,7 +307,7 @@
       "armor_name": null,
       "text": "Fills a large room or small building (p. 223). Immune to single-target weapons.",
       "book_page": "bk 222-223",
-      "behaviour": "Day: packed into a dark building. Dusk: spills out together. Strong beam or fire: morale check or it backs off or turns away; no damage. A horde pushes through at the front when pressed from behind.",
+      "behaviour": "Day: packed into a dark building. Dusk: spills out together. Bright light or fire: automatic failed morale check, it backs off; a flashlight forces a morale check only on its face; no damage. A horde pushes through at the front when pressed from behind.",
       "light_morale": {
         "draft": true,
         "tiers": [
@@ -251,6 +315,8 @@
             "id": "flashlight",
             "label": "Flashlight beam",
             "penalty": 2,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 10,
             "fail_on": 11,
             "fail_pct": 8
@@ -259,6 +325,8 @@
             "id": "strong_beam",
             "label": "Strong beam or floodlight",
             "penalty": 4,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 8,
             "fail_on": 9,
             "fail_pct": 28
@@ -267,9 +335,21 @@
             "id": "fire_or_daylight",
             "label": "Open fire or daylight",
             "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
             "morale": 6,
-            "fail_on": 7,
-            "fail_pct": 58
+            "fail_on": 2,
+            "fail_pct": 100
+          },
+          {
+            "id": "lights_on",
+            "label": "Room lights switched on or full bright light",
+            "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
+            "morale": 6,
+            "fail_on": 2,
+            "fail_pct": 100
           }
         ]
       },
@@ -298,7 +378,7 @@
       "armor_name": null,
       "text": "Fills a street or surrounds a city block (p. 223).",
       "book_page": "bk 222-223",
-      "behaviour": "Day: sheltering in dark buildings along the street. Dusk: pours out into it. Strong beam or fire: morale check or it backs off or turns away; no damage. Pushes through when pressed from behind.",
+      "behaviour": "Day: sheltering in dark buildings along the street. Dusk: pours out into it. Bright light or fire: automatic failed morale check, it backs off; a flashlight forces a morale check only on its face; no damage. Pushes through when pressed from behind.",
       "light_morale": {
         "draft": true,
         "tiers": [
@@ -306,6 +386,8 @@
             "id": "flashlight",
             "label": "Flashlight beam",
             "penalty": 2,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 10,
             "fail_on": 11,
             "fail_pct": 8
@@ -314,6 +396,8 @@
             "id": "strong_beam",
             "label": "Strong beam or floodlight",
             "penalty": 4,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 8,
             "fail_on": 9,
             "fail_pct": 28
@@ -322,9 +406,21 @@
             "id": "fire_or_daylight",
             "label": "Open fire or daylight",
             "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
             "morale": 6,
-            "fail_on": 7,
-            "fail_pct": 58
+            "fail_on": 2,
+            "fail_pct": 100
+          },
+          {
+            "id": "lights_on",
+            "label": "Room lights switched on or full bright light",
+            "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
+            "morale": 6,
+            "fail_on": 2,
+            "fail_pct": 100
           }
         ]
       },
@@ -353,7 +449,7 @@
       "armor_name": null,
       "text": "A sea of undead that can fill whole neighbourhoods (p. 223).",
       "book_page": "bk 222-223",
-      "behaviour": "Day: scattered across dark interiors, streets mostly clear. Dusk: gathers and floods outward. Strong beam or fire: morale check or it backs off or turns away; no damage. Pushes through when pressed from behind.",
+      "behaviour": "Day: scattered across dark interiors, streets mostly clear. Dusk: gathers and floods outward. Bright light or fire: automatic failed morale check, it backs off; a flashlight forces a morale check only on its face; no damage. Pushes through when pressed from behind.",
       "light_morale": {
         "draft": true,
         "tiers": [
@@ -361,6 +457,8 @@
             "id": "flashlight",
             "label": "Flashlight beam",
             "penalty": 2,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 10,
             "fail_on": 11,
             "fail_pct": 8
@@ -369,6 +467,8 @@
             "id": "strong_beam",
             "label": "Strong beam or floodlight",
             "penalty": 4,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 8,
             "fail_on": 9,
             "fail_pct": 28
@@ -377,9 +477,21 @@
             "id": "fire_or_daylight",
             "label": "Open fire or daylight",
             "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
             "morale": 6,
-            "fail_on": 7,
-            "fail_pct": 58
+            "fail_on": 2,
+            "fail_pct": 100
+          },
+          {
+            "id": "lights_on",
+            "label": "Room lights switched on or full bright light",
+            "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
+            "morale": 6,
+            "fail_on": 2,
+            "fail_pct": 100
           }
         ]
       },
@@ -408,7 +520,7 @@
       "armor_name": "Protective Sport Gear",
       "text": "Riot police host in worn padding and helmet. Walker line; AC comes from the worn armor, so attacks need a d20 against AC 14.",
       "book_page": "bk 222, 76",
-      "behaviour": "Day: sheltering (vans, stairwells, gatehouses). Dusk: emerging. Strong beam or fire: morale check or it backs off or turns away; no damage. Pushes through when cornered.",
+      "behaviour": "Day: sheltering (vans, stairwells, gatehouses). Dusk: emerging. Bright light or fire: automatic failed morale check, it backs off; a flashlight forces a morale check only on its face; no damage. Pushes through when cornered.",
       "light_morale": {
         "draft": true,
         "tiers": [
@@ -416,6 +528,8 @@
             "id": "flashlight",
             "label": "Flashlight beam",
             "penalty": 2,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 10,
             "fail_on": 11,
             "fail_pct": 8
@@ -424,6 +538,8 @@
             "id": "strong_beam",
             "label": "Strong beam or floodlight",
             "penalty": 4,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 8,
             "fail_on": 9,
             "fail_pct": 28
@@ -432,9 +548,21 @@
             "id": "fire_or_daylight",
             "label": "Open fire or daylight",
             "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
             "morale": 6,
-            "fail_on": 7,
-            "fail_pct": 58
+            "fail_on": 2,
+            "fail_pct": 100
+          },
+          {
+            "id": "lights_on",
+            "label": "Room lights switched on or full bright light",
+            "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
+            "morale": 6,
+            "fail_on": 2,
+            "fail_pct": 100
           }
         ]
       },
@@ -463,7 +591,7 @@
       "armor_name": "Leathers or Animal Hides",
       "text": "Firefighter host in turnout gear. Walker line; AC 13 from the worn armor.",
       "book_page": "bk 222, 76",
-      "behaviour": "Day: sheltering (engine bay, station back rooms). Dusk: emerging. Strong beam or fire: morale check or it backs off or turns away; no damage. Pushes through when cornered.",
+      "behaviour": "Day: sheltering (engine bay, station back rooms). Dusk: emerging. Bright light or fire: automatic failed morale check, it backs off; a flashlight forces a morale check only on its face; no damage. Pushes through when cornered.",
       "light_morale": {
         "draft": true,
         "tiers": [
@@ -471,6 +599,8 @@
             "id": "flashlight",
             "label": "Flashlight beam",
             "penalty": 2,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 10,
             "fail_on": 11,
             "fail_pct": 8
@@ -479,6 +609,8 @@
             "id": "strong_beam",
             "label": "Strong beam or floodlight",
             "penalty": 4,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 8,
             "fail_on": 9,
             "fail_pct": 28
@@ -487,9 +619,21 @@
             "id": "fire_or_daylight",
             "label": "Open fire or daylight",
             "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
             "morale": 6,
-            "fail_on": 7,
-            "fail_pct": 58
+            "fail_on": 2,
+            "fail_pct": 100
+          },
+          {
+            "id": "lights_on",
+            "label": "Room lights switched on or full bright light",
+            "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
+            "morale": 6,
+            "fail_on": 2,
+            "fail_pct": 100
           }
         ]
       },
@@ -517,7 +661,7 @@
       "armor_name": "Military Body Armor",
       "text": "Soldier host near the cordon line. Walker line; AC 16 from the worn body armor (heavy: H note, irrelevant to a zombie).",
       "book_page": "bk 222, 76",
-      "behaviour": "Day: sheltering (tents, trucks, bunkers). Dusk: emerging. Strong beam or fire: morale check or it backs off or turns away; no damage. Pushes through when cornered.",
+      "behaviour": "Day: sheltering (tents, trucks, bunkers). Dusk: emerging. Bright light or fire: automatic failed morale check, it backs off; a flashlight forces a morale check only on its face; no damage. Pushes through when cornered.",
       "light_morale": {
         "draft": true,
         "tiers": [
@@ -525,6 +669,8 @@
             "id": "flashlight",
             "label": "Flashlight beam",
             "penalty": 2,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 10,
             "fail_on": 11,
             "fail_pct": 8
@@ -533,6 +679,8 @@
             "id": "strong_beam",
             "label": "Strong beam or floodlight",
             "penalty": 4,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 8,
             "fail_on": 9,
             "fail_pct": 28
@@ -541,9 +689,21 @@
             "id": "fire_or_daylight",
             "label": "Open fire or daylight",
             "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
             "morale": 6,
-            "fail_on": 7,
-            "fail_pct": 58
+            "fail_on": 2,
+            "fail_pct": 100
+          },
+          {
+            "id": "lights_on",
+            "label": "Room lights switched on or full bright light",
+            "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
+            "morale": 6,
+            "fail_on": 2,
+            "fail_pct": 100
           }
         ]
       },
@@ -572,7 +732,7 @@
       "armor_name": "Plate Carrier",
       "text": "Hospital security guard in a stab vest. Walker line; AC 14 from the worn vest. Added beyond the three kinds in the ruling because the hospital placement needs it.",
       "book_page": "bk 222, 76",
-      "behaviour": "Day: sheltering behind its post. Dusk: emerging. Strong beam or fire: morale check or it backs off or turns away; no damage. Pushes through when cornered.",
+      "behaviour": "Day: sheltering behind its post. Dusk: emerging. Bright light or fire: automatic failed morale check, it backs off; a flashlight forces a morale check only on its face; no damage. Pushes through when cornered.",
       "light_morale": {
         "draft": true,
         "tiers": [
@@ -580,6 +740,8 @@
             "id": "flashlight",
             "label": "Flashlight beam",
             "penalty": 2,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 10,
             "fail_on": 11,
             "fail_pct": 8
@@ -588,6 +750,8 @@
             "id": "strong_beam",
             "label": "Strong beam or floodlight",
             "penalty": 4,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 8,
             "fail_on": 9,
             "fail_pct": 28
@@ -596,9 +760,21 @@
             "id": "fire_or_daylight",
             "label": "Open fire or daylight",
             "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
             "morale": 6,
-            "fail_on": 7,
-            "fail_pct": 58
+            "fail_on": 2,
+            "fail_pct": 100
+          },
+          {
+            "id": "lights_on",
+            "label": "Room lights switched on or full bright light",
+            "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
+            "morale": 6,
+            "fail_on": 2,
+            "fail_pct": 100
           }
         ]
       },
@@ -635,7 +811,7 @@
       "armor_name": null,
       "text": "Book Shrieker line. Book p. 222: emits a blood-curdling scream whenever it spots prey, alerting any zombies within 100 meters; zombies that hear it double their normal movement for the rest of the scene. Limited threat personally.",
       "book_page": "bk 222",
-      "behaviour": "Day: sheltering. Dusk: emerging. Screams when it sees prey, light or not. Strong beam or fire: morale check or it backs off or turns away; no damage. Pushes through when cornered.",
+      "behaviour": "Day: sheltering. Dusk: emerging. Screams when it sees prey, light or not. Bright light or fire: automatic failed morale check, it backs off; a flashlight forces a morale check only on its face; no damage. Pushes through when cornered.",
       "light_morale": {
         "draft": true,
         "tiers": [
@@ -643,6 +819,8 @@
             "id": "flashlight",
             "label": "Flashlight beam",
             "penalty": 2,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 10,
             "fail_on": 11,
             "fail_pct": 8
@@ -651,6 +829,8 @@
             "id": "strong_beam",
             "label": "Strong beam or floodlight",
             "penalty": 4,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 8,
             "fail_on": 9,
             "fail_pct": 28
@@ -659,9 +839,21 @@
             "id": "fire_or_daylight",
             "label": "Open fire or daylight",
             "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
             "morale": 6,
-            "fail_on": 7,
-            "fail_pct": 58
+            "fail_on": 2,
+            "fail_pct": 100
+          },
+          {
+            "id": "lights_on",
+            "label": "Room lights switched on or full bright light",
+            "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
+            "morale": 6,
+            "fail_on": 2,
+            "fail_pct": 100
           }
         ]
       },
@@ -701,7 +893,7 @@
       "armor_name": null,
       "text": "Waterlogged, bloated host from the harbor. Book Spewer line: vomits toxic spittle as a ranged attack up to 30 m; some burst on death with an automatic attack on all within 5 m (p. 222). Waterfront only.",
       "book_page": "bk 222, 224",
-      "behaviour": "Day: sheltering in the water or a dark hold. Dusk: crawls ashore. Strong beam or fire: morale check or it backs off or turns away; no damage. Spits from range even while backing off.",
+      "behaviour": "Day: sheltering in the water or a dark hold. Dusk: crawls ashore. Bright light or fire: automatic failed morale check, it backs off; a flashlight forces a morale check only on its face; no damage. Spits from range even while backing off.",
       "light_morale": {
         "draft": true,
         "tiers": [
@@ -709,6 +901,8 @@
             "id": "flashlight",
             "label": "Flashlight beam",
             "penalty": 2,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 10,
             "fail_on": 11,
             "fail_pct": 8
@@ -717,6 +911,8 @@
             "id": "strong_beam",
             "label": "Strong beam or floodlight",
             "penalty": 4,
+            "auto_fail": false,
+            "needs_face": true,
             "morale": 8,
             "fail_on": 9,
             "fail_pct": 28
@@ -725,9 +921,21 @@
             "id": "fire_or_daylight",
             "label": "Open fire or daylight",
             "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
             "morale": 6,
-            "fail_on": 7,
-            "fail_pct": 58
+            "fail_on": 2,
+            "fail_pct": 100
+          },
+          {
+            "id": "lights_on",
+            "label": "Room lights switched on or full bright light",
+            "penalty": 6,
+            "auto_fail": true,
+            "needs_face": false,
+            "morale": 6,
+            "fail_on": 2,
+            "fail_pct": 100
           }
         ]
       },

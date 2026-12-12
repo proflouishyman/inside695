@@ -1,6 +1,6 @@
 {
   "schema": "inside695.gm.ward/1",
-  "generated_at": "2026-12-12T03:04:57+00:00",
+  "generated_at": "2026-12-12T03:33:59+00:00",
   "sites": [
     {
       "schema": "inside695.site.gm/1",
@@ -256,6 +256,11 @@
               "id": "bag_sarah_whitfield_phone",
               "player_text": "A phone in the bag lights with a message: \"Sarah, it's Tom at the desk. We don't have a story yet and I'm not asking you to chase one. Stay in. Day 5, 8:40 a.m.\"",
               "gm_note": "Sender: entry 1 of Sarah's important-people list. Invented message; no outbreak cause."
+            },
+            {
+              "id": "d_alex_phone_texts",
+              "player_text": "Alex's phone, plugged into a wall socket with his own charger, takes ten minutes to wake. Then it fills with messages that had been waiting, though the corner of the screen says No Service: (1) Thu 9/4, 6:12 a.m., Mom: 'Alex? The news says Baltimore is closed off. Please call me the second you see this.' (2) Thu 9/4, 9:30 a.m., Hopkins Alert: 'All Johns Hopkins campuses remain closed. Shelter in place until further notice. Do not travel.' (3) Thu 9/4, 2:05 p.m., Dad: 'Your mother has been calling every hour. Send one word.' (4) Thu 9/4, 8:40 p.m., Emergency Alert: 'Baltimore City: stay indoors. Avoid crowds and keep away from anyone who is ill. Follow official instructions. More information to follow.' (5) Fri 9/5, 7:15 a.m., Mom: 'Where are you? Are you still at the hospital? Please answer.' (6) Fri 9/5, 11:48 a.m., Jess: 'u ok?? campus is locked down and my building's water is out. where are you??' (7) Fri 9/5, 5:30 p.m., Hopkins Alert: 'Campus remains closed. Classes cancelled through Friday 9/12. Check the alert page for updates.' (8) Sat 9/6, 6:01 a.m., Dad: 'They are not letting anyone past the highway. We are trying other roads. Stay where you are.' (9) Sat 9/6, 9:14 p.m., Mom: 'I am leaving the ringer on all night. I love you.' Nothing after that. Replies will not send.",
+              "gm_note": "Round 19 pacing: the phone nudge. Alex's bag holds the charger (room D bag); the outlets work. Needs about ten minutes plugged in. Player-safe: family, school and city alerts only; no cause, no immunity, no enclave. 'Day 4-6' on the real calendar is Thu 9/4 to Sat 9/6. Replies fail (no service)."
             }
           ],
           "inventory": [
@@ -509,6 +514,11 @@
               "id": "g_closet_door",
               "player_text": "A plain door near the stair, taped shut across its lock, a card at eye level: 'DO NOT OPEN. 9/2 3:40 am. He is not himself. Sorry, Cal. R.O.' Beside it a key hook holds a green tag marked SUPPLY 4N and no key.",
               "gm_note": "The clues to the supply closet V: tape over the latch, a note signed R.O. (Renata Oyelaran RN, the smiling woman on the lanyard in E), the empty key hook, the moaning (and later the scratches inside). The key is on her lanyard in E (discoverable e_lanyard_key)."
+            },
+            {
+              "id": "g_janitor_closet",
+              "player_text": "A janitor's closet off the corridor: mop handles, a bucket, shelves of jugs and bottles. Bleach, an ammonia cleaner, a drain opener, a floor stripper and a gallon jug labelled BLEACH in marker with its label half peeled off.",
+              "gm_note": "The odd-chemicals closet (East Baltimore hospitals see crazy stuff). The jug marked BLEACH is really ammonia-based cleaner. Mixing bleach with ammonia or the drain opener in a closed space is the GM-set gas hazard in zone_hazards (G). It is a clever-player weapon (thrown or poured in a room, not at a dormant group)."
             }
           ],
           "inventory": [
@@ -529,10 +539,50 @@
               "qty": 1,
               "unit": "item",
               "provisional": true
+            },
+            {
+              "item": "ammonia glass cleaner (gallon jugs) (janitor's closet shelf; sealed)",
+              "qty": 2,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "drain opener (sulphuric acid based) (janitor's closet shelf; sealed)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "floor stripper concentrate (gallon jug) (janitor's closet shelf; sealed)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "gallon jug labelled BLEACH in marker, label half peeled (janitor's closet shelf; it is NOT bleach: it is ammonia-based cleaner)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "wall first-aid cabinet: burn dressings, bandages, a splint, instant cold packs (complete)",
+              "qty": 1,
+              "unit": "set",
+              "provisional": true
             }
           ],
-          "gm_notes": "Hub of the hospital: F, H, K, N and the supply closet V all open off it. The corridor is LIT and holds no group (the runner moved to I and the stairwell figure to J, Round 16 addendum 2); the taped door V is the intro encounter. The axe is the one real weapon in the building and is deliberately gated behind a noise-or-key choice. The stairwell leads to unmodelled floors; do not generate content there unless a manager decides to add zones.",
-          "hazards": [],
+          "gm_notes": "Hub of the hospital: F, H, K, N and the supply closet V all open off it. The corridor is LIT and holds no group (the shambler moved to I and the stairwell figure to J, Round 16 addendum 2); the taped door V is the intro encounter. The axe is the one real weapon in the building and is deliberately gated behind a noise-or-key choice. The stairwell leads to unmodelled floors; do not generate content there unless a manager decides to add zones. The janitor's closet holds odd chemicals (discoverable g_janitor_closet; hazard row: bleach plus ammonia gas). A wall first-aid cabinet hangs by the stair.",
+          "hazards": [
+            {
+              "kind": "environment",
+              "summary": "The janitor's closet shelves hold bleach, ammonia cleaner, drain opener and floor stripper, and one jug labelled BLEACH that is not. Bleach mixed with ammonia (or with the drain opener) in a closed space gives off a choking gas.",
+              "state": "none",
+              "counts": {},
+              "stat_ref": null,
+              "noise_trigger": null,
+              "avoidance": "Keep the products apart. If they are mixed in a closed room it is a GM-set hazard (house call, not a book rule): Physical save each round, a failure is 1d4 damage and loud coughing (Noticeable); fresh air ends it. Do not tell the players which jug is wrong."
+            }
+          ],
           "npcs": [],
           "exits": []
         },
@@ -576,9 +626,27 @@
               "qty": 2,
               "unit": "item",
               "provisional": true
+            },
+            {
+              "item": "crash cart (airway kit, IV start kits, empty drug trays) (upright, drawers shut)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "IV saline bags, 500 ml (sealed, in date)",
+              "qty": 8,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "wound-care supplies: dressings, closure strips, saline wash, tape (sealed)",
+              "qty": 1,
+              "unit": "set",
+              "provisional": true
             }
           ],
-          "gm_notes": "Safe room. A quiet early win that teaches the party the building has small caches, not a store.",
+          "gm_notes": "Safe room. A quiet early win that teaches the party the building has small caches, not a store. First-aid stock (see the zone's items).",
           "hazards": [],
           "npcs": [],
           "exits": []
@@ -612,7 +680,7 @@
             {
               "id": "i_taped_door",
               "player_text": "A patient-room door midway along the wall, taped shut round all four edges, a chair jammed under the handle and a card on it reading DO NOT OPEN. Something inside bumps against it, slow and heavy, every few seconds.",
-              "gm_note": "The runner zg_poi_001_G_2 is behind this door. Clear warning, no roll. Opening or shifting the chair releases it; the door is the same one the GM notes call the chair jam."
+              "gm_note": "The shambler zg_poi_001_G_2 is behind this door. Clear warning, no roll. Opening the door or shifting the chair releases it; noise alone does not (it only thumps harder). It is dark-bound: a lit room makes it fail morale automatically."
             }
           ],
           "inventory": [
@@ -633,9 +701,15 @@
               "qty": 1,
               "unit": "item",
               "provisional": true
+            },
+            {
+              "item": "wound-care trolley: dressings, tape, saline flush, gloves (complete)",
+              "qty": 1,
+              "unit": "set",
+              "provisional": true
             }
           ],
-          "gm_notes": "The far beds hold the staff-and-patient casualties of Days 2-3 who were never moved. Optional zone: the supplies are all near the door.",
+          "gm_notes": "The far beds hold the staff-and-patient casualties of Days 2-3 who were never moved. Optional zone: the supplies are all near the door. First-aid stock (see the zone's items).",
           "hazards": [],
           "npcs": [],
           "exits": []
@@ -711,7 +785,7 @@
               "provisional": true
             }
           ],
-          "gm_notes": "Safe if the stall is left alone. The lunch bags are the first place the party can see that food rotted in two weeks: perishables are gone, sealed items survive.",
+          "gm_notes": "Safe if the stall is left alone. The lunch bags are the first place the party can see that food rotted in two weeks: perishables are gone, sealed items survive. Switching the lights on (the power is on) makes this room BRIGHT: for the dark-bound zombies here that is an AUTOMATIC failed morale check, no roll. They withdraw and any victim they hold is released. Zones: J, W, X, Y, Z, AA, S, L (V stays dark: its tube is dead). From about 19:15 on Day 14 (dusk) this dormant group gets restless: narrate thumping and shuffling behind the door, SOUND ONLY, no roll and no attack. It is a warning. Whether a group actually rises is still decided only by the night self-rise rule of `zombies.py turn --phase`.",
           "hazards": [
             {
               "kind": "zombies",
@@ -784,9 +858,15 @@
               "qty": 1,
               "unit": "item",
               "provisional": true
+            },
+            {
+              "item": "kitchen first-aid box: burn gel, plasters, eyewash (wall-mounted)",
+              "qty": 1,
+              "unit": "set",
+              "provisional": true
             }
           ],
-          "gm_notes": "Safe room, a modest reward on the way to the larger kitchen stock. Noise in the cafeteria carries to L but not beyond.",
+          "gm_notes": "Safe room, a modest reward on the way to the larger kitchen stock. Noise in the cafeteria carries to L but not beyond. First-aid stock (see the zone's items).",
           "hazards": [],
           "npcs": [],
           "exits": []
@@ -850,7 +930,7 @@
               "provisional": true
             }
           ],
-          "gm_notes": "Largest single stock in the hospital (14 of about 58 food). Intended dilemma: fetch the key from P (through K, G, no route needs ED) or force the lock and risk O and U.",
+          "gm_notes": "Largest single stock in the hospital (14 of about 58 food). Intended dilemma: fetch the key from P (through K, G, no route needs ED) or force the lock and risk O and U. Switching the lights on (the power is on) makes this room BRIGHT: for the dark-bound zombies here that is an AUTOMATIC failed morale check, no roll. They withdraw and any victim they hold is released. Zones: J, W, X, Y, Z, AA, S, L (V stays dark: its tube is dead).",
           "hazards": [
             {
               "kind": "zombies",
@@ -1024,6 +1104,11 @@
               "id": "o_drag_marks",
               "player_text": "Drag marks and many bare footprints in the dust cross the floor from the chairs to one steel door; the bolt on its hall side is drawn back and a SEALED - DO NOT OPEN sign hangs on it.",
               "gm_note": "Trace for the holding room Y behind the door: the ED concentration walked or was pushed in there when the lights came on. Clear warning, no roll."
+            },
+            {
+              "id": "o_guard_body",
+              "player_text": "Against the wall by the glass doors a security officer lies still, long past help, a baton and a walkie-talkie on his belt and a first-aid pouch at his hip.",
+              "gm_note": "A dead guard (not a zombie). Baton, flat walkie-talkie, first-aid pouch. Physical evidence only."
             }
           ],
           "inventory": [
@@ -1038,9 +1123,51 @@
               "qty": 2,
               "unit": "item",
               "provisional": true
+            },
+            {
+              "item": "security baton on the dead guard's belt (serviceable)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "walkie-talkie on the dead guard's belt (battery flat; works again in the rack in P)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "first-aid pouch on the dead guard's belt: dressings, gloves, tourniquet (sealed)",
+              "qty": 1,
+              "unit": "set",
+              "provisional": true
+            },
+            {
+              "item": "SAM splints (padded, sealed)",
+              "qty": 4,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "IV saline bags, 1 litre (sealed; spilled across the floor)",
+              "qty": 6,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "trauma dressings and hemostatic gauze (sealed)",
+              "qty": 8,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "crash cart (airway kit intact; the defibrillator is flat) (tipped on its side)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
             }
           ],
-          "gm_notes": "GM ONLY: Group B aftermath. The first incidents of Day 2 happened here. Players see only the wreckage. Nothing of supply value; the zone exists for evidence and as the hospital's obvious danger. An extreme scene event here must be telegraphed before combat.",
+          "gm_notes": "GM ONLY: Group B aftermath. The first incidents of Day 2 happened here. Players see only the wreckage. Nothing of supply value; the zone exists for evidence and as the hospital's obvious danger. An extreme scene event here must be telegraphed before combat. A dead security guard lies by the glass doors (baton, flat walkie-talkie, first-aid pouch); he is not a zombie. Crash cart and splints are here.",
           "hazards": [],
           "npcs": [],
           "exits": []
@@ -1070,11 +1197,26 @@
               "id": "p_monitor",
               "player_text": "One monitor is frozen on the main lobby: the entrance doors chained from the inside, and a pale smear across the glass.",
               "gm_note": "Telegraph for U and the street. Do not state what caused the smear."
+            },
+            {
+              "id": "p_guard_body",
+              "player_text": "A security officer sits slumped in the desk chair, quite still and long past help, a baton and a walkie-talkie on his belt and a ring of keys beside them.",
+              "gm_note": "A dead guard (not a zombie: he simply died in the chair and stayed down). On his belt: baton, flat walkie-talkie, and the small brass-tagged gun safe key. Physical evidence only; do not say how he died."
+            },
+            {
+              "id": "p_gun_safe",
+              "player_text": "A grey steel gun safe bolted low on the wall behind the desk, its keyhole at eye level when you kneel.",
+              "gm_note": "Holds 2 9 mm pistols (each loaded + 1 spare magazine), 1 pump shotgun and 3 boxes of ammunition. Key: on the guard's belt (quiet). Forcing: Exert difficulty 12 with a prying tool, one attempt per ten-minute turn, each Loud in P; no group is in earshot of P. Every shot is Extreme noise."
+            },
+            {
+              "id": "p_charging_rack",
+              "player_text": "A six-slot charging rack on the wall shelf: walkie-talkies in each slot, small green lights lit.",
+              "gm_note": "The power is on and the rack works. Six working walkie-talkies, short range; the party can split and keep contact. The flat one from the guard works again if put in a slot."
             }
           ],
           "inventory": [
             {
-              "item": "security baton (in a desk drawer; serviceable)",
+              "item": "security baton and key ring on the dead guard's belt (serviceable; the ring carries the small brass-tagged gun safe key)",
               "qty": 1,
               "unit": "item",
               "provisional": true
@@ -1086,8 +1228,8 @@
               "provisional": true
             },
             {
-              "item": "two-way radios (batteries dead; charger dark)",
-              "qty": 3,
+              "item": "walkie-talkies in a six-slot charging rack (working and fully charged; the rack's green lights are on (power is on); short range, a few hundred metres inside the building)",
+              "qty": 6,
               "unit": "item",
               "provisional": true
             },
@@ -1120,9 +1262,39 @@
               "qty": 6,
               "unit": "item",
               "provisional": true
+            },
+            {
+              "item": "walkie-talkie on the dead guard's belt (battery flat; works again in the rack)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "9 mm pistols (AWN light pistol: 1d6, range 10/80, Dex, Enc 1; a shot is Extreme noise) (in the gun safe; each loaded with a 15-round magazine plus one spare 15-round magazine)",
+              "qty": 2,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "pump shotgun (AWN shotgun: 3d4, range 10/30, Enc 2; a shot is Extreme noise) (in the gun safe; 5 shells in the tube)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "ammunition boxes: two boxes of 50 9 mm rounds and one box of 25 12-gauge shells (in the gun safe; sealed)",
+              "qty": 3,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "first-aid kit with a trauma pack (security office wall box) (complete)",
+              "qty": 1,
+              "unit": "set",
+              "provisional": true
             }
           ],
-          "gm_notes": "The key room. Opening it should feel like finding the 'plan' that ties L, N and G together. Invented location.",
+          "gm_notes": "The key room. Opening it should feel like finding the 'plan' that ties L, N and G together. Invented location. The room holds a dead guard in the chair (baton, flat walkie-talkie, the gun safe key on his belt), a working charging rack of walkie-talkies (power is on) and a gun safe (2 9 mm pistols each loaded plus a spare magazine, 1 pump shotgun, 3 boxes of ammunition; forcing it is Exert 12, one try per ten-minute turn, Loud each try). Shots are Extreme noise. First-aid kit on the wall.",
           "hazards": [
             {
               "kind": "environment",
@@ -1140,7 +1312,7 @@
         {
           "id": "Q",
           "name": "Bunting Chapel and family room",
-          "scene_feature": "A quiet room off the chapel of mismatched armchairs, a small altar rail and an electric candle, a window onto a garden with a dry fountain. The door is locked from inside; a voice asks 'Who is it?'",
+          "scene_feature": "A quiet room off the chapel of mismatched armchairs, a small altar rail and an electric candle, a window onto a garden with a dry fountain. The door stands closed but not locked, a laminated sign on it asking visitors to knock. Nobody answers.",
           "layout": {
             "x": 660,
             "y": 775,
@@ -1149,11 +1321,6 @@
           },
           "discoverables": [
             {
-              "id": "q_voice",
-              "player_text": "From behind the locked door, a woman's voice: 'I can hear you. Are you staff? Are you sick? Say something I would know.'",
-              "gm_note": "First contact with Gloria Tennant (see npcs). She opens for a calm, non-threatening answer or a reference to the hospital."
-            },
-            {
               "id": "q_guest_book",
               "player_text": "A guest book of names and short prayers, 'praying for my mother', 'for Danny', dated into the second week.",
               "gm_note": "Ordinary-world human texture."
@@ -1161,39 +1328,41 @@
             {
               "id": "q_pantry",
               "player_text": "A small pantry in the family room: instant coffee, granola bars and bottled water in tidy rows, each shelf labeled 'ask first'.",
-              "gm_note": "Gloria's stash: 5 ration-days, 6 potable person-days. She shares if asked and if her fear is respected."
+              "gm_note": "The stash left on the shelves: 5 ration-days, 6 potable person-days. Free to take; nobody is here to mind."
+            },
+            {
+              "id": "q_map",
+              "player_text": "A hand-drawn map of the building's service routes on the back of a duty roster: the plant room, the kitchen passage and the loading dock, where an arrow points to a side door and the words 'push bar - quiet - NOT the roll door'. The garage bridge is marked with a small bird.",
+              "gm_note": "Replaces what she would have said aloud. Confirms that the person-sized push-bar door in S is the quiet way out and that T is reached through Q. It does not show the pharmacy stock room; nothing in the notes claims it is full."
+            },
+            {
+              "id": "q_dates",
+              "player_text": "A sheet of dates in a small tidy hand. Tue 9/2: 'ED full by noon, told to stay in Housekeeping.' Wed 9/3: 'Crowd at the lobby doors, hundreds, just standing. Doors chained.' Thu 9/4: 'Locked the kitchen dry store so nobody fights over it. Key to Security.' Fri 9/5: 'No answer on any floor.' Sat 9/6: 'The banging in the ED has stopped.' Sat 9/13: 'Going to the dock at first light. Leaving this for whoever comes.'",
+              "gm_note": "What she saw, as dated notes. Physical evidence only: no cause. Her last entry (Sat 9/13, the day before Day 14) says she left by the dock; whether she got out is not decided. The dry store key is on the pegboard in P, as the note says."
+            },
+            {
+              "id": "q_letter",
+              "player_text": "An unsent letter in an envelope marked 'Lorraine - Dundalk': 'Lorrie, I am still at the hospital and I am all right. I will walk to you if I can: the house behind St. Rita's, the green door. If you read this, leave the porch light on.' It is unsigned beyond 'G.'",
+              "gm_note": "Keeps the Dundalk hook: a sister waiting (or not) in Dundalk (poi_056). No person here; the letter is the whole of it."
             }
           ],
           "inventory": [
             {
-              "item": "granola bars, instant coffee and crackers (sealed; the survivor's own stash)",
+              "item": "granola bars, instant coffee and crackers (sealed; left on the pantry shelf)",
               "qty": 5,
               "unit": "ration-day",
               "provisional": true
             },
             {
-              "item": "bottled water (sealed; the survivor's own stash)",
+              "item": "bottled water (sealed; left on the pantry shelf)",
               "qty": 6,
               "unit": "potable person-day",
               "provisional": true
             }
           ],
-          "gm_notes": "Survivor zone. The stash is hers to give, not to loot: stealing it ends cooperation and costs the party her knowledge. She is one person from the dispersed living population; mark her in the population ledger when persisted (not done by import-zones). Route: the garage bridge (T) is reachable only through this room, which opens only by her trust or by forcing the door.",
+          "gm_notes": "Nobody is alive here (no one is alive in the hospital). Someone lived in this room until about Day 13; she is gone and her fate is not decided: do not resolve it. The door is closed but unlocked. The stash (5 ration-days, 6 potable person-days) is free to take. Her notes are three discoverables: a hand-drawn map of the building's service routes (the person-sized push-bar door in S is marked), a dated list of what she saw (the crowd at the lobby doors), and an unsent letter to her sister Lorraine in Dundalk, which keeps the Dundalk hook. Route: the garage bridge (T) is reachable only through this room, whose door is simply closed.",
           "hazards": [],
-          "npcs": [
-            {
-              "id": "gloria_tennant",
-              "name": "Gloria Tennant",
-              "age": 52,
-              "job": "Environmental services (housekeeping) supervisor, 24 years at the hospital",
-              "want": "To reach her sister Lorraine in Dundalk, alive, and not to be alone when the lights go out.",
-              "fear": "The crowd she saw gathering at the main lobby doors, and the dark of the plant room stairs.",
-              "true_fact": "On the second Thursday she locked the kitchen dry store herself to stop the stock being fought over; the key is on the security pegboard.",
-              "mistaken_belief": "That the outpatient pharmacy's main stock room is still full and locked, because 'nobody had a key to it'. It was emptied.",
-              "reason_to_cooperate": "She knows every service route in the building and the way to the dock's person-sized push-bar door, and she wants company for the trip to the street.",
-              "gm_notes": "Frightened, practical, kind. Uses lightweight NPC stats if needed (no combat training). Speaks to the party in what she knows firsthand; she has no idea what happened beyond the ward doors."
-            }
-          ],
+          "npcs": [],
           "exits": []
         },
         {
@@ -1295,6 +1464,11 @@
               "id": "s_van",
               "player_text": "A delivery van with its driver's door open and the keys gone. Dust has settled on the dashboard.",
               "gm_note": "Flavor; the van does not run (no keys, fuel unknown)."
+            },
+            {
+              "id": "s_axe_case",
+              "player_text": "Beside the push-bar door a red case on the wall holds a fire axe behind glass.",
+              "gm_note": "Fire axe in a case by the dock door. The axe-case key on the pegboard in P opens every case; breaking the glass is noisy and the figures by the van are in earshot."
             }
           ],
           "inventory": [
@@ -1321,9 +1495,21 @@
               "qty": 1,
               "unit": "item",
               "provisional": true
+            },
+            {
+              "item": "fire axe in a wall case by the person-sized door (glass intact; the axe-case key on the pegboard in P opens every case; breaking the glass is noisy)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
+            },
+            {
+              "item": "dock first-aid box: dressings, splint, eyewash (wall-mounted)",
+              "qty": 1,
+              "unit": "set",
+              "provisional": true
             }
           ],
-          "gm_notes": "Exit 1. The street beyond is quiet and not modelled here. Leaving is a choice with consequences: set the city-map step (docs/tools/hospital.md).",
+          "gm_notes": "Exit 1. The street beyond is quiet and not modelled here. Leaving is a choice with consequences: set the city-map step (docs/tools/hospital.md). A fire-axe case hangs by the person-sized door (s_axe_case). Switching the lights on (the power is on) makes this room BRIGHT: for the dark-bound zombies here that is an AUTOMATIC failed morale check, no roll. They withdraw and any victim they hold is released. Zones: J, W, X, Y, Z, AA, S, L (V stays dark: its tube is dead). From about 19:15 on Day 14 (dusk) this dormant group gets restless: narrate thumping and shuffling behind the door, SOUND ONLY, no roll and no attack. It is a warning. Whether a group actually rises is still decided only by the night self-rise rule of `zombies.py turn --phase`.",
           "hazards": [
             {
               "kind": "zombies",
@@ -1370,6 +1556,11 @@
               "id": "t_far_door",
               "player_text": "The far door into the parking structure is visible and closed. In the empty vestibule beside it a grey maintenance door stands ajar on black, with drag marks and a dropped vest before it.",
               "gm_note": "Telegraphed. Exit 2: the far door opens quietly by its push bar (Sneak check if uncertain) or loudly; no key is modelled. The two figures (zg_poi_001_T_1) are in the cupboard Z behind the maintenance door. T is reached only through Q."
+            },
+            {
+              "id": "t_axe_case",
+              "player_text": "Beside the fire door at the bridge's far end a red case on the wall holds a fire axe behind glass.",
+              "gm_note": "Fire axe in a case by the fire door. The axe-case key on the pegboard in P opens every case; breaking the glass is Noticeable noise and the glass bridge is visible from the street."
             }
           ],
           "inventory": [
@@ -1384,9 +1575,15 @@
               "qty": 1,
               "unit": "item",
               "provisional": true
+            },
+            {
+              "item": "fire axe in a wall case on the bridge by the fire door (glass intact; the axe-case key on the pegboard in P opens every case; breaking the glass is noisy)",
+              "qty": 1,
+              "unit": "item",
+              "provisional": true
             }
           ],
-          "gm_notes": "Exit 2. A glass bridge means the party is visible from the street; keep the crossing quiet. Do not describe the world beyond line of sight. Route: reachable only through Q (locked from inside; opened by Gloria's trust or forced). The garage door needs no key.",
+          "gm_notes": "Exit 2. A glass bridge means the party is visible from the street; keep the crossing quiet. Do not describe the world beyond line of sight. Route: reachable only through Q (a closed, unlocked door). The garage door needs no key. A fire-axe case hangs on the bridge by the fire door (t_axe_case).",
           "hazards": [],
           "npcs": [],
           "exits": [
@@ -1489,7 +1686,7 @@
               "provisional": true
             }
           ],
-          "gm_notes": "INTRO ENCOUNTER (Round 16 addendum 2). Calvin Tubman, 41, patient transport (badge CALVIN TUBMAN), was bitten in the emergency department on Day 2. His colleague Renata Oyelaran RN (the smiling woman on the lanyard in E) locked him in here at 3:40 am on 9/2, taped the latch, left her note and did not come back. He is the PCs' FIRST zombie (group zg_poi_001_F_1, moved here from the Phipps stair). Dormant: faint moaning through the door and a slow bump at its base now and then; he is not rolled for noise. He wakes when the door is opened or forced (GM: zombies.py wake zg_poi_001_F_1): WALKER stats for his first round awake (grab first, 1d8, no AC), then a full Sprinter (AC 15, 1d10, Latch On). He will not come out into the light: the closet is dark (the ceiling tube is dead and cannot be lit) and the corridor G is lit. In combat keep him at the threshold (never `advance` him past the doorway); a PC who steps back into the corridor is out of his reach. Anyone may slam the door: a Main Action, Str mod + Exert (untrained -1) + 2d6 against 2d6 + his Skill, the PC wins ties; he does not open doors. Nothing else is in earshot of G, so even forcing the lock (Loud) wakes nothing else. The shelves (dressings, shears, gloves, linen) are the reward. ROUND 19 (Louis): Calvin always plays the scare. Whenever the door opens, narrate him lurching to the light line and stopping there, whatever the initiative result; the dice decide only whether someone is grabbed (a PC in the doorway or reaching in). A PC who stays back in the lit corridor is never grabbed.",
+          "gm_notes": "INTRO ENCOUNTER (Round 16 addendum 2). Calvin Tubman, 41, patient transport (badge CALVIN TUBMAN), was bitten in the emergency department on Day 2. His colleague Renata Oyelaran RN (the smiling woman on the lanyard in E) locked him in here at 3:40 am on 9/2, taped the latch, left her note and did not come back. He is the PCs' FIRST zombie (group zg_poi_001_F_1, moved here from the Phipps stair). Dormant: faint moaning through the door and a slow bump at its base now and then; he is not rolled for noise. He wakes when the door is opened or forced (GM: zombies.py wake zg_poi_001_F_1): WALKER stats for his first round awake (grab first, 1d8, no AC), then a full Sprinter (AC 15, 1d10, Latch On). He will not come out into the light: the closet is dark (the ceiling tube is dead and cannot be lit) and the corridor G is lit. In combat keep him at the threshold (never `advance` him past the doorway); a PC who steps back into the corridor is out of his reach. Anyone may slam the door: a Main Action, Str mod + Exert (untrained -1) + 2d6 against 2d6 + his Skill, the PC wins ties; he does not open doors. Nothing else is in earshot of G, so even forcing the lock (Loud) wakes nothing else. The shelves (dressings, shears, gloves, linen) are the reward. ROUND 19 (Louis): Calvin always plays the scare. Whenever the door opens, narrate him lurching to the light line and stopping there, whatever the initiative result; the dice decide only whether someone is grabbed (a PC in the doorway or reaching in). A PC who stays back in the lit corridor is never grabbed. From about 19:15 on Day 14 (dusk) this dormant group gets restless: narrate thumping and shuffling behind the door, SOUND ONLY, no roll and no attack. It is a warning. Whether a group actually rises is still decided only by the night self-rise rule of `zombies.py turn --phase`.",
           "hazards": [
             {
               "kind": "environment",
@@ -1551,7 +1748,7 @@
               "provisional": true
             }
           ],
-          "gm_notes": "Round 16 addendum 5: the ward is lit on Day 14, so the five patients (zg_poi_001_I_1) and the visitor, the Caller (zg_poi_001_I_2), moved out of the lit ward into this dark, enclosed sluice room. The runner zg_poi_001_G_2 stays in I (runners are exempt from the light canon). Invented interior: no real-place claim.",
+          "gm_notes": "Round 16 addendum 5: the ward is lit on Day 14, so the five patients (zg_poi_001_I_1) and the visitor, the Caller (zg_poi_001_I_2), moved out of the lit ward into this dark, enclosed sluice room. The shambler zg_poi_001_G_2 stays in I (a dark-bound shambler shut behind a taped door). Invented interior: no real-place claim. Switching the lights on (the power is on) makes this room BRIGHT: for the dark-bound zombies here that is an AUTOMATIC failed morale check, no roll. They withdraw and any victim they hold is released. Zones: J, W, X, Y, Z, AA, S, L (V stays dark: its tube is dead). From about 19:15 on Day 14 (dusk) this dormant group gets restless: narrate thumping and shuffling behind the door, SOUND ONLY, no roll and no attack. It is a warning. Whether a group actually rises is still decided only by the night self-rise rule of `zombies.py turn --phase`.",
           "hazards": [
             {
               "kind": "environment",
@@ -1595,7 +1792,7 @@
             {
               "id": "x_guard_kit",
               "player_text": "Looking over the still figure from the doorway: a holstered pistol on the belt, a slim torch with a charging port clipped beside it, and a cable with a small wall block poking from a vest pocket.",
-              "gm_note": "Round 19: the guard's body carries a Heavy Pistol (5 rounds), a USB-rechargeable flashlight and a USB-C charger. Taking them means getting within reach of the dormant guard zg_poi_001_M_1, at the back of the room. A shot is Extreme noise."
+              "gm_note": "Round 19: the guard's body carries a 9 mm pistol (loaded, one spare magazine), a USB-rechargeable flashlight and a USB-C charger. Taking them means getting within reach of the dormant guard zg_poi_001_M_1, at the back of the room. A shot is Extreme noise."
             }
           ],
           "inventory": [
@@ -1612,7 +1809,7 @@
               "provisional": true
             },
             {
-              "item": "Heavy Pistol from the guard's belt (AWN: 1d8, range 10/100, Dex, Enc 1, trauma die 1d6 x3; a shot is Extreme noise) (5 rounds in an 8-round magazine)",
+              "item": "9 mm pistol from the guard's belt (AWN light pistol: 1d6, range 10/80, Dex, Enc 1; a shot is Extreme noise) (loaded with a 15-round magazine; one spare 15-round magazine in the vest pouch)",
               "qty": 1,
               "unit": "item",
               "provisional": true
@@ -1630,7 +1827,7 @@
               "provisional": true
             }
           ],
-          "gm_notes": "Round 16 addendum 5: the arcade is lit on Day 14, so the security guard (zg_poi_001_M_1, armored profile) moved from behind the grille into this dark, enclosed stockroom. Invented interior: no real-place claim. Round 19: the guard's body (badge D. KEMP) carries a Heavy Pistol with 5 rounds in an 8-round magazine, a USB-rechargeable flashlight (about half charged) and a USB-C charger (discoverable x_guard_kit; items in X). They are on the body at the back of the dark room: a PC must get within his reach to take them. Round 19: a gunshot is EXTREME noise. Run `zombies.py disturb poi_001 <room of the shot> extreme` (1-5 on d6 for every group in earshot); a group in the same room wakes outright, so a shot in X wakes the guard.",
+          "gm_notes": "Round 16 addendum 5: the arcade is lit on Day 14, so the security guard (zg_poi_001_M_1, armored profile) moved from behind the grille into this dark, enclosed stockroom. Invented interior: no real-place claim. Round 19: the guard's body (badge D. KEMP) carries a 9 mm pistol (AWN light pistol: 1d6, range 10/80) with a loaded 15-round magazine and one spare magazine, a USB-rechargeable flashlight (about half charged) and a USB-C charger (discoverable x_guard_kit; items in X). They are on the body at the back of the dark room: a PC must get within his reach to take them. Round 19: a gunshot is EXTREME noise. Run `zombies.py disturb poi_001 <room of the shot> extreme` (1-5 on d6 for every group in earshot); a group in the same room wakes outright, so a shot in X wakes the guard. Switching the lights on (the power is on) makes this room BRIGHT: for the dark-bound zombies here that is an AUTOMATIC failed morale check, no roll. They withdraw and any victim they hold is released. Zones: J, W, X, Y, Z, AA, S, L (V stays dark: its tube is dead). From about 19:15 on Day 14 (dusk) this dormant group gets restless: narrate thumping and shuffling behind the door, SOUND ONLY, no roll and no attack. It is a warning. Whether a group actually rises is still decided only by the night self-rise rule of `zombies.py turn --phase`.",
           "hazards": [
             {
               "kind": "environment",
@@ -1673,7 +1870,7 @@
             }
           ],
           "inventory": [],
-          "gm_notes": "Round 16 addendum 5: the ED is lit on Day 14, so the concentration (zg_poi_001_O_1, 14 dormant), the two active shamblers (O_2) and the armored officer (O_3) moved off the lit triage hall into this dark, windowless room behind the sealed steel door. Invented interior: no real-place claim.",
+          "gm_notes": "Round 16 addendum 5: the ED is lit on Day 14, so the concentration (zg_poi_001_O_1, 14 dormant), the two active shamblers (O_2) and the armored officer (O_3) moved off the lit triage hall into this dark, windowless room behind the sealed steel door. Invented interior: no real-place claim. Switching the lights on (the power is on) makes this room BRIGHT: for the dark-bound zombies here that is an AUTOMATIC failed morale check, no roll. They withdraw and any victim they hold is released. Zones: J, W, X, Y, Z, AA, S, L (V stays dark: its tube is dead). From about 19:15 on Day 14 (dusk) this dormant group gets restless: narrate thumping and shuffling behind the door, SOUND ONLY, no roll and no attack. It is a warning. Whether a group actually rises is still decided only by the night self-rise rule of `zombies.py turn --phase`.",
           "hazards": [
             {
               "kind": "environment",
@@ -1729,7 +1926,7 @@
               "provisional": true
             }
           ],
-          "gm_notes": "Round 16 addendum 5: the bridge is lit on Day 14, so the two garage workers (zg_poi_001_T_1) moved from the garage vestibule into this dark, enclosed maintenance cupboard. Invented interior: no real-place claim.",
+          "gm_notes": "Round 16 addendum 5: the bridge is lit on Day 14, so the two garage workers (zg_poi_001_T_1) moved from the garage vestibule into this dark, enclosed maintenance cupboard. Invented interior: no real-place claim. Switching the lights on (the power is on) makes this room BRIGHT: for the dark-bound zombies here that is an AUTOMATIC failed morale check, no roll. They withdraw and any victim they hold is released. Zones: J, W, X, Y, Z, AA, S, L (V stays dark: its tube is dead). From about 19:15 on Day 14 (dusk) this dormant group gets restless: narrate thumping and shuffling behind the door, SOUND ONLY, no roll and no attack. It is a warning. Whether a group actually rises is still decided only by the night self-rise rule of `zombies.py turn --phase`.",
           "hazards": [
             {
               "kind": "environment",
@@ -1779,7 +1976,7 @@
               "provisional": true
             }
           ],
-          "gm_notes": "Round 16 addendum 5: the rotunda is lit on Day 14, so the six figures (zg_poi_001_U_1) moved from beside the chained doors into this dark, enclosed storeroom behind the information desk. Invented interior: no real-place claim.",
+          "gm_notes": "Round 16 addendum 5: the rotunda is lit on Day 14, so the six figures (zg_poi_001_U_1) moved from beside the chained doors into this dark, enclosed storeroom behind the information desk. Invented interior: no real-place claim. Switching the lights on (the power is on) makes this room BRIGHT: for the dark-bound zombies here that is an AUTOMATIC failed morale check, no roll. They withdraw and any victim they hold is released. Zones: J, W, X, Y, Z, AA, S, L (V stays dark: its tube is dead). From about 19:15 on Day 14 (dusk) this dormant group gets restless: narrate thumping and shuffling behind the door, SOUND ONLY, no roll and no attack. It is a warning. Whether a group actually rises is still decided only by the night self-rise rule of `zombies.py turn --phase`.",
           "hazards": [
             {
               "kind": "environment",

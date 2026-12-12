@@ -6,6 +6,7 @@
      nativeLight(zone, phase) -> "lit"|"dim"|"dark";  outdoorLight(phase, streetLamps) -> "lit"|"lamplit"|"dim"|"dark"
      effectiveLight(zone, phase, cellState, lights) -> "lit"|"lamplit"|"dim"|"dark"   cellState: {power, street_lamps}; lights: "on"|"off"
      streetWeight(kind, phase, cfg, streetLamps) (streetLamps optional: lit|partial|dark, changes non-runner weight at night only)
+     lightMoraleOutcome(kind, autoFail, needsFace, onFace) -> "none"|"roll"|"auto_fail" (runners: always none); doorHold(kind) -> {holds,...} (runners hold 1d4 rounds)
      riseChance(kind, light, phase, cfg), streetWeight(kind, phase, cfg), activity(kind, light, phase, home, cfg)
    Every bad input throws (loud failure). */
 (function (root, factory) {
@@ -123,7 +124,21 @@
     return { state: state, rise_per_turn: home === "dormant" ? riseChance(kind, light, phase, cfg) : 0, street_weight: sw,
              violation: viol, morale_check: true, note: note };
   }
-  return { PHASES: PHASES, TIERS: TIERS, KINDS: KINDS, DEFAULTS: DEFAULTS, sunPhase: sunPhase, classifyZone: classifyZone, SITE_LIGHTS_DEFAULT: SITE_LIGHTS_DEFAULT,
+  function lightMoraleOutcome(kind, autoFail, needsFace, onFace) {
+    need(KINDS.indexOf(kind) >= 0, "unknown kind " + kind);
+    [autoFail, needsFace, onFace].forEach(function (v) { need(typeof v === "boolean", "light morale flags must be booleans, got " + v); });
+    if (RUNNERS.indexOf(kind) >= 0) return "none";
+    if (autoFail) return "auto_fail";
+    if (needsFace && !onFace) return "none";
+    return "roll";
+  }
+  // Round 19 item 8: only runners are covered by the ruling; every other kind returns {holds: false} meaning "not covered".
+  function doorHold(kind) {
+    need(KINDS.indexOf(kind) >= 0, "unknown kind " + kind);
+    if (RUNNERS.indexOf(kind) >= 0) return { holds: true, rounds_dice: "1d4", noise: "loud", brace: "Exert contest each round" };
+    return { holds: false };
+  }
+  return { lightMoraleOutcome: lightMoraleOutcome, doorHold: doorHold, PHASES: PHASES, TIERS: TIERS, KINDS: KINDS, DEFAULTS: DEFAULTS, sunPhase: sunPhase, classifyZone: classifyZone, SITE_LIGHTS_DEFAULT: SITE_LIGHTS_DEFAULT,
            effectiveLight: effectiveLight, nativeLight: nativeLight, outdoorLight: outdoorLight, defaultLightsBasis: defaultLightsBasis,
            NATIVE: NATIVE, LIGHTS: LIGHTS, POWER: POWER, LAMPS: LAMPS, riseChance: riseChance, streetWeight: streetWeight, activity: activity };
 });

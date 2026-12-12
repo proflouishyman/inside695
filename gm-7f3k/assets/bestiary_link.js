@@ -37,8 +37,10 @@ var BestiaryLink = (function () {
     var lm = p && p.light_morale;
     if (!lm || !Array.isArray(lm.tiers) || !lm.tiers.length) throw new Error("bestiary: no light_morale for " + (p && p.id));
     var pre = lm.runner_exempt ? "Runners ignore light: NO morale check, not shade-bound (Round 17). Only a woken dormant Sprinter, which stays dark-bound, checks. " : "";
-    return pre + (lm.draft ? "DRAFT numbers. " : "") + "Morale check at a penalty (2d6, fails above Morale minus penalty): " + lm.tiers.map(function (t) {
-      return t.label.toLowerCase() + " -" + t.penalty + " (morale " + t.morale + ", " + (t.fail_on === null ? "never fails" : "fails on " + t.fail_on + "+, " + t.fail_pct + "%") + ")";
+    return pre + (lm.draft ? "DRAFT numbers. " : "") + "Light morale (2d6, fails above Morale minus penalty): " + lm.tiers.map(function (t) {
+      if (typeof t.auto_fail !== "boolean" || typeof t.needs_face !== "boolean") throw new Error("bestiary: light_morale tier " + t.id + " lacks auto_fail/needs_face for " + p.id);
+      if (t.auto_fail) return t.label.toLowerCase() + " (automatic fail, no roll)";
+      return t.label.toLowerCase() + " -" + t.penalty + (t.needs_face ? ", only on the face" : "") + " (morale " + t.morale + ", " + (t.fail_on === null ? "never fails" : "fails on " + t.fail_on + "+, " + t.fail_pct + "%") + ")";
     }).join("; ") + ". A failed check: it backs off or turns away.";
   }
   return { link: link, load: load, lightLine: lightLine };
