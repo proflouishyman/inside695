@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phone - Inside 695</title>
+<link rel="stylesheet" href="assets/nav.css">
+<link rel="stylesheet" href="assets/phones.css">
+</head>
+<body class="phonespage">
+<nav class="sitenav" aria-label="Site"><a href="index.html">Home</a><a href="characters.html">Characters</a><a href="map.html">Map</a><a href="places.html">Places</a><a href="news.html">News</a><a href="recaps.html">Recaps</a><a href="dice.html">Dice</a><a href="owlbear.html">Playing on Owlbear</a><a href="baltimore.html">Baltimore</a><a href="post.html">Baltimore Post</a><a href="videos.html">Videos</a><a href="phones.html" aria-current="page">Phone</a><a href="guide.html">Player Guide</a></nav>
+<main>
+<h2>Phone</h2>
+<p class="nophones">No phones are on yet.</p>
+</main>
+<script>
+(function () {
+  var tabs = document.querySelectorAll('.phonetabs button'), panes = document.querySelectorAll('.phonepane');
+  if (!tabs.length) return;
+  document.body.classList.add('js');
+  function show(i) {
+    tabs.forEach(function (t, j) { t.setAttribute('aria-selected', j === i ? 'true' : 'false'); });
+    panes.forEach(function (p, j) { p.hidden = j !== i; });
+  }
+  tabs.forEach(function (t, i) { t.addEventListener('click', function () { show(i); }); });
+  show(0);
+})();
+</script>
+</body>
+</html>
