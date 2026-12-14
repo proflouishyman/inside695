@@ -4,7 +4,7 @@
 // Contract and design: docs/tools/owlbear.md ("One-click loader"). Loud failure: every refusal and error goes back as an error ack with the reason.
 import OBR, { buildImage } from "https://cdn.jsdelivr.net/npm/@owlbear-rodeo/sdk@3.1.0/+esm";
 import { TAG, PARTY_TAG, broadcastFocus, startPlayerFollow } from "./focus.js";
-import { loadList, loadTokens, gmItems, partyToken, hasVision, DF_LIGHT_KEY, SCENE_DPI, GM_Z } from "./obr.js";
+import { loadList, loadTokens, gmItems, partyToken, hasVision, DF_LIGHT_KEY, SCENE_DPI, GM_Z, MARKER_KEY } from "./obr.js";
 
 export const ALLOWED_ORIGIN = "https://proflouishyman.github.io";   // the only origin whose messages are acted on (the GM site page)
 export const MSG_LOAD = "inside695/load", MSG_OK = "inside695/loaded", MSG_ERR = "inside695/error";
@@ -66,7 +66,11 @@ export async function loadSheet(siteId, sheetNo) {
 
   const { label, items } = sheetItems(list, site, m, await loadTokens(list));
   const before = await OBR.scene.items.getItems();
-  const oldIds = before.filter((i) => i.metadata && i.metadata[TAG]).map((i) => i.id);
+  // Everything the previous load placed, PLUS panel Quick-drop markers (metadata inside695/marker with quick:true: not tagged as placed because they
+  // belong to no floor) and their attached letters. Without this a revealed quick-drop stayed on the new floor, visible to players, off the map.
+  // Only items carrying our own metadata are matched; players' tokens and other extensions' items are never touched.
+  const quickIds = before.filter((i) => i.metadata && i.metadata[MARKER_KEY] && i.metadata[MARKER_KEY].quick === true).map((i) => i.id);
+  const oldIds = before.filter((i) => (i.metadata && i.metadata[TAG]) || quickIds.includes(i.id) || (i.attachedTo && quickIds.includes(i.attachedTo))).map((i) => i.id);
   await OBR.scene.items.addItems(items);                 // add first: if this throws, the previous map is still there
   if (oldIds.length) await OBR.scene.items.deleteItems(oldIds);
   await OBR.scene.grid.setType("SQUARE");
