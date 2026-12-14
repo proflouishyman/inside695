@@ -4,18 +4,35 @@
 // Contract and design: docs/tools/owlbear.md ("One-click loader"). Loud failure: every refusal and error goes back as an error ack with the reason.
 import OBR, { buildImage } from "https://cdn.jsdelivr.net/npm/@owlbear-rodeo/sdk@3.1.0/+esm";
 import { TAG, PARTY_TAG, broadcastFocus, startPlayerFollow } from "./focus.js";
-import { loadList, loadTokens, gmItems, partyToken, hasVision, DF_LIGHT_KEY, SCENE_DPI, GM_Z, MARKER_KEY } from "./obr.js";
+import { loadList, loadTokens, gmItems, partyToken, hasVision, startDoorBarSync, DF_LIGHT_KEY, SCENE_DPI, GM_Z, MARKER_KEY } from "./obr.js";
 
 export const ALLOWED_ORIGIN = "https://proflouishyman.github.io";   // the only origin whose messages are acted on (the GM site page)
 export const MSG_LOAD = "inside695/load", MSG_OK = "inside695/loaded", MSG_ERR = "inside695/error";
 export { TAG, PARTY_TAG };   // defined in focus.js (item metadata: TAG = {site_id, sheet} on everything a load placed, the next load deletes these; PARTY_TAG = the party token this loader created)
 const BASE_Z = 1e14;                            // above any older map (an upload stamps ~1.8e12), below the GM overlay (GM_Z)
 
+const VIA_RE = /^[A-Za-z0-9_.-]+(:[ab])?$/;
+
+// The arrival point of transition `via` on sheet `m` of `site`: the index entry {id, end, zone, x, y, ...} whose point is ON this sheet (squares from its top-left).
+// `via` is a transition id, or "id:a" / "id:b" to pick the end when both ends are on this sheet. Throws (loudly) for an unknown id, an id that has no
+// arrival point on this sheet (it does not touch it, or that end's zone is off view), or an ambiguous id; it never falls back to the sheet's start.
+export function arrivalFor(site, m, via) {
+  const [id, end] = via.split(":");
+  const here = (m.transitions || []).filter((t) => t.id === id);
+  const known = site.sheets.some((x) => (x.transitions || []).some((t) => t.id === id));
+  if (!known) throw new Error(`unknown transition ${id} in ${site.site_id} (this sheet has: ${(m.transitions || []).map((t) => t.id).join(", ") || "none"})`);
+  const hit = end ? here.filter((t) => t.end === end) : here;
+  if (!hit.length) throw new Error(`transition ${id} has no arrival point on sheet ${m.sheet} of ${site.site_id} (it does not touch this sheet, or that end is off view)`);
+  if (hit.length > 1) throw new Error(`transition ${id} has both ends on sheet ${m.sheet}: say which, "${id}:a" or "${id}:b"`);
+  return hit[0];
+}
+
 // Shape check of an incoming message; returns the problem text, or null when the message is exactly the documented shape.
 export function messageProblem(data) {
   if (!data || typeof data !== "object" || Array.isArray(data)) return "message is not an object";
   const keys = Object.keys(data).sort().join(",");
-  if (keys !== "sheet,site_id,type,v") return `unexpected fields (${keys}); want type, v, site_id, sheet`;
+  if (keys !== "sheet,site_id,type,v" && keys !== "sheet,site_id,type,v,via") return `unexpected fields (${keys}); want type, v, site_id, sheet and optionally via`;
+  if (data.via !== undefined && (typeof data.via !== "string" || !VIA_RE.test(data.via))) return `bad via ${JSON.stringify(data.via)} (a transition id, optionally ":a" or ":b")`;
   if (data.v !== 1) return `unsupported version ${JSON.stringify(data.v)} (want 1)`;
   if (typeof data.site_id !== "string" || !/^(poi_\d{3}|test_map)$/.test(data.site_id)) return `bad site_id ${JSON.stringify(data.site_id)}`;
   if (!Number.isInteger(data.sheet) || data.sheet < 1) return `bad sheet ${JSON.stringify(data.sheet)} (integer >= 1)`;
@@ -51,7 +68,8 @@ export function sheetItems(list, site, m, tk) {
 }
 
 // Replace the previous Inside 695 map of the open scene by this sheet. Returns a summary; throws (loudly) on any problem.
-export async function loadSheet(siteId, sheetNo) {
+// opts.via = a transition id (arrivalFor): the party token is placed at that transition's arrival point instead of the sheet's start.
+export async function loadSheet(siteId, sheetNo, opts = {}) {
   await new Promise((resolve) => OBR.onReady(resolve));
   if ((await OBR.player.getRole()) !== "GM") throw new Error("only the GM can load a map (this player is not the GM)");
   if (!(await OBR.scene.isReady())) throw new Error("no scene is open in this room: open or create a scene first");
@@ -61,6 +79,7 @@ export async function loadSheet(siteId, sheetNo) {
   const m = site.sheets.find((x) => x.sheet === sheetNo);
   if (!m) throw new Error(`site ${siteId} has no sheet ${sheetNo} (has ${site.sheets.map((x) => x.sheet).join(", ")})`);
   if (!m.player_file) throw new Error(`${siteId} sheet ${sheetNo} has no player-view image in the index`);
+  const arrival = opts.via ? arrivalFor(site, m, opts.via) : null;   // checked before anything is touched
   const dpi = await OBR.scene.grid.getDpi();
   if (dpi !== SCENE_DPI) throw new Error(`the scene's grid is ${dpi} dpi, the loader assumes ${SCENE_DPI}: refusing to place a mis-scaled map`);
 
@@ -78,10 +97,11 @@ export async function loadSheet(siteId, sheetNo) {
   await OBR.scene.fog.setFilled(true);
 
   // Party token: only when the scene has no vision token. A token this loader made earlier follows to the new floor's start point.
-  const at = m.start ? { x: Math.round(m.start.x * SCENE_DPI), y: Math.round(m.start.y * SCENE_DPI) } : null;
+  const spot = arrival || m.start;   // an arrival point (via) wins over the floor's start
+  const at = spot ? { x: Math.round(spot.x * SCENE_DPI), y: Math.round(spot.y * SCENE_DPI) } : null;
   const tokens = before.filter((i) => !oldIds.includes(i.id) && i.layer === "CHARACTER");
   const mine = tokens.filter((i) => i.metadata && i.metadata[PARTY_TAG]);
-  let party = "kept the existing vision token(s)";
+  let party = arrival ? `kept the existing vision token(s): none is the loader's party token, so nothing was moved to ${arrival.id}` : "kept the existing vision token(s)";
   if (mine.length && at) {
     // Not updateItems: Dynamic Fog vetoes a position change whose path crosses a wall (found live: the token silently stayed put), so the
     // token is replaced by a fresh one at the start point (a new item has no path).
@@ -90,13 +110,13 @@ export async function loadSheet(siteId, sheetNo) {
     pt[0].metadata = { ...pt[0].metadata, [PARTY_TAG]: true };
     await OBR.scene.items.addItems(pt);
     await OBR.scene.items.deleteItems(ids);
-    party = `put the party token at the start of the floor (${m.start.zone})`;
+    party = arrival ? `put the party token at the arrival point of ${arrival.id} (${arrival.zone})` : `put the party token at the start of the floor (${m.start.zone})`;
   } else if (!tokens.some(hasVision)) {
     if (!at) throw new Error(`${siteId} sheet ${sheetNo} has no start point in the index and the scene has no vision token`);
     const pt = partyToken(at);
     pt[0].metadata = { ...pt[0].metadata, [PARTY_TAG]: true };
     await OBR.scene.items.addItems(pt);
-    party = `added the party token in zone ${m.start.zone}`;
+    party = arrival ? `added the party token at the arrival point of ${arrival.id} (${arrival.zone})` : `added the party token in zone ${m.start.zone}`;
   }
 
   const w = (m.width_px / m.px_per_square) * SCENE_DPI, h = (m.height_px / m.px_per_square) * SCENE_DPI;
@@ -124,7 +144,7 @@ export async function onMessage(ev) {
   if (busy) { reply({ type: MSG_ERR, site_id: d.site_id, sheet: d.sheet, reason: `busy loading ${busy}; try again in a few seconds` }); return; }
   busy = key;
   try {
-    const r = await loadSheet(d.site_id, d.sheet);
+    const r = await loadSheet(d.site_id, d.sheet, d.via ? { via: d.via } : {});
     reply({ type: MSG_OK, site_id: d.site_id, sheet: d.sheet, label: r.label, items: r.items, replaced: r.replaced, party: r.party, focus: r.focus });
   } catch (e) {
     console.error("inside695 loader FAILED", d, e);
@@ -138,5 +158,7 @@ export function startBackground() {
   window.addEventListener("message", onMessage);
   // This background page also runs in every PLAYER's browser: there it moves that player's camera to the party (no-op for the GM).
   startPlayerFollow().catch((e) => console.error("inside695 player focus FAILED to start", e));
+  // GM only: keep the closed-door bars in step with every door change (panel, obr_ctl or Dynamic Fog's own Fog tool).
+  startDoorBarSync().catch((e) => { console.error("inside695 door bar sync FAILED to start", e); document.body.dataset.doorsync = `FAILED: ${e && e.message ? e.message : e}`; });
   document.body.dataset.ready = "1";
 }

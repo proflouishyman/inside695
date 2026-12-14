@@ -5,6 +5,7 @@
 import OBR, { buildImage, buildImageUpload, buildLine, buildSceneUpload, buildShape, buildText } from "https://cdn.jsdelivr.net/npm/@owlbear-rodeo/sdk@3.1.0/+esm";
 
 const SCHEMA = "inside695.obr_maps/1";
+export const LABEL_MAX = 18;   // longest marker `label` (readable text under the disc); tools/battlemap.py enforces the same limit when it writes the index
 const $ = (id) => document.getElementById(id);
 
 function fail(what, err) {
@@ -50,6 +51,15 @@ export function validateIndex(idx, where) {
         if (!Array.isArray(m.markers)) bad(`${m.file}: markers is not a list`);
         for (const k of m.markers) {
           if (!["person", "item", "hazard"].includes(k.kind) || !k.id || !k.zone || !k.label || !k.name || !Number.isFinite(k.x) || !Number.isFinite(k.y)) bad(`${m.file}: bad marker ${JSON.stringify(k)}`);
+          if (k.label.length > LABEL_MAX) bad(`${m.file}: marker ${k.id} label "${k.label}" is longer than ${LABEL_MAX} characters`);
+        }
+      }
+      // Optional, GM index only: stairs/passages touching this sheet; x, y = where a party arriving by it stands on THIS sheet (squares from the top-left).
+      if (m.transitions !== undefined) {
+        if (!Array.isArray(m.transitions) || !m.transitions.length) bad(`${m.file}: transitions must be a non-empty list`);
+        for (const t of m.transitions) {
+          if (!["id", "kind", "label", "zone", "other_zone"].every((q) => typeof t[q] === "string" && t[q]) || !["a", "b"].includes(t.end) || !Number.isInteger(t.other_sheet) || t.other_sheet < 1
+              || !Number.isFinite(t.x) || !Number.isFinite(t.y) || !(t.lock === null || typeof t.lock === "string")) bad(`${m.file}: bad transition ${JSON.stringify(t)}`);
         }
       }
     }
@@ -143,24 +153,43 @@ export function zombieTokens(z, tk) {
   });
 }
 
-// Purple (person) / yellow (item) / orange (hazard) markers: a 0.8-square disc with its letters attached, CHARACTER layer, hidden. The marker's
-// full name is the disc's name (e.g. "Looter \u2013 Tiff Patterson", "Medicine: insulin x2"); the GM sees it on hover/in the panel.
+// Purple (person) / yellow (item) / orange (hazard) markers: a 0.8-square disc on the CHARACTER layer, hidden, with its readable `label` ("Bag: Marcellus",
+// "Insulin x2", "Looter \u2013 Tiff", max 18 characters, from the index) as white outlined text attached just BELOW the disc, so it clears the room label the
+// planner kept the disc away from. The disc's name is the marker's full name (hover/panel); a revealed marker shows players the same short label (decision in
+// docs/tools/owlbear.md: it is what they would read on the object; the GM reveals only what the party has found).
 export const MARKER_COLOURS = { person: { fill: "#8e44ad", text: "#ffffff" }, item: { fill: "#f2c230", text: "#2b2000" }, hazard: { fill: "#f0801a", text: "#2b1400" } };
 export const MARKER_D = Math.round(0.8 * SCENE_DPI);
+export const LABEL_W = Math.round(2.7 * SCENE_DPI), LABEL_H = 44, LABEL_FS = 30;
 export function markerItems(k, at, quick) {
   const c = MARKER_COLOURS[k.kind];
+  if (!k.label || k.label.length > LABEL_MAX) throw new Error(`marker ${k.id}: label "${k.label}" must be 1 to ${LABEL_MAX} characters`);
   const cx = Math.round(at.x), cy = Math.round(at.y);
   const disc = buildShape().shapeType("CIRCLE").width(MARKER_D).height(MARKER_D).fillColor(c.fill).fillOpacity(1).strokeColor("#ffffff").strokeWidth(6)
     .name(k.name).layer("CHARACTER").position({ x: cx, y: cy }).visible(false)
     .metadata({ [MARKER_KEY]: { kind: k.kind, id: k.id, zone: k.zone, detail: k.detail || null, ...(quick ? { quick: true } : {}) } }).build();
-  const fs = Math.round(Math.min(MARKER_D * 0.55, (MARKER_D * 0.8) / (0.62 * k.label.length)));
-  const text = buildText().textType("PLAIN").plainText(k.label).name(`${k.name} label`).width(MARKER_D).height(MARKER_D).fontSize(fs).fontWeight(900).lineHeight(1)
-    .fillColor(c.text).textAlign("CENTER").textAlignVertical("MIDDLE").layer("CHARACTER").position({ x: cx - MARKER_D / 2, y: cy - MARKER_D / 2 })
-    .attachedTo(disc.id).disableHit(true).visible(false).build();
+  const text = buildText().textType("PLAIN").plainText(k.label).name(`${k.name} label`).width(LABEL_W).height(LABEL_H).fontSize(LABEL_FS).fontWeight(800).lineHeight(1)
+    .fillColor("#ffffff").strokeColor("#000000").strokeWidth(4).textAlign("CENTER").textAlignVertical("MIDDLE").layer("CHARACTER")
+    .position({ x: cx - LABEL_W / 2, y: cy + MARKER_D / 2 + 2 }).attachedTo(disc.id).disableHit(true).visible(false).build();
   return [disc, text];
 }
 
-// Items placed over the base map, all hidden from players except the fog: the GM map (same size, dpi, offset and position as the base map, so it
+// ---- doors: closed-door bars ---------------------------------------------------------------------------------------------------------------------
+// The map image always draws a door as a gap with a swing arc, so closed and open look the same. Each door gets a thin brown bar across the doorway
+// (LINE on the DRAWING layer: below tokens, locked, not selectable), shown while the door is CLOSED and hidden while it is open. Players see it too (a closed
+// door is not a secret; Dynamic Fog hides it in unseen rooms). Metadata {door, item}: the door id and the id of the Dynamic Fog door line it follows.
+// A locked door looks like any closed door: a different colour would tell players which doors are locked, and a GM-only second item is not worth it.
+export const DOORBAR_KEY = "inside695/doorbar";
+export const DOORBAR_STYLE = { strokeColor: "#5a2d0c", strokeWidth: 10 };
+// One bar per door of the sheet; `fog` = fogItems(m) (walls first, then one line per door in m.doors order).
+export function doorBarItems(m, fog) {
+  const lines = fog.slice((m.walls || []).length);
+  return (m.doors || []).map((d, i) => buildLine().name(`Door bar ${d.id}`).layer("DRAWING").locked(true).disableHit(true).visible(true)
+    .startPosition({ x: 0, y: 0 }).endPosition({ x: (d.x2 - d.x1) * SCENE_DPI, y: (d.y2 - d.y1) * SCENE_DPI })
+    .position({ x: d.x1 * SCENE_DPI, y: d.y1 * SCENE_DPI }).strokeColor(DOORBAR_STYLE.strokeColor).strokeWidth(DOORBAR_STYLE.strokeWidth)
+    .metadata({ [DOORBAR_KEY]: { door: d.id, item: lines[i].id } }).build());
+}
+
+// Items placed over the base map, all hidden from players except the fog and the closed-door bars: the GM map (same size, dpi, offset and position as the base map, so it
 // overlays exactly; locked, MAP layer, above the base), the zombie tokens, the purple/yellow/orange markers, and the Dynamic Fog walls and doors.
 export function gmItems(list, m, label, tk) {
   const grid = { dpi: m.px_per_square, offset: { x: 0, y: 0 } };
@@ -168,7 +197,8 @@ export function gmItems(list, m, label, tk) {
     .name(`GM map – ${label}`).position({ x: 0, y: 0 }).layer("MAP").zIndex(GM_Z).visible(false).locked(true).build()];
   for (const z of m.zombies || []) items.push(...zombieTokens(z, tk));
   for (const k of m.markers || []) items.push(...markerItems(k, { x: k.x * SCENE_DPI, y: k.y * SCENE_DPI }));
-  items.push(...fogItems(m));
+  const fog = fogItems(m);
+  items.push(...fog, ...doorBarItems(m, fog));
   return items;
 }
 
@@ -239,6 +269,41 @@ export const doorLocked = (i) => /LOCKED/.test(i.name || "");   // see lockOf fo
 // Sets the open flag of the given door items (every door entry of each item).
 export async function setDoors(ids, open) {
   await OBR.scene.items.updateItems(ids, (its) => { for (const it of its) for (const d of it.metadata[DF_DOORS_KEY]) d.open = open; });
+  await syncDoorBars();
+}
+
+// ---- closed-door bar sync --------------------------------------------------------------------------------------------------------------------------
+// A bar is visible exactly while its door item has no open entry. doorBarDiff compares a scene snapshot: [{id, visible}] of the bars that must change.
+// A bar whose door item is gone is left alone (nothing says what it should show).
+export function doorBarDiff(items) {
+  const open = new Map(items.filter(isDoorItem).map((i) => [i.id, i.metadata[DF_DOORS_KEY].some((e) => e.open)]));
+  const out = [];
+  for (const i of items) {
+    const b = i.metadata && i.metadata[DOORBAR_KEY];
+    if (!b || !open.has(b.item)) continue;
+    if (i.visible === open.get(b.item)) out.push({ id: i.id, visible: !open.get(b.item) });   // visible must equal "closed"
+  }
+  return out;
+}
+// Apply the diff (works on locked items). Returns how many bars changed. Idempotent: the update fires onChange again, which then finds nothing to do.
+export async function syncDoorBars(items) {
+  const diff = doorBarDiff(items || await OBR.scene.items.getItems());
+  if (!diff.length) return 0;
+  const want = new Map(diff.map((d) => [d.id, d.visible]));
+  await OBR.scene.items.updateItems([...want.keys()], (its) => { for (const it of its) it.visible = want.get(it.id); });
+  return diff.length;
+}
+// GM background page: keep the bars in step with Dynamic Fog's own door toggle too (its Fog tool writes the door metadata directly). Failures go to the console
+// and to body[data-doorsync] (a background page has no UI); body[data-doorsync="on"] means the subscription is running.
+export async function startDoorBarSync() {
+  await new Promise((resolve) => OBR.onReady(resolve));
+  if ((await OBR.player.getRole()) !== "GM") return false;
+  const report = (e) => { console.error("inside695 door bar sync FAILED", e); document.body.dataset.doorsync = `FAILED: ${e && e.message ? e.message : e}`; };
+  OBR.scene.items.onChange((items) => { syncDoorBars(items).catch(report); });
+  OBR.scene.onReadyChange((ready) => { if (ready) syncDoorBars().catch(report); });
+  if (await OBR.scene.isReady()) await syncDoorBars().catch(report);
+  if (!document.body.dataset.doorsync) document.body.dataset.doorsync = "on";
+  return true;
 }
 const TOKEN_LAYERS = new Set(["CHARACTER", "MOUNT", "PROP"]);   // layers a player token can live on (not MAP, FOG, TEXT, NOTE, DRAWING...)
 
@@ -274,6 +339,7 @@ export async function unlockDoors(ids) {
       for (const d of it.metadata[DF_DOORS_KEY]) d.open = true;
     }
   });
+  await syncDoorBars();
 }
 export const hasVision = (i) => !!(i.metadata && i.metadata[DF_LIGHT_KEY]);
 
@@ -330,21 +396,30 @@ async function viewCentreSquare() {
   const [w, h, pos, scale] = await Promise.all([OBR.viewport.getWidth(), OBR.viewport.getHeight(), OBR.viewport.getPosition(), OBR.viewport.getScale()]);
   return freeSquare(snapToSquare({ x: (w / 2 - pos.x) / scale, y: (h / 2 - pos.y) / scale }), await OBR.scene.items.getItems());
 }
+// A short label (<= LABEL_MAX) for a Quick-drop marker: the text as is when it fits, else the part before the first " \u2013 ", "(" or ",", else cut with an ellipsis.
+// (The map index gets its labels from battlemap.py fit_label; Quick drop only needs the simple case.)
+export function fitLabel(text, n = LABEL_MAX) {
+  const t = String(text).replace(/\s+/g, " ").trim();
+  if (!t) throw new Error("a marker needs some text");
+  if (t.length <= n) return t;
+  const head = t.split(/ \u2013 |\(|,/)[0].trim();
+  return head && head.length <= n ? head : t.slice(0, n - 1).trimEnd() + "\u2026";
+}
 // A purple marker for repertoire type `id`, with a first name from the type's five and a surname from the shared list (not logged: use
 // tools/populate.py for a placement that belongs in the campaign record).
 export function rollPerson(data, id, rnd = Math.random) {
   const t = data.people_types.find((x) => x.id === id);
   if (!t) throw new Error(`unknown people type ${id}`);
   const pick = (a) => a[Math.floor(rnd() * a.length)];
-  return { kind: "person", id: `quick_${id}_${Math.floor(rnd() * 1e6)}`, zone: "-", label: t.short, name: `${t.name} \u2013 ${pick(t.names)} ${pick(data.surnames)}`, detail: `${t.stance}; ${t.look}` };
+  const first = pick(t.names), name = `${first} ${pick(data.surnames)}`;
+  return { kind: "person", id: `quick_${id}_${Math.floor(rnd() * 1e6)}`, zone: "-", label: fitLabel(`${t.name} \u2013 ${first}`), name: `${t.name} \u2013 ${name}`, detail: `${t.stance}; ${t.look}` };
 }
 // A yellow marker for item category `id` with the GM's own text.
 export function itemMarker(data, id, text, rnd = Math.random) {
   const c = data.item_categories.find((x) => x.id === id);
   if (!c) throw new Error(`unknown item category ${id}`);
   const t = (text || "").trim() || c.examples.split(",")[0].trim();
-  const letters = { food: "F", water: "W", medicine: "M", weapon: "Wp", ammo: "A", tools: "T", fuel: "Fu", keys_docs: "K", valuables: "V" };
-  return { kind: "item", id: `quick_${id}_${Math.floor(rnd() * 1e6)}`, zone: "-", label: letters[id] || "I", name: `${c.name}: ${t}`, detail: t };
+  return { kind: "item", id: `quick_${id}_${Math.floor(rnd() * 1e6)}`, zone: "-", label: fitLabel(t), name: `${c.name}: ${t}`, detail: t };
 }
 async function loadDropData() {
   const el = $("cfg"), url = el && JSON.parse(el.textContent).people;
@@ -381,7 +456,22 @@ async function floorButtons(holder, tag, btn, row) {
     b.dataset.sheet = String(m.sheet); b.title = m.title;
     return b;
   }));
-  holder.replaceChildren(r);
+  // Transitions (stairs, passages) leaving this floor: one button each loads the other floor with the party at that transition's arrival point (loadSheet via).
+  const here = site.sheets.find((m) => m.sheet === tag.sheet);
+  const rows = ((here && here.transitions) || []).filter((t) => t.other_sheet !== tag.sheet).map((t) => {
+    const tr = document.createElement("div");
+    tr.className = "row"; tr.dataset.via = t.id;
+    const tt = document.createElement("span");
+    tt.textContent = `${t.kind.charAt(0).toUpperCase()}${t.kind.slice(1)}: ${t.id} ${t.label} \u2192 floor ${t.other_sheet} / ${t.other_zone}${t.lock ? ` (LOCKED: ${t.lock})` : ""}`;
+    const b = btn("Go", "via", async () => {
+      $("status").textContent = `Loading floor ${t.other_sheet} via ${t.id}…`;
+      const res = await loadSheet(tag.site_id, t.other_sheet, { via: t.id });
+      $("status").textContent = `Loaded ${res.label} (${res.party}).`;
+    });
+    tr.append(tt, b);
+    return tr;
+  });
+  holder.replaceChildren(r, ...rows);
 }
 
 function renderScene() {
