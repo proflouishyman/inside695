@@ -260,7 +260,7 @@
     liveOn = true; staticAt = d.generated_at || "";
     banner();
     setTimeout(function () { grace = false; banner(); }, 4000);
-    import("./live.js?v=3ac38ee2e863").then(function (m) {
+    import("./live.js?v=70674c2b3a65").then(function (m) {
       m.start({
         ids: ids,
         onConnection: function (ok) { connected = ok; banner(); },

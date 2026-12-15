@@ -548,7 +548,7 @@ function sceneAction(what, fn) {
 
 // Fills `holder` with the loaded place's floors (from the GM map index) as buttons; the loader is imported lazily (it imports this module).
 async function floorButtons(holder, tag, btn, row) {
-  const { gmList, loadSheet } = await import("./loader.js?v=3ac38ee2e863");
+  const { gmList, loadSheet } = await import("./loader.js?v=70674c2b3a65");
   const site = (await gmList()).idx.sites.find((x) => x.site_id === tag.site_id);
   if (!site) throw new Error(`${tag.site_id} is not in the GM map index`);
   const r = document.createElement("div");
@@ -712,7 +712,7 @@ function renderScene() {
     const cur = await OBR.scene.items.getItems();
     if (partyIds(cur).length) throw new Error("the scene already has party tokens (load the floor again to replace them)");
     if (mode === "pcs") {
-      const { addPcsAtStart } = await import("./loader.js?v=3ac38ee2e863");
+      const { addPcsAtStart } = await import("./loader.js?v=70674c2b3a65");
       $("status").textContent = await addPcsAtStart();
       return;
     }
@@ -756,7 +756,7 @@ function renderScene() {
   }
   // Players' background pages move their own cameras (focus.js); this re-sends the request, e.g. after a player zoomed away or joined late.
   row("Moves every player's camera onto the party token.", [btn("Bring players to party", "bring", async () => {
-    const { broadcastFocus } = await import("./focus.js?v=3ac38ee2e863");
+    const { broadcastFocus } = await import("./focus.js?v=70674c2b3a65");
     await broadcastFocus();
   })]);
 }

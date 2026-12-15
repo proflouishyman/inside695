@@ -1,5 +1,5 @@
 // Live PC state from Firebase Realtime Database (read-only; the GM's tools are the only writer).
-// Contract: docs/tools/live_feed.md (schema inside695.live.pc/1). Loaded on demand by characters.js via import("./live.js?v=3ac38ee2e863").
+// Contract: docs/tools/live_feed.md (schema inside695.live.pc/1). Loaded on demand by characters.js via import("./live.js?v=70674c2b3a65").
 // Loud failure: a snapshot that fails validation is reported through onProblem (red banner), never rendered.
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
 import { getDatabase, ref, onValue } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-database.js";
