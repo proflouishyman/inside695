@@ -8,25 +8,28 @@ import OBR from "https://cdn.jsdelivr.net/npm/@owlbear-rodeo/sdk@3.1.0/+esm";
 
 export const FOCUS_CHANNEL = "inside695/focus";
 export const TAG = "inside695/placed";          // item metadata on everything a load placed: {site_id, sheet}
-export const PARTY_TAG = "inside695/party";     // item metadata on the party token the loader created
+export const PARTY_TAG = "inside695/party";     // item metadata on every party token the loader created
 export const FOCUS_SQUARES = 14;                // how much of the map a player sees around the party (about 70 ft)
 const UNITS = 150;                              // scene units per grid square (the loader refuses any other scene dpi)
 const LIGHT_KEY = "rodeo.owlbear.dynamic-fog/light";   // same string as DF_LIGHT_KEY in obr.js (not imported: obr.js imports this module lazily)
 
-// The party's focus point from the scene items: the loader's party token, else any visible token with Dynamic Fog vision. null when neither exists.
+// The party's focus point from the scene items: the centroid (mean position) of the loader's party tokens (one per PC, or the single party token), else of
+// every visible token with Dynamic Fog vision. null when neither exists. The centroid of a cluster inside one room is a point in that room.
 export function partyCentre(items) {
-  const vis = items.filter((i) => i.layer === "CHARACTER" && i.visible !== false && i.position);
-  const t = vis.find((i) => i.metadata && i.metadata[PARTY_TAG]) || vis.find((i) => i.metadata && i.metadata[LIGHT_KEY]);
-  return t ? { x: t.position.x, y: t.position.y } : null;
+  const vis = items.filter((i) => i.layer === "CHARACTER" && i.type !== "TEXT" && i.visible !== false && i.position);
+  const mine = vis.filter((i) => i.metadata && i.metadata[PARTY_TAG]);
+  const set = mine.length ? mine : vis.filter((i) => i.metadata && i.metadata[LIGHT_KEY]);
+  if (!set.length) return null;
+  return { x: Math.round(set.reduce((a, i) => a + i.position.x, 0) / set.length), y: Math.round(set.reduce((a, i) => a + i.position.y, 0) / set.length) };
 }
 
-// Identity of "what the players should be looking at": the loaded map item plus the party token. It changes on a floor load (new items), not when
+// Identity of "what the players should be looking at": the loaded map item plus the party tokens' ids. It changes on a floor load (new items), not when
 // anything is dragged, revealed or opened. null when no Inside 695 map is in the scene.
 export function focusSignature(items) {
   const map = items.find((i) => i.layer === "MAP" && i.metadata && i.metadata[TAG]);
   if (!map) return null;
-  const p = items.find((i) => i.layer === "CHARACTER" && i.metadata && i.metadata[PARTY_TAG]);
-  return `${map.id}|${p ? p.id : ""}`;
+  const ps = items.filter((i) => i.layer === "CHARACTER" && i.type !== "TEXT" && i.metadata && i.metadata[PARTY_TAG]).map((i) => i.id).sort();
+  return `${map.id}|${ps.join(",")}`;
 }
 
 // Camera bounds (the SDK BoundingBox) of a square of `squares` squares around `c`.

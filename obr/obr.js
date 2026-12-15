@@ -159,7 +159,7 @@ export function zombieTokens(z, tk) {
 // docs/tools/owlbear.md: it is what they would read on the object; the GM reveals only what the party has found).
 export const MARKER_COLOURS = { person: { fill: "#8e44ad", text: "#ffffff" }, item: { fill: "#f2c230", text: "#2b2000" }, hazard: { fill: "#f0801a", text: "#2b1400" } };
 export const MARKER_D = Math.round(0.8 * SCENE_DPI);
-export const LABEL_W = Math.round(2.7 * SCENE_DPI), LABEL_H = 44, LABEL_FS = 30;
+export const LABEL_W = Math.round(3 * SCENE_DPI), LABEL_H = 52, LABEL_FS = 38;
 export function markerItems(k, at, quick) {
   const c = MARKER_COLOURS[k.kind];
   if (!k.label || k.label.length > LABEL_MAX) throw new Error(`marker ${k.id}: label "${k.label}" must be 1 to ${LABEL_MAX} characters`);
@@ -179,7 +179,7 @@ export function markerItems(k, at, quick) {
 // door is not a secret; Dynamic Fog hides it in unseen rooms). Metadata {door, item}: the door id and the id of the Dynamic Fog door line it follows.
 // A locked door looks like any closed door: a different colour would tell players which doors are locked, and a GM-only second item is not worth it.
 export const DOORBAR_KEY = "inside695/doorbar";
-export const DOORBAR_STYLE = { strokeColor: "#5a2d0c", strokeWidth: 10 };
+export const DOORBAR_STYLE = { strokeColor: "#d35400", strokeWidth: 24 };   // 10 units in brown was hidden behind the 5-unit dark fog line (live, 2026-12-14); 24 in orange reads at map-wide zoom
 // One bar per door of the sheet; `fog` = fogItems(m) (walls first, then one line per door in m.doors order).
 export function doorBarItems(m, fog) {
   const lines = fog.slice((m.walls || []).length);
@@ -371,7 +371,115 @@ export function partyToken(at) {
   return [disc, label];
 }
 
-let sceneState = { items: [], selection: [] };
+// ---- individual PC tokens (2026-12-14) ---------------------------------------------------------------------------------------------------------
+// One token per CLAIMED PC: the PC's published portrait (IMAGE, one square), the short name as attached text below it, its own Dynamic Fog light, metadata
+// {inside695/pc: {id, name}} plus inside695/party (so focus, replace-on-load and the party logic cover them). The single "P" party token stays as the
+// fallback: scene metadata inside695/party-mode = "pcs" (default) | "single". Contract and decisions: docs/tools/owlbear.md ("Individual PC tokens").
+export const PC_KEY = "inside695/pc";                  // item metadata on a PC token: {id, name}
+export const PARTY_KEY = "inside695/party";            // item metadata on every loader-made party token of either kind (same string as PARTY_TAG in focus.js)
+export const PARTY_MODE_KEY = "inside695/party-mode";  // SCENE metadata: "pcs" | "single"; absent = DEFAULT_PARTY_MODE
+export const PARTY_MODES = ["pcs", "single"];
+export const DEFAULT_PARTY_MODE = "pcs";
+export const SINGLE_NAME = "Party token";              // name of the single party token (partyToken); also how an older untagged one is recognised
+
+// "pc" | "single" | null: which kind of party token an item is. A token named "Party token" without our tag (the panel's older Add party token) counts as single.
+export function partyKind(i) {
+  if (i.layer !== "CHARACTER" || i.type === "TEXT") return null;
+  const m = i.metadata || {};
+  if (m[PC_KEY]) return "pc";
+  if (m[PARTY_KEY] || i.name === SINGLE_NAME) return "single";
+  return null;
+}
+// The ids of an item list's party tokens (optionally only of one kind) plus the texts attached to them.
+export function partyIds(items, kind) {
+  const toks = items.filter((i) => { const k = partyKind(i); return k && (!kind || k === kind); }).map((i) => i.id);
+  return [...toks, ...items.filter((i) => i.attachedTo && toks.includes(i.attachedTo)).map((i) => i.id)];
+}
+
+// Short name for the token label: the first word after any title ("Dr. Roland Bledsoe" -> "Roland"). Duplicates get a last initial in loadPcs.
+export function shortName(name) {
+  const w = String(name).trim().replace(/^(dr|mr|mrs|ms|prof|sgt|capt|cpt|rev|fr)\.?\s+/i, "").split(/\s+/);
+  if (!w[0]) throw new Error(`character name ${JSON.stringify(name)} has no usable first name`);
+  return w[0];
+}
+
+let pcsPromise = null;
+// The claimed PCs from the published player data (data/characters.json, status "pc"; data/portraits.json): [{id, name, short, portrait: {url, w, h}}], in the
+// file's order. Contract check on read; FAILS (no fallback, no placeholder art) when the file is not the documented shape, no PC is claimed, a PC has no
+// portrait, or a portrait cannot be loaded. The file is read from the extension's own site ("../data/" next to obr/), `no-store`.
+export function loadPcs() {
+  if (!pcsPromise) {
+    pcsPromise = (async () => {
+      const get = async (rel) => {
+        const url = new URL(rel, import.meta.url);
+        const res = await fetch(url, { cache: "no-store" });
+        if (!res.ok) throw new Error(`${url} answered ${res.status}`);
+        return { url, json: await res.json() };
+      };
+      const ch = await get("../data/characters.json"), po = await get("../data/portraits.json");
+      if (!ch.json || !/^inside695\.characters\.player\//.test(ch.json.schema || "") || !Array.isArray(ch.json.characters)) throw new Error(`${ch.url}: not an inside695.characters.player export`);
+      if (!po.json || po.json.schema !== "inside695.portraits/1" || !po.json.portraits || typeof po.json.portraits !== "object") throw new Error(`${po.url}: not an inside695.portraits/1 file`);
+      const claimed = ch.json.characters.filter((c) => c && c.status === "pc");
+      if (!claimed.length) throw new Error(`${ch.url} lists no claimed PC (status "pc")`);
+      const pcs = [];
+      for (const c of claimed) {
+        if (typeof c.id !== "string" || !c.id || typeof c.name !== "string" || !c.name) throw new Error(`${ch.url}: a claimed PC lacks id or name: ${JSON.stringify(c.id)}`);
+        const p = po.json.portraits[c.id];
+        if (!p || typeof p.path !== "string" || !p.path) throw new Error(`claimed PC ${c.id} (${c.name}) has no portrait in ${po.url}; a token needs its portrait`);
+        const url = new URL("../" + p.path, import.meta.url).href;
+        const size = await new Promise((resolve, reject) => { const im = new Image(); im.onload = () => resolve({ w: im.naturalWidth, h: im.naturalHeight }); im.onerror = () => reject(new Error(`portrait ${url} of ${c.id} could not be loaded`)); im.src = url; });
+        if (!(size.w > 0 && size.h > 0)) throw new Error(`portrait ${url} of ${c.id} has no size`);
+        pcs.push({ id: c.id, name: c.name, short: shortName(c.name), portrait: { url, ...size } });
+      }
+      const seen = new Map();
+      for (const pc of pcs) seen.set(pc.short, (seen.get(pc.short) || 0) + 1);
+      for (const pc of pcs) if (seen.get(pc.short) > 1) pc.short = `${pc.short} ${pc.name.trim().split(/\s+/).pop().charAt(0)}.`;
+      return pcs;
+    })();
+    pcsPromise.catch(() => { pcsPromise = null; });
+  }
+  return pcsPromise;
+}
+
+// The tokens of the party, one per PC, at `points` ([[x, y]...] squares from the sheet's top-left, one per PC in order; extra points unused). Returns the
+// items [token, label, token, label, ...]. Throws when there are fewer points than PCs (the caller names the zone).
+export function pcTokens(pcs, points) {
+  if (!Array.isArray(points) || points.length < pcs.length) throw new Error(`${points ? points.length : 0} free square(s) for ${pcs.length} PC tokens`);
+  return pcs.flatMap((pc, i) => {
+    const at = { x: Math.round(points[i][0] * SCENE_DPI), y: Math.round(points[i][1] * SCENE_DPI) };
+    const { w, h, url } = pc.portrait, dpi = Math.max(w, h);      // the longer side spans one square
+    const tok = buildImage({ width: w, height: h, url, mime: "image/jpeg" }, { dpi, offset: { x: w / 2, y: h / 2 } })
+      .name(pc.short).layer("CHARACTER").position(at)
+      .metadata({ [DF_LIGHT_KEY]: { ...DF_LIGHT }, [PARTY_KEY]: true, [PC_KEY]: { id: pc.id, name: pc.name } }).build();
+    const label = buildText().textType("PLAIN").plainText(pc.short).name(`${pc.short} label`).width(LABEL_W).height(LABEL_H).fontSize(LABEL_FS).fontWeight(800).lineHeight(1)
+      .fillColor("#ffffff").strokeColor("#000000").strokeWidth(4).textAlign("CENTER").textAlignVertical("MIDDLE").layer("CHARACTER")
+      .position({ x: at.x - LABEL_W / 2, y: at.y + SCENE_DPI / 2 + 2 }).attachedTo(tok.id).disableHit(true).build();
+    return [tok, label];
+  });
+}
+
+// The party's mode for this scene ("pcs" | "single"); an unknown stored value FAILS rather than being read as the default.
+export async function getPartyMode() {
+  const v = (await OBR.scene.getMetadata())[PARTY_MODE_KEY];
+  if (v === undefined) return DEFAULT_PARTY_MODE;
+  if (!PARTY_MODES.includes(v)) throw new Error(`scene metadata ${PARTY_MODE_KEY} is ${JSON.stringify(v)}; want one of ${PARTY_MODES.join(", ")}`);
+  return v;
+}
+export async function setPartyMode(mode) {
+  if (!PARTY_MODES.includes(mode)) throw new Error(`party mode ${JSON.stringify(mode)}: want one of ${PARTY_MODES.join(", ")}`);
+  await OBR.scene.setMetadata({ [PARTY_MODE_KEY]: mode });
+}
+
+// Can players drag the party? Ownership cannot be assigned (OBR gives an item to the user who created it, and the SDK cannot set it), so what decides is
+// the ROOM's permissions, readable here but not changeable. Returns null when players can move unlocked tokens, else a sentence naming the problem.
+export async function dragProblem() {
+  const perms = await OBR.room.getPermissions();
+  if (!perms.includes("CHARACTER_UPDATE")) return "players cannot move tokens: the room permission CHARACTER_UPDATE is off (Room settings)";
+  if (perms.includes("CHARACTER_OWNER_ONLY")) return "players can move only tokens they created, so they cannot move the PC tokens: turn off the room's \"owner only\" setting for characters";
+  return null;
+}
+
+let sceneState = { items: [], selection: [], mode: DEFAULT_PARTY_MODE };
 const openSections = new Set();   // which collapsible panel sections are open (kept across the re-renders)
 let doorFilter = "";
 let dropData = null;              // people/items vocabulary for Quick drop (GM page cfg `people`), or null when not configured
@@ -480,7 +588,7 @@ function renderScene() {
   const gm = items.filter(isGmMap);
   const groups = zombieGroups(items);
   const marks = items.filter((i) => markerOf(i));
-  const sel = items.filter((i) => selection.includes(i.id) && TOKEN_LAYERS.has(i.layer));
+  const sel = items.filter((i) => selection.includes(i.id) && TOKEN_LAYERS.has(i.layer) && i.type !== "TEXT");
   root.innerHTML = "";
   const row = (text, buttons) => {
     const r = document.createElement("div");
@@ -580,17 +688,40 @@ function renderScene() {
     });
   }
 
-  // Vision for the selected tokens, and a ready-made party token.
+  // Vision and light for the SELECTED tokens only (never all of them: with one token per PC, "the party" is not one light). With nothing selected the buttons
+  // are disabled and the row says so.
   const sub = document.createElement("div");
   sub.className = "sub"; sub.textContent = "Vision (Dynamic Fog)";
   root.append(sub);
-  row(sel.length ? `${sel.length} token(s) selected${sel.every(hasVision) ? " (all have vision)" : ""}` : "Select a token on the map first.",
+  const names = sel.map((i) => i.name || i.id).join(", ");
+  row(sel.length ? `${sel.length} token(s) selected: ${names}${sel.every(hasVision) ? " (all have vision)" : ""}` : "Nothing selected: click a token (or several) on the map first. Light and vision are never applied to every token.",
     [btn("Give vision to selected", "vision", () => OBR.scene.items.updateItems(sel.map((i) => i.id), (its) => {
       for (const it of its) it.metadata[DF_LIGHT_KEY] = { ...DF_LIGHT };
     }), !sel.length)]);
-  row("Light preset for the selected token(s):", Object.entries(LIGHT_PRESETS).map(([name, light]) =>
+  row(sel.length ? `Light preset for ${names}:` : "Light preset (needs a selected token):", Object.entries(LIGHT_PRESETS).map(([name, light]) =>
     btn(name, "preset", () => OBR.scene.items.updateItems(sel.map((i) => i.id), (its) => { for (const it of its) it.metadata[DF_LIGHT_KEY] = { ...light }; }), !sel.length)));
 
+  // Party tokens: one portrait token per claimed PC (default), or the single "P" token as the fallback. The choice is stored in the scene (partyMode) and used by
+  // every floor load; a load replaces the old party, so the two kinds never coexist.
+  const mode = sceneState.mode;
+  const nParty = partyIds(items, undefined).length;
+  row(`Party tokens: ${mode === "pcs" ? "one token per PC (portrait + name)" : "single party token (P)"}. Applies to the next floor load.`, [
+    btn("One per PC", "mode-pcs", () => setPartyMode("pcs"), mode === "pcs"),
+    btn("Single token", "mode-single", () => setPartyMode("single"), mode === "single")]);
+  row(mode === "pcs" ? "No party in the scene? Put the PC tokens at the floor's start." : "A token with vision lets players see through the fog.", [btn(mode === "pcs" ? "Add PC tokens" : "Add party token", "party", async () => {
+    const cur = await OBR.scene.items.getItems();
+    if (partyIds(cur).length) throw new Error("the scene already has party tokens (load the floor again to replace them)");
+    if (mode === "pcs") {
+      const { addPcsAtStart } = await import("./loader.js");
+      $("status").textContent = await addPcsAtStart();
+      return;
+    }
+    const at = sceneCentre(cur);
+    if (!at) throw new Error("this scene has no map image to centre the token on");
+    const pt = partyToken(at);
+    pt[0].metadata = { ...pt[0].metadata, [PARTY_KEY]: true };
+    await OBR.scene.items.addItems(pt);
+  }, nParty > 0)]);
   // Doors: Dynamic Fog blocks tokens at closed doors (for the GM too). Locked doors show their lock id and an Unlock button (drops LOCKED, records
   // the lock in metadata, opens the door); every door can be opened and closed. Big floors have hundreds of doors, so the per-door list shows the
   // locked ones plus whatever the filter matches.
@@ -623,11 +754,6 @@ function renderScene() {
       if (!q && !locked.length) rowIn(d, "No locked doors. Type a door id above to list others.", []);
     });
   }
-  row("A token with vision lets players see through the fog.", [btn("Add party token", "party", async () => {
-    const at = sceneCentre(await OBR.scene.items.getItems());
-    if (!at) throw new Error("this scene has no map image to centre the token on");
-    await OBR.scene.items.addItems(partyToken(at));
-  })]);
   // Players' background pages move their own cameras (focus.js); this re-sends the request, e.g. after a player zoomed away or joined late.
   row("Moves every player's camera onto the party token.", [btn("Bring players to party", "bring", async () => {
     const { broadcastFocus } = await import("./focus.js");
@@ -644,6 +770,7 @@ async function attachScene() {
   }
   sceneState.items = await OBR.scene.items.getItems();
   sceneState.selection = (await OBR.player.getSelection()) || [];
+  sceneState.mode = await getPartyMode();
   renderScene();
   unsubItems = OBR.scene.items.onChange((items) => { sceneState.items = items; renderScene(); });
 }
@@ -653,6 +780,8 @@ async function initScenePanel() {
   try { dropData = await loadDropData(); } catch (e) { fail("could not read the people list for Quick drop", e); }
   const guard = (e) => fail("the This scene panel stopped", e);
   OBR.scene.onReadyChange(() => { attachScene().catch(guard); });
+  // the party mode lives in the scene's metadata (set by the buttons below, or by obr_ctl); keep the panel in step
+  OBR.scene.onMetadataChange(() => { getPartyMode().then((m) => { sceneState.mode = m; renderScene(); }).catch(guard); });
   OBR.player.onChange((pl) => { sceneState.selection = pl.selection || []; if ($("scene").querySelector(".vision")) renderScene(); });
   await attachScene();
 }
