@@ -3,10 +3,10 @@
 // builds that sheet's map straight into the open scene from URLs (nothing is uploaded) and acks {type:"inside695/loaded"|"inside695/error", ...}.
 // Contract and design: docs/tools/owlbear.md ("One-click loader"). Loud failure: every refusal and error goes back as an error ack with the reason.
 import OBR, { buildImage } from "https://cdn.jsdelivr.net/npm/@owlbear-rodeo/sdk@3.1.0/+esm";
-import { TAG, PARTY_TAG, broadcastFocus, startPlayerFollow } from "./focus.js";
-import { registerRoomInfoTool } from "./roominfo.js";
+import { TAG, PARTY_TAG, broadcastFocus, startPlayerFollow } from "./focus.js?v=3ac38ee2e863";
+import { registerRoomInfoTool } from "./roominfo.js?v=3ac38ee2e863";
 import { loadList, loadTokens, gmItems, partyToken, hasVision, startDoorBarSync, DF_LIGHT_KEY, SCENE_DPI, GM_Z, MARKER_KEY,
-  PARTY_MODES, loadPcs, pcTokens, partyIds, getPartyMode, setPartyMode, dragProblem } from "./obr.js";
+  PARTY_MODES, loadPcs, pcTokens, partyIds, getPartyMode, setPartyMode, dragProblem } from "./obr.js?v=3ac38ee2e863";
 
 export const ALLOWED_ORIGIN = "https://proflouishyman.github.io";   // the only origin whose messages are acted on (the GM site page)
 export const MSG_LOAD = "inside695/load", MSG_OK = "inside695/loaded", MSG_ERR = "inside695/error";

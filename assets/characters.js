@@ -173,6 +173,107 @@
 
   var portraits = {};   // id -> {path, caption} from data/portraits.json
 
+  // ---- live state (Firebase feed, site/assets/live.js; contract docs/tools/live_feed.md) ----
+  var shown = null;        // the character whose sheet is on screen
+  var liveSnap = {};       // id -> latest validated snapshot
+  var liveOn = false;      // live feed wanted (claimed characters, default data set only)
+  var connected = false, grace = true, problems = {}, staticAt = "";
+  var cardEls = {};        // id -> roster card button
+
+  // The live-updated fields of c: the snapshot when one has arrived, else the static export. The snapshot's own encumbrance
+  // limits replace the STR-derived ones (the sheet is the live source of truth).
+  function liveView(c) {
+    var sn = liveSnap[c.id];
+    if (!sn) return { hp: c.hp, strain: c.system_strain, stress: c.stress, conditions: c.conditions, readied: c.readied, stowed: c.stowed,
+      money: c.money, rmax: Math.floor(c.attributes.str.score / 2), smax: c.attributes.str.score, live: false };
+    return { hp: sn.hp, strain: sn.system_strain, stress: sn.stress, conditions: sn.conditions, readied: sn.readied, stowed: sn.stowed,
+      money: sn.money, rmax: sn.readied_limit, smax: sn.stowed_limit, live: true };
+  }
+
+  // Repaint ONLY the live blocks (vitals, conditions, gear, money) of the shown character; static content is untouched.
+  function paintLive() {
+    var c = shown, vEl = document.getElementById("live-vitals"), gEl = document.getElementById("live-gear");
+    if (!c || !vEl || !gEl) return;
+    var v = liveView(c), stale = liveOn && (!connected || Object.keys(problems).length > 0);
+    vEl.textContent = ""; gEl.textContent = "";
+    vEl.className = gEl.className = stale ? "stale" : "";
+    if (stale) { vEl.style.opacity = gEl.style.opacity = "0.45"; } else { vEl.style.opacity = gEl.style.opacity = ""; }
+    vEl.appendChild(h("h3", "", "Condition"));
+    var g = h("div", "grid vitals");
+    g.appendChild(vital("Hit points", v.hp.current, v.hp.max));
+    var perm = v.strain.permanent ? " (+" + v.strain.permanent + " permanent)" : "";
+    g.appendChild(vital("System strain", v.strain.current + v.strain.permanent, v.strain.max, perm));
+    g.appendChild(vital("Stress", v.stress.current, v.stress.max));
+    vEl.appendChild(g);
+    if (v.conditions.length) vEl.appendChild(h("p", "over", "Conditions: " + v.conditions.join(", ")));
+    var ru = used(v.readied), su = used(v.stowed);
+    gEl.appendChild(h("h3", "", "Readied - " + ru + " / " + v.rmax + " enc"));
+    gEl.appendChild(itemTable(v.readied));
+    gEl.appendChild(h("h3", "", "Stowed - " + su + " / " + v.smax + " enc"));
+    gEl.appendChild(itemTable(v.stowed));
+    if (ru > v.rmax || su > v.smax) gEl.appendChild(h("p", "over", "Over the encumbrance limit."));
+    gEl.appendChild(h("p", "lead", "Money: " + v.money));
+  }
+
+  function paintCard(id) {
+    var b = cardEls[id], sn = liveSnap[id];
+    if (!b || !sn) return;
+    b.removeChild(b.lastChild);
+    b.appendChild(bar(sn.hp.current, sn.hp.max));
+  }
+
+  // The status line and the red banner. Never shows stale data as live: while disconnected, or after a snapshot failed
+  // validation, the banner says so with the time of the data on screen, and the live blocks are dimmed.
+  // The time shown is the SHOWN character's own published_at (a fresh snapshot of another PC must not make this one look current).
+  // A shown character with no snapshot is on static data (staticAt). With no sheet open, the OLDEST snapshot is shown (conservative).
+  function lastAt() {
+    if (shown) return liveSnap[shown.id] ? liveSnap[shown.id].published_at : staticAt;
+    var ts = Object.keys(liveSnap).map(function (k) { return liveSnap[k].published_at; }).sort();
+    return ts.length ? ts[0] : staticAt;
+  }
+  function when(iso) { var d = new Date(iso); return isNaN(d) ? String(iso) : d.toLocaleString(); }
+  function banner() {
+    var b = document.getElementById("live-banner"), keys = Object.keys(problems);
+    if (!b) {
+      b = h("div"); b.id = "live-banner"; b.setAttribute("role", "alert");
+      b.style.cssText = "position:sticky;top:0;z-index:50;padding:8px 12px;font-weight:bold;text-align:center";
+      document.body.insertBefore(b, document.body.firstChild);
+    }
+    if (connected && !keys.length) {
+      b.style.background = "#e6f4e6"; b.style.color = "#064";
+      b.textContent = "LIVE \u2014 updated " + when(lastAt());
+    } else if (grace && !keys.length) {
+      b.style.background = "#eee"; b.style.color = "#333";
+      b.textContent = "Connecting to live updates\u2026";
+    } else {
+      b.style.background = "#c00"; b.style.color = "#fff";
+      b.textContent = "LIVE DISCONNECTED \u2014 showing data as of " + when(lastAt()) +
+        (keys.length ? " (" + keys.map(function (k) { return k + ": " + problems[k]; }).join("; ") + ")" : "");
+    }
+    paintLive();
+  }
+
+  // Start the feed for the claimed characters. Any failure to load or run it is a visible red banner, never silence.
+  function startLive(d) {
+    var ids = d.characters.filter(function (c) { return c.status === "pc"; }).map(function (c) { return c.id; });
+    if (!ids.length) return;
+    liveOn = true; staticAt = d.generated_at || "";
+    banner();
+    setTimeout(function () { grace = false; banner(); }, 4000);
+    import("./live.js?v=3ac38ee2e863").then(function (m) {
+      m.start({
+        ids: ids,
+        onConnection: function (ok) { connected = ok; banner(); },
+        onSnapshot: function (id, sn) {
+          delete problems[id]; liveSnap[id] = sn; paintCard(id);
+          if (shown && shown.id === id) paintLive();
+          banner();
+        },
+        onProblem: function (id, msg) { delete liveSnap[id]; problems[id] = msg; banner(); }
+      });
+    }).catch(function (e) { grace = false; problems.feed = "live feed failed to load (" + e.message + ")"; banner(); });
+  }
+
   function showSheet(c, ward, day) {
     var s = document.getElementById("sheet");
     s.textContent = "";
@@ -200,14 +301,9 @@
     });
     s.appendChild(g);
 
-    section(s, "Condition");
-    var v = h("div", "grid vitals");
-    v.appendChild(vital("Hit points", c.hp.current, c.hp.max));
-    var perm = c.system_strain.permanent ? " (+" + c.system_strain.permanent + " permanent)" : "";
-    v.appendChild(vital("System strain", c.system_strain.current + c.system_strain.permanent, c.system_strain.max, perm));
-    v.appendChild(vital("Stress", c.stress.current, c.stress.max));
-    s.appendChild(v);
-    if (c.conditions.length) s.appendChild(h("p", "over", "Conditions: " + c.conditions.join(", ")));
+    // Live-updated blocks (HP, strain, stress, conditions; gear and money): filled by paintLive from the static export,
+    // then repainted whenever the Firebase feed (live.js) delivers a validated snapshot for this character.
+    s.appendChild(h("div", "", "")).id = "live-vitals";
     if (c.major_injuries.length) s.appendChild(h("p", "over", "Major injuries: " + c.major_injuries.join(", ")));
 
     section(s, "Defence and saves");
@@ -274,14 +370,10 @@
     s.appendChild(wt);
     if (rollsOn) { section(s, "Roll any dice"); s.appendChild(DiceUI.freeRollBox(c.name)); }
 
-    var str = c.attributes.str.score, rmax = Math.floor(str / 2);
-    var ru = used(c.readied), su = used(c.stowed);
-    section(s, "Readied - " + ru + " / " + rmax + " enc (STR ÷ 2)");
-    s.appendChild(itemTable(c.readied));
-    section(s, "Stowed - " + su + " / " + str + " enc (STR)");
-    s.appendChild(itemTable(c.stowed));
-    if (ru > rmax || su > str) s.appendChild(h("p", "over", "Over the encumbrance limit."));
-    s.appendChild(h("p", "lead", "Money: " + c.money));
+    s.appendChild(h("div", "", "")).id = "live-gear";
+    shown = c;
+    paintLive();
+    if (liveOn) banner();   // the banner time follows the character on screen
 
     if (c.important_people.length) {
       section(s, "Important people");
@@ -309,6 +401,7 @@
       b.appendChild(h("span", "sub", c.occupation_text));
       b.appendChild(h("span", "tag " + c.status, c.status === "pc" ? c.player : "available"));
       b.appendChild(bar(c.hp.current, c.hp.max));
+      cardEls[c.id] = b;
       b.addEventListener("click", function () {
         cards.forEach(function (x) { x.classList.remove("selected"); });
         b.classList.add("selected");
@@ -322,6 +415,7 @@
     var idx = want ? d.characters.map(function (c) { return c.id; }).indexOf(want) : 0;
     if (idx < 0) throw new Error("no character with id " + want + " in export");
     cards[idx].click();
+    if (!new URLSearchParams(location.search).get("data")) startLive(d);   // ?data=<fixture> pages never use the live feed
   }
 
   function getJSON(url) {

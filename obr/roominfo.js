@@ -10,7 +10,7 @@
 // Loud failure: no loaded site, a missing/malformed data file, a point outside every room and a zone with no interior entry each show a visible message
 // (hover label, Owlbear notification, or the popover's red FAILED box) and are logged; nothing falls back to a default room.
 import OBR, { buildText } from "https://cdn.jsdelivr.net/npm/@owlbear-rodeo/sdk@3.1.0/+esm";
-import { TAG } from "./focus.js";
+import { TAG } from "./focus.js?v=3ac38ee2e863";
 
 export const SCENE_UNITS = 150;                       // scene units per grid square (the loader refuses any other scene dpi)
 export const TOOL_ID = "inside695.roominfo/tool";
