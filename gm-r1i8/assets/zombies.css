@@ -1,0 +1,26 @@
+/* GM zombie stat blocks page (zombies.html). Loaded after gm.css. */
+#zfilter { width: 100%; max-width: 420px; background: #0a1114; color: var(--text); border: 1px solid var(--line); font: .95rem "SF Mono", Menlo, monospace; padding: 6px 8px; }
+.zbar { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin: 6px 0 12px; }
+.zbar .legend, .zcount { color: var(--dim); font-size: .85rem; }
+table.ztable { border-collapse: collapse; width: 100%; font-size: .85rem; }
+table.ztable th { color: var(--dim); font: .72rem "SF Mono", Menlo, monospace; text-transform: uppercase; letter-spacing: .05em; text-align: left; padding: 3px 8px 3px 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
+table.ztable td { padding: 2px 8px 2px 0; border-bottom: 1px solid #1d2a2e; white-space: nowrap; }
+table.ztable tr.zgroup td { color: var(--gm); font: .72rem "SF Mono", Menlo, monospace; text-transform: uppercase; letter-spacing: .08em; padding-top: 8px; border-bottom: 0; }
+section.zsec h2 { margin: 18px 0 6px; font-size: 1.05rem; color: var(--gm); letter-spacing: .06em; text-transform: uppercase; font-weight: normal; }
+.zcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 12px; }
+article.zcard { border: 1px solid var(--line); padding: 10px 14px; scroll-margin-top: 56px; }
+article.zcard:target { border-color: var(--gm); box-shadow: 0 0 0 2px var(--gm); }
+article.zcard h3 { margin: 0 0 6px; font-size: 1.05rem; }
+article.zcard h3 small { color: var(--dim); font: .72rem "SF Mono", Menlo, monospace; margin-left: 8px; }
+article.zcard dl { display: grid; grid-template-columns: max-content 1fr; gap: 3px 14px; margin: 0; }
+article.zcard dt { color: var(--dim); font: .74rem "SF Mono", Menlo, monospace; text-transform: uppercase; letter-spacing: .06em; padding-top: 2px; }
+article.zcard dd { margin: 0; }
+article.zcard .back { font-size: .8rem; margin: 6px 0 0; }
+.explain { border: 1px solid var(--gm); background: #17120a; padding: 12px 16px; margin: 8px 0 14px; }
+.explain h3 { margin: 12px 0 4px; font-size: .95rem; color: var(--gm); }
+.explain h3:first-child { margin-top: 0; }
+.explain p, .explain li { margin: 4px 0; }
+.explain table { border-collapse: collapse; margin: 6px 0; font-size: .85rem; }
+.explain td, .explain th { padding: 2px 12px 2px 0; text-align: left; }
+.hidden-by-filter { display: none !important; }
+@media (max-width: 600px) { .zcards { grid-template-columns: 1fr; } }

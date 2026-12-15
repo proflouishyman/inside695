@@ -1,0 +1,39 @@
+/* GM rolled-house page. Reuses gm.css / characters.css variables. */
+main { display: block; max-width: 1400px; margin: 0 auto; padding: 16px; }
+.hbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 12px; }
+.hbar .seed { font: 700 1rem "SF Mono", Menlo, monospace; color: var(--gm); }
+.hbar button, .hbar a.btn, .rbtn { background: var(--gm); color: #1a1200; border: 0; font: 700 .85rem "SF Mono", Menlo, monospace; padding: 7px 12px; cursor: pointer; text-decoration: none; min-height: 32px; }
+.hbar button.alt, .rbtn.alt { background: #241c0c; color: var(--gm); border: 1px solid #3a2c12; }
+.hbar button:disabled { opacity: .45; cursor: default; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+.tag2 { border: 1px solid #3a2c12; padding: 2px 8px; font: .8rem "SF Mono", Menlo, monospace; color: var(--text); }
+.tag2.t-state { border-color: var(--gm); color: var(--gm); }
+.read { border-left: 5px solid var(--gm); background: #17120a; padding: 10px 14px; margin: 0 0 14px; font-size: 1.05rem; line-height: 1.5; }
+.read p { margin: 0 0 6px; }
+.read .src { color: var(--dim); font: .72rem "SF Mono", Menlo, monospace; text-transform: uppercase; letter-spacing: .08em; }
+.hgrid { display: grid; grid-template-columns: minmax(320px, 1.3fr) minmax(300px, 1fr); gap: 16px; }
+@media (max-width: 900px) { .hgrid { grid-template-columns: 1fr; } }
+.hpanel { background: var(--panel); border: 1px solid var(--line); padding: 12px 14px; margin: 0 0 14px; }
+.hpanel h2 { margin: 0 0 8px; font-size: .95rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gm); font-weight: normal; }
+.hpanel ul { margin: 4px 0; padding-left: 18px; }
+.hpanel li { margin: 3px 0; }
+.sheets { display: flex; gap: 6px; margin: 0 0 8px; flex-wrap: wrap; }
+.sheets button { background: #0a1114; color: var(--text); border: 1px solid var(--line); font: .8rem "SF Mono", Menlo, monospace; padding: 4px 10px; cursor: pointer; }
+.sheets button[aria-pressed="true"] { border-color: var(--gm); color: var(--gm); }
+svg.plan { width: 100%; height: auto; display: block; background: #0b0905; border: 1px solid var(--line); }
+svg.plan .room { fill: #17120a; stroke: var(--gm); stroke-width: 2; cursor: pointer; }
+svg.plan .room.out { fill: #101a12; stroke-dasharray: 6 4; }
+svg.plan .room.sel { fill: #2d2410; stroke: #fff; }
+svg.plan .room.zomb { fill: #2a1210; }
+svg.plan .rid { fill: var(--gm); font: 700 12px "SF Mono", Menlo, monospace; pointer-events: none; }
+svg.plan .rname { fill: var(--text); font: 11px Georgia, serif; pointer-events: none; }
+svg.plan .badge2 { font: 700 11px "SF Mono", Menlo, monospace; pointer-events: none; }
+svg.plan .door { stroke: #0b0905; stroke-width: 6; }
+svg.plan .doorm { stroke: #3dff9a; stroke-width: 2; fill: none; }
+svg.plan .stairs { fill: #7fb6ff; font: 700 12px "SF Mono", Menlo, monospace; pointer-events: none; }
+svg.plan .street { fill: var(--dim); font: 11px "SF Mono", Menlo, monospace; letter-spacing: .3em; }
+.legend { color: var(--dim); font-size: .78rem; margin: 6px 0 0; }
+.cmd { font: .8rem "SF Mono", Menlo, monospace; background: #0a1114; border: 1px solid var(--line); padding: 8px; overflow-x: auto; white-space: pre-wrap; word-break: break-all; }
+.k-food, .k-water { color: #3dff9a; } .k-meds { color: #7fb6ff; } .k-weapons { color: #ff7a6b; } .k-fuel, .k-batteries { color: var(--gm); }
+.zbad { color: #ff7a6b; font-weight: 700; }
+.rolltime { color: var(--dim); font: .75rem "SF Mono", Menlo, monospace; }

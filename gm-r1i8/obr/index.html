@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inside 695 Maps for Owlbear Rodeo (GM)</title>
+<style>
+  body { font: 14px/1.4 system-ui, sans-serif; margin: 0; padding: 12px; background: #1c1c22; color: #e8e8ee; }
+  h1 { font-size: 17px; margin: 0 0 6px; } h2 { font-size: 14px; margin: 14px 0 6px; color: #b8b8c4; }
+  #error { background: #7a1f1f; color: #fff; padding: 8px; border-radius: 4px; margin: 8px 0; white-space: pre-wrap; }
+  #status { color: #9fd49f; min-height: 1.2em; } #who { color: #8a8a96; font-size: 12px; }
+  input { width: 100%; box-sizing: border-box; padding: 6px; margin: 6px 0; }
+  details { border-bottom: 1px solid #33333d; padding: 4px 0; } summary { cursor: pointer; }
+  button.sheet { display: block; width: 100%; text-align: left; margin: 4px 0 4px 12px; padding: 6px; max-width: calc(100% - 12px); cursor: pointer; }
+  details.guide { background: #25252e; border-radius: 4px; padding: 6px 8px; margin: 8px 0; } details.guide ol { margin: 6px 0 2px; padding-left: 20px; }
+  #scene { border: 1px solid #33333d; border-radius: 4px; padding: 4px 8px 8px; margin: 8px 0; } #scene h2 { margin: 6px 0; }
+  #scene .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 4px 0; } #scene .sub { margin: 8px 0 2px; color: #b8b8c4; font-weight: 600; }
+  #scene button, button.importall { padding: 5px 8px; cursor: pointer; } button.importall { display: block; width: 100%; margin: 6px 0; font-weight: 600; }
+  #scene details { border-bottom: 1px solid #33333d; margin: 6px 0; } #scene summary { font-weight: 600; color: #b8b8c4; } #scene select { flex: 1; padding: 5px; }
+  .size { color: #8a8a96; } .total { margin: 4px 0 4px 12px; color: #b8b8c4; font-size: 12px; }
+  a { color: #8cb8ff; } code { background: #2c2c36; padding: 1px 4px; border-radius: 3px; user-select: all; }
+</style>
+</head>
+<body>
+<h1>Inside 695 Maps</h1>
+<div id="who"></div>
+<div id="error" role="alert" hidden></div>
+<div id="status" aria-live="polite"></div>
+<details class="guide" id="guide"><summary>How to run a site (5 steps)</summary>
+<ol>
+<li>Open a place below and press <b>Import all levels</b>; in Owlbear's folder dialog click <b>Default</b> once.</li>
+<li>Open the first level from your Assets (Scenes tab), then reopen this panel.</li>
+<li>A floor load puts one token per player character (portrait and name) in the room, each with its own light. In <b>This scene</b> <b>Party tokens</b> switches to the single party token, and <b>Add PC tokens</b> / <b>Add party token</b> adds the party to a scene that has none. To light one token, select it and press <b>Give vision to selected</b>: without vision players see only fog.</li>
+<li><b>Show GM map</b> reveals the GM overlay for you; players never see it. Reveal a zombie group (one token per zombie) when it is met, <b>Hide all zombies</b> afterwards. Purple = people, yellow = items, orange = hazards: reveal them from their sections.</li>
+<li>Doors section: <b>Open</b> a door, or <b>Unlock</b> a locked one (it also opens it); a token cannot pass a closed door; the next level is the next scene in your Assets.</li>
+</ol></details>
+<section id="scene" hidden></section>
+<div id="standalone" hidden>
+  <p>This page runs inside Owlbear Rodeo. To install it, open Owlbear Rodeo, then <b>Profile menu &rarr; Extensions &rarr; Add Extension</b>, paste this address and accept:</p>
+  <p><code>https://proflouishyman.github.io/inside695/gm-r1i8/obr/manifest.json</code></p>
+  <p>Then, in a room, click the <b>Inside 695 Maps</b> button at the top left, pick a place and a floor, and a scene with the map (70 px squares, 5 ft grid) is sent to your Owlbear library.</p>
+</div>
+<input id="filter" type="search" placeholder="Filter places" aria-label="Filter places">
+<div id="lists"></div>
+<script type="application/json" id="cfg">{"people":"../data/people.json","lists":[{"label":"GM maps (every site)","url":"../assets/maps/index.json","gmOnly":true},{"label":"Player maps","url":"../../assets/maps/index.json","gmOnly":false}]}</script>
+<script type="module" src="../../obr/obr.js"></script>
+</body>
+</html>
